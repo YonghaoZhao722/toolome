@@ -12063,5 +12063,48 @@
   ],
   "paperVenue": "Preprint",
   "paperYear": 2026
+ },
+ {
+  "slug": "omigator",
+  "name": "Omigator",
+  "category": "genomics",
+  "url": "https://omigator.rickinto.place",
+  "github": "https://github.com/rickintoplace/Omigator",
+  "paper": "https://doi.org/10.5281/zenodo.19020074",
+  "license": "MIT",
+  "pricing": "Open source",
+  "description": "Turns a plain-language request into an NCBI GEO search and checklist, then uses a decision model to rank candidate series as include, unclear, or exclude.",
+  "tags": [
+   "geo",
+   "dataset-discovery",
+   "llm",
+   "omics"
+  ],
+  "added": "2026-11-29",
+  "lastChecked": "2026-11-29",
+  "firstReleased": "2026-03-14",
+  "dateSource": "GitHub API created_at 2026-03-14T00:39:22Z (https://api.github.com/repos/rickintoplace/Omigator); Zenodo v0.1.1 publication_date 2026-03-14 (https://zenodo.org/api/records/19020075, DOI 10.5281/zenodo.19020075)",
+  "notability": "Working demo at omigator.rickinto.place; MIT-licensed TypeScript code by Eirik Heilmann; Zenodo software record 10.5281/zenodo.19020074 (v0.1.1 posted 2026-03-14, v0.2.0 on 2026-10-23). LLM-driven NCBI GEO dataset scouting: default decision model perplexity/pplx-decider-v1.2 returns per-criterion probabilities, and code assigns include / unclear / exclude.",
+  "licenseSource": "https://api.github.com/repos/rickintoplace/Omigator",
+  "licenseChecked": "2026-11-29",
+  "specs": {
+   "tasks": "Plain-language NCBI GEO search and include / unclear / exclude triage of candidate series",
+   "species": "Any organism indexed in NCBI GEO (applied as a query filter)",
+   "input": "A short description of the desired data, or an editable GEO query and checklist",
+   "interface": "Browser app at omigator.rickinto.place; npm run eval CLI for the same core",
+   "stars": 0,
+   "starsChecked": "2026-11-29"
+  },
+  "specsChecked": "2026-11-29",
+  "specsSources": [
+   "https://raw.githubusercontent.com/rickintoplace/Omigator/main/README.md",
+   "https://api.github.com/repos/rickintoplace/Omigator",
+   "https://omigator.rickinto.place/",
+   "https://zenodo.org/api/records/19020075",
+   "https://zenodo.org/api/records/23595702",
+   "https://raw.githubusercontent.com/rickintoplace/Omigator/main/CITATION.cff"
+  ],
+  "paperVenue": "Zenodo",
+  "paperYear": 2026
  }
 ]
