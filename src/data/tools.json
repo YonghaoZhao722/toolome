@@ -12296,5 +12296,54 @@
     "alsoIn": [
       "single-cell"
     ]
+  },
+  {
+    "slug": "cellgemma",
+    "name": "CellGemma",
+    "category": "single-cell",
+    "url": "https://huggingface.co/google/cellgemma-e4b",
+    "paper": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "paperVenue": "Preprint",
+    "paperYear": 2026,
+    "license": "Apache-2.0",
+    "pricing": "Open source",
+    "description": "Google DeepMind open language model on the Gemma 4 E4B architecture (4.5B effective parameters) that predicts how human cells respond to small-molecule, CRISPR, cytokine and clinical perturbations; genes are single dedicated tokens and pretrained expression decoders turn the ranked gene output into expression changes. Used to prioritise drugs that raise surface GPNMB on thyroid cancer cells for GPNMB CAR T killing in cell-line experiments.",
+    "tags": [
+      "foundation-model",
+      "perturbation",
+      "virtual-cell",
+      "language-model",
+      "car-t"
+    ],
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "dateSource": "Google blog post and preprint 'Predicting Transcriptional Responses to Diverse Perturbations with CellGemma' both dated 2026-12-01; Hugging Face weights google/cellgemma-e4b (last modified 2026-12-01); Sundar Pichai announcement x.com/sundarpichai/status/2127810568619012413 (2026-12-01)",
+    "notability": "Google DeepMind with University of Pennsylvania (Carl June, Daniel Baker) and Google Research; announced by Sundar Pichai 2026-12-01; 49% normalized recovery vs 33% for a population-mean baseline across 32 held-out settings; 114 Hugging Face likes on launch day",
+    "licenseNote": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card",
+    "licenseSource": "https://huggingface.co/google/cellgemma-e4b",
+    "licenseChecked": "2026-12-01",
+    "specs": {
+      "params": "8B total with per-layer embeddings, 4.5B effective (7.73B BF16 tensors in the Hugging Face checkpoint)",
+      "architecture": "Gemma 4 E4B decoder-only LM, 42 layers, 16K context, 282K vocabulary extended with 19,881 human protein-coding gene tokens; two-stage with dataset-specific MLP ExpressionDecoders",
+      "training": "Pretrained on more than 564 million single-cell profiles (about 500B tokens), fine-tuned on 10 public perturbation datasets (15,905 perturbations, 235 cell lines, 20 tissue lineages)",
+      "input": "Text prompt: perturbation (drug name, SMILES and concentration, gene knockdown, cytokine or clinical treatment) plus the baseline cell as its top 1,000 expressed genes and a mean-shift prediction",
+      "output": "Ranked residual differentially expressed genes (+GENE / -GENE), converted to expression and log-fold-change by an ExpressionDecoder",
+      "weights": "Yes (google/cellgemma-e4b on Hugging Face, with pretrained decoders for Tahoe, L1000, EmeraldBay, SciPlex, Nadig/Replogle, VCC, Norman, Parse, Dong and TISCH)",
+      "interface": "Hugging Face Transformers (AutoModelForCausalLM, bfloat16), Google Colab, Hugging Face Space demo, Google AI Studio app",
+      "validation": "32 held-out settings across 10 datasets; only broad-coverage method to beat the population-mean baseline; prospective lab test in GPNMB-low/negative thyroid carcinoma lines (B-CPAP, IHH-4, TPC-1) with two donors' GPNMB CAR T cells; limitations: research only, predictions need lab validation"
+    },
+    "specsChecked": "2026-12-01",
+    "specsSources": [
+      "https://huggingface.co/google/cellgemma-e4b",
+      "https://gemma.ai/models/cellgemma/model-card/",
+      "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    ],
+    "alsoIn": [
+      "drug-discovery"
+    ]
   }
 ]
