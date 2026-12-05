@@ -71,6 +71,26 @@ export const relatedOf = (t, n=3) => {
 };
 
 
+// Indefinite article for a category display name: "an RNA", "an Imaging", "an R&D", "a CRISPR".
+// All-caps tokens use the spoken letter (A,E,F,H,I,L,M,N,O,R,S,X start with a vowel sound).
+export const articleFor = (phrase) => {
+  const first = (phrase||'').trim().split(/[\s/]+/)[0] || '';
+  const letters = first.replace(/[^A-Za-z]/g, '');
+  if (letters.length>=2 && letters===letters.toUpperCase()) return 'AEFHILMNORSX'.includes(letters[0]) ? 'an' : 'a';
+  return /^[aeiou]/i.test(first) ? 'an' : 'a';
+};
+const catName = (t) => CATS[t.category][0];
+const makerOf = (t) => t.github ? t.github.replace('https://github.com/','').split('/')[0] : null;
+const baseToolTitle = (t) => `${t.name}: ${catName(t)}`;
+const titleGroups = Object.create(null);
+for (const t of tools) (titleGroups[baseToolTitle(t)] ||= []).push(t);
+export const toolPageTitle = (t) => {
+  const base = baseToolTitle(t);
+  if ((titleGroups[base]||[]).length<2) return base;
+  const org = makerOf(t);
+  return `${t.name} (${org||t.slug}): ${catName(t)}`;
+};
+
 export const SHORT = {'single-cell':'single-cell','spatial':'spatial omics','protein':'protein design','genomics':'genomics','drug-discovery':'drug discovery','agents':'agents','cloud-labs':'cloud labs','imaging':'imaging','datasets':'datasets','sequencing':'sequencing','proteomics':'proteomics/metabolomics','crispr':'CRISPR','rna':'RNA','microbiome':'microbiome','clinical':'clinical LLMs','platforms':'R&D platforms'};
 export const catList = () => { const n=Object.keys(CATS).map(k=>SHORT[k]||k); return n.slice(0,-1).join(', ')+' and '+n.at(-1); };
 export const PAIR_BLURB = {
