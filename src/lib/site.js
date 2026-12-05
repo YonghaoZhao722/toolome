@@ -86,9 +86,8 @@ const titleGroups = Object.create(null);
 for (const t of tools) (titleGroups[baseToolTitle(t)] ||= []).push(t);
 export const toolPageTitle = (t) => {
   const base = baseToolTitle(t);
-  if ((titleGroups[base]||[]).length<2) return base;
-  const org = makerOf(t);
-  return `${t.name} (${org||t.slug}): ${catName(t)}`;
+  const core = (titleGroups[base]||[]).length<2 ? base : `${t.name} (${makerOf(t)||t.slug}): ${catName(t)}`;
+  return `${core} | Toolome`;
 };
 
 export const SHORT = {'single-cell':'single-cell','spatial':'spatial omics','protein':'protein design','genomics':'genomics','drug-discovery':'drug discovery','agents':'agents','cloud-labs':'cloud labs','imaging':'imaging','datasets':'datasets','sequencing':'sequencing','proteomics':'proteomics/metabolomics','crispr':'CRISPR','rna':'RNA','microbiome':'microbiome','clinical':'clinical LLMs','platforms':'R&D platforms'};
