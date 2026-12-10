@@ -35,7 +35,7 @@ export function GET({ site }) {
   const CatRec = { $ref: '#/components/schemas/Category' }, ToolRec = { $ref: '#/components/schemas/Tool' };
   return jsonResponse({
     openapi: '3.1.0',
-    info: { title: 'Toolome static data API', version: SCHEMA_VERSION, description: `Read-only JSON, generated at build time from the Toolome directory of AI tools for biology (${tools.length} tools, data version ${dataVersion()}). Static files: no authentication, no query parameters; filter client-side. Documentation: ${b}/api/` },
+    info: { title: 'Toolome static data API', version: SCHEMA_VERSION, description: `Read-only JSON, generated at build time from the Toolome directory of AI tools for biology (${tools.length} tools, data version ${dataVersion()}). Static files: no authentication, no query parameters; filter client-side. Documentation: ${b}/api/. The same data is exposed to agents as WebMCP tools in every page (${b}/webmcp.js) and as an MCP stdio server (toolome-mcp, source in the repository's mcp folder).` },
     servers: [{ url: b }],
     paths: {
       '/api/tools.json': { get: { operationId: 'listTools', summary: 'All tools', responses: ok('All tools', env({ count: { type: 'integer' }, tools: { type: 'array', items: ToolRec } })) } },

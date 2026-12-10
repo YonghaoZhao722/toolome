@@ -1,0 +1,19 @@
+{
+  "name": "toolome-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Toolome (toolome.bio), a curated directory of AI tools for biology: search tools, get tool details with license and paper DOI, list categories, list recent releases.",
+  "type": "module",
+  "bin": { "toolome-mcp": "src/index.js" },
+  "main": "src/core.js",
+  "files": ["src", "README.md"],
+  "scripts": { "start": "node src/index.js", "test": "node test/smoke.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "model-context-protocol", "bioinformatics", "biology", "ai-tools", "directory"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/YonghaoZhao722/toolome.git", "directory": "mcp" },
+  "homepage": "https://toolome.bio/api/",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

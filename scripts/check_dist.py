@@ -106,6 +106,11 @@ cj = jl('api/categories.json')
 if cj.get('count') != len(CATS): err('H7', 'api/categories.json', 'category count mismatch')
 oa = jl('api/openapi.json')
 if not str(oa.get('openapi', '')).startswith('3.1'): err('H7', 'openapi.json', 'not OpenAPI 3.1')
+wm = rd('webmcp.js')
+for n in ('search_tools', 'get_tool', 'list_categories', 'recent_tools'):
+    if f"name: '{n}'" not in wm: err('H7', 'webmcp.js', f'tool {n} missing')
+if os.path.exists(os.path.join(D, 'mcp')): err('H7', 'dist/mcp', 'mcp folder must not be in the site build')
+if 'webmcp.js' not in rd('index.html') or 'webmcp.js' not in rd('llms.txt'): err('H7', 'webmcp loader/llms.txt', 'missing reference to webmcp.js')
 rb = rd('robots.txt')
 for bot in ('GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'):
     if f'User-agent: {bot}\nAllow: /' not in rb: err('H7', 'robots.txt', f'{bot} not allowed explicitly')
