@@ -17,7 +17,7 @@ All tools are read-only.
 
 ## Use
 
-After the package is published to npm (until then, run from source: `cd mcp && npm install && node src/index.js`), in Claude Desktop, Cursor or any MCP client that launches stdio servers:
+Package: [toolome-mcp on npm](https://www.npmjs.com/package/toolome-mcp). In Claude Desktop, Cursor or any MCP client that launches stdio servers, add this to `claude_desktop_config.json` (Claude Desktop) or `~/.cursor/mcp.json` / `.cursor/mcp.json` (Cursor):
 
 ```json
 {
