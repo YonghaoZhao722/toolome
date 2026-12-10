@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tools, CATS, u } from '../../lib/site.js';
+import { dataVersion, SCHEMA_VERSION } from '../../lib/export.js';
+const abs = p => new URL(u(p), Astro.site).href;
+const eps = [
+ ['/api/tools.json', 'All tools: { schemaVersion, dataVersion, site, count, tools[] }'],
+ ['/api/tools/<slug>.json', 'One tool: { tool }'],
+ ['/api/categories.json', 'Categories with counts: { categories[] }'],
+ ['/api/categories/<category>.json', 'One category and its tools (includes tools listed in it through alsoIn)'],
+ ['/api/openapi.json', 'OpenAPI 3.1 description of these endpoints'],
+ ['/tools/<slug>.md', 'One tool as Markdown'],
+ ['/category/<category>.md', 'One category as a Markdown list'],
+ ['/llms.txt', 'Site summary and endpoint index (llmstxt.org format)'],
+ ['/llms-full.txt', 'All tools, one Markdown line each'],
+ ['/sitemap.xml', 'All HTML pages'],
+];
+const fields = [
+ ['id, slug', 'Stable identifier and URL slug (equal)'], ['name', 'Tool name'], ['category, categoryName, alsoIn', 'Primary category id and name; extra category ids'],
+ ['description, tags', 'One-line description; tag list'], ['license', 'License as published (SPDX id such as MIT or Apache-2.0, or a custom-terms summary)'],
+ ['licenseSpdx', 'SPDX id when standard, otherwise null'], ['licenseClass, commercialUse', 'Toolome classification (permissive, copyleft, proprietary, non-commercial, mixed, unknown) and its label'],
+ ['licenseCode, licenseWeights, licenseNote', 'Code vs weights licenses and notes when stated, otherwise null'], ['pricing', 'Open source, Open source (non-commercial), Paid, Contact and similar'],
+ ['links.toolome, links.markdown, links.json', 'This tool in HTML, Markdown and JSON'], ['links.website, links.code', 'Official site; GitHub repository or null'],
+ ['links.paper, links.paperDoi, paper{url,doi,venue,year}', 'Paper URL; DOI URL and bare DOI when the paper link is a DOI, otherwise null'],
+ ['links.licenseSource', 'Page where the license was verified, or null'], ['dates', 'added, lastChecked, released, firstReleased, lastModified (YYYY-MM-DD; null when unknown)'],
+ ['archived, githubStars', 'GitHub repository archived flag; star count or null'], ['specs', 'Category-specific object (architecture, species, interface and others); keys vary'],
+];
+const jsonld = {"@context":"https://schema.org","@type":"TechArticle",headline:"Toolome data API",url:abs('/api/'),about:{"@type":"Dataset",name:"Toolome tools index",url:abs('/api/tools.json')}};
+---
+<Base title="Toolome data API: JSON, Markdown and llms.txt | Toolome" description={`Machine-readable access to ${tools.length} AI tools for biology: JSON endpoints, per-tool Markdown, llms.txt, OpenAPI 3.1 description and field reference.`} jsonld={jsonld}>
+<h1>Toolome data API</h1>
+<p class="lead">Every page on Toolome is also available as static, machine-readable data, generated at build time from the same source as the HTML. No authentication, no query parameters, no JavaScript needed. Responses are served with <code>Access-Control-Allow-Origin: *</code>.</p>
+<p class="mut">{tools.length} tools · {Object.keys(CATS).length} categories · schema version {SCHEMA_VERSION} · data version {dataVersion()}</p>
+<h2>Endpoints</h2>
+<table><tbody>{eps.map(([p,d])=><tr><th scope="row">{p.includes('<')?<code>{p}</code>:<a href={abs(p)}><code>{p}</code></a>}</th><td>{d}</td></tr>)}</tbody></table>
+<h2>Tool object</h2>
+<table><tbody>{fields.map(([k,d])=><tr><th scope="row"><code>{k}</code></th><td>{d}</td></tr>)}</tbody></table>
+<p>Formal schema: <a href={abs('/api/openapi.json')}>openapi.json</a>. Slugs and field names are stable; new fields may be added without a schema version change.</p>
+<h2>Examples</h2>
+<pre><code>{`curl -s ${abs('/api/tools.json')} | jq '.tools[] | select(.commercialUse | startswith("Permissive")) | .name'
+curl -s ${abs('/api/tools/scgpt.json')} | jq .tool.links
+curl -s ${abs('/tools/scgpt.md')}`}</code></pre>
+<h2>Notes</h2>
+<ul><li>Search on the home page runs in the browser. To search programmatically, download <code>/api/tools.json</code> and filter locally.</li>
+<li><code>licenseClass</code> and <code>commercialUse</code> are Toolome's reading of the published license; confirm with the linked license source before relying on it.</li>
+<li>When you use the data, please cite Toolome (toolome.bio) and link the tool page.</li>
+<li>Source code and data: <a href="https://github.com/YonghaoZhao722/toolome">github.com/YonghaoZhao722/toolome</a>.</li></ul>
+</Base>

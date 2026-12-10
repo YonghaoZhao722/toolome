@@ -47,7 +47,7 @@ if idx.count('class="card"') < len(tools): err('H2', 'index', 'home shows fewer 
 files = []
 for dp, _, fs in os.walk(D):
     for f in fs:
-        if f.endswith(('.html', '.txt', '.xml')): files.append(os.path.join(dp, f))
+        if f.endswith(('.html', '.txt', '.xml', '.md', '.json')): files.append(os.path.join(dp, f))
 for f in files:
     s = open(f, encoding='utf-8').read(); rel = os.path.relpath(f, D)
     body = re.sub(r'<script\b.*?</script>', '', s, flags=re.S)
@@ -61,17 +61,17 @@ for f in files:
             if not (os.path.isfile(tgt) or os.path.isfile(os.path.join(tgt, 'index.html'))): err('H3', rel, f'broken internal link {href}')
 # H4: sitemap + llms
 sm = set(re.findall(r'<loc>https?://[^/]+(/[^<]*)</loc>', rd('sitemap.xml')))
-want = {'/', '/submit/', '/compare/', '/licenses/', '/about/'} | {f'/category/{c}/' for c in CATS} | {f"/tools/{t['slug']}/" for t in tools} | {f'/compare/{a}-vs-{b}/' for a, b in PAIRS}
+want = {'/', '/submit/', '/compare/', '/licenses/', '/about/', '/api/', '/api/tools.json', '/llms.txt', '/llms-full.txt'} | {f'/category/{c}/' for c in CATS} | {f"/tools/{t['slug']}/" for t in tools} | {f'/compare/{a}-vs-{b}/' for a, b in PAIRS}
 for x in want - sm: err('H4', 'sitemap', f'missing {x}')
 for x in sm - want: err('H4', 'sitemap', f'extra {x}')
-for f in ('llms.txt', 'llms-full.txt'):
+for f in ('llms-full.txt',):
     n = len(set(re.findall(r'/tools/([^/)]+)/', rd(f))))
     if n != len(tools): err('H4', f, f'{n} tools vs {len(tools)}')
 # H6: house rule, the word "free" must not appear in user-visible text (html text, meta/title/alt, llms*.txt).
 FREE_ALLOW = ['FreedomIntelligence']  # official org/repo names only
 for root, _, fs in os.walk(D):
     for f in fs:
-        if not f.endswith(('.html', '.txt')): continue
+        if not f.endswith(('.html', '.txt', '.md', '.json')): continue
         rel = os.path.relpath(os.path.join(root, f), D); h = rd(rel)
         if f.endswith('.html'):
             attrs = ' '.join(re.findall(r'(?:content|alt|title|placeholder|aria-label)="([^"]*)"', h))
@@ -79,6 +79,36 @@ for root, _, fs in os.walk(D):
         h = html.unescape(h)
         for a in FREE_ALLOW: h = h.replace(a, '')
         for m in re.finditer(r'.{0,30}free.{0,20}', h, re.I): err('H6', rel, f'"free" in visible text: {m.group(0).strip()!r}')
+# H7: machine-readable exports (API JSON, Markdown, llms.txt) must match tools.json
+def jl(p):
+    try: return json.loads(rd(p))
+    except Exception as e: err('H7', p, f'invalid JSON: {e}'); return {}
+api = jl('api/tools.json')
+if api.get('count') != len(tools) or len(api.get('tools', [])) != len(tools): err('H7', 'api/tools.json', f"count {api.get('count')} vs {len(tools)} tools")
+rec = {r['slug']: r for r in api.get('tools', [])}
+for t in tools:
+    r = rec.get(t['slug'])
+    if not r: err('H7', t['slug'], 'missing from api/tools.json'); continue
+    if r['name'] != t['name'] or r['description'] != t['description'] or r['category'] != t['category'] or r['license'] != lic_text(t): err('H7', t['slug'], 'api/tools.json record differs from tools.json')
+    for p in (f"api/tools/{t['slug']}.json", f"tools/{t['slug']}.md"):
+        if not os.path.exists(os.path.join(D, p)): err('H7', p, 'missing')
+    if os.path.exists(os.path.join(D, f"api/tools/{t['slug']}.json")) and jl(f"api/tools/{t['slug']}.json").get('tool', {}).get('slug') != t['slug']: err('H7', t['slug'], 'per-tool JSON slug mismatch')
+    h = rd(f"tools/{t['slug']}/index.html")
+    for need in (f'href="/tools/{t["slug"]}.md"', f'href="/api/tools/{t["slug"]}.json"'):
+        if need not in h: err('H7', t['slug'], f'missing <link rel=alternate> {need}')
+    d = re.search(r'doi\.org/(10\..+)$', t.get('paper', ''))
+    if d and (r['paper'] or {}).get('doi') != d.group(1): err('H7', t['slug'], 'DOI not exported')
+for c in CATS:
+    j = jl(f'api/categories/{c}.json'); want = sum(t['category'] == c or c in (t.get('alsoIn') or []) for t in tools)
+    if j.get('count') != want or len(j.get('tools', [])) != want: err('H7', c, f"category JSON count {j.get('count')} vs {want}")
+    if not os.path.exists(os.path.join(D, f'category/{c}.md')): err('H7', c, 'category .md missing')
+cj = jl('api/categories.json')
+if cj.get('count') != len(CATS): err('H7', 'api/categories.json', 'category count mismatch')
+oa = jl('api/openapi.json')
+if not str(oa.get('openapi', '')).startswith('3.1'): err('H7', 'openapi.json', 'not OpenAPI 3.1')
+rb = rd('robots.txt')
+for bot in ('GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'):
+    if f'User-agent: {bot}\nAllow: /' not in rb: err('H7', 'robots.txt', f'{bot} not allowed explicitly')
 for e in errs: print('ERROR', e)
 print(f'check_dist: {len(errs)} error(s) over {len(files)} files, {len(tools)} tools')
 sys.exit(1 if errs else 0)

@@ -8,6 +8,9 @@ Rule: nothing goes out (newsletter, outreach email, social post) without explici
 3. **One SEO improvement**: e.g. a richer description on one tool page, a category intro paragraph, a comparison page ("Tangram vs cell2location"), internal links, or a fix flagged in Google Search Console.
 4. `npm run check` must pass → commit → push → run `scripts/deploy-pages.sh` (GitHub Pages; pushing alone does NOT deploy). Then verify the change on https://toolome.bio.
 
+## Machine-readable exports
+`/llms.txt`, `/llms-full.txt`, `/api/*.json`, `/api/openapi.json`, `/tools/<slug>.md` and `/category/<cat>.md` are generated from `tools.json` at build time (`src/lib/export.js`, `src/pages/api/`); nothing to maintain by hand. `scripts/check_dist.py` (H7) verifies they match `tools.json`. Schema docs live at `/api/`.
+
 ## Weekly report (Mondays)
 Tools added/removed, broken links, traffic (Search Console clicks & impressions, top queries), newsletter subscribers, next week's SEO focus.
 

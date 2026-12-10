@@ -1,7 +1,13 @@
 import { tools, CATS } from '../lib/site.js';
+import { origin, catRecord, catIds, textResponse, dataVersion } from '../lib/export.js';
 export function GET({ site }) {
-  const b = new URL(import.meta.env.BASE_URL, site).href.replace(/\/$/, '');
-  let s = `# Toolome\n\n> Curated, hand-verified directory of AI tools for biology (${tools.length} tools). Each tool page lists URL, GitHub, paper, license and pricing.\n\n`;
-  for (const [k, [n]] of Object.entries(CATS)) { s += `## ${n}\n\n`; for (const t of tools.filter(t => [t.category, ...(t.alsoIn||[])].includes(k))) s += `- [${t.name}](${b}/tools/${t.slug}/): ${t.description}\n`; s += '\n'; }
-  return new Response(s);
+  const b = origin(site);
+  let s = `# Toolome\n\n> Curated, hand-verified directory of AI tools for biology: ${tools.length} tools in ${catIds().length} categories (single-cell, spatial omics, protein design, genomics, drug discovery, imaging, CRISPR and more). Each entry records the website, GitHub repository, paper (DOI where available), license with a commercial-use classification, pricing and last-checked date.\n\n`;
+  s += `How to use this site:\n\n- Every tool page, category page and the full list are available as plain HTML, Markdown and JSON; no JavaScript is needed.\n- The search box on the home page filters client-side only. To search, fetch /api/tools.json (or /llms-full.txt) and filter locally.\n- Tool pages: ${b}/tools/<slug>/ (Markdown: ${b}/tools/<slug>.md, JSON: ${b}/api/tools/<slug>.json). Slugs are stable.\n- License fields: \`license\` is the code license as published; \`commercialUse\` and \`licenseClass\` are Toolome's reading of whether commercial use is allowed. Check the linked license source for anything that matters legally.\n- Data version (latest data change): ${dataVersion()}.\n\n`;
+  s += `## Data endpoints\n\n- [All tools, JSON](${b}/api/tools.json): full list with a stable schema (id, name, category, description, license, links, paper DOI, dates, specs)\n- [Categories, JSON](${b}/api/categories.json): category ids, names and counts, with per-category JSON at ${b}/api/categories/<category>.json\n- [OpenAPI 3.1 description](${b}/api/openapi.json): machine-readable description of the static JSON endpoints\n- [API and schema documentation](${b}/api/): field reference and examples\n- [Full tool list, Markdown](${b}/llms-full.txt): one line per tool with license, links, DOI and Toolome URL\n- [Sitemap](${b}/sitemap.xml)\n\n`;
+  s += `## Categories\n\nEach category has an HTML page, a Markdown list and a JSON list.\n\n`;
+  for (const c of catIds()) { const r = catRecord(c, b); s += `- [${r.name}](${b}/category/${c}.md): ${r.count} tools. ${r.description} (HTML: ${b}/category/${c}/, JSON: ${r.links.json})\n`; }
+  s += `\n## Other pages\n\n- [Compare tools](${b}/compare/): side-by-side spec comparison of tools in one category\n- [License guide](${b}/licenses/): what the license classes mean\n- [About](${b}/about/): scope and verification method\n- [Submit a tool](${b}/submit/)\n\n`;
+  s += `## Optional\n\n- [Source repository](https://github.com/YonghaoZhao722/toolome): site code and data (src/data/tools.json)\n`;
+  return textResponse(s);
 }

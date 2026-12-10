@@ -7,7 +7,7 @@ const oss=list.filter(t=>t.pricing==='Open source').length;
 const abs=p=>new URL(u(p),Astro.site).href;
 const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:n,item:abs('/category/'+cat+'/')}]},{"@type":"ItemList",name:`AI tools for ${n}`,numberOfItems:list.length,itemListElement:list.map((t,i)=>({"@type":"ListItem",position:i+1,name:t.name,url:new URL(u('/tools/'+t.slug+'/'),Astro.site).href}))}]};
 ---
-<Base title={`AI tools for ${n} | Toolome`} description={`${list.length} hand-verified AI tools for ${n.toLowerCase()} in 2026, with license, paper and pricing. ${INTRO[cat]}`} jsonld={jsonld}>
+<Base alternates={[{type:'text/markdown',title:n+' (Markdown)',href:'/category/'+cat+'.md'},{type:'application/json',title:n+' (JSON)',href:'/api/categories/'+cat+'.json'}]} title={`AI tools for ${n} | Toolome`} description={`${list.length} hand-verified AI tools for ${n.toLowerCase()} in 2026, with license, paper and pricing. ${INTRO[cat]}`} jsonld={jsonld}>
 <h1>AI tools for {n}</h1>
 <p>{INTRO[cat]}</p><p class="mut">{list.length} tools · {oss} open source · each entry links to its website, code and paper.</p>
 <div class="seg" role="navigation" aria-label="Categories">{Object.entries(CATS).map(([k,[nn]])=><a class={'pill'+(k===cat?' on':'')} href={u('/category/'+k+'/')}>{nn}</a>)}</div>

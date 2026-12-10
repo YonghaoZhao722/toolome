@@ -2,6 +2,7 @@
 import LM from '../../data/lastmod.json';
 import Base from '../../layouts/Base.astro'; import SpecTable from '../../components/SpecTable.astro'; import Card from '../../components/Card.astro';
 import { tools, CATS, u, pairsFor, pairSlug, bySlug, licText, inCat, licClass, licBadge, licAllows, licParts, licAnswer, relatedOf, articleFor, toolPageTitle } from '../../lib/site.js';
+import { doiOf } from '../../lib/export.js';
 export function getStaticPaths(){ return tools.map(t=>({params:{slug:t.slug},props:{t}})); }
 const { t } = Astro.props;
 const peers = tools.filter(x=>inCat(x,t.category)&&x.slug!==t.slug).sort((a,b)=>a.name.localeCompare(b.name));
@@ -12,12 +13,12 @@ const yr=(t.released||t.firstReleased||'').slice(0,4);
 const cn=CATS[t.category][0];
 const def=`${t.name} is ${articleFor(cn)} ${cn} tool${org?` whose code is published by ${org} on GitHub`:''}${yr?`, first public in ${yr}`:''}${t.paperVenue?`, described in ${t.paperVenue}${t.paperYear?` (${t.paperYear})`:''}`:''}.`;
 const sp=t.specs||{}; const io=[['Input',sp.input||sp.modality||sp.modalities],['Task',sp.task||sp.tasks],['Interface',sp.interface]].filter(x=>x[1]&&typeof x[1]!=='object');
-const app={"@context":"https://schema.org","@type":t.github?["SoftwareApplication","SoftwareSourceCode"]:"SoftwareApplication","@id":page+"#software",name:t.name,description:t.description,url:t.url,mainEntityOfPage:page,...(yr?{datePublished:t.released||t.firstReleased}:{}),dateModified:LM[t.slug]||t.added,applicationCategory:"ScientificApplication",operatingSystem:"Any",license:licText(t),...(t.github?{codeRepository:t.github}:{}),...(t.paper?{citation:t.paper}:{}),keywords:t.tags.join(', ')};
+const app={"@context":"https://schema.org","@type":t.github?["SoftwareApplication","SoftwareSourceCode"]:"SoftwareApplication","@id":page+"#software",name:t.name,description:t.description,url:t.url,mainEntityOfPage:page,...(yr?{datePublished:t.released||t.firstReleased}:{}),dateModified:LM[t.slug]||t.added,applicationCategory:"ScientificApplication",operatingSystem:"Any",license:licText(t),...(t.github?{codeRepository:t.github}:{}),...(t.paper?{citation:{"@type":"ScholarlyArticle",url:t.paper,...(doiOf(t.paper)?{identifier:{"@type":"PropertyValue",propertyID:"DOI",value:doiOf(t.paper)},sameAs:'https://doi.org/'+doiOf(t.paper)}:{}),...(t.paperVenue?{isPartOf:{"@type":"Periodical",name:t.paperVenue}}:{}),...(t.paperYear?{datePublished:String(t.paperYear)}:{})}}:{}),keywords:t.tags.join(', ')};
 const lp=licParts(t); const lcd=t.licenseChecked||t.lastChecked;
 const q=`Can I use ${t.name} commercially?`; const ans=licAnswer(t)+(lp.code?` Code license: ${lp.code}.`:'')+(lp.weights?` Weights: ${lp.weights}.`:'');
 const jsonld={"@context":"https://schema.org","@graph":[{...app,"@context":undefined},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:cn,item:abs('/category/'+t.category+'/')},{"@type":"ListItem",position:3,name:t.name,item:page}]},{"@type":"FAQPage",mainEntity:[{"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:ans}}]}]};
 ---
-<Base title={toolPageTitle(t)} description={`${t.name}: ${t.description} Commercial use: ${licBadge(t)}.`} jsonld={jsonld} ogType="article">
+<Base alternates={[{type:'text/markdown',title:t.name+' (Markdown)',href:'/tools/'+t.slug+'.md'},{type:'application/json',title:t.name+' (JSON)',href:'/api/tools/'+t.slug+'.json'}]} title={toolPageTitle(t)} description={`${t.name}: ${t.description} Commercial use: ${licBadge(t)}.`} jsonld={jsonld} ogType="article">
 <p><a href={u('/category/'+t.category+'/')}>← {CATS[t.category][0]}</a></p>
 <h1>{t.name}{t.archived&&<> <span class="arch" title={'GitHub repo archived (checked '+t.archivedChecked+')'}>Archived repo</span></>}</h1><p class="lead"><b>{def}</b> {t.description}</p>
 <p class="cta"><a class="btn" href={t.url} rel="noopener" target="_blank">Visit website ↗</a></p>
