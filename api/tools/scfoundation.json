@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scfoundation",
+  "slug": "scfoundation",
+  "name": "scFoundation",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "100M-parameter foundation model trained on 50M human single-cell transcriptomes.",
+  "tags": [
+   "foundation-model"
+  ],
+  "license": "Apache-2.0 (code; model weights under separate terms)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "model weights under separate terms",
+  "licenseNote": "code; model weights under separate terms",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scfoundation/",
+   "markdown": "https://toolome.bio/tools/scfoundation.md",
+   "json": "https://toolome.bio/api/tools/scfoundation.json",
+   "website": "https://github.com/biomap-research/scFoundation",
+   "code": "https://github.com/biomap-research/scFoundation",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-024-02305-7",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-024-02305-7",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-06-06",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 434,
+  "specs": {
+   "corpus": "50M+ human cells",
+   "architecture": "xTrimoGene transformer, 100M params",
+   "tasks": "Embeddings, annotation, fine-tuning",
+   "species": "Human",
+   "stars": 434,
+   "interface": "Docker",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

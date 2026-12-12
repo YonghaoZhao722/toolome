@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "diffsbdd",
+  "slug": "diffsbdd",
+  "name": "DiffSBDD",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Equivariant diffusion model that designs small molecules directly inside a protein pocket.",
+  "tags": [
+   "ddpm",
+   "drug-design",
+   "equivariance"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/diffsbdd/",
+   "markdown": "https://toolome.bio/tools/diffsbdd.md",
+   "json": "https://toolome.bio/api/tools/diffsbdd.json",
+   "website": "https://github.com/arneschneuing/DiffSBDD",
+   "code": "https://github.com/arneschneuing/DiffSBDD",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s43588-024-00737-x",
+   "paperDoi": "https://doi.org/10.1038/s43588-024-00737-x"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s43588-024-00737-x",
+   "doi": "10.1038/s43588-024-00737-x",
+   "venue": "Nature Computational Science",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-09-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 534,
+  "specs": {
+   "task": "Structure-based de novo design, optimization",
+   "representation": "3D atoms (pocket-conditioned)",
+   "weights": "Yes (pretrained checkpoints)",
+   "stars": 534,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

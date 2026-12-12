@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "esm-2-esmfold",
+  "slug": "esm-2-esmfold",
+  "name": "ESM-2 / ESMFold",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Protein language models and single-sequence structure prediction (Meta repo archived; models still widely used via Hugging Face).",
+  "tags": [
+   "plm",
+   "structure"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/esm-2-esmfold/",
+   "markdown": "https://toolome.bio/tools/esm-2-esmfold.md",
+   "json": "https://toolome.bio/api/tools/esm-2-esmfold.json",
+   "website": "https://github.com/facebookresearch/esm",
+   "code": "https://github.com/facebookresearch/esm",
+   "licenseSource": null,
+   "paper": "https://www.science.org/doi/10.1126/science.ade2574",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.ade2574",
+   "doi": null,
+   "venue": "Science",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2022-07-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": true,
+  "githubStars": 4170,
+  "specs": {
+   "task": "Protein language model, structure prediction",
+   "msa": "No (single sequence)",
+   "weights": "Yes",
+   "stars": 4170,
+   "interface": "Package, Colab",
+   "modalities": "Protein (single chain)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

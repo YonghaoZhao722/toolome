@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "torchx",
+  "slug": "torchx",
+  "name": "TorchX",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Changping Lab × Huawei NPU-native all-atom biomolecular model suite: TorchFold (antibody–antigen), TorchScore and TorchCraft (design); MIT weights + training data.",
+  "tags": [
+   "antibody",
+   "all-atom",
+   "npu"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT",
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/torchx/",
+   "markdown": "https://toolome.bio/tools/torchx.md",
+   "json": "https://toolome.bio/api/tools/torchx.json",
+   "website": "https://laoyaoba.com/n/1110147",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-09-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "weights": "Yes (MIT)",
+   "gpu": "Native Huawei Ascend NPU",
+   "task": "Antibody–antigen structure prediction (TorchFold), scoring (TorchScore), design (TorchCraft)",
+   "modalities": "All-atom: miniproteins, VHH, cyclic peptides, small-molecule pockets"
+  }
+ }
+}

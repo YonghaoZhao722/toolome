@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "paste",
+  "slug": "paste",
+  "name": "PASTE",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Optimal-transport alignment and integration of spatial transcriptomics slices.",
+  "tags": [
+   "optimal-transport",
+   "alignment"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/paste/",
+   "markdown": "https://toolome.bio/tools/paste.md",
+   "json": "https://toolome.bio/api/tools/paste.json",
+   "website": "https://github.com/raphael-group/paste",
+   "code": "https://github.com/raphael-group/paste",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-022-01459-6",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-022-01459-6",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-03-16",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 105,
+  "specs": {
+   "resolution": "Spot (2D coordinates)",
+   "tasks": "Slice alignment, integration",
+   "stars": 105,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deeppolisher",
+  "slug": "deeppolisher",
+  "name": "DeepPolisher",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Transformer-based polisher that reduces base errors in PacBio HiFi genome assemblies.",
+  "tags": [
+   "assembly",
+   "polishing",
+   "transformer"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deeppolisher/",
+   "markdown": "https://toolome.bio/tools/deeppolisher.md",
+   "json": "https://toolome.bio/api/tools/deeppolisher.json",
+   "website": "https://github.com/google/deeppolisher",
+   "code": "https://github.com/google/deeppolisher",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/gr.280149.124",
+   "paperDoi": "https://doi.org/10.1101/gr.280149.124"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/gr.280149.124",
+   "doi": "10.1101/gr.280149.124",
+   "venue": "Genome Research",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-09-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 111,
+  "specs": {
+   "stars": 111,
+   "platform": "PacBio HiFi",
+   "task": "Assembly polishing",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

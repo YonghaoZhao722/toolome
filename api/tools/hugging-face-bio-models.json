@@ -1,0 +1,55 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hugging-face-bio-models",
+  "slug": "hugging-face-bio-models",
+  "name": "Hugging Face Bio models",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Hugging Face Hub listing of biology-tagged models, from protein and DNA language models to single-cell models.",
+  "tags": [
+   "hub"
+  ],
+  "license": "Mixed",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hugging-face-bio-models/",
+   "markdown": "https://toolome.bio/tools/hugging-face-bio-models.md",
+   "json": "https://toolome.bio/api/tools/hugging-face-bio-models.json",
+   "website": "https://huggingface.co/models?other=biology",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "modality": "Models tagged 'biology' on the Hub",
+   "access": "Public Hugging Face listing"
+  }
+ }
+}

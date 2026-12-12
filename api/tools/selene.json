@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "selene",
+  "slug": "selene",
+  "name": "Selene",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "PyTorch library for training and applying sequence-level deep learning models (DeepSEA-style).",
+  "tags": [
+   "library",
+   "sequence-models",
+   "pytorch"
+  ],
+  "license": "BSD-3-Clause-Clear",
+  "licenseSpdx": "BSD-3-Clause-Clear",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause-Clear",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/selene/",
+   "markdown": "https://toolome.bio/tools/selene.md",
+   "json": "https://toolome.bio/api/tools/selene.json",
+   "website": "https://github.com/FunctionLab/selene",
+   "code": "https://github.com/FunctionLab/selene",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-019-0360-8",
+   "paperDoi": "https://doi.org/10.1038/s41592-019-0360-8"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-019-0360-8",
+   "doi": "10.1038/s41592-019-0360-8",
+   "venue": "Nature Methods",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-08-06",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 400,
+  "specs": {
+   "stars": 400,
+   "interface": "Package",
+   "tasks": "Library to train/apply sequence models",
+   "starsChecked": "2026-10-16",
+   "context": "User-defined input length",
+   "species": "Any (user-supplied genome / sequences)"
+  }
+ }
+}

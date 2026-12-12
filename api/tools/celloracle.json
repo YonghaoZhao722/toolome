@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "celloracle",
+  "slug": "celloracle",
+  "name": "CellOracle",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "In silico gene perturbation via GRN inference from single-cell multi-omics.",
+  "tags": [
+   "grn",
+   "perturbation"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/celloracle/",
+   "markdown": "https://toolome.bio/tools/celloracle.md",
+   "json": "https://toolome.bio/api/tools/celloracle.json",
+   "website": "https://github.com/morris-lab/CellOracle",
+   "code": "https://github.com/morris-lab/CellOracle",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-022-05688-9",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-022-05688-9",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-12-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 505,
+  "specs": {
+   "architecture": "GRN models",
+   "tasks": "In silico perturbation",
+   "species": "Human, mouse, yeast, zebrafish, Xenopus, rat, …",
+   "stars": 505,
+   "interface": "Docker",
+   "corpus": "Uses unperturbed wild-type multi-omics data",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

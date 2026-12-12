@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bioemu",
+  "slug": "bioemu",
+  "name": "BioEmu",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Generative model emulating protein equilibrium structural ensembles.",
+  "tags": [
+   "dynamics",
+   "ensembles",
+   "generative"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bioemu/",
+   "markdown": "https://toolome.bio/tools/bioemu.md",
+   "json": "https://toolome.bio/api/tools/bioemu.json",
+   "website": "https://github.com/microsoft/bioemu",
+   "code": "https://github.com/microsoft/bioemu",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1126/science.adv9817",
+   "paperDoi": "https://doi.org/10.1126/science.adv9817"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1126/science.adv9817",
+   "doi": "10.1126/science.adv9817",
+   "venue": "Science",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-12-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 889,
+  "specs": {
+   "task": "Structural ensemble generation",
+   "msa": "Yes (ColabFold MMseqs2 or own A3M)",
+   "weights": "Yes",
+   "stars": 889,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

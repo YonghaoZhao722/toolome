@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biomistral",
+  "slug": "biomistral",
+  "name": "BioMistral",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Open 7B medical LLM based on Mistral, further pretrained on PubMed Central.",
+  "tags": [
+   "llm",
+   "medical",
+   "open-weights"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biomistral/",
+   "markdown": "https://toolome.bio/tools/biomistral.md",
+   "json": "https://toolome.bio/api/tools/biomistral.json",
+   "website": "https://huggingface.co/BioMistral/BioMistral-7B",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2402.10373",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2402.10373",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-02-15",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "modality": "Text",
+   "baseModel": "Mistral-7B-Instruct-v0.1",
+   "params": "7B"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "transcriptformer",
+  "slug": "transcriptformer",
+  "name": "TranscriptFormer",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "CZI cross-species generative single-cell foundation model trained on 112M cells from 12 species.",
+  "tags": [
+   "foundation-model",
+   "cross-species",
+   "generative"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/transcriptformer/",
+   "markdown": "https://toolome.bio/tools/transcriptformer.md",
+   "json": "https://toolome.bio/api/tools/transcriptformer.json",
+   "website": "https://github.com/czi-ai/transcriptformer",
+   "code": "https://github.com/czi-ai/transcriptformer",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2025.04.25.650731",
+   "paperDoi": "https://doi.org/10.1101/2025.04.25.650731"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2025.04.25.650731",
+   "doi": "10.1101/2025.04.25.650731",
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-04-28",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 168,
+  "specs": {
+   "corpus": "Up to 112M cells, 12 species",
+   "architecture": "Generative transformer, 444M trainable params",
+   "species": "12 species",
+   "stars": 168,
+   "interface": "Package",
+   "tasks": "Cell-type classification, zero-shot disease state, cross-species annotation transfer",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

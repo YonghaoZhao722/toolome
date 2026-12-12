@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biodiscoveryagent",
+  "slug": "biodiscoveryagent",
+  "name": "BioDiscoveryAgent",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "LLM agent that designs genetic perturbation experiments (e.g. CRISPR screens).",
+  "tags": [
+   "experiment-design",
+   "perturbation",
+   "agent"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biodiscoveryagent/",
+   "markdown": "https://toolome.bio/tools/biodiscoveryagent.md",
+   "json": "https://toolome.bio/api/tools/biodiscoveryagent.json",
+   "website": "https://github.com/snap-stanford/BioDiscoveryAgent",
+   "code": "https://github.com/snap-stanford/BioDiscoveryAgent",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2405.17631",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2405.17631",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-05-27",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 131,
+  "specs": {
+   "stars": 131,
+   "interface": "Package",
+   "backbone": "Claude v1",
+   "actions": "Literature search and other tools for perturbation design",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

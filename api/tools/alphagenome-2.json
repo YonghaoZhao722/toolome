@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphagenome-2",
+  "slug": "alphagenome-2",
+  "name": "AlphaGenome 2",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Google DeepMind's cell-type-conditioned DNA model: from 1 Mb of sequence it predicts expression, accessibility, histone marks, splicing and methylation per cell type, and adapts to your own scRNA-seq without retraining.",
+  "tags": [
+   "variant-effect",
+   "sequence-to-function",
+   "single-cell",
+   "regulatory-genomics",
+   "api"
+  ],
+  "license": "Apache-2.0 SDK; model API-only (alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphagenome-2/",
+   "markdown": "https://toolome.bio/tools/alphagenome-2.md",
+   "json": "https://toolome.bio/api/tools/alphagenome-2.json",
+   "website": "https://deepmind.google/science/alphagenome/",
+   "code": null,
+   "licenseSource": "https://github.com/google-deepmind/alphagenome",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-12",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-11",
+   "firstReleased": "2026-11-11",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Cell-type- and state-conditioned prediction of gene expression, chromatin accessibility, histone marks, splicing and DNA methylation; variant and interval scoring; enhancer-to-gene linking",
+   "representation": "1 Mb DNA sequence input, conditioned at every layer on a biological condition from a reference catalog or a cell-state embedding from user scRNA-seq",
+   "trainingData": "Human and mouse bulk and single-cell data, 107M+ cell profiles across 68 tissues (637 human and 311 mouse cell types)",
+   "weights": "Not released (AlphaGenome API, alphagenome.models.v2)"
+  }
+ }
+}

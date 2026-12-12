@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "crispresso2",
+  "slug": "crispresso2",
+  "name": "CRISPResso2",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "Analysis of genome-editing outcomes from amplicon sequencing, including base and prime editing.",
+  "tags": [
+   "editing-outcomes",
+   "amplicon",
+   "analysis"
+  ],
+  "license": "academic non-commercial",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "academic non-commercial",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/crispresso2/",
+   "markdown": "https://toolome.bio/tools/crispresso2.md",
+   "json": "https://toolome.bio/api/tools/crispresso2.json",
+   "website": "https://github.com/pinellolab/CRISPResso2",
+   "code": "https://github.com/pinellolab/CRISPResso2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-019-0032-3",
+   "paperDoi": "https://doi.org/10.1038/s41587-019-0032-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-019-0032-3",
+   "doi": "10.1038/s41587-019-0032-3",
+   "venue": "Nature Biotechnology",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-08-15",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 357,
+  "specs": {
+   "stars": 357,
+   "interface": "Docker",
+   "task": "Editing-outcome quantification from amplicon / WGS reads",
+   "starsChecked": "2026-10-16",
+   "system": "Cas9/Cas12a nucleases, base editors, prime editors",
+   "organism": "Any (amplicon or targeted reads)"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "genbio-pathfm",
+  "slug": "genbio-pathfm",
+  "name": "GenBio-PathFM",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "1.1B-parameter open-weight histopathology foundation model trained only on public data.",
+  "tags": [
+   "pathology",
+   "foundation-model",
+   "open-weights"
+  ],
+  "license": "GenBio AI Community License",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "GenBio AI Community License",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/genbio-pathfm/",
+   "markdown": "https://toolome.bio/tools/genbio-pathfm.md",
+   "json": "https://toolome.bio/api/tools/genbio-pathfm.json",
+   "website": "https://huggingface.co/genbio-ai/genbio-pathfm",
+   "code": "https://github.com/genbio-ai/genbio-pathfm",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-03-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 41,
+  "specs": {
+   "modality": "H&E histopathology",
+   "stars": 41,
+   "starsChecked": "2026-10-16",
+   "dims": "2D (whole-slide image tiles)",
+   "segType": "N/A (feature-extraction foundation model)"
+  }
+ }
+}

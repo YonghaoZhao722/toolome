@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rinalmo",
+  "slug": "rinalmo",
+  "name": "RiNALMo",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "General-purpose RNA language model that generalizes to unseen RNA families on secondary-structure prediction.",
+  "tags": [
+   "language-model",
+   "structure"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rinalmo/",
+   "markdown": "https://toolome.bio/tools/rinalmo.md",
+   "json": "https://toolome.bio/api/tools/rinalmo.json",
+   "website": "https://github.com/lbcb-sci/RiNALMo",
+   "code": "https://github.com/lbcb-sci/RiNALMo",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-025-60872-5",
+   "paperDoi": "https://doi.org/10.1038/s41467-025-60872-5"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-025-60872-5",
+   "doi": "10.1038/s41467-025-60872-5",
+   "venue": "Nature Communications",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-02-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 178,
+  "specs": {
+   "stars": 178,
+   "task": "RNA language model; secondary structure",
+   "input": "RNA sequence",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

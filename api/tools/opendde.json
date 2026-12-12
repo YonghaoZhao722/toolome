@@ -1,0 +1,71 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "opendde",
+  "slug": "opendde",
+  "name": "OpenDDE",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "All-atom biomolecular co-folding foundation model for structure prediction, constraint-conditioned co-folding and de novo binder design in drug discovery; OpenDDE 2.0.0 (Dec 2026) adds 1B-parameter v2 checkpoints (general-purpose and design-optimized), native distance-constraint conditioning, masked backbone design, single-GPU fine-tuning and optional OpenDDE-Kernel GPU kernels.",
+  "tags": [
+   "co-folding",
+   "all-atom",
+   "antibody"
+  ],
+  "license": "Apache-2.0 (Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+  "licenseNote": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/opendde/",
+   "markdown": "https://toolome.bio/tools/opendde.md",
+   "json": "https://toolome.bio/api/tools/opendde.json",
+   "website": "https://github.com/aurekaresearch/OpenDDE",
+   "code": "https://github.com/aurekaresearch/OpenDDE",
+   "licenseSource": "https://github.com/aurekaresearch/OpenDDE/blob/main/LICENSE-OpenDDE-v2.md",
+   "paper": "https://arxiv.org/abs/2607.03787",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2607.03787",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-01",
+   "released": "2026-12-01",
+   "firstReleased": "2026-07-03",
+   "lastModified": "2026-12-02"
+  },
+  "archived": false,
+  "githubStars": 570,
+  "specs": {
+   "task": "All-atom co-folding: structure prediction, constraint-conditioned co-folding, de novo binder and backbone design",
+   "params": "1,021M (opendde_v2; c_s = c_z = 512)",
+   "checkpoints": "opendde_v2.pt (general-purpose), opendde_v2_co.pt (design-optimized); v1 opendde.pt and opendde_abag.pt still supported",
+   "modalities": "Proteins, nucleic acids, small molecules",
+   "features": "Native trunk distance constraints (site/pair bounds), TFG epitope guidance, masked polymer backbone design (X/N tokens), single-GPU fine-tuning (runner/finetune.py)",
+   "weights": "Yes (Hugging Face aurekaresearch/OpenDDE)",
+   "interface": "Python package/CLI (opendde pred), Docker aurekaresearch/opendde:v2; Python 3.12-3.14, PyTorch 2.12/CUDA 13.0; optional opendde-kernel",
+   "stars": 570,
+   "starsChecked": "2026-12-02"
+  }
+ }
+}

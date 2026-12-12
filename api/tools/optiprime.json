@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "optiprime",
+  "slug": "optiprime",
+  "name": "OptiPrime",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "David Liu lab's mechanistic ML model that predicts prime-editing efficiency and outcomes for PE2, PE3 and twinPE, with a web server.",
+  "tags": [
+   "prime-editing",
+   "guide-design",
+   "web-server"
+  ],
+  "license": "no license file in repo",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license file in repo",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/optiprime/",
+   "markdown": "https://toolome.bio/tools/optiprime.md",
+   "json": "https://toolome.bio/api/tools/optiprime.json",
+   "website": "https://optipri.me/",
+   "code": "https://github.com/alvin-hsu/optiprime-src",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-026-03261-7",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-026-03261-7",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2026-02-20",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 6,
+  "specs": {
+   "system": "Prime editing (PE2, PE3, twinPE)",
+   "task": "pegRNA efficiency and outcome prediction",
+   "organism": "Human and mouse cells",
+   "stars": 6,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

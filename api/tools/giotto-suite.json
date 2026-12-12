@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "giotto-suite",
+  "slug": "giotto-suite",
+  "name": "Giotto Suite",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Comprehensive R toolbox for spatial data analysis and visualization.",
+  "tags": [
+   "r",
+   "visualization"
+  ],
+  "license": "Custom",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/giotto-suite/",
+   "markdown": "https://toolome.bio/tools/giotto-suite.md",
+   "json": "https://toolome.bio/api/tools/giotto-suite.json",
+   "website": "https://giottosuite.com",
+   "code": "https://github.com/giotto-suite/Giotto",
+   "licenseSource": null,
+   "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02286-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02286-2",
+   "doi": null,
+   "venue": "Genome Biology",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-11-26",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 394,
+  "specs": {
+   "tasks": "Processing, analysis, visualization",
+   "stars": 394,
+   "starsChecked": "2026-10-16",
+   "platforms": "seqFISH+, MERFISH, osmFISH, CosMx, Slide-seq, Visium, STARmap, Seq-Scope, Stereo-seq, CyCIF, MIBI, CODEX",
+   "resolution": "Subcellular, single cell or multi-cell"
+  }
+ }
+}

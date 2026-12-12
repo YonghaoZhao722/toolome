@@ -1,0 +1,55 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "twist-bioscience",
+  "slug": "twist-bioscience",
+  "name": "Twist Bioscience",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Synthetic DNA, gene fragments and antibody discovery services.",
+  "tags": [
+   "dna-synthesis"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/twist-bioscience/",
+   "markdown": "https://toolome.bio/tools/twist-bioscience.md",
+   "json": "https://toolome.bio/api/tools/twist-bioscience.json",
+   "website": "https://www.twistbioscience.com",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-11-30",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "services": "Genes, oligo pools, NGS target enrichment, variant libraries, antibodies",
+   "ordering": "Web ordering platform + Twist API"
+  }
+ }
+}

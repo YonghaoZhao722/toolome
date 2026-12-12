@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "evo-2",
+  "slug": "evo-2",
+  "name": "Evo 2",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Genome language model across all domains of life with 1M-token context.",
+  "tags": [
+   "dna-lm",
+   "foundation-model"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/evo-2/",
+   "markdown": "https://toolome.bio/tools/evo-2.md",
+   "json": "https://toolome.bio/api/tools/evo-2.json",
+   "website": "https://github.com/ArcInstitute/evo2",
+   "code": "https://github.com/ArcInstitute/evo2",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-02-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 4264,
+  "specs": {
+   "context": "Up to 1M bp",
+   "resolution": "Single nucleotide",
+   "species": "All domains of life",
+   "tasks": "Language modeling, design",
+   "stars": 4264,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

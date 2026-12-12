@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "isodde",
+  "slug": "isodde",
+  "name": "IsoDDE",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Isomorphic Labs Drug Design Engine: proprietary system predicting protein–ligand and antibody–antigen structures, binding affinity and cryptic pockets beyond AlphaFold 3.",
+  "tags": [
+   "co-folding",
+   "binding-affinity",
+   "proprietary"
+  ],
+  "license": "Proprietary",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/isodde/",
+   "markdown": "https://toolome.bio/tools/isodde.md",
+   "json": "https://toolome.bio/api/tools/isodde.json",
+   "website": "https://www.isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-02-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Protein-ligand structure prediction, binding affinity prediction, pocket identification",
+   "representation": "Sequence input; protein–ligand and antibody–antigen complexes",
+   "weights": "Not released (used in Isomorphic Labs programs)"
+  }
+ }
+}

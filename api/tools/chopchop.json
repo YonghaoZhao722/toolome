@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chopchop",
+  "slug": "chopchop",
+  "name": "CHOPCHOP",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "Web tool for designing CRISPR-Cas9, Cas12 and TALEN targets with efficiency predictions.",
+  "tags": [
+   "guide-design",
+   "web",
+   "cas12"
+  ],
+  "license": "No-cost web service",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "No-cost web service",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chopchop/",
+   "markdown": "https://toolome.bio/tools/chopchop.md",
+   "json": "https://toolome.bio/api/tools/chopchop.json",
+   "website": "https://chopchop.cbu.uib.no",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/nar/gkz365",
+   "paperDoi": "https://doi.org/10.1093/nar/gkz365"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/nar/gkz365",
+   "doi": "10.1093/nar/gkz365",
+   "venue": "Nucleic Acids Research",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2019-05-20",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "system": "CRISPR-Cas (incl. CRISPRa/i)",
+   "task": "sgRNA target design, Cas9 repair-outcome prediction",
+   "organism": "Diverse organisms"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "glm",
+  "slug": "glm",
+  "name": "gLM",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Genomic language model trained on metagenomic contigs that learns gene context to predict protein co-regulation and function.",
+  "tags": [
+   "language-model",
+   "metagenomics",
+   "gene-function"
+  ],
+  "license": "Harvard academic non-commercial",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Harvard academic non-commercial",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/glm/",
+   "markdown": "https://toolome.bio/tools/glm.md",
+   "json": "https://toolome.bio/api/tools/glm.json",
+   "website": "https://github.com/y-hwang/gLM",
+   "code": "https://github.com/y-hwang/gLM",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-024-46947-9",
+   "paperDoi": "https://doi.org/10.1038/s41467-024-46947-9"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-024-46947-9",
+   "doi": "10.1038/s41467-024-46947-9",
+   "venue": "Nature Communications",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-04-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 93,
+  "specs": {
+   "stars": 93,
+   "input": "Metagenomic contigs (protein embeddings)",
+   "task": "Gene-context modelling, function prediction",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

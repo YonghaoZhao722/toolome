@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pinal",
+  "slug": "pinal",
+  "name": "Pinal",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Westlake University model that designs protein sequences from a natural-language description: a text-to-structure model (T2struc) proposes structure tokens, then SaProt-T writes the sequence.",
+  "tags": [
+   "protein-design",
+   "text-to-protein",
+   "protein-language-model"
+  ],
+  "license": "Apache-2.0 (code Apache-2.0 (GitHub LICENSE))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "code Apache-2.0 (GitHub LICENSE)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pinal/",
+   "markdown": "https://toolome.bio/tools/pinal.md",
+   "json": "https://toolome.bio/api/tools/pinal.json",
+   "website": "https://github.com/westlake-repl/Denovo-Pinal",
+   "code": "https://github.com/westlake-repl/Denovo-Pinal",
+   "licenseSource": "https://github.com/westlake-repl/Denovo-Pinal",
+   "paper": "https://doi.org/10.1038/s41586-026-11205-z",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11205-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11205-z",
+   "doi": "10.1038/s41586-026-11205-z",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-23",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-21",
+   "firstReleased": "2025-01-08",
+   "lastModified": "2026-12-02"
+  },
+  "archived": false,
+  "githubStars": 138,
+  "specs": {
+   "task": "Protein sequence design from natural-language instructions",
+   "params": "16B (T2struc-15B + SaProt-T 760M); 1.2B variant available",
+   "interface": "Python API, web server",
+   "weights": "Yes (Hugging Face westlake-repl/Pinal)",
+   "stars": 138,
+   "starsChecked": "2026-10-23"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tape",
+  "slug": "tape",
+  "name": "TAPE",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Benchmark of five protein tasks with pretraining corpus and pretrained language model weights for evaluating protein embeddings.",
+  "tags": [
+   "deep-learning",
+   "protein-sequences",
+   "protein-structure"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tape/",
+   "markdown": "https://toolome.bio/tools/tape.md",
+   "json": "https://toolome.bio/api/tools/tape.json",
+   "website": "https://www.biorxiv.org/content/10.1101/676825v1",
+   "code": "https://github.com/songlab-cal/tape",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/1906.08230",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/1906.08230",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-01",
+   "released": null,
+   "firstReleased": "2019-06-19",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 745,
+  "specs": {
+   "task": "Embedding benchmark (structure, homology, fitness)",
+   "modalities": "Sequence",
+   "msa": "No",
+   "weights": "Yes",
+   "gpu": "GPU recommended",
+   "stars": 745,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

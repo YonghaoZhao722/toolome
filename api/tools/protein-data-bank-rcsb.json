@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "protein-data-bank-rcsb",
+  "slug": "protein-data-bank-rcsb",
+  "name": "Protein Data Bank (RCSB)",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Archive of experimentally determined 3D biomolecular structures.",
+  "tags": [
+   "structure",
+   "database"
+  ],
+  "license": "Open",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Open",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/protein-data-bank-rcsb/",
+   "markdown": "https://toolome.bio/tools/protein-data-bank-rcsb.md",
+   "json": "https://toolome.bio/api/tools/protein-data-bank-rcsb.json",
+   "website": "https://www.rcsb.org",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "modality": "3D macromolecular structures + experimental data",
+   "access": "Open download + Web APIs"
+  }
+ }
+}

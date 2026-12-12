@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biosimbench",
+  "slug": "biosimbench",
+  "name": "BioSimBench",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "drug-discovery",
+   "single-cell"
+  ],
+  "description": "CellType benchmark that scores language models on predicting held-out cellular responses to drugs, gene knockdowns and immune signals against real lab measurements; paired with BioSimGym RL training environments.",
+  "tags": [
+   "benchmark",
+   "perturbation",
+   "virtual-cell",
+   "drug"
+  ],
+  "license": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biosimbench/",
+   "markdown": "https://toolome.bio/tools/biosimbench.md",
+   "json": "https://toolome.bio/api/tools/biosimbench.json",
+   "website": "https://www.celltype.com/biosimbench",
+   "code": null,
+   "licenseSource": "https://www.celltype.com/biosimbench",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-05",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-04",
+   "firstReleased": "2026-11-04",
+   "lastModified": "2026-11-05"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "tracks": "Five: new drugs/cell contexts, gene knockdown, drug-response, immune-signal response, research agent with tools",
+   "scoring": "Perturbation-specific F1 vs held-out lab measurements; research-agent episode reward separate",
+   "size": "About 60 cases per prediction track (immune 27; drug-response extended panel 820); 296 research-agent episodes",
+   "training": "BioSimGym RL environments (NVIDIA NeMo RL interfaces)",
+   "access": "Web leaderboard at celltype.com/biosimbench"
+  }
+ }
+}

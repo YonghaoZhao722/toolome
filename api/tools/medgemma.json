@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "medgemma",
+  "slug": "medgemma",
+  "name": "MedGemma",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Google's open Gemma 3 variants for medical text and image comprehension.",
+  "tags": [
+   "llm",
+   "multimodal",
+   "medical"
+  ],
+  "license": "Apache-2.0 (code; Health AI Developer Foundations terms (weights))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Health AI Developer Foundations terms (weights)",
+  "licenseNote": "code; Health AI Developer Foundations terms (weights)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/medgemma/",
+   "markdown": "https://toolome.bio/tools/medgemma.md",
+   "json": "https://toolome.bio/api/tools/medgemma.json",
+   "website": "https://deepmind.google/models/gemma/medgemma/",
+   "code": "https://github.com/Google-Health/medgemma",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41591-026-04626-w",
+   "paperDoi": "https://doi.org/10.1038/s41591-026-04626-w"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41591-026-04626-w",
+   "doi": "10.1038/s41591-026-04626-w",
+   "venue": "Nature Medicine",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-05-20",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 1635,
+  "specs": {
+   "stars": 1635,
+   "modality": "Text + medical images",
+   "baseModel": "Gemma 3 (SigLIP image encoder)",
+   "params": "4B multimodal, 27B text-only",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "10x-genomics-datasets",
+  "slug": "10x-genomics-datasets",
+  "name": "10x Genomics Datasets",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Public single-cell and spatial (Visium, Xenium) example datasets.",
+  "tags": [
+   "spatial",
+   "single-cell"
+  ],
+  "license": "Open",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Open",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/10x-genomics-datasets/",
+   "markdown": "https://toolome.bio/tools/10x-genomics-datasets.md",
+   "json": "https://toolome.bio/api/tools/10x-genomics-datasets.json",
+   "website": "https://www.10xgenomics.com/datasets",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {}
+ }
+}

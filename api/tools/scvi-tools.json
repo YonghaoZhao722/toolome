@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scvi-tools",
+  "slug": "scvi-tools",
+  "name": "scvi-tools",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Probabilistic deep generative models for single-cell omics (scVI, totalVI, scANVI...).",
+  "tags": [
+   "vae",
+   "integration",
+   "python"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scvi-tools/",
+   "markdown": "https://toolome.bio/tools/scvi-tools.md",
+   "json": "https://toolome.bio/api/tools/scvi-tools.json",
+   "website": "https://scvi-tools.org",
+   "code": "https://github.com/scverse/scvi-tools",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-021-01206-w",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-021-01206-w",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-09-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1713,
+  "specs": {
+   "architecture": "Probabilistic generative models (VAE)",
+   "tasks": "Dimensionality reduction, integration, differential expression, annotation",
+   "stars": 1713,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

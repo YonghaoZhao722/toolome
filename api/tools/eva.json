@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "eva",
+  "slug": "eva",
+  "name": "EVA",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "1.4B-parameter long-context generative RNA foundation model trained on 114M full-length RNAs; supports RNA engineering and guide-RNA design.",
+  "tags": [
+   "rna-language-model",
+   "generative",
+   "rna-design"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/eva/",
+   "markdown": "https://toolome.bio/tools/eva.md",
+   "json": "https://toolome.bio/api/tools/eva.json",
+   "website": "https://huggingface.co/GENTEL-Lab/EVA",
+   "code": "https://github.com/GENTEL-lab/EVA",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s42256-026-01321-w",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s42256-026-01321-w",
+   "doi": null,
+   "venue": "Nature Machine Intelligence",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-29",
+   "released": "2026-11-27",
+   "firstReleased": "2026-03-18",
+   "lastModified": "2026-11-29"
+  },
+  "archived": false,
+  "githubStars": 71,
+  "specs": {
+   "task": "Generative RNA design, guide-RNA design",
+   "input": "RNA sequence (8,192-token context)",
+   "stars": 71,
+   "starsChecked": "2026-11-29"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "open-problems-in-single-cell",
+  "slug": "open-problems-in-single-cell",
+  "name": "Open Problems in Single-Cell",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Living benchmarks for single-cell analysis tasks.",
+  "tags": [
+   "benchmark",
+   "single-cell"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/open-problems-in-single-cell/",
+   "markdown": "https://toolome.bio/tools/open-problems-in-single-cell.md",
+   "json": "https://toolome.bio/api/tools/open-problems-in-single-cell.json",
+   "website": "https://openproblems.bio",
+   "code": "https://github.com/openproblems-bio/openproblems",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-02-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 441,
+  "specs": {
+   "stars": 441,
+   "size": "14 tasks, 140 methods, 127 datasets",
+   "modality": "Single-cell benchmarks",
+   "access": "Open",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

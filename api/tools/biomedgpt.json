@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biomedgpt",
+  "slug": "biomedgpt",
+  "name": "BiomedGPT",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Generalist vision-language foundation model for biomedical images and text, covering VQA, captioning, report generation and classification.",
+  "tags": [
+   "clinical"
+  ],
+  "license": "Apache-2.0 (README: code and checkpoints strictly for academic research; commercial use prohibited)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "README: code and checkpoints strictly for academic research; commercial use prohibited",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biomedgpt/",
+   "markdown": "https://toolome.bio/tools/biomedgpt.md",
+   "json": "https://toolome.bio/api/tools/biomedgpt.json",
+   "website": "https://www.nature.com/articles/s41591-024-03185-2",
+   "code": "https://github.com/taokz/BiomedGPT",
+   "licenseSource": "https://github.com/taokz/BiomedGPT#readme",
+   "paper": "https://arxiv.org/abs/2305.17100",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2305.17100",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-05-11",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 713,
+  "specs": {
+   "modality": "Medical images + text",
+   "baseModel": "OFA-style encoder-decoder transformer",
+   "params": "Up to 930M",
+   "stars": 713,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

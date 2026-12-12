@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "structrfm",
+  "slug": "structrfm",
+  "name": "structRFM",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "Open structure-guided RNA foundation model trained on 21 million sequence–structure pairs; uses pair-matching masked LM (MUSES ensemble) for secondary structure, zero-shot homology, Zfold 3D and function tasks.",
+  "tags": [
+   "foundation-model",
+   "rna-structure",
+   "secondary-structure",
+   "language-model"
+  ],
+  "license": "MIT (code MIT; pre-training dataset MIT (Zenodo 10.5281/zenodo.18272040); weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated",
+  "licenseNote": "code MIT; pre-training dataset MIT (Zenodo 10.5281/zenodo.18272040); weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/structrfm/",
+   "markdown": "https://toolome.bio/tools/structrfm.md",
+   "json": "https://toolome.bio/api/tools/structrfm.json",
+   "website": "https://github.com/heqin-zhu/structRFM",
+   "code": "https://github.com/heqin-zhu/structRFM",
+   "licenseSource": "https://github.com/heqin-zhu/structRFM/blob/master/LICENSE",
+   "paper": "https://doi.org/10.1038/s41586-026-11210-2",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11210-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11210-2",
+   "doi": "10.1038/s41586-026-11210-2",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-05",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-04",
+   "firstReleased": "2025-08-06",
+   "lastModified": "2026-11-05"
+  },
+  "archived": false,
+  "githubStars": 58,
+  "specs": {
+   "task": "RNA secondary/tertiary structure and function prediction from sequence",
+   "corpus": "21 million RNA sequence–structure pairs (MUSES multi-source ensemble)",
+   "architecture": "Structure-guided masked language model (SgMLM) with pair-matching",
+   "params": "BERT-style 768-dim hidden (Hugging Face AutoModel)",
+   "weights": "Yes (GitHub Release ~300 MB; Hugging Face heqin-zhu/structRFM)",
+   "interface": "Python (pip install structRFM), Hugging Face transformers",
+   "stars": 58,
+   "starsChecked": "2026-11-05"
+  }
+ }
+}

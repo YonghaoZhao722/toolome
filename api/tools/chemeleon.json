@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chemeleon",
+  "slug": "chemeleon",
+  "name": "CheMeleon",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Low-data molecular property foundation model: a Chemprop D-MPNN pretrained on ~1M PubChem molecules to predict Mordred descriptors, then fine-tuned for potency, ADMET, solubility and other properties.",
+  "tags": [
+   "molecular-property-prediction",
+   "foundation-model",
+   "admet",
+   "low-data",
+   "chemprop"
+  ],
+  "license": "MIT (code MIT; weights MIT on Zenodo)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "weights MIT on Zenodo",
+  "licenseNote": "code MIT; weights MIT on Zenodo",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chemeleon/",
+   "markdown": "https://toolome.bio/tools/chemeleon.md",
+   "json": "https://toolome.bio/api/tools/chemeleon.json",
+   "website": "https://github.com/JacksonBurns/chemeleon",
+   "code": "https://github.com/JacksonBurns/chemeleon",
+   "licenseSource": "https://zenodo.org/api/records/15460715",
+   "paper": "https://doi.org/10.1021/acs.jcim.6c01546",
+   "paperDoi": "https://doi.org/10.1021/acs.jcim.6c01546"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1021/acs.jcim.6c01546",
+   "doi": "10.1021/acs.jcim.6c01546",
+   "venue": "Journal of Chemical Information and Modeling",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-07",
+   "lastChecked": "2026-11-07",
+   "released": "2026-08-07",
+   "firstReleased": "2025-05-18",
+   "lastModified": "2026-11-07"
+  },
+  "archived": false,
+  "githubStars": 167,
+  "specs": {
+   "architecture": "Directed message-passing neural network (Chemprop) pretrained on molecular descriptors",
+   "pretraining": "~1M PubChem molecules, ~1,600 Mordred descriptors (supervised)",
+   "benchmarks": "58 Polaris datasets plus MoleculeACE",
+   "interface": "Chemprop >=2.2.0 CLI/Python; fingerprint script",
+   "stars": 167,
+   "starsChecked": "2026-11-07"
+  }
+ }
+}

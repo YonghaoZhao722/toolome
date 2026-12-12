@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellularai",
+  "slug": "cellularai",
+  "name": "CellularAI",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Illumina BioInsight AI Lab algorithm that predicts transcriptome-wide single-cell responses to genetic perturbations in unseen cell types and synthesizes integer-count perturbed cells; winning method of the Arc Institute Virtual Cell Challenge 2026.",
+  "tags": [
+   "perturbation-prediction",
+   "virtual-cell",
+   "perturb-seq",
+   "single-cell",
+   "crispr"
+  ],
+  "license": "Apache-2.0 (code Apache-2.0 (GitHub); the training summary bundle derived from the Illumina Billion Cell Atlas is access-controlled and requested from Illumina, so full predictions need that bundle, while the synthetic example runs without it)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "code Apache-2.0 (GitHub); the training summary bundle derived from the Illumina Billion Cell Atlas is access-controlled and requested from Illumina, so full predictions need that bundle, while the synthetic example runs without it",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellularai/",
+   "markdown": "https://toolome.bio/tools/cellularai.md",
+   "json": "https://toolome.bio/api/tools/cellularai.json",
+   "website": "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html",
+   "code": "https://github.com/Illumina/CellularAI",
+   "licenseSource": "https://api.github.com/repos/Illumina/CellularAI",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-20",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-19",
+   "firstReleased": null,
+   "lastModified": "2026-11-20"
+  },
+  "archived": false,
+  "githubStars": 35,
+  "specs": {
+   "task": "Predict CRISPRi perturbation responses for unseen cellular contexts; output prediction.h5ad with 400 synthetic cells per perturbation by default",
+   "interface": "Python 3.12 package (pip install -e .), task YAML, h5ad inputs",
+   "gpu": "Not required (CPU; Linux for multi-worker stages)",
+   "performance": "2x vs mean-expression baseline (Illumina blog)",
+   "stars": 35,
+   "starsChecked": "2026-11-20"
+  }
+ }
+}

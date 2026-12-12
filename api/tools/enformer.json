@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "enformer",
+  "slug": "enformer",
+  "name": "Enformer",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Predicts gene expression from sequence with long-range interactions.",
+  "tags": [
+   "expression",
+   "regulatory"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/enformer/",
+   "markdown": "https://toolome.bio/tools/enformer.md",
+   "json": "https://toolome.bio/api/tools/enformer.json",
+   "website": "https://github.com/google-deepmind/deepmind-research/tree/master/enformer",
+   "code": "https://github.com/google-deepmind/deepmind-research",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-021-01252-x",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-021-01252-x",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-04-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 15236,
+  "specs": {
+   "context": "196,608 bp",
+   "resolution": "128 bp bins",
+   "species": "Human, mouse",
+   "tasks": "Expression / chromatin tracks",
+   "stars": 15236,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

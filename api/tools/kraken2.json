@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "kraken2",
+  "slug": "kraken2",
+  "name": "Kraken 2",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Fast k-mer based taxonomic classification of metagenomic reads.",
+  "tags": [
+   "metagenomics",
+   "classification",
+   "k-mer"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/kraken2/",
+   "markdown": "https://toolome.bio/tools/kraken2.md",
+   "json": "https://toolome.bio/api/tools/kraken2.json",
+   "website": "https://github.com/DerrickWood/kraken2",
+   "code": "https://github.com/DerrickWood/kraken2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1186/s13059-019-1891-0",
+   "paperDoi": "https://doi.org/10.1186/s13059-019-1891-0"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1186/s13059-019-1891-0",
+   "doi": "10.1186/s13059-019-1891-0",
+   "venue": "Genome Biology",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-06-26",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 943,
+  "specs": {
+   "stars": 943,
+   "input": "Metagenomic sequence reads",
+   "task": "k-mer taxonomic classification (+ translated search)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "prodit",
+  "slug": "prodit",
+  "name": "ProDiT",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Multimodal diffusion transformer (ProDiT) that jointly generates protein sequence (discrete diffusion) and structure (continuous diffusion), conditioned on Gene Ontology molecular-function terms, with a multistate sampling protocol for designing proteins with multiple functional states (e.g. allosterically deactivatable active sites).",
+  "tags": [
+   "protein-design",
+   "de-novo-design",
+   "diffusion",
+   "function-conditioning",
+   "multistate"
+  ],
+  "license": "MIT (Code MIT (GitHub bjing2016/ProDiT); 576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo",
+  "licenseNote": "Code MIT (GitHub bjing2016/ProDiT); 576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/prodit/",
+   "markdown": "https://toolome.bio/tools/prodit.md",
+   "json": "https://toolome.bio/api/tools/prodit.json",
+   "website": "https://github.com/bjing2016/ProDiT",
+   "code": "https://github.com/bjing2016/ProDiT",
+   "licenseSource": "https://api.github.com/repos/bjing2016/ProDiT",
+   "paper": "https://www.nature.com/articles/s42256-026-01329-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s42256-026-01329-2",
+   "doi": null,
+   "venue": "Nature Machine Intelligence",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-27",
+   "lastChecked": "2026-11-27",
+   "released": "2026-11-27",
+   "firstReleased": "2025-09-04",
+   "lastModified": "2026-11-27"
+  },
+  "archived": false,
+  "githubStars": 25,
+  "specs": {
+   "task": "De novo protein generation (sequence+structure co-design), GO-function-conditioned generation, and multistate scaffolding",
+   "architecture": "Multimodal diffusion transformer combining discrete diffusion over amino-acid tokens and continuous diffusion over 3D coordinates; released at 576M and 321M parameters",
+   "input": "Length and optional conditioning: Gene Ontology molecular-function term(s) or multistate design objective / motif",
+   "output": "Generated protein sequences with matching 3D structures predicted to satisfy the specified function or multistate behavior",
+   "weights": "Yes (576M.ckpt and 321M.ckpt on Google Cloud Storage)",
+   "gpu": "NVIDIA GPU required (inference configs assume 8 GPUs, adjustable)",
+   "stars": 25,
+   "starsChecked": "2026-11-27"
+  }
+ }
+}

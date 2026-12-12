@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nv-reason-ct",
+  "slug": "nv-reason-ct",
+  "name": "NV-Reason-CT",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [
+   "imaging"
+  ],
+  "description": "NVIDIA's 3D vision-language model for chest and abdominal CT: structured reports, visual QA and step-by-step reasoning.",
+  "tags": [
+   "ct",
+   "vision-language",
+   "radiology"
+  ],
+  "license": "OpenMDW-1.1 (weights)",
+  "licenseSpdx": null,
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": "OpenMDW-1.1 (weights)",
+  "licenseNote": "OpenMDW-1.1 (weights)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nv-reason-ct/",
+   "markdown": "https://toolome.bio/tools/nv-reason-ct.md",
+   "json": "https://toolome.bio/api/tools/nv-reason-ct.json",
+   "website": "https://huggingface.co/nvidia/NV-Reason-CT",
+   "code": "https://github.com/NVIDIA-Medtech/NV-Reason-CT",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2609.27511",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2609.27511",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-09-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 122,
+  "specs": {
+   "modality": "3D CT + text",
+   "baseModel": "Qwen3.5-4B",
+   "params": "~5B",
+   "stars": 122,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

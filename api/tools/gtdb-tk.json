@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "gtdb-tk",
+  "slug": "gtdb-tk",
+  "name": "GTDB-Tk",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Assigns GTDB taxonomy to bacterial and archaeal genomes and MAGs.",
+  "tags": [
+   "taxonomy",
+   "mags",
+   "phylogeny"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/gtdb-tk/",
+   "markdown": "https://toolome.bio/tools/gtdb-tk.md",
+   "json": "https://toolome.bio/api/tools/gtdb-tk.json",
+   "website": "https://github.com/Ecogenomics/GTDBTk",
+   "code": "https://github.com/Ecogenomics/GTDBTk",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/bioinformatics/btac672",
+   "paperDoi": "https://doi.org/10.1093/bioinformatics/btac672"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/bioinformatics/btac672",
+   "doi": "10.1093/bioinformatics/btac672",
+   "venue": "Bioinformatics",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-02-28",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 623,
+  "specs": {
+   "stars": 623,
+   "interface": "Docker",
+   "input": "Bacterial / archaeal genomes, MAGs",
+   "task": "GTDB taxonomy assignment",
+   "database": "GTDB reference tree",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

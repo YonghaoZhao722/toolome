@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "comebin",
+  "slug": "comebin",
+  "name": "COMEBin",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Contrastive multi-view representation learning for binning metagenomic contigs into genomes.",
+  "tags": [
+   "binning",
+   "contrastive-learning",
+   "mags"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/comebin/",
+   "markdown": "https://toolome.bio/tools/comebin.md",
+   "json": "https://toolome.bio/api/tools/comebin.json",
+   "website": "https://github.com/ziyewang/COMEBin",
+   "code": "https://github.com/ziyewang/COMEBin",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-023-44290-z",
+   "paperDoi": "https://doi.org/10.1038/s41467-023-44290-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-023-44290-z",
+   "doi": "10.1038/s41467-023-44290-z",
+   "venue": "Nature Communications",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-01-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 85,
+  "specs": {
+   "stars": 85,
+   "input": "Assembled contigs + reads",
+   "task": "Metagenomic binning",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

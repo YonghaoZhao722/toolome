@@ -1,0 +1,2162 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "genomics",
+  "name": "Genomics & DNA models",
+  "description": "DNA language models, sequence-to-function models, variant calling and splicing prediction.",
+  "count": 39,
+  "links": {
+   "toolome": "https://toolome.bio/category/genomics/",
+   "markdown": "https://toolome.bio/category/genomics.md",
+   "json": "https://toolome.bio/api/categories/genomics.json"
+  }
+ },
+ "count": 39,
+ "tools": [
+  {
+   "id": "coatl-1",
+   "slug": "coatl-1",
+   "name": "Coatl-1",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "single-cell"
+   ],
+   "description": "Recension's 2.9B open-weight LLM trained from scratch on text, papers, DNA, RNA, proteins, structures and single-cell data in one vocabulary. Answers questions about biological data, scores DNA and protein variants, generates sequences from descriptions and predicts protein structures.",
+   "tags": [
+    "dna-model",
+    "protein-language-model",
+    "multimodal",
+    "llm",
+    "variant-effect"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 for weights, model code, tokenizer code and bundled inference engine)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "licenseNote": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/coatl-1/",
+    "markdown": "https://toolome.bio/tools/coatl-1.md",
+    "json": "https://toolome.bio/api/tools/coatl-1.json",
+    "website": "https://huggingface.co/Recension/Coatl-1",
+    "code": null,
+    "licenseSource": "https://huggingface.co/Recension/Coatl-1#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-05",
+    "lastChecked": "2026-12-05",
+    "released": "2026-12-02",
+    "firstReleased": "2026-12-02",
+    "lastModified": "2026-12-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "2.89B (40 layers, width 2,560, 5:1 GQA)",
+    "architecture": "Llama-style decoder with Wall Attention (learned forget gates, no positional encoding), QK-Norm, output gates, Peri-LN",
+    "resolution": "Case-agnostic 16,384-token BPE vocabulary shared across text and sequences",
+    "corpus": "160B tokens: internet text 43B, DNA 32.3B, proteins 17.7B, papers 14.9B, single-cell 14.2B, perturbations 12.1B, RNA 10B, conversations 9.5B, protein structures 6.4B; then online RL",
+    "tasks": "Biology Q&A, DNA/RNA/protein likelihood scoring (ClinVar, ProteinGym, TraitGym), text-conditioned sequence generation, protein structure prediction (FoldingBench 0.433), gene-property probing, single-cell clustering",
+    "weights": "Yes (Hugging Face Recension/Coatl-1, bfloat16 ~5.8 GB)",
+    "gpu": "Fits on an 8 GB GPU (bfloat16)",
+    "interface": "Transformers (trust_remote_code), coatl-serve OpenAI-compatible server"
+   }
+  },
+  {
+   "id": "bridgerna",
+   "slug": "bridgerna",
+   "name": "BridgeRNA",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "clinical"
+   ],
+   "description": "NASA Ames bulk RNA-seq foundation model (45.6M-parameter Transformer) trained on human and mouse expression profiles including NASA spaceflight data; masked-expression pretraining gives gene expression imputation, 512-d sample embeddings and downstream prediction such as survival risk and drug sensitivity.",
+   "tags": [
+    "foundation-model",
+    "bulk-rna-seq",
+    "transformer",
+    "spaceflight",
+    "imputation"
+   ],
+   "license": "Apache-2.0 (Source code, pretrained weights and frozen Hallmark head Apache-2.0 per model card and GitHub README; third-party annotation tables keep their own terms; research use, not a clinical diagnostic)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Source code, pretrained weights and frozen Hallmark head Apache-2.0 per model card and GitHub README",
+   "licenseNote": "Source code, pretrained weights and frozen Hallmark head Apache-2.0 per model card and GitHub README; third-party annotation tables keep their own terms; research use, not a clinical diagnostic",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bridgerna/",
+    "markdown": "https://toolome.bio/tools/bridgerna.md",
+    "json": "https://toolome.bio/api/tools/bridgerna.json",
+    "website": "https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model",
+    "code": "https://github.com/nasa/AI4LS",
+    "licenseSource": "https://huggingface.co/nasa-compbio/NASA-BridgeRNA-Foundation-Model",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 38,
+   "specs": {
+    "params": "45,593,601",
+    "architecture": "12-layer Transformer, 512 features, 8 heads, dense SDPA attention; learned gene identity + sinusoidal expression encoding; mean-pooled sample embeddings, scalar expression decoder",
+    "input": "15,165 canonical genes, natural log1p(TPM); mouse via one-to-one human orthologs",
+    "training": "640,000 training / 160,000 validation samples (NASA OSDR, ARCHS4/GEO and other public data), 15% masking, 20 epochs",
+    "output": "Imputed expression, 512-d sample embeddings, optional GTEx Hallmark head (50 predicted pathway scores)",
+    "weights": "Yes (Hugging Face, 182 MB model.pt)",
+    "interface": "Python package bridgerna (from_pretrained), Python 3.10+, PyTorch; visualization portal",
+    "stars": 38,
+    "starsChecked": "2026-12-02",
+    "repo": "nasa/AI4LS monorepo, BridgeRNA/ subdirectory"
+   }
+  },
+  {
+   "id": "codonfm",
+   "slug": "codonfm",
+   "name": "CodonFM",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "NVIDIA BioNeMo and Arc Institute family of codon-resolution RNA foundation models (EnCodon, 80M to 5B parameters) trained on 130 million protein-coding sequences from over 20,000 species; scores synonymous and missense variant effects and gives embeddings for mRNA design, translation efficiency and expression prediction.",
+   "tags": [
+    "rna",
+    "codon",
+    "foundation-model",
+    "variant-effect",
+    "mrna-design"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+   "licenseNote": "Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/codonfm/",
+    "markdown": "https://toolome.bio/tools/codonfm.md",
+    "json": "https://toolome.bio/api/tools/codonfm.json",
+    "website": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "code": "https://github.com/NVIDIA-BioNeMo/CodonFM",
+    "licenseSource": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "paper": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2025-10-28",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 105,
+   "specs": {
+    "params": "EnCodon 80M, 600M, 1B, 1B-CDWT, 5B (4.85e9), 5B-CDWT",
+    "architecture": "Bidirectional masked codon language model (EnCodon); CDWT variants use codon-frequency-weighted masking",
+    "training": "130 million protein-coding sequences from over 20,000 species; human-affecting pathogen sequences excluded",
+    "input": "Protein-coding DNA/mRNA sequence tokenised by codon; context 2,048 tokens (2,046 codons)",
+    "output": "Codon likelihoods (variant likelihood-ratio scores) and embeddings",
+    "tasks": "Synonymous/missense variant effect scoring (ClinVar, COSMIC), de novo variant prioritization, translation efficiency and protein expression prediction from frozen embeddings, codon optimization",
+    "weights": "Yes (nvidia/CodonFM collection on Hugging Face; NGC)",
+    "stars": 105,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "alphagenome-2",
+   "slug": "alphagenome-2",
+   "name": "AlphaGenome 2",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Google DeepMind's cell-type-conditioned DNA model: from 1 Mb of sequence it predicts expression, accessibility, histone marks, splicing and methylation per cell type, and adapts to your own scRNA-seq without retraining.",
+   "tags": [
+    "variant-effect",
+    "sequence-to-function",
+    "single-cell",
+    "regulatory-genomics",
+    "api"
+   ],
+   "license": "Apache-2.0 SDK; model API-only (alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphagenome-2/",
+    "markdown": "https://toolome.bio/tools/alphagenome-2.md",
+    "json": "https://toolome.bio/api/tools/alphagenome-2.json",
+    "website": "https://deepmind.google/science/alphagenome/",
+    "code": null,
+    "licenseSource": "https://github.com/google-deepmind/alphagenome",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-12",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-11",
+    "firstReleased": "2026-11-11",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Cell-type- and state-conditioned prediction of gene expression, chromatin accessibility, histone marks, splicing and DNA methylation; variant and interval scoring; enhancer-to-gene linking",
+    "representation": "1 Mb DNA sequence input, conditioned at every layer on a biological condition from a reference catalog or a cell-state embedding from user scRNA-seq",
+    "trainingData": "Human and mouse bulk and single-cell data, 107M+ cell profiles across 68 tissues (637 human and 311 mouse cell types)",
+    "weights": "Not released (AlphaGenome API, alphagenome.models.v2)"
+   }
+  },
+  {
+   "id": "cherimoya",
+   "slug": "cherimoya",
+   "name": "Cherimoya",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "sequencing"
+   ],
+   "description": "Compact BPNet-family sequence-to-function model with an end-to-end CLI (peak calling, training, attribution, motif discovery); ships pretrained atlases CATv1 (accessibility) and BATv1 (17,145 TF-binding models).",
+   "tags": [
+    "sequence-to-function",
+    "dna-model",
+    "tf-binding",
+    "chromatin-accessibility"
+   ],
+   "license": "MIT (code MIT; CATv1 and BATv1 weights CC-BY-4.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "CATv1 and BATv1 weights CC-BY-4.0",
+   "licenseNote": "code MIT; CATv1 and BATv1 weights CC-BY-4.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cherimoya/",
+    "markdown": "https://toolome.bio/tools/cherimoya.md",
+    "json": "https://toolome.bio/api/tools/cherimoya.json",
+    "website": "https://github.com/jmschrei/cherimoya",
+    "code": "https://github.com/jmschrei/cherimoya",
+    "licenseSource": "https://huggingface.co/programmable-genomics/BATv1",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-01",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-30",
+    "firstReleased": "2026-04-30",
+    "lastModified": "2026-11-01"
+   },
+   "archived": false,
+   "githubStars": 71,
+   "specs": {
+    "tasks": "TF binding (ChIP-seq), chromatin accessibility (DNase/ATAC-seq) and other sequencing readouts from DNA sequence",
+    "context": "2,114 bp input",
+    "resolution": "Base-resolution 1,000 bp profile plus total count",
+    "species": "Human (GRCh38) for pretrained atlases",
+    "params": "~610K (default 9-layer model); ~46K per BATv1 model",
+    "pretrained": "CATv1: ~7,500 models on ~1,500 ENCODE DNase/ATAC-seq; BATv1: 17,145 models on 3,429 ENCODE TF ChIP-seq (1,139 targets, 183 biosamples)",
+    "stars": 71,
+    "starsChecked": "2026-11-01"
+   }
+  },
+  {
+   "id": "carbon-x",
+   "slug": "carbon-x",
+   "name": "Carbon-X",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Hugging Face's 14.8B DNA-and-English chat model built on Qwen3-14B: paste up to ~50 kbp of DNA and ask about variant effects, regulatory regions, organism group or sequence continuation, with explanations.",
+   "tags": [
+    "dna-model",
+    "variant-effect",
+    "llm",
+    "chat"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 (weights and GGUF quantizations))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 (weights and GGUF quantizations)",
+   "licenseNote": "Apache-2.0 (weights and GGUF quantizations)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/carbon-x/",
+    "markdown": "https://toolome.bio/tools/carbon-x.md",
+    "json": "https://toolome.bio/api/tools/carbon-x.json",
+    "website": "https://huggingface.co/HuggingFaceBio/Carbon-X",
+    "code": null,
+    "licenseSource": "https://huggingface.co/HuggingFaceBio/Carbon-X#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-22",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-22",
+    "firstReleased": "2026-10-22",
+    "lastModified": "2026-10-22"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "context": "~50 kbp of DNA (trained on 8,192-token windows, ≈49 kbp); 40,960-token context",
+    "resolution": "6-mer DNA tokens (hybrid tokenizer: Qwen3 BPE for text)",
+    "species": "Eukaryotes (vertebrates incl. mammals, invertebrates, plants, fungi, protozoa) and prokaryotes; eukaryote-infecting viruses excluded",
+    "tasks": "Variant effect (benign vs. pathogenic), regulatory region identification, organism-group classification, sequence continuation with explanations",
+    "params": "14.8B",
+    "baseModel": "Qwen3-14B",
+    "corpus": "~300B tokens of DNA, biology text, English and instruction data, then SFT and RL",
+    "weights": "Yes (Hugging Face HuggingFaceBio/Carbon-X; GGUF in HuggingFaceBio/Carbon-X-GGUF)",
+    "gpu": "Single 80 GB GPU (bfloat16); GGUF Q8_0 about 16 GB",
+    "interface": "Chat model via Transformers, vLLM, llama.cpp (GGUF)"
+   }
+  },
+  {
+   "id": "bolero",
+   "slug": "bolero",
+   "name": "Bolero",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Arc Institute cell-state-conditioned sequence-to-function model that predicts cell-state-specific chromatin accessibility and transcript abundance from DNA, using a frozen Borzoi/Flashzoi backbone with LoRA adapters generated from a cell-state embedding.",
+   "tags": [
+    "sequence-to-function",
+    "chromatin-accessibility",
+    "borzoi",
+    "cell-state",
+    "enhancer-design"
+   ],
+   "license": "MIT (code MIT (GitHub LICENSE); model weights MIT (Hugging Face model card metadata))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "model weights MIT (Hugging Face model card metadata)",
+   "licenseNote": "code MIT (GitHub LICENSE); model weights MIT (Hugging Face model card metadata)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bolero/",
+    "markdown": "https://toolome.bio/tools/bolero.md",
+    "json": "https://toolome.bio/api/tools/bolero.json",
+    "website": "https://liuhlab.github.io/bolero/",
+    "code": "https://github.com/liuhlab/bolero",
+    "licenseSource": "https://github.com/liuhlab/bolero/blob/main/LICENSE",
+    "paper": "https://doi.org/10.64898/2026.10.19.760026",
+    "paperDoi": "https://doi.org/10.64898/2026.10.19.760026"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.10.19.760026",
+    "doi": "10.64898/2026.10.19.760026",
+    "venue": "bioRxiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-09",
+    "lastChecked": "2026-11-09",
+    "released": "2026-10-20",
+    "firstReleased": "2026-10-20",
+    "lastModified": "2026-11-09"
+   },
+   "archived": false,
+   "githubStars": 17,
+   "specs": {
+    "context": "524 kb",
+    "resolution": "32 bp",
+    "tasks": "Cell-state-specific chromatin accessibility and transcript abundance, variant scoring, enhancer design",
+    "species": "6 mammals incl. human, mouse",
+    "interface": "Package (pixi), Hugging Face weights",
+    "stars": 17,
+    "starsChecked": "2026-11-09"
+   }
+  },
+  {
+   "id": "carbon-a",
+   "slug": "carbon-a",
+   "name": "Carbon-A",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "1.2B DNA model that annotates protein-coding genes across eukaryotes; ships a 48K-assembly annotation database.",
+   "tags": [
+    "genome-annotation",
+    "dna-model"
+   ],
+   "license": "See model card",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "See model card",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/carbon-a/",
+    "markdown": "https://toolome.bio/tools/carbon-a.md",
+    "json": "https://toolome.bio/api/tools/carbon-a.json",
+    "website": "https://huggingface.co/blog/HuggingFaceBio/carbon-annotator-genbank-genome-annotation",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-08",
+    "firstReleased": "2026-10-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "species": "22,617 species (eukaryotes)",
+    "tasks": "Protein-coding gene annotation",
+    "context": "98,304 bp",
+    "resolution": "Nucleotide (both strands)"
+   }
+  },
+  {
+   "id": "spliceai2",
+   "slug": "spliceai2",
+   "name": "SpliceAI2",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Illumina's successor to SpliceAI: predicts splice-site usage and full transcript isoforms from sequence.",
+   "tags": [
+    "splicing",
+    "variant-effect"
+   ],
+   "license": "See Illumina",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "See Illumina",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/spliceai2/",
+    "markdown": "https://toolome.bio/tools/spliceai2.md",
+    "json": "https://toolome.bio/api/tools/spliceai2.json",
+    "website": "https://www.illumina.com/science/genomics-research/articles/introducing-spliceai2--the-next-generation-of-splicing-and-trans.html",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-08",
+    "firstReleased": "2026-10-08",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "tasks": "Splice sites, junction usage, full transcript isoforms",
+    "species": "Trained on RNA-seq from ten species"
+   }
+  },
+  {
+   "id": "carbon",
+   "slug": "carbon",
+   "name": "Carbon",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Hugging Face's family of open generative DNA language models (500M, 3B, 8B) with 6-mer tokens and up to ~786 kbp context; zero-shot variant-effect scoring and sequence generation.",
+   "tags": [
+    "dna-model",
+    "foundation-model",
+    "generative"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/carbon/",
+    "markdown": "https://toolome.bio/tools/carbon.md",
+    "json": "https://toolome.bio/api/tools/carbon.json",
+    "website": "https://huggingface.co/HuggingFaceBio/Carbon-3B",
+    "code": "https://github.com/huggingface/carbon",
+    "licenseSource": null,
+    "paper": "https://github.com/huggingface/carbon/blob/06a594b80566fd82f03d64bba7824aeac8cad03e/tech-report.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://github.com/huggingface/carbon/blob/06a594b80566fd82f03d64bba7824aeac8cad03e/tech-report.pdf",
+    "doi": null,
+    "venue": "Technical report",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-17",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-05-19",
+    "lastModified": "2026-10-27"
+   },
+   "archived": false,
+   "githubStars": 222,
+   "specs": {
+    "architecture": "Decoder-only transformer (500M / 3B / 8B)",
+    "context": "Up to ~393 kbp (3B) / ~786 kbp (8B)",
+    "tasks": "DNA generation, zero-shot variant-effect prediction",
+    "weights": "Yes (Hugging Face)",
+    "stars": 222,
+    "starsChecked": "2026-10-17"
+   }
+  },
+  {
+   "id": "mimic",
+   "slug": "mimic",
+   "name": "MIMIC",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "rna"
+   ],
+   "description": "Polymathic AI's generative multimodal model of DNA, RNA and protein with structure, splicing, conservation and text tracks. Given any subset of modalities it generates the rest: splicing, inverse folding, binder design.",
+   "tags": [
+    "foundation-model",
+    "multimodal",
+    "generative",
+    "dna-model",
+    "protein-language-model",
+    "rna-structure"
+   ],
+   "license": "MIT (Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights MIT (Hugging Face model card license: mit)",
+   "licenseNote": "Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mimic/",
+    "markdown": "https://toolome.bio/tools/mimic.md",
+    "json": "https://toolome.bio/api/tools/mimic.json",
+    "website": "https://github.com/PolymathicAI/MIMIC",
+    "code": "https://github.com/PolymathicAI/MIMIC",
+    "licenseSource": "https://huggingface.co/polymathic-ai/MIMIC",
+    "paper": "https://arxiv.org/abs/2604.24506",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2604.24506",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "released": "2026-04-28",
+    "firstReleased": "2026-04-28",
+    "lastModified": "2026-12-06"
+   },
+   "archived": false,
+   "githubStars": 47,
+   "specs": {
+    "params": "~1.25B",
+    "architecture": "Encoder-decoder transformer (20-layer encoder and 12-layer decoder, width 1536), split-track multimodal tokens, rotary positions, mixed uni/bidirectional attention, 5 register tokens",
+    "context": "Curriculum-scaled 1k to 10k tokens",
+    "species": "6,000+ organisms (LORE)",
+    "modalities": "26: nucleotide/amino-acid sequence, codons, splice junctions/regions, coding annotation, phyloP conservation, protein structure tokens (ESM3 VQ-VAE), DSSP, SASA, MaSIF surface features, protein abundance, RNA reactivity, natural-language text context",
+    "training": "LORE: 13M RNA transcripts, 15.5M proteins, 4B+ natural-language tokens, 6,000+ organisms",
+    "tasks": "Any-to-any embedding and generation; splicing prediction and design, inverse folding, binder design, RNA reactivity; transfer on PFMBench and mRNABench",
+    "weights": "Yes (Hugging Face polymathic-ai/MIMIC, bfloat16 safetensors)",
+    "interface": "Python package (pip install from GitHub, from mimic import load_pretrained)",
+    "stars": 47,
+    "starsChecked": "2026-12-06"
+   }
+  },
+  {
+   "id": "omigator",
+   "slug": "omigator",
+   "name": "Omigator",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Turns a plain-language request into an NCBI GEO search and checklist, then uses a decision model to rank candidate series as include, unclear, or exclude.",
+   "tags": [
+    "geo",
+    "dataset-discovery",
+    "llm",
+    "omics"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/omigator/",
+    "markdown": "https://toolome.bio/tools/omigator.md",
+    "json": "https://toolome.bio/api/tools/omigator.json",
+    "website": "https://omigator.rickinto.place",
+    "code": "https://github.com/rickintoplace/Omigator",
+    "licenseSource": "https://api.github.com/repos/rickintoplace/Omigator",
+    "paper": "https://doi.org/10.5281/zenodo.19020074",
+    "paperDoi": "https://doi.org/10.5281/zenodo.19020074"
+   },
+   "paper": {
+    "url": "https://doi.org/10.5281/zenodo.19020074",
+    "doi": "10.5281/zenodo.19020074",
+    "venue": "Zenodo",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "released": null,
+    "firstReleased": "2026-03-14",
+    "lastModified": "2026-11-29"
+   },
+   "archived": false,
+   "githubStars": 0,
+   "specs": {
+    "tasks": "Plain-language NCBI GEO search and include / unclear / exclude triage of candidate series",
+    "species": "Any organism indexed in NCBI GEO (applied as a query filter)",
+    "input": "A short description of the desired data, or an editable GEO query and checklist",
+    "interface": "Browser app at omigator.rickinto.place; npm run eval CLI for the same core",
+    "stars": 0,
+    "starsChecked": "2026-11-29"
+   }
+  },
+  {
+   "id": "nucleotide-transformer-v3-ntv3",
+   "slug": "nucleotide-transformer-v3-ntv3",
+   "name": "Nucleotide Transformer v3 (NTv3)",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Multi-species DNA foundation model with 1 Mb single-base context; predicts ~16k functional tracks, annotates genomes, and designs enhancers.",
+   "tags": [
+    "dna-language-model",
+    "long-context",
+    "sequence-design"
+   ],
+   "license": "CC-BY-NC-SA-4.0",
+   "licenseSpdx": "CC-BY-NC-SA-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-SA-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nucleotide-transformer-v3-ntv3/",
+    "markdown": "https://toolome.bio/tools/nucleotide-transformer-v3-ntv3.md",
+    "json": "https://toolome.bio/api/tools/nucleotide-transformer-v3-ntv3.json",
+    "website": "https://huggingface.co/spaces/InstaDeepAI/ntv3",
+    "code": "https://github.com/instadeepai/nucleotide-transformer",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.64898/2025.12.22.695963",
+    "paperDoi": "https://doi.org/10.64898/2025.12.22.695963"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2025.12.22.695963",
+    "doi": "10.64898/2025.12.22.695963",
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-12-25",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 926,
+   "specs": {
+    "context": "1 Mb",
+    "resolution": "Single base",
+    "species": "24 animal & plant species (post-training)",
+    "tasks": "Functional tracks, annotation, enhancer design",
+    "stars": 926,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "gpn-star",
+   "slug": "gpn-star",
+   "name": "GPN-Star",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Phylogeny-aware genomic language model over whole-genome alignments and species trees for genome-wide variant effect and constraint prediction.",
+   "tags": [
+    "variant-effect",
+    "dna-lm",
+    "alignment",
+    "evolution"
+   ],
+   "license": "MIT (code MIT; Hugging Face checkpoints MIT)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "Hugging Face checkpoints MIT",
+   "licenseNote": "code MIT; Hugging Face checkpoints MIT",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gpn-star/",
+    "markdown": "https://toolome.bio/tools/gpn-star.md",
+    "json": "https://toolome.bio/api/tools/gpn-star.json",
+    "website": "https://gpn.readthedocs.io/en/latest/models/gpn-star/",
+    "code": "https://github.com/songlab-cal/gpn",
+    "licenseSource": "https://huggingface.co/songlab/gpn-star-hg38-v100-200m",
+    "paper": "https://doi.org/10.1038/s41586-026-11005-5",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11005-5"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11005-5",
+    "doi": "10.1038/s41586-026-11005-5",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-20",
+    "lastChecked": "2026-10-20",
+    "released": null,
+    "firstReleased": "2025-09-21",
+    "lastModified": "2026-10-20"
+   },
+   "archived": false,
+   "githubStars": 385,
+   "specs": {
+    "tasks": "Coding and non-coding variant effect prediction, constraint scores",
+    "species": "Human (vertebrate, mammal, primate alignments) plus mouse, chicken, fly, worm, Arabidopsis",
+    "params": "25M-200M",
+    "interface": "Package (pip install gpn), CLI, precomputed scores",
+    "stars": 385,
+    "starsChecked": "2026-10-20"
+   }
+  },
+  {
+   "id": "alphagenome",
+   "slug": "alphagenome",
+   "name": "AlphaGenome",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "DeepMind model predicting regulatory effects of DNA variants at base resolution.",
+   "tags": [
+    "regulatory",
+    "variant-effect"
+   ],
+   "license": "Apache-2.0 (client)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "client",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphagenome/",
+    "markdown": "https://toolome.bio/tools/alphagenome.md",
+    "json": "https://toolome.bio/api/tools/alphagenome.json",
+    "website": "https://github.com/google-deepmind/alphagenome",
+    "code": "https://github.com/google-deepmind/alphagenome",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2025.06.25.661532",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2025.06.25.661532",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-02",
+    "released": null,
+    "firstReleased": "2025-06-25",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 2193,
+   "specs": {
+    "context": "Up to 1M bp",
+    "resolution": "Single bp (most outputs)",
+    "tasks": "Thousands of functional tracks: expression, TSS, accessibility, splicing, contacts; variant effects",
+    "stars": 2193,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "evo-2",
+   "slug": "evo-2",
+   "name": "Evo 2",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Genome language model across all domains of life with 1M-token context.",
+   "tags": [
+    "dna-lm",
+    "foundation-model"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/evo-2/",
+    "markdown": "https://toolome.bio/tools/evo-2.md",
+    "json": "https://toolome.bio/api/tools/evo-2.json",
+    "website": "https://github.com/ArcInstitute/evo2",
+    "code": "https://github.com/ArcInstitute/evo2",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2025.02.18.638918",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-02-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 4264,
+   "specs": {
+    "context": "Up to 1M bp",
+    "resolution": "Single nucleotide",
+    "species": "All domains of life",
+    "tasks": "Language modeling, design",
+    "stars": 4264,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "seal",
+   "slug": "seal",
+   "name": "Seal",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Troyanskaya lab's sequence-to-expression transfer-learning model: predicts gene expression and variant effects across 802 developing-brain contexts (26 regions, 30 cell types, 7 stages).",
+   "tags": [
+    "variant-effect",
+    "regulatory",
+    "transfer-learning"
+   ],
+   "license": "Princeton/Simons license: academic and research use only; model weights on Zenodo CC BY 4.0",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": "model weights on Zenodo CC BY 4.0",
+   "licenseNote": "Princeton/Simons license: academic and research use only; model weights on Zenodo CC BY 4.0",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/seal/",
+    "markdown": "https://toolome.bio/tools/seal.md",
+    "json": "https://toolome.bio/api/tools/seal.json",
+    "website": "https://github.com/FunctionLab/Seal",
+    "code": "https://github.com/FunctionLab/Seal",
+    "licenseSource": "https://github.com/FunctionLab/Seal/blob/main/LICENSE.md",
+    "paper": "https://doi.org/10.1038/s41593-026-02470-2",
+    "paperDoi": "https://doi.org/10.1038/s41593-026-02470-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41593-026-02470-2",
+    "doi": "10.1038/s41593-026-02470-2",
+    "venue": "Nature Neuroscience",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-18",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-08-27",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 2,
+   "specs": {
+    "context": "40 kb around each gene's TSS",
+    "tasks": "Expression and variant-effect prediction in 802 brain contexts (122 region states, 680 cell states); feature attribution",
+    "species": "Human",
+    "interface": "CLI (Python)",
+    "weights": "Yes (Zenodo, CC BY 4.0)",
+    "stars": 2,
+    "starsChecked": "2026-10-18"
+   }
+  },
+  {
+   "id": "deepsomatic",
+   "slug": "deepsomatic",
+   "name": "DeepSomatic",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "Google's deep-learning somatic small-variant caller for tumor/normal data across Illumina, PacBio and Oxford Nanopore.",
+   "tags": [
+    "variant-calling",
+    "somatic",
+    "cancer"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepsomatic/",
+    "markdown": "https://toolome.bio/tools/deepsomatic.md",
+    "json": "https://toolome.bio/api/tools/deepsomatic.json",
+    "website": "https://github.com/google/deepsomatic",
+    "code": "https://github.com/google/deepsomatic",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.08.16.608331",
+    "paperDoi": "https://doi.org/10.1101/2024.08.16.608331"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.08.16.608331",
+    "doi": "10.1101/2024.08.16.608331",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-08-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 325,
+   "specs": {
+    "stars": 325,
+    "platform": "Illumina, PacBio HiFi, Oxford Nanopore",
+    "task": "Somatic small-variant calling",
+    "variants": "SNVs, small indels",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "glm2",
+   "slug": "glm2",
+   "name": "gLM2 / OMG",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "Tatta Bio's mixed-modality (protein + DNA) genomic language model trained on the OMG open metagenomic corpus.",
+   "tags": [
+    "language-model",
+    "metagenomics",
+    "dataset"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/glm2/",
+    "markdown": "https://toolome.bio/tools/glm2.md",
+    "json": "https://toolome.bio/api/tools/glm2.json",
+    "website": "https://huggingface.co/tattabio/gLM2_650M",
+    "code": "https://github.com/TattaBio/gLM2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.08.14.607850",
+    "paperDoi": "https://doi.org/10.1101/2024.08.14.607850"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.08.14.607850",
+    "doi": "10.1101/2024.08.14.607850",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-08-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 97,
+   "specs": {
+    "stars": 97,
+    "input": "Metagenomic contigs (protein + DNA)",
+    "task": "Genomic language modelling",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "helical",
+   "slug": "helical",
+   "name": "Helical",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "single-cell",
+    "genomics"
+   ],
+   "description": "Python framework that runs bio foundation models such as Geneformer, scGPT, UCE and Evo 2 through one interface for embedding and fine-tuning, with an MCP integration for OpenAI Codex.",
+   "tags": [
+    "foundation-model",
+    "framework",
+    "mcp"
+   ],
+   "license": "AGPL-3.0 (Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": "wrapped model weights keep their own upstream licenses",
+   "licenseNote": "Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/helical/",
+    "markdown": "https://toolome.bio/tools/helical.md",
+    "json": "https://toolome.bio/api/tools/helical.json",
+    "website": "https://github.com/helicalAI/helical",
+    "code": "https://github.com/helicalAI/helical",
+    "licenseSource": "https://github.com/helicalAI/helical/blob/main/LICENSE",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-29",
+    "lastChecked": "2026-12-12",
+    "released": "2024-07-29",
+    "firstReleased": "2024-07-29",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 235,
+   "specs": {
+    "task": "Unified inference, embedding and fine-tuning for bio foundation models",
+    "modalities": "RNA (single-cell, mRNA) and DNA",
+    "models": "Helix-mRNA, Mamba2-mRNA, Geneformer, scGPT, UCE, TranscriptFormer, Tahoe-x1, HyenaDNA, Caduceus, Evo 2",
+    "interface": "Python package (pip install helical), MCP for OpenAI Codex",
+    "stars": 235,
+    "starsChecked": "2026-10-29",
+    "focus": "Inference and fine-tuning of RNA and DNA foundation models",
+    "access": "Open-source Python package; MCP integration for OpenAI Codex",
+    "compute": "GPU with CUDA (per README installation notes)"
+   }
+  },
+  {
+   "id": "caduceus",
+   "slug": "caduceus",
+   "name": "Caduceus",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Bidirectional, reverse-complement-equivariant DNA language model.",
+   "tags": [
+    "dna-lm",
+    "mamba"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/caduceus/",
+    "markdown": "https://toolome.bio/tools/caduceus.md",
+    "json": "https://toolome.bio/api/tools/caduceus.json",
+    "website": "https://github.com/kuleshov-group/caduceus",
+    "code": "https://github.com/kuleshov-group/caduceus",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2403.03234",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2403.03234",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 253,
+   "specs": {
+    "species": "Human (hg38 pretraining)",
+    "tasks": "RC-equivariant bidirectional DNA LM; long-range variant effect prediction",
+    "stars": 253,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "evo",
+   "slug": "evo",
+   "name": "Evo",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "7B genomic foundation model (StripedHyena) for prokaryotic DNA, RNA and protein design at single-nucleotide resolution.",
+   "tags": [
+    "dna-lm",
+    "generative",
+    "foundation-model"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/evo/",
+    "markdown": "https://toolome.bio/tools/evo.md",
+    "json": "https://toolome.bio/api/tools/evo.json",
+    "website": "https://github.com/evo-design/evo",
+    "code": "https://github.com/evo-design/evo",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1126/science.ado9336",
+    "paperDoi": "https://doi.org/10.1126/science.ado9336"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1126/science.ado9336",
+    "doi": "10.1126/science.ado9336",
+    "venue": "Science",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-02-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1579,
+   "specs": {
+    "context": "8,192 (base models)",
+    "resolution": "Single nucleotide",
+    "species": "Prokaryotic",
+    "tasks": "Language modeling, design",
+    "stars": 1579,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "tangermeme",
+   "slug": "tangermeme",
+   "name": "tangermeme",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Toolkit for using trained genomic deep learning models: batched predictions, DeepLIFT/SHAP attributions, variant effects, ablations, seqlet calling, motif annotation and DNA design.",
+   "tags": [
+    "interpretability",
+    "regulatory",
+    "variant-effect",
+    "pytorch"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tangermeme/",
+    "markdown": "https://toolome.bio/tools/tangermeme.md",
+    "json": "https://toolome.bio/api/tools/tangermeme.json",
+    "website": "https://tangermeme.readthedocs.io/en/latest/",
+    "code": "https://github.com/jmschrei/tangermeme",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-026-03254-z",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03254-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03254-z",
+    "doi": "10.1038/s41592-026-03254-z",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-19",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-02-04",
+    "lastModified": "2026-10-19"
+   },
+   "archived": false,
+   "githubStars": 324,
+   "specs": {
+    "tasks": "Post-training analysis of sequence-to-function models (attribution, variant effects, seqlets/motifs, design)",
+    "context": "Any input length (memory-bound); any output type, from scalars to profiles",
+    "framework": "PyTorch, any architecture (CNN, LSTM, transformer), multi-input/output",
+    "interface": "Package (pip install tangermeme)",
+    "stars": 324,
+    "starsChecked": "2026-10-19"
+   }
+  },
+  {
+   "id": "gpn-msa",
+   "slug": "gpn-msa",
+   "name": "GPN-MSA",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Genomic language model over multi-species alignments for genome-wide variant effect prediction.",
+   "tags": [
+    "variant-effect",
+    "dna-lm",
+    "alignment"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gpn-msa/",
+    "markdown": "https://toolome.bio/tools/gpn-msa.md",
+    "json": "https://toolome.bio/api/tools/gpn-msa.json",
+    "website": "https://github.com/songlab-cal/gpn",
+    "code": "https://github.com/songlab-cal/gpn",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-024-02511-w",
+    "paperDoi": "https://doi.org/10.1038/s41587-024-02511-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-024-02511-w",
+    "doi": "10.1038/s41587-024-02511-w",
+    "venue": "Nature Biotechnology",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-10-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 384,
+   "specs": {
+    "stars": 384,
+    "interface": "Package, Colab",
+    "species": "Human (multi-species alignment input)",
+    "tasks": "Genome-wide variant effect prediction",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphamissense",
+   "slug": "alphamissense",
+   "name": "AlphaMissense",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Proteome-wide pathogenicity predictions for 71M missense variants (repo archived; precomputed scores available).",
+   "tags": [
+    "variant-effect"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphamissense/",
+    "markdown": "https://toolome.bio/tools/alphamissense.md",
+    "json": "https://toolome.bio/api/tools/alphamissense.json",
+    "website": "https://github.com/google-deepmind/alphamissense",
+    "code": "https://github.com/google-deepmind/alphamissense",
+    "licenseSource": null,
+    "paper": "https://www.science.org/doi/10.1126/science.adg7492",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.adg7492",
+    "doi": null,
+    "venue": "Science",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-09-22",
+    "lastModified": "2026-10-16"
+   },
+   "archived": true,
+   "githubStars": 636,
+   "specs": {
+    "species": "Human",
+    "tasks": "Missense pathogenicity (precomputed; no weights)",
+    "stars": 636,
+    "interface": "Package",
+    "resolution": "Per amino-acid substitution",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "borzoi",
+   "slug": "borzoi",
+   "name": "Borzoi",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Predicts RNA-seq coverage from DNA sequence.",
+   "tags": [
+    "expression",
+    "rna-seq"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/borzoi/",
+    "markdown": "https://toolome.bio/tools/borzoi.md",
+    "json": "https://toolome.bio/api/tools/borzoi.json",
+    "website": "https://github.com/calico/borzoi",
+    "code": "https://github.com/calico/borzoi",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41588-024-02053-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41588-024-02053-6",
+    "doi": null,
+    "venue": "Nature Genetics",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-09-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 268,
+   "specs": {
+    "context": "524 kb",
+    "resolution": "32 bp",
+    "tasks": "RNA-seq coverage, variant effects",
+    "stars": 268,
+    "interface": "Package",
+    "species": "Human, mouse",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "hyenadna",
+   "slug": "hyenadna",
+   "name": "HyenaDNA",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Long-range genomic foundation model at single-nucleotide resolution.",
+   "tags": [
+    "dna-lm",
+    "long-context"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hyenadna/",
+    "markdown": "https://toolome.bio/tools/hyenadna.md",
+    "json": "https://toolome.bio/api/tools/hyenadna.json",
+    "website": "https://github.com/HazyResearch/hyena-dna",
+    "code": "https://github.com/HazyResearch/hyena-dna",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2306.15794",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.15794",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-06-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 810,
+   "specs": {
+    "context": "Up to 1M tokens",
+    "resolution": "Single nucleotide",
+    "species": "Human (hg38)",
+    "tasks": "Language modeling, fine-tuning",
+    "stars": 810,
+    "interface": "Package, Docker, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "dnabert-2",
+   "slug": "dnabert-2",
+   "name": "DNABERT-2",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Efficient multi-species genome foundation model.",
+   "tags": [
+    "dna-lm"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/dnabert-2/",
+    "markdown": "https://toolome.bio/tools/dnabert-2.md",
+    "json": "https://toolome.bio/api/tools/dnabert-2.json",
+    "website": "https://github.com/MAGICS-LAB/DNABERT_2",
+    "code": "https://github.com/MAGICS-LAB/DNABERT_2",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2306.15006",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2306.15006",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-06-26",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 516,
+   "specs": {
+    "species": "Multi-species",
+    "tasks": "Genome understanding (GUE benchmark)",
+    "stars": 516,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "primateai-3d",
+   "slug": "primateai-3d",
+   "name": "PrimateAI-3D",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Missense variant pathogenicity model trained on primate population variation and 3D protein structure.",
+   "tags": [
+    "variant-effect",
+    "pathogenicity",
+    "illumina"
+   ],
+   "license": "PolyForm-Strict-1.0",
+   "licenseSpdx": "PolyForm-Strict-1.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "PolyForm-Strict-1.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/primateai-3d/",
+    "markdown": "https://toolome.bio/tools/primateai-3d.md",
+    "json": "https://toolome.bio/api/tools/primateai-3d.json",
+    "website": "https://github.com/Illumina/PrimateAI-3D",
+    "code": "https://github.com/Illumina/PrimateAI-3D",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1126/science.abn8197",
+    "paperDoi": "https://doi.org/10.1126/science.abn8197"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1126/science.abn8197",
+    "doi": "10.1126/science.abn8197",
+    "venue": "Science",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-05-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 76,
+   "specs": {
+    "stars": 76,
+    "species": "Human (trained with 233 primate species variation)",
+    "resolution": "Per protein-altering variant",
+    "tasks": "Variant pathogenicity",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "chrombpnet",
+   "slug": "chrombpnet",
+   "name": "ChromBPNet",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Bias-corrected base-resolution deep learning models of ATAC/DNase-seq chromatin accessibility and TF motifs.",
+   "tags": [
+    "epigenomics",
+    "atac-seq",
+    "motifs"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chrombpnet/",
+    "markdown": "https://toolome.bio/tools/chrombpnet.md",
+    "json": "https://toolome.bio/api/tools/chrombpnet.json",
+    "website": "https://github.com/kundajelab/chrombpnet",
+    "code": "https://github.com/kundajelab/chrombpnet",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.12.25.630221",
+    "paperDoi": "https://doi.org/10.1101/2024.12.25.630221"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.12.25.630221",
+    "doi": "10.1101/2024.12.25.630221",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-01-25",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 257,
+   "specs": {
+    "resolution": "Base resolution",
+    "tasks": "Base-resolution accessibility; bias correction; variant effects",
+    "stars": 257,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "nucleotide-transformer",
+   "slug": "nucleotide-transformer",
+   "name": "Nucleotide Transformer",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "DNA foundation models pretrained on 3,200+ human and 850 species genomes.",
+   "tags": [
+    "dna-lm"
+   ],
+   "license": "CC-BY-NC-SA-4.0",
+   "licenseSpdx": "CC-BY-NC-SA-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-SA-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nucleotide-transformer/",
+    "markdown": "https://toolome.bio/tools/nucleotide-transformer.md",
+    "json": "https://toolome.bio/api/tools/nucleotide-transformer.json",
+    "website": "https://github.com/instadeepai/nucleotide-transformer",
+    "code": "https://github.com/instadeepai/nucleotide-transformer",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02523-z",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02523-z",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-01-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 926,
+   "specs": {
+    "context": "Up to 1 Mb (v3)",
+    "resolution": "Single base",
+    "species": "3,200+ human + 850 species",
+    "tasks": "Embeddings, functional tracks, annotation",
+    "stars": 926,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "sei",
+   "slug": "sei",
+   "name": "Sei",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Predicts 21,907 chromatin profiles from sequence and maps variants to regulatory sequence classes.",
+   "tags": [
+    "epigenomics",
+    "regulatory",
+    "variant-effect"
+   ],
+   "license": "Princeton license: academic and research use only; commercial use via Princeton OTL",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Princeton license: academic and research use only; commercial use via Princeton OTL",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/sei/",
+    "markdown": "https://toolome.bio/tools/sei.md",
+    "json": "https://toolome.bio/api/tools/sei.json",
+    "website": "https://github.com/FunctionLab/sei-framework",
+    "code": "https://github.com/FunctionLab/sei-framework",
+    "licenseSource": "https://github.com/FunctionLab/sei-framework#readme",
+    "paper": "https://doi.org/10.1038/s41588-022-01102-2",
+    "paperDoi": "https://doi.org/10.1038/s41588-022-01102-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-022-01102-2",
+    "doi": "10.1038/s41588-022-01102-2",
+    "venue": "Nature Genetics",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2021-07-30",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 118,
+   "specs": {
+    "tasks": "21,907 chromatin profiles across >1,300 cell lines/tissues; sequence classes",
+    "stars": 118,
+    "interface": "Package",
+    "species": "Human",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "enformer",
+   "slug": "enformer",
+   "name": "Enformer",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Predicts gene expression from sequence with long-range interactions.",
+   "tags": [
+    "expression",
+    "regulatory"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/enformer/",
+    "markdown": "https://toolome.bio/tools/enformer.md",
+    "json": "https://toolome.bio/api/tools/enformer.json",
+    "website": "https://github.com/google-deepmind/deepmind-research/tree/master/enformer",
+    "code": "https://github.com/google-deepmind/deepmind-research",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-021-01252-x",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-021-01252-x",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-04-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 15236,
+   "specs": {
+    "context": "196,608 bp",
+    "resolution": "128 bp bins",
+    "species": "Human, mouse",
+    "tasks": "Expression / chromatin tracks",
+    "stars": 15236,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "eve",
+   "slug": "eve",
+   "name": "EVE",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Unsupervised evolutionary VAE for predicting pathogenicity of missense variants.",
+   "tags": [
+    "variant-effect",
+    "vae",
+    "clinical"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/eve/",
+    "markdown": "https://toolome.bio/tools/eve.md",
+    "json": "https://toolome.bio/api/tools/eve.json",
+    "website": "https://github.com/OATML-Markslab/EVE",
+    "code": "https://github.com/OATML-Markslab/EVE",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-021-04043-8",
+    "paperDoi": "https://doi.org/10.1038/s41586-021-04043-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-021-04043-8",
+    "doi": "10.1038/s41586-021-04043-8",
+    "venue": "Nature",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-12-22",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 208,
+   "specs": {
+    "tasks": "Missense variant effects",
+    "stars": 208,
+    "species": "Human disease genes",
+    "resolution": "Per amino-acid substitution",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "atacworks",
+   "slug": "atacworks",
+   "name": "AtacWorks",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "NVIDIA's deep learning toolkit that denoises ATAC-seq coverage tracks and calls peaks from low-coverage or low-quality data.",
+   "tags": [
+    "genomics"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/atacworks/",
+    "markdown": "https://toolome.bio/tools/atacworks.md",
+    "json": "https://toolome.bio/api/tools/atacworks.json",
+    "website": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
+    "code": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-021-21765-5",
+    "paperDoi": "https://doi.org/10.1038/s41467-021-21765-5"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-021-21765-5",
+    "doi": "10.1038/s41467-021-21765-5",
+    "venue": "Nature Communications",
+    "year": null
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-08-30",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 137,
+   "specs": {
+    "context": "Genomic coverage windows",
+    "resolution": "Base-pair",
+    "species": "Human",
+    "tasks": "ATAC-seq denoising, peak calling",
+    "stars": 137,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "bpnet",
+   "slug": "bpnet",
+   "name": "BPNet",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Base-resolution neural network for TF binding profiles (ChIP-nexus/ChIP-seq) and motif syntax discovery.",
+   "tags": [
+    "epigenomics",
+    "tf-binding",
+    "interpretability"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bpnet/",
+    "markdown": "https://toolome.bio/tools/bpnet.md",
+    "json": "https://toolome.bio/api/tools/bpnet.json",
+    "website": "https://github.com/kundajelab/bpnet",
+    "code": "https://github.com/kundajelab/bpnet",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41588-021-00782-6",
+    "paperDoi": "https://doi.org/10.1038/s41588-021-00782-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-021-00782-6",
+    "doi": "10.1038/s41588-021-00782-6",
+    "venue": "Nature Genetics",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2019-08-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 187,
+   "specs": {
+    "resolution": "Base resolution",
+    "tasks": "Base-resolution ChIP-nexus TF binding profiles",
+    "stars": 187,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "spliceai",
+   "slug": "spliceai",
+   "name": "SpliceAI",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Deep learning prediction of splicing effects from pre-mRNA sequence (repo archived).",
+   "tags": [
+    "splicing",
+    "variant"
+   ],
+   "license": "PolyForm-Strict-1.0",
+   "licenseSpdx": "PolyForm-Strict-1.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "PolyForm-Strict-1.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/spliceai/",
+    "markdown": "https://toolome.bio/tools/spliceai.md",
+    "json": "https://toolome.bio/api/tools/spliceai.json",
+    "website": "https://github.com/Illumina/SpliceAI",
+    "code": "https://github.com/Illumina/SpliceAI",
+    "licenseSource": null,
+    "paper": "https://www.cell.com/cell/fulltext/S0092-8674(18)31629-5",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.cell.com/cell/fulltext/S0092-8674(18)31629-5",
+    "doi": null,
+    "venue": "Cell",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2019-01-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": true,
+   "githubStars": 506,
+   "specs": {
+    "tasks": "Splice variant effects (VCF annotation)",
+    "stars": 506,
+    "interface": "Package",
+    "context": "10,000 nt flanking context",
+    "resolution": "Per nucleotide",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "selene",
+   "slug": "selene",
+   "name": "Selene",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "PyTorch library for training and applying sequence-level deep learning models (DeepSEA-style).",
+   "tags": [
+    "library",
+    "sequence-models",
+    "pytorch"
+   ],
+   "license": "BSD-3-Clause-Clear",
+   "licenseSpdx": "BSD-3-Clause-Clear",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause-Clear",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/selene/",
+    "markdown": "https://toolome.bio/tools/selene.md",
+    "json": "https://toolome.bio/api/tools/selene.json",
+    "website": "https://github.com/FunctionLab/selene",
+    "code": "https://github.com/FunctionLab/selene",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-019-0360-8",
+    "paperDoi": "https://doi.org/10.1038/s41592-019-0360-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-019-0360-8",
+    "doi": "10.1038/s41592-019-0360-8",
+    "venue": "Nature Methods",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-08-06",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 400,
+   "specs": {
+    "stars": 400,
+    "interface": "Package",
+    "tasks": "Library to train/apply sequence models",
+    "starsChecked": "2026-10-16",
+    "context": "User-defined input length",
+    "species": "Any (user-supplied genome / sequences)"
+   }
+  },
+  {
+   "id": "basenji",
+   "slug": "basenji",
+   "name": "Basenji",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [],
+   "description": "Sequence-to-function CNNs predicting chromatin accessibility, histone marks and expression tracks from DNA.",
+   "tags": [
+    "epigenomics",
+    "sequence-to-function",
+    "chromatin"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/basenji/",
+    "markdown": "https://toolome.bio/tools/basenji.md",
+    "json": "https://toolome.bio/api/tools/basenji.json",
+    "website": "https://github.com/calico/basenji",
+    "code": "https://github.com/calico/basenji",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/gr.227819.117",
+    "paperDoi": "https://doi.org/10.1101/gr.227819.117"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/gr.227819.117",
+    "doi": "10.1101/gr.227819.117",
+    "venue": "Genome Research",
+    "year": 2018
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2017-07-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 477,
+   "specs": {
+    "resolution": "Bins",
+    "tasks": "Cell-type-specific epigenetic + transcriptional profiles",
+    "stars": 477,
+    "interface": "Package",
+    "species": "Mammalian genomes (human, mouse)",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

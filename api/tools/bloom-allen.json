@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bloom-allen",
+  "slug": "bloom-allen",
+  "name": "Bloom (Allen Institute)",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Allen Institute cell foundation model that embeds single-cell RNA and ATAC profiles into a shared 1,024-d space, trained on whole mouse brain data; inference CLI for cell embeddings.",
+  "tags": [
+   "foundation-model",
+   "scrna-seq",
+   "scatac-seq",
+   "multimodal",
+   "brain"
+  ],
+  "license": "MIT (Code MIT (repository LICENSE); model weights, reference tables and example data CC BY-NC 4.0 (README))",
+  "licenseSpdx": "MIT",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "MIT",
+  "licenseWeights": "model weights, reference tables and example data CC BY-NC 4.0 (README)",
+  "licenseNote": "Code MIT (repository LICENSE); model weights, reference tables and example data CC BY-NC 4.0 (README)",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bloom-allen/",
+   "markdown": "https://toolome.bio/tools/bloom-allen.md",
+   "json": "https://toolome.bio/api/tools/bloom-allen.json",
+   "website": "https://alleninstitute.github.io/bloom-preview",
+   "code": "https://github.com/AllenInstitute/bloom-biorxiv",
+   "licenseSource": "https://github.com/AllenInstitute/bloom-biorxiv#license",
+   "paper": "https://doi.org/10.64898/2026.11.11.765881",
+   "paperDoi": "https://doi.org/10.64898/2026.11.11.765881"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.11.11.765881",
+   "doi": "10.64898/2026.11.11.765881",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-25",
+   "lastChecked": "2026-11-25",
+   "released": "2026-11-24",
+   "firstReleased": "2026-11-13",
+   "lastModified": "2026-11-25"
+  },
+  "archived": false,
+  "githubStars": 1,
+  "specs": {
+   "params": "~130M",
+   "modality": "scRNA-seq and scATAC-seq (mouse mm10; human genes via ortholog mapping)",
+   "architecture": "Tokens from gLM-encoded sequence, genomic coordinates and measured values; sequence/position/standard attention heads, Perceiver latents, mean pooling",
+   "output": "1,024-d cell embeddings (X_bloom_rna, X_bloom_atac); attention internals",
+   "weights": "Yes (model 'hyacinth', 497 MB, public S3 bucket via bloom download)",
+   "interface": "bloom CLI (download, prepare, embed, info) and PyTorch module; CPU or GPU",
+   "stars": 1,
+   "starsChecked": "2026-11-25",
+   "corpus": "~300,000 cells from whole mouse brain (chromatin accessibility + transcriptomics)",
+   "species": "Mouse (mm10); human input via ortholog mapping",
+   "tasks": "Cell embedding of RNA and/or ATAC profiles; cross-modality and cross-study cell matching; gene–peak attention for hypothesis generation"
+  }
+ }
+}

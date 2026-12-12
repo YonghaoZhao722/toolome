@@ -1,0 +1,54 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "elicit",
+  "slug": "elicit",
+  "name": "Elicit",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "AI research assistant for literature search and data extraction.",
+  "tags": [
+   "literature"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "No-cost tier + paid plans",
+  "links": {
+   "toolome": "https://toolome.bio/tools/elicit/",
+   "markdown": "https://toolome.bio/tools/elicit.md",
+   "json": "https://toolome.bio/api/tools/elicit.json",
+   "website": "https://elicit.com",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "actions": "Evidence gathering across scientific databases, journals, uploaded documents; reports"
+  }
+ }
+}

@@ -1,0 +1,1602 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "spatial",
+  "name": "Spatial omics",
+  "description": "Tools for spatial transcriptomics and proteomics: deconvolution, domain detection, alignment, histology-to-expression prediction and spatial data frameworks.",
+  "count": 29,
+  "links": {
+   "toolome": "https://toolome.bio/category/spatial/",
+   "markdown": "https://toolome.bio/category/spatial.md",
+   "json": "https://toolome.bio/api/categories/spatial.json"
+  }
+ },
+ "count": 29,
+ "tools": [
+  {
+   "id": "step",
+   "slug": "step",
+   "name": "STEP",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Hybrid probabilistic and deep-learning framework that integrates histology, sequencing- and imaging-based spatial transcriptomics and single-cell or multi-omics references to map whole tissue sections at single-cell resolution, imputing unmeasured areas and omics layers (including protein) and stitching sections into 3D spatial multi-omics atlases.",
+   "tags": [
+    "spatial-transcriptomics",
+    "multiomics",
+    "histology",
+    "super-resolution",
+    "integration"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub license); paper states source also archived on Zenodo 10.5281/zenodo.23182583)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "Code Apache-2.0 (GitHub license); paper states source also archived on Zenodo 10.5281/zenodo.23182583",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/step/",
+    "markdown": "https://toolome.bio/tools/step.md",
+    "json": "https://toolome.bio/api/tools/step.json",
+    "website": "https://github.com/childishHU/STEP",
+    "code": "https://github.com/childishHU/STEP",
+    "licenseSource": "https://api.github.com/repos/childishHU/STEP",
+    "paper": "https://doi.org/10.1038/s41588-026-02846-x",
+    "paperDoi": "https://doi.org/10.1038/s41588-026-02846-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-026-02846-x",
+    "doi": "10.1038/s41588-026-02846-x",
+    "venue": "Nature Genetics",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-02",
+    "firstReleased": null,
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 4,
+   "specs": {
+    "architecture": "Probabilistic inference combined with deep learning; nuclei segmentation via StarDist/QuPath and CLAM tissue patches",
+    "input": "H&E histology, sequencing-based or imaging-based SRT (.h5ad), single-cell / multi-omics references (e.g. CITE-seq, IMC, snRNA-seq, inCITE-seq)",
+    "output": "Single-cell-resolution cell identities and transcriptome-wide or protein profiles across whole sections, including unsequenced regions; 2D and 3D atlases",
+    "interface": "Python package (PyTorch, torch_sparse); web app announced at stepsinglecell.top",
+    "stars": 4,
+    "starsChecked": "2026-12-02"
+   }
+  },
+  {
+   "id": "luna",
+   "slug": "luna",
+   "name": "LUNA",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Diffusion model that reconstructs tissue architecture from dissociated single-cell gene expression by learning spatial priors from spatial transcriptomics, generating 2D cell coordinates for cells without spatial information.",
+   "tags": [
+    "spatial-transcriptomics",
+    "diffusion",
+    "tissue-reconstruction",
+    "generative"
+   ],
+   "license": "MIT (Code MIT (LICENSE, Copyright 2025 Tingyang Yu; also stated in paper Code availability); Zenodo archive 10.5281/zenodo.21203881)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "Code MIT (LICENSE, Copyright 2025 Tingyang Yu; also stated in paper Code availability); Zenodo archive 10.5281/zenodo.21203881",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/luna/",
+    "markdown": "https://toolome.bio/tools/luna.md",
+    "json": "https://toolome.bio/api/tools/luna.json",
+    "website": "https://brbiclab.epfl.ch/projects/LUNA/",
+    "code": "https://github.com/mlbio-epfl/LUNA",
+    "licenseSource": "https://raw.githubusercontent.com/mlbio-epfl/LUNA/main/LICENSE",
+    "paper": "https://doi.org/10.1038/s41592-026-03332-2",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03332-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03332-2",
+    "doi": "10.1038/s41592-026-03332-2",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2025-02-17",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 32,
+   "specs": {
+    "architecture": "Diffusion model denoising cell coordinates conditioned on gene expression (PyTorch, PyTorch Geometric, Lightning, Hydra configs)",
+    "input": "Training: spatial transcriptomics expression matrix + cell coordinates + section labels (.csv); inference: dissociated scRNA-seq expression with the same genes",
+    "output": "Generated 2D spatial coordinates per cell (.csv)",
+    "validation": "MERFISH whole mouse brain atlas (>1.2M cells), mouse CNS scRNA-seq atlas, Slide-tags nuclei imputation, Parkinson's disease mouse model",
+    "interface": "Python (main.py with Hydra config; example notebook)",
+    "stars": 32,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "multichat",
+   "slug": "multichat",
+   "name": "MultiChat",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Self-supervised heterogeneous graph attention framework that infers spatially resolved intercellular and intracellular signalling from single-cell or spatial transcriptomics plus chromatin accessibility, linking ligand-receptor activity to downstream transcription-factor regulation and two-hop relayed signals.",
+   "tags": [
+    "cell-cell-communication",
+    "multiomics",
+    "graph-neural-network",
+    "spatial-transcriptomics",
+    "atac"
+   ],
+   "license": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/multichat/",
+    "markdown": "https://toolome.bio/tools/multichat.md",
+    "json": "https://toolome.bio/api/tools/multichat.json",
+    "website": "https://multichat.readthedocs.io/en/latest/",
+    "code": "https://github.com/zcaiwei/MultiChat",
+    "licenseSource": "https://api.github.com/repos/zcaiwei/MultiChat",
+    "paper": "https://doi.org/10.1038/s41556-026-02127-z",
+    "paperDoi": "https://doi.org/10.1038/s41556-026-02127-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41556-026-02127-z",
+    "doi": "10.1038/s41556-026-02127-z",
+    "venue": "Nature Cell Biology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-11-30",
+    "firstReleased": "2026-01-28",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 1,
+   "specs": {
+    "architecture": "Heterogeneous graph attention network over multimodal molecular features with attention-based signalling scoring and transcriptional regulatory potential",
+    "input": "Paired or unpaired single-cell / spatial transcriptomics and chromatin accessibility (ATAC); RNA-only ligand-receptor mode",
+    "output": "Spatially resolved cell-cell communication networks, ligand-receptor-TF-target signalling paths, two-hop relayed signalling",
+    "interface": "Python package (pip install scMultiChat; Scanpy, PyTorch, PyG); optional R/Bioconductor for ATAC regulatory module",
+    "stars": 1,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "coral",
+   "slug": "coral",
+   "name": "CORAL",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph-attention deep generative model that integrates spatial transcriptomics, proteomics, metabolomics and epigenomics across resolutions, deconvolving to single-cell profiles and inferring niches and cell-cell interactions.",
+   "tags": [
+    "spatial-multiomics",
+    "integration",
+    "deconvolution",
+    "generative",
+    "cell-cell-interaction"
+   ],
+   "license": "BSD-3-Clause (code BSD-3-Clause (no separate weights; trained per dataset))",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": "code BSD-3-Clause (no separate weights",
+   "licenseNote": "code BSD-3-Clause (no separate weights; trained per dataset)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/coral/",
+    "markdown": "https://toolome.bio/tools/coral.md",
+    "json": "https://toolome.bio/api/tools/coral.json",
+    "website": "https://coral-omics.readthedocs.io/en/latest/",
+    "code": "https://github.com/zou-group/CORAL",
+    "licenseSource": "https://github.com/zou-group/CORAL/blob/main/LICENSE",
+    "paper": "https://doi.org/10.1038/s41588-026-02821-6",
+    "paperDoi": "https://doi.org/10.1038/s41588-026-02821-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-026-02821-6",
+    "doi": "10.1038/s41588-026-02821-6",
+    "venue": "Nature Genetics",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-07",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-05",
+    "firstReleased": null,
+    "lastModified": "2026-11-07"
+   },
+   "archived": false,
+   "githubStars": 16,
+   "specs": {
+    "architecture": "Probabilistic deep generative model with graph attention",
+    "modalities": "Spatial transcriptomics (MERFISH, seqFISH, Visium, Slide-seq), proteomics (CODEX, MIBI, IMC), metabolomics (MALDI, DESI), spatial ATAC",
+    "tasks": "Cross-modal/cross-scale integration, deconvolution to single-cell resolution, spatial domains/niches, cell-cell interactions",
+    "interface": "Python package (PyTorch, PyTorch Geometric)",
+    "stars": 16,
+    "starsChecked": "2026-11-07"
+   }
+  },
+  {
+   "id": "dirac",
+   "slug": "dirac",
+   "name": "DIRAC",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph neural network that integrates spatial multi-omic data into a domain-invariant embedding and automates cell-type annotation by transferring labels across studies.",
+   "tags": [
+    "spatial-multiomics",
+    "integration",
+    "graph-neural-network",
+    "cell-type-annotation"
+   ],
+   "license": "AGPL-3.0 (dual licence: AGPL-3.0 for non-commercial/academic use; commercial licence available from the authors)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": "dual licence: AGPL-3.0 for non-commercial/academic use; commercial licence available from the authors",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/dirac/",
+    "markdown": "https://toolome.bio/tools/dirac.md",
+    "json": "https://toolome.bio/api/tools/dirac.json",
+    "website": "https://dirac-tutorial.readthedocs.io/en/latest/",
+    "code": "https://github.com/boxiangliulab/DIRAC",
+    "licenseSource": "https://github.com/boxiangliulab/DIRAC/blob/main/LICENSE",
+    "paper": "https://doi.org/10.1038/s41592-026-03282-9",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03282-9"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03282-9",
+    "doi": "10.1038/s41592-026-03282-9",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-08",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-05",
+    "firstReleased": "2024-10-23",
+    "lastModified": "2026-11-08"
+   },
+   "archived": false,
+   "githubStars": 5,
+   "specs": {
+    "platforms": "Sequencing-based and imaging-based spatial multi-omics, including Stereo-CITE-seq",
+    "tasks": "Vertical and horizontal integration; automated cell-type annotation via label transfer; spatial domain identification",
+    "architecture": "Geometric deep learning / graph neural network (domain-invariant representation through adaptive calibration)",
+    "interface": "Python package (PyTorch, Scanpy); pip install sodirac",
+    "stars": 5,
+    "starsChecked": "2026-11-08"
+   }
+  },
+  {
+   "id": "cellart",
+   "slug": "cellart",
+   "name": "CellART",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Unified framework for cell segmentation and cell-type annotation in high-resolution spatial transcriptomics such as Xenium and Visium HD.",
+   "tags": [
+    "segmentation",
+    "annotation",
+    "visium-hd"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellart/",
+    "markdown": "https://toolome.bio/tools/cellart.md",
+    "json": "https://toolome.bio/api/tools/cellart.json",
+    "website": "https://github.com/YangLabHKUST/CellART",
+    "code": "https://github.com/YangLabHKUST/CellART",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s43588-026-01054-1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s43588-026-01054-1",
+    "doi": null,
+    "venue": "Nature Computational Science",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2026-09-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 17,
+   "specs": {
+    "platforms": "Xenium, Visium HD",
+    "resolution": "Single-cell / subcellular",
+    "tasks": "Cell segmentation and annotation",
+    "stars": 17,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "gigatime",
+   "slug": "gigatime",
+   "name": "GigaTIME",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [
+    "spatial"
+   ],
+   "description": "Microsoft and Providence model that turns routine H&E slides into virtual multiplex immunofluorescence maps of 21 proteins.",
+   "tags": [
+    "pathology",
+    "virtual-staining",
+    "tumor-microenvironment"
+   ],
+   "license": "Apache-2.0 (weights Apache-2.0; model card: any deployed use out of scope)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "weights Apache-2.0",
+   "licenseNote": "weights Apache-2.0; model card: any deployed use out of scope",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gigatime/",
+    "markdown": "https://toolome.bio/tools/gigatime.md",
+    "json": "https://toolome.bio/api/tools/gigatime.json",
+    "website": "https://github.com/prov-gigatime/GigaTIME",
+    "code": "https://github.com/prov-gigatime/GigaTIME",
+    "licenseSource": "https://github.com/prov-gigatime/GigaTIME#readme",
+    "paper": "https://doi.org/10.1016/j.cell.2025.11.016",
+    "paperDoi": "https://doi.org/10.1016/j.cell.2025.11.016"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2025.11.016",
+    "doi": "10.1016/j.cell.2025.11.016",
+    "venue": "Cell",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-12-09",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 413,
+   "specs": {
+    "dims": "2D tiles (256×256)",
+    "modality": "H&E → virtual mIF",
+    "segType": "Pixel-level protein maps (21 channels)",
+    "stars": 413,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "loki",
+   "slug": "loki",
+   "name": "Loki (OmiCLIP)",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Visual–omics foundation model aligning H&E histology with spatial transcriptomics for tissue alignment, cell-type decomposition and expression prediction.",
+   "tags": [
+    "foundation-model",
+    "histology",
+    "multimodal"
+   ],
+   "license": "BSD-3-Clause (non-commercial, academic use)",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": "non-commercial, academic use",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/loki/",
+    "markdown": "https://toolome.bio/tools/loki.md",
+    "json": "https://toolome.bio/api/tools/loki.json",
+    "website": "https://github.com/GuangyuWangLab2021/Loki",
+    "code": "https://github.com/GuangyuWangLab2021/Loki",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-025-02707-1",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02707-1"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02707-1",
+    "doi": "10.1038/s41592-025-02707-1",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-04-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 151,
+   "specs": {
+    "tasks": "Histology–ST alignment, decomposition, expression prediction",
+    "stars": 151,
+    "platforms": "H&E + spatial transcriptomics",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scgpt-spatial",
+   "slug": "scgpt-spatial",
+   "name": "scGPT-spatial",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "scGPT continually pretrained on spatial transcriptomics for spatial-aware embeddings, deconvolution and imputation.",
+   "tags": [
+    "foundation-model",
+    "scgpt"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scgpt-spatial/",
+    "markdown": "https://toolome.bio/tools/scgpt-spatial.md",
+    "json": "https://toolome.bio/api/tools/scgpt-spatial.json",
+    "website": "https://github.com/bowang-lab/scGPT-spatial",
+    "code": "https://github.com/bowang-lab/scGPT-spatial",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2025.02.05.636714",
+    "paperDoi": "https://doi.org/10.1101/2025.02.05.636714"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.02.05.636714",
+    "doi": "10.1101/2025.02.05.636714",
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-02-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 143,
+   "specs": {
+    "tasks": "Foundation model (spatial transcriptomics)",
+    "stars": 143,
+    "starsChecked": "2026-10-16",
+    "platforms": "Visium, Visium HD, Xenium, MERFISH"
+   }
+  },
+  {
+   "id": "virtues",
+   "slug": "virtues",
+   "name": "VirTues",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Bunne lab's spatial proteomics foundation model for multiplexed tissue imaging, from molecules to cells to tissue, for diagnostics and case retrieval.",
+   "tags": [
+    "spatial-proteomics",
+    "foundation-model",
+    "multiplexed-imaging"
+   ],
+   "license": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+   "licenseSpdx": null,
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": null,
+   "licenseWeights": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights)",
+   "licenseNote": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/virtues/",
+    "markdown": "https://toolome.bio/tools/virtues.md",
+    "json": "https://toolome.bio/api/tools/virtues.json",
+    "website": "https://github.com/bunnelab/virtues",
+    "code": "https://github.com/bunnelab/virtues",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-026-10884-y",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-026-10884-y",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-01-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 160,
+   "specs": {
+    "platforms": "Multiplexed imaging (IMC, CODEX and others)",
+    "resolution": "Subcellular to tissue",
+    "tasks": "Cell/niche embedding, diagnosis, case retrieval",
+    "stars": 160,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "novae",
+   "slug": "novae",
+   "name": "Novae",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph-based foundation model for spatial transcriptomics: zero-shot spatial domains and cross-slide/cross-technology integration.",
+   "tags": [
+    "foundation-model",
+    "graph",
+    "spatial-domains"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/novae/",
+    "markdown": "https://toolome.bio/tools/novae.md",
+    "json": "https://toolome.bio/api/tools/novae.json",
+    "website": "https://github.com/prism-oncology/novae",
+    "code": "https://github.com/prism-oncology/novae",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-025-02899-6",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02899-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02899-6",
+    "doi": "10.1038/s41592-025-02899-6",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-09-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 162,
+   "specs": {
+    "tasks": "Spatial domains, batch integration",
+    "stars": 162,
+    "resolution": "Single cell",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellist",
+   "slug": "cellist",
+   "name": "Cellist",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Scalable cell segmentation for subcellular-resolution spatial transcriptomics that combines staining images with transcript signals across platforms.",
+   "tags": [
+    "segmentation",
+    "stereo-seq",
+    "xenium"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellist/",
+    "markdown": "https://toolome.bio/tools/cellist.md",
+    "json": "https://toolome.bio/api/tools/cellist.json",
+    "website": "https://github.com/wanglabtongji/Cellist",
+    "code": "https://github.com/wanglabtongji/Cellist",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41588-026-02610-1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41588-026-02610-1",
+    "doi": null,
+    "venue": "Nature Genetics",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-05-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 17,
+   "specs": {
+    "platforms": "Stereo-seq, Seq-Scope, Xenium and others",
+    "resolution": "Subcellular",
+    "tasks": "Cell segmentation",
+    "stars": 17,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "nicheformer",
+   "slug": "nicheformer",
+   "name": "Nicheformer",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Foundation model pretrained on dissociated and spatial single-cell data.",
+   "tags": [
+    "foundation-model"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nicheformer/",
+    "markdown": "https://toolome.bio/tools/nicheformer.md",
+    "json": "https://toolome.bio/api/tools/nicheformer.json",
+    "website": "https://github.com/theislab/nicheformer",
+    "code": "https://github.com/theislab/nicheformer",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-04-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 176,
+   "specs": {
+    "tasks": "Foundation model (dissociated + spatial)",
+    "stars": 176,
+    "interface": "Package",
+    "platforms": "Targeted spatial transcriptomics + dissociated scRNA (human, mouse)",
+    "resolution": "Single cell",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "hest",
+   "slug": "hest",
+   "name": "HEST",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "HEST-1k dataset of 1,276 paired spatial transcriptomics and H&E whole-slide samples, plus a library and benchmark for histology foundation models.",
+   "tags": [
+    "spatial-transcriptomics",
+    "computational-pathology",
+    "histology"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hest/",
+    "markdown": "https://toolome.bio/tools/hest.md",
+    "json": "https://toolome.bio/api/tools/hest.json",
+    "website": "https://github.com/mahmoodlab/HEST",
+    "code": "https://github.com/mahmoodlab/HEST",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2406.16192",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2406.16192",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 445,
+   "specs": {
+    "platforms": "Visium, Visium HD, Xenium, ST",
+    "resolution": "Spot / cell, paired H&E",
+    "tasks": "Dataset, gene expression prediction benchmark",
+    "stars": 445,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "giotto-suite",
+   "slug": "giotto-suite",
+   "name": "Giotto Suite",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Comprehensive R toolbox for spatial data analysis and visualization.",
+   "tags": [
+    "r",
+    "visualization"
+   ],
+   "license": "Custom",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/giotto-suite/",
+    "markdown": "https://toolome.bio/tools/giotto-suite.md",
+    "json": "https://toolome.bio/api/tools/giotto-suite.json",
+    "website": "https://giottosuite.com",
+    "code": "https://github.com/giotto-suite/Giotto",
+    "licenseSource": null,
+    "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02286-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02286-2",
+    "doi": null,
+    "venue": "Genome Biology",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-11-26",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 394,
+   "specs": {
+    "tasks": "Processing, analysis, visualization",
+    "stars": 394,
+    "starsChecked": "2026-10-16",
+    "platforms": "seqFISH+, MERFISH, osmFISH, CosMx, Slide-seq, Visium, STARmap, Seq-Scope, Stereo-seq, CyCIF, MIBI, CODEX",
+    "resolution": "Subcellular, single cell or multi-cell"
+   }
+  },
+  {
+   "id": "moscot",
+   "slug": "moscot",
+   "name": "moscot",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Multi-omics single-cell optimal transport for space and time mapping.",
+   "tags": [
+    "optimal-transport",
+    "scverse"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/moscot/",
+    "markdown": "https://toolome.bio/tools/moscot.md",
+    "json": "https://toolome.bio/api/tools/moscot.json",
+    "website": "https://moscot.readthedocs.io",
+    "code": "https://github.com/theislab/moscot",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-024-08453-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-024-08453-2",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-05-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 217,
+   "specs": {
+    "tasks": "Slide alignment, space/time mapping",
+    "stars": 217,
+    "interface": "Package",
+    "resolution": "Single cell",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "spatialdata",
+   "slug": "spatialdata",
+   "name": "SpatialData",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Unified data framework for spatial omics technologies.",
+   "tags": [
+    "data-format",
+    "scverse"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/spatialdata/",
+    "markdown": "https://toolome.bio/tools/spatialdata.md",
+    "json": "https://toolome.bio/api/tools/spatialdata.json",
+    "website": "https://spatialdata.scverse.org",
+    "code": "https://github.com/scverse/spatialdata",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02212-x",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02212-x",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-03-25",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 402,
+   "specs": {
+    "stars": 402,
+    "interface": "Package",
+    "platforms": "Multiplatform (e.g. Xenium, Visium)",
+    "tasks": "Unified file format, coordinate alignment, annotation, cross-modal aggregation",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellcharter",
+   "slug": "cellcharter",
+   "name": "CellCharter",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Scalable identification and comparison of spatial cell niches across samples and technologies (scverse ecosystem).",
+   "tags": [
+    "niches",
+    "clustering",
+    "scverse"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellcharter/",
+    "markdown": "https://toolome.bio/tools/cellcharter.md",
+    "json": "https://toolome.bio/api/tools/cellcharter.json",
+    "website": "https://github.com/CSOgroup/cellcharter",
+    "code": "https://github.com/CSOgroup/cellcharter",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41588-023-01588-4",
+    "paperDoi": "https://doi.org/10.1038/s41588-023-01588-4"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-023-01588-4",
+    "doi": "10.1038/s41588-023-01588-4",
+    "venue": "Nature Genetics",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-01-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 197,
+   "specs": {
+    "tasks": "Spatial niche identification",
+    "stars": 197,
+    "starsChecked": "2026-10-16",
+    "platforms": "Spatial transcriptomics and proteomics (multi-sample)"
+   }
+  },
+  {
+   "id": "graphst",
+   "slug": "graphst",
+   "name": "GraphST",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph self-supervised contrastive learning for spatial transcriptomics.",
+   "tags": [
+    "contrastive",
+    "domains"
+   ],
+   "license": "AGPL-3.0",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/graphst/",
+    "markdown": "https://toolome.bio/tools/graphst.md",
+    "json": "https://toolome.bio/api/tools/graphst.json",
+    "website": "https://github.com/JinmiaoChenLab/GraphST",
+    "code": "https://github.com/JinmiaoChenLab/GraphST",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41467-023-36796-3",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41467-023-36796-3",
+    "doi": null,
+    "venue": "Nature Communications",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-07-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 165,
+   "specs": {
+    "tasks": "Clustering, integration, deconvolution",
+    "stars": 165,
+    "resolution": "Spot",
+    "platforms": "Multiple technology platforms",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "nichecompass",
+   "slug": "nichecompass",
+   "name": "NicheCompass",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph deep learning model that learns cell embeddings from communication programs to identify niches across spatial samples.",
+   "tags": [
+    "deep-learning",
+    "graph-neural-networks",
+    "spatial-omics"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nichecompass/",
+    "markdown": "https://toolome.bio/tools/nichecompass.md",
+    "json": "https://toolome.bio/api/tools/nichecompass.json",
+    "website": "https://nichecompass.readthedocs.io/",
+    "code": "https://github.com/Lotfollahi-lab/nichecompass",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41588-025-02120-6",
+    "paperDoi": "https://doi.org/10.1038/s41588-025-02120-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-025-02120-6",
+    "doi": "10.1038/s41588-025-02120-6",
+    "venue": "Nature Genetics",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-07-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 131,
+   "specs": {
+    "platforms": "Xenium, MERFISH, Slide-seq, Visium, spatial ATAC",
+    "resolution": "Single-cell / spot",
+    "tasks": "Niche identification, cell-cell communication, reference mapping",
+    "stars": 131,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "banksy",
+   "slug": "banksy",
+   "name": "BANKSY",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Neighborhood-augmented clustering that unifies cell typing and tissue-domain segmentation in spatial omics.",
+   "tags": [
+    "clustering",
+    "spatial-domains"
+   ],
+   "license": "MIT (for academic use; commercial restrictions)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "for academic use; commercial restrictions",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/banksy/",
+    "markdown": "https://toolome.bio/tools/banksy.md",
+    "json": "https://toolome.bio/api/tools/banksy.json",
+    "website": "https://github.com/prabhakarlab/Banksy",
+    "code": "https://github.com/prabhakarlab/Banksy",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41588-024-01664-3",
+    "paperDoi": "https://doi.org/10.1038/s41588-024-01664-3"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-024-01664-3",
+    "doi": "10.1038/s41588-024-01664-3",
+    "venue": "Nature Genetics",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-04-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 167,
+   "specs": {
+    "tasks": "Cell typing + domain segmentation",
+    "stars": 167,
+    "starsChecked": "2026-10-16",
+    "platforms": "10x Visium, Slide-seq, MERFISH, CosMx, CODEX"
+   }
+  },
+  {
+   "id": "squidpy",
+   "slug": "squidpy",
+   "name": "Squidpy",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Spatial single-cell analysis toolkit in the scverse ecosystem.",
+   "tags": [
+    "python",
+    "neighborhood",
+    "image"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/squidpy/",
+    "markdown": "https://toolome.bio/tools/squidpy.md",
+    "json": "https://toolome.bio/api/tools/squidpy.json",
+    "website": "https://squidpy.readthedocs.io",
+    "code": "https://github.com/scverse/squidpy",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-021-01358-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-021-01358-2",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-01-31",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 608,
+   "specs": {
+    "platforms": "Visium, Slide-seq, Xenium, others",
+    "tasks": "Neighbor graphs, image features",
+    "stars": 608,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "stagate",
+   "slug": "stagate",
+   "name": "STAGATE",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph attention autoencoder for spatial domain identification.",
+   "tags": [
+    "domains",
+    "gnn"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/stagate/",
+    "markdown": "https://toolome.bio/tools/stagate.md",
+    "json": "https://toolome.bio/api/tools/stagate.json",
+    "website": "https://github.com/RucDongLab/STAGATE",
+    "code": "https://github.com/RucDongLab/STAGATE",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41467-022-29439-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41467-022-29439-6",
+    "doi": null,
+    "venue": "Nature Communications",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-08-23",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 55,
+   "specs": {
+    "tasks": "Spatial domains",
+    "stars": 55,
+    "resolution": "Spot",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "paste",
+   "slug": "paste",
+   "name": "PASTE",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Optimal-transport alignment and integration of spatial transcriptomics slices.",
+   "tags": [
+    "optimal-transport",
+    "alignment"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/paste/",
+    "markdown": "https://toolome.bio/tools/paste.md",
+    "json": "https://toolome.bio/api/tools/paste.json",
+    "website": "https://github.com/raphael-group/paste",
+    "code": "https://github.com/raphael-group/paste",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-022-01459-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-022-01459-6",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-03-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 105,
+   "specs": {
+    "resolution": "Spot (2D coordinates)",
+    "tasks": "Slice alignment, integration",
+    "stars": 105,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "spagcn",
+   "slug": "spagcn",
+   "name": "SpaGCN",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Graph convolutional network that combines gene expression, spatial location and histology to find spatial domains and spatially variable genes.",
+   "tags": [
+    "spatial-transcriptomics",
+    "graph-convolutional-network",
+    "spatial-domains"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/spagcn/",
+    "markdown": "https://toolome.bio/tools/spagcn.md",
+    "json": "https://toolome.bio/api/tools/spagcn.json",
+    "website": "https://github.com/jianhuupenn/SpaGCN",
+    "code": "https://github.com/jianhuupenn/SpaGCN",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-021-01255-8",
+    "paperDoi": "https://doi.org/10.1038/s41592-021-01255-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-021-01255-8",
+    "doi": "10.1038/s41592-021-01255-8",
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-10-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 265,
+   "specs": {
+    "platforms": "Visium, ST, Slide-seq, MERFISH",
+    "resolution": "Spot / cell",
+    "tasks": "Spatial domains, spatially variable genes",
+    "stars": 265,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cell2location",
+   "slug": "cell2location",
+   "name": "cell2location",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Bayesian mapping of fine-grained cell types in spatial transcriptomics.",
+   "tags": [
+    "deconvolution",
+    "bayesian"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cell2location/",
+    "markdown": "https://toolome.bio/tools/cell2location.md",
+    "json": "https://toolome.bio/api/tools/cell2location.json",
+    "website": "https://cell2location.readthedocs.io",
+    "code": "https://github.com/BayraktarLab/cell2location",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-021-01139-4",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-021-01139-4",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-10-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 462,
+   "specs": {
+    "platforms": "Visium",
+    "tasks": "Cell-type deconvolution",
+    "stars": 462,
+    "interface": "Package, Docker, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "bayesspace",
+   "slug": "bayesspace",
+   "name": "BayesSpace",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Bayesian clustering and resolution enhancement of spatial transcriptomics.",
+   "tags": [
+    "clustering",
+    "r"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bayesspace/",
+    "markdown": "https://toolome.bio/tools/bayesspace.md",
+    "json": "https://toolome.bio/api/tools/bayesspace.json",
+    "website": "https://github.com/edward130603/BayesSpace",
+    "code": "https://github.com/edward130603/BayesSpace",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-021-00935-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-021-00935-2",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-09-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 189,
+   "specs": {
+    "resolution": "Spot → sub-spot enhancement",
+    "tasks": "Clustering, resolution enhancement",
+    "stars": 189,
+    "interface": "Package",
+    "platforms": "Spatial transcriptomics (spot-based)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "tangram",
+   "slug": "tangram",
+   "name": "Tangram",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Maps single-cell profiles onto spatial data with deep learning.",
+   "tags": [
+    "mapping",
+    "deconvolution"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tangram/",
+    "markdown": "https://toolome.bio/tools/tangram.md",
+    "json": "https://toolome.bio/api/tools/tangram.json",
+    "website": "https://github.com/broadinstitute/Tangram",
+    "code": "https://github.com/broadinstitute/Tangram",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-021-01264-7",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-021-01264-7",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-08-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 373,
+   "specs": {
+    "platforms": "Visium, Slide-seq, others",
+    "tasks": "Single-cell to spatial mapping",
+    "stars": 373,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rctd-spacexr",
+   "slug": "rctd-spacexr",
+   "name": "RCTD (spacexr)",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [],
+   "description": "Robust cell type decomposition for spatial transcriptomics.",
+   "tags": [
+    "deconvolution",
+    "r"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rctd-spacexr/",
+    "markdown": "https://toolome.bio/tools/rctd-spacexr.md",
+    "json": "https://toolome.bio/api/tools/rctd-spacexr.json",
+    "website": "https://github.com/dmcable/spacexr",
+    "code": "https://github.com/dmcable/spacexr",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-021-00830-w",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-021-00830-w",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-05-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 489,
+   "specs": {
+    "platforms": "MERFISH, Slide-seq, Visium",
+    "tasks": "Cell-type decomposition",
+    "stars": 489,
+    "interface": "Package",
+    "resolution": "Spot / pixel (mixtures decomposed)",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

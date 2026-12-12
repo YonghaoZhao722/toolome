@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellsam",
+  "slug": "cellsam",
+  "name": "CellSAM",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Foundation model for cell segmentation across imaging modalities, pairing a cell-detection prompter with SAM.",
+  "tags": [
+   "segmentation",
+   "foundation-model",
+   "sam"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellsam/",
+   "markdown": "https://toolome.bio/tools/cellsam.md",
+   "json": "https://toolome.bio/api/tools/cellsam.json",
+   "website": "https://cellsam.deepcell.org/",
+   "code": "https://github.com/vanvalenlab/cellSAM",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-025-02879-w",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02879-w"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02879-w",
+   "doi": "10.1038/s41592-025-02879-w",
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-11-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 220,
+  "specs": {
+   "stars": 220,
+   "segType": "Cell segmentation",
+   "modality": "Multiple microscopy modalities",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

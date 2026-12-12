@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "perturbai-brain-wide-crispr-atlas",
+  "slug": "perturbai-brain-wide-crispr-atlas",
+  "name": "PerturbAI Brain-Wide CRISPR Atlas",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "~8M-cell in vivo CRISPR perturbation atlas of mouse brain (single-nucleus), downloadable on Hugging Face in Parquet/AnnData/Zarr.",
+  "tags": [
+   "perturb-seq",
+   "in-vivo",
+   "mouse-brain"
+  ],
+  "license": "CC-BY-4.0",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/perturbai-brain-wide-crispr-atlas/",
+   "markdown": "https://toolome.bio/tools/perturbai-brain-wide-crispr-atlas.md",
+   "json": "https://toolome.bio/api/tools/perturbai-brain-wide-crispr-atlas.json",
+   "website": "https://huggingface.co/datasets/perturbai/wholebrain_crispr_atlas",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-03-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "~7.74M nuclei, 8,588 sgRNAs",
+   "modality": "snRNA-seq + in vivo CRISPR",
+   "access": "Hugging Face download"
+  }
+ }
+}

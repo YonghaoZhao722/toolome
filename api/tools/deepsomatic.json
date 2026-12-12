@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deepsomatic",
+  "slug": "deepsomatic",
+  "name": "DeepSomatic",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [
+   "genomics"
+  ],
+  "description": "Google's deep-learning somatic small-variant caller for tumor/normal data across Illumina, PacBio and Oxford Nanopore.",
+  "tags": [
+   "variant-calling",
+   "somatic",
+   "cancer"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deepsomatic/",
+   "markdown": "https://toolome.bio/tools/deepsomatic.md",
+   "json": "https://toolome.bio/api/tools/deepsomatic.json",
+   "website": "https://github.com/google/deepsomatic",
+   "code": "https://github.com/google/deepsomatic",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2024.08.16.608331",
+   "paperDoi": "https://doi.org/10.1101/2024.08.16.608331"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2024.08.16.608331",
+   "doi": "10.1101/2024.08.16.608331",
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-08-16",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 325,
+  "specs": {
+   "stars": 325,
+   "platform": "Illumina, PacBio HiFi, Oxford Nanopore",
+   "task": "Somatic small-variant calling",
+   "variants": "SNVs, small indels",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

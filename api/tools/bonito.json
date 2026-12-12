@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bonito",
+  "slug": "bonito",
+  "name": "Bonito",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Oxford Nanopore's research basecaller for training and testing new basecalling models.",
+  "tags": [
+   "basecalling",
+   "nanopore",
+   "training"
+  ],
+  "license": "Oxford Nanopore Public License 1.0",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bonito/",
+   "markdown": "https://toolome.bio/tools/bonito.md",
+   "json": "https://toolome.bio/api/tools/bonito.json",
+   "website": "https://github.com/nanoporetech/bonito",
+   "code": "https://github.com/nanoporetech/bonito",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-02-20",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 435,
+  "specs": {
+   "stars": 435,
+   "interface": "Package",
+   "platform": "Oxford Nanopore",
+   "task": "Basecaller training / research",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

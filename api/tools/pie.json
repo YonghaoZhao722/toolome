@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pie",
+  "slug": "pie",
+  "name": "PIE (Arc Institute)",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Virtual-cell model using curated biological knowledge to predict perturbation responses in unseen contexts.",
+  "tags": [
+   "virtual-cell",
+   "perturbation"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "licenseSpdx": "CC-BY-NC-SA-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-SA-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pie/",
+   "markdown": "https://toolome.bio/tools/pie.md",
+   "json": "https://toolome.bio/api/tools/pie.json",
+   "website": "https://arcinstitute.org/news/pie",
+   "code": "https://github.com/ArcInstitute/pie",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.64898/2026.10.02.756297",
+   "paperDoi": "https://doi.org/10.64898/2026.10.02.756297"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.10.02.756297",
+   "doi": "10.64898/2026.10.02.756297",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": "2026-10-05",
+   "firstReleased": "2026-10-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 54,
+  "specs": {
+   "tasks": "Perturbation-response prediction in unseen contexts",
+   "stars": 54,
+   "starsChecked": "2026-10-16",
+   "architecture": "Perceiver IO with curated knowledge sources"
+  }
+ }
+}

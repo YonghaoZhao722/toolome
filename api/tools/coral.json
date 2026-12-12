@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "coral",
+  "slug": "coral",
+  "name": "CORAL",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Graph-attention deep generative model that integrates spatial transcriptomics, proteomics, metabolomics and epigenomics across resolutions, deconvolving to single-cell profiles and inferring niches and cell-cell interactions.",
+  "tags": [
+   "spatial-multiomics",
+   "integration",
+   "deconvolution",
+   "generative",
+   "cell-cell-interaction"
+  ],
+  "license": "BSD-3-Clause (code BSD-3-Clause (no separate weights; trained per dataset))",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": "code BSD-3-Clause (no separate weights",
+  "licenseNote": "code BSD-3-Clause (no separate weights; trained per dataset)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/coral/",
+   "markdown": "https://toolome.bio/tools/coral.md",
+   "json": "https://toolome.bio/api/tools/coral.json",
+   "website": "https://coral-omics.readthedocs.io/en/latest/",
+   "code": "https://github.com/zou-group/CORAL",
+   "licenseSource": "https://github.com/zou-group/CORAL/blob/main/LICENSE",
+   "paper": "https://doi.org/10.1038/s41588-026-02821-6",
+   "paperDoi": "https://doi.org/10.1038/s41588-026-02821-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41588-026-02821-6",
+   "doi": "10.1038/s41588-026-02821-6",
+   "venue": "Nature Genetics",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-07",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-05",
+   "firstReleased": null,
+   "lastModified": "2026-11-07"
+  },
+  "archived": false,
+  "githubStars": 16,
+  "specs": {
+   "architecture": "Probabilistic deep generative model with graph attention",
+   "modalities": "Spatial transcriptomics (MERFISH, seqFISH, Visium, Slide-seq), proteomics (CODEX, MIBI, IMC), metabolomics (MALDI, DESI), spatial ATAC",
+   "tasks": "Cross-modal/cross-scale integration, deconvolution to single-cell resolution, spatial domains/niches, cell-cell interactions",
+   "interface": "Python package (PyTorch, PyTorch Geometric)",
+   "stars": 16,
+   "starsChecked": "2026-11-07"
+  }
+ }
+}

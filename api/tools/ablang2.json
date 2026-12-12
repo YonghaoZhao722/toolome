@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ablang2",
+  "slug": "ablang2",
+  "name": "AbLang-2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Paired-chain antibody language model trained to reduce germline bias.",
+  "tags": [
+   "antibody",
+   "language-model",
+   "paired"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ablang2/",
+   "markdown": "https://toolome.bio/tools/ablang2.md",
+   "json": "https://toolome.bio/api/tools/ablang2.json",
+   "website": "https://github.com/oxpig/AbLang2",
+   "code": "https://github.com/oxpig/AbLang2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/bioinformatics/btae618",
+   "paperDoi": "https://doi.org/10.1093/bioinformatics/btae618"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/bioinformatics/btae618",
+   "doi": "10.1093/bioinformatics/btae618",
+   "venue": "Bioinformatics",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-02-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 46,
+  "specs": {
+   "stars": 46,
+   "interface": "Package",
+   "task": "Antibody language model (germline-bias aware)",
+   "modalities": "Paired antibody sequences",
+   "starsChecked": "2026-10-16",
+   "msa": "No (sequence language model)",
+   "gpu": "Runs on CPU (device='cpu')"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "openbind-model",
+  "slug": "openbind-model",
+  "name": "OpenBind model",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "First predictive model from the UK OpenBind consortium, trained on its experimental protein–ligand dataset.",
+  "tags": [
+   "binding",
+   "protein-ligand"
+  ],
+  "license": "Open access (downloadable at no cost; license not stated)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Open access (downloadable at no cost; license not stated)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/openbind-model/",
+   "markdown": "https://toolome.bio/tools/openbind-model.md",
+   "json": "https://toolome.bio/api/tools/openbind-model.json",
+   "website": "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-08-21",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Protein-ligand binding affinity prediction",
+   "weights": "Yes (downloadable)"
+  }
+ }
+}

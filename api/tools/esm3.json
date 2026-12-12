@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "esm3",
+  "slug": "esm3",
+  "name": "ESM3 / EvolutionaryScale",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Multimodal generative protein language model over sequence, structure and function (ESM3; also ESM C embeddings).",
+  "tags": [
+   "plm",
+   "generative"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT",
+  "licenseNote": null,
+  "pricing": "No-cost tier + paid plans",
+  "links": {
+   "toolome": "https://toolome.bio/tools/esm3/",
+   "markdown": "https://toolome.bio/tools/esm3.md",
+   "json": "https://toolome.bio/api/tools/esm3.json",
+   "website": "https://www.evolutionaryscale.ai",
+   "code": "https://github.com/Biohub/esm",
+   "licenseSource": "https://huggingface.co/biohub/esm3-sm-open-v1",
+   "paper": "https://www.science.org/doi/10.1126/science.ads0018",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.ads0018",
+   "doi": null,
+   "venue": "Science",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-07-02",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 2993,
+  "specs": {
+   "task": "Generative design, embeddings, structure prediction",
+   "weights": "ESM3-open: yes (MIT); larger models via API",
+   "stars": 2993,
+   "interface": "Package",
+   "starsChecked": "2026-10-16",
+   "modalities": "Protein sequence, structure and function tracks",
+   "msa": "No (single-sequence generative masked LM)",
+   "gpu": "CUDA or CPU (esm3-sm-open-v1)"
+  }
+ }
+}

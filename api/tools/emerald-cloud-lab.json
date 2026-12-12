@@ -1,0 +1,54 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "emerald-cloud-lab",
+  "slug": "emerald-cloud-lab",
+  "name": "Emerald Cloud Lab",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Remote-controlled cloud laboratory running 200+ instrument types.",
+  "tags": [
+   "automation"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/emerald-cloud-lab/",
+   "markdown": "https://toolome.bio/tools/emerald-cloud-lab.md",
+   "json": "https://toolome.bio/api/tools/emerald-cloud-lab.json",
+   "website": "https://www.emeraldcloudlab.com",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "services": "Remote lab, 24/7 on-demand instrumentation"
+  }
+ }
+}

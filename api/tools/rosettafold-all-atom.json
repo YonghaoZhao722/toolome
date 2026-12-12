@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rosettafold-all-atom",
+  "slug": "rosettafold-all-atom",
+  "name": "RoseTTAFold All-Atom",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Generalized biomolecular modeling for proteins, nucleic acids, small molecules.",
+  "tags": [
+   "structure"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rosettafold-all-atom/",
+   "markdown": "https://toolome.bio/tools/rosettafold-all-atom.md",
+   "json": "https://toolome.bio/api/tools/rosettafold-all-atom.json",
+   "website": "https://github.com/baker-laboratory/RoseTTAFold-All-Atom",
+   "code": "https://github.com/baker-laboratory/RoseTTAFold-All-Atom",
+   "licenseSource": null,
+   "paper": "https://www.science.org/doi/10.1126/science.adl2528",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.adl2528",
+   "doi": null,
+   "venue": "Science",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-10-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 826,
+  "specs": {
+   "task": "Structure prediction",
+   "modalities": "Protein, nucleic acid, small molecule, metal, covalent modifications",
+   "stars": 826,
+   "interface": "Docker",
+   "msa": "Yes (UniRef30 etc. for MSA + templates)",
+   "weights": "Yes (RFAA_paper_weights.pt)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

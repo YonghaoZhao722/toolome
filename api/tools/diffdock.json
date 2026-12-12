@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "diffdock",
+  "slug": "diffdock",
+  "name": "DiffDock",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Diffusion generative model for molecular docking.",
+  "tags": [
+   "docking",
+   "diffusion"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/diffdock/",
+   "markdown": "https://toolome.bio/tools/diffdock.md",
+   "json": "https://toolome.bio/api/tools/diffdock.json",
+   "website": "https://github.com/gcorso/DiffDock",
+   "code": "https://github.com/gcorso/DiffDock",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2210.01776",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2210.01776",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-10-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1584,
+  "specs": {
+   "stars": 1584,
+   "interface": "Docker",
+   "task": "Molecular docking (diffusion)",
+   "representation": "Protein structure (PDB or ESMFold-folded sequence) + ligand SMILES/SDF/MOL2",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

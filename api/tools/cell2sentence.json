@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cell2sentence",
+  "slug": "cell2sentence",
+  "name": "Cell2Sentence (C2S-Scale)",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Turns expression profiles into ranked gene \"cell sentences\" so LLMs (up to 27B) can model and generate single-cell data.",
+  "tags": [
+   "single-cell"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cell2sentence/",
+   "markdown": "https://toolome.bio/tools/cell2sentence.md",
+   "json": "https://toolome.bio/api/tools/cell2sentence.json",
+   "website": "https://github.com/vandijklab/cell2sentence",
+   "code": "https://github.com/vandijklab/cell2sentence",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2023.09.11.557287",
+   "paperDoi": "https://doi.org/10.1101/2023.09.11.557287"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2023.09.11.557287",
+   "doi": "10.1101/2023.09.11.557287",
+   "venue": "bioRxiv preprint",
+   "year": null
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-09-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 889,
+  "specs": {
+   "corpus": "57M+ human and mouse cells (CELLxGENE, HCA) plus text",
+   "architecture": "LLMs (Pythia, Gemma) on cell sentences",
+   "tasks": "Cell generation, annotation, perturbation, QA",
+   "species": "Human, mouse",
+   "stars": 889,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "zo-1",
+  "slug": "zo-1",
+  "name": "Zo-1",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Zo Labs single-cell perturbation-response model with no pretraining: a 0.52M-parameter retrieval-and-rescaling operator fitted in closed form in seconds on a CPU. Predicts unseen genetic and chemical perturbations, cross-context transfer and zero-shot cell lines, with a reliability head that can decline queries.",
+  "tags": [
+   "perturbation",
+   "virtual-cell",
+   "retrieval",
+   "closed-form"
+  ],
+  "license": "Apache-2.0 (Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo)",
+  "licenseNote": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/zo-1/",
+   "markdown": "https://toolome.bio/tools/zo-1.md",
+   "json": "https://toolome.bio/api/tools/zo-1.json",
+   "website": "https://huggingface.co/zolabs/zo1",
+   "code": null,
+   "licenseSource": "https://huggingface.co/zolabs/zo1",
+   "paper": "https://arxiv.org/abs/2612.04139",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.04139",
+   "doi": null,
+   "venue": "arXiv",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-07",
+   "lastChecked": "2026-12-07",
+   "released": "2026-12-02",
+   "firstReleased": "2026-12-02",
+   "lastModified": "2026-12-07"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "params": "0.52M",
+   "architecture": "Kernel-weighted retrieval of measured responses to related perturbations plus a reduced-rank operator mapping them into the query context; recentred flow head for cell-level shape; count decoder; reliability head",
+   "training": "No pretraining corpus; operator fitted in closed form (about six seconds on a CPU) on each benchmark's measured perturbations (Replogle/Nadig, Systema: Adamson, Norman, K562, RPE1; Tahoe-100M)",
+   "tasks": "Unseen single-gene perturbations, cross-context genetic transfer, held-out drug-dose conditions, zero-shot cell lines",
+   "weights": "Yes (Hugging Face zolabs/zo1, safetensors per dataset and cell line; gated, manual review)",
+   "interface": "Python code in the Hugging Face repo (code/infer.py, code/train.py)",
+   "validation": "Systema benchmark (leads 14 of 16 columns), 86 of 92 paired cross-context comparisons vs a released foundation model, Tahoe-100M zero-shot split vs Arc State (0.756 vs 0.597 Pearson delta); computational benchmarks only"
+  }
+ }
+}

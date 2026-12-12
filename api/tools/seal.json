@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "seal",
+  "slug": "seal",
+  "name": "Seal",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Troyanskaya lab's sequence-to-expression transfer-learning model: predicts gene expression and variant effects across 802 developing-brain contexts (26 regions, 30 cell types, 7 stages).",
+  "tags": [
+   "variant-effect",
+   "regulatory",
+   "transfer-learning"
+  ],
+  "license": "Princeton/Simons license: academic and research use only; model weights on Zenodo CC BY 4.0",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": "model weights on Zenodo CC BY 4.0",
+  "licenseNote": "Princeton/Simons license: academic and research use only; model weights on Zenodo CC BY 4.0",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/seal/",
+   "markdown": "https://toolome.bio/tools/seal.md",
+   "json": "https://toolome.bio/api/tools/seal.json",
+   "website": "https://github.com/FunctionLab/Seal",
+   "code": "https://github.com/FunctionLab/Seal",
+   "licenseSource": "https://github.com/FunctionLab/Seal/blob/main/LICENSE.md",
+   "paper": "https://doi.org/10.1038/s41593-026-02470-2",
+   "paperDoi": "https://doi.org/10.1038/s41593-026-02470-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41593-026-02470-2",
+   "doi": "10.1038/s41593-026-02470-2",
+   "venue": "Nature Neuroscience",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-18",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-08-27",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 2,
+  "specs": {
+   "context": "40 kb around each gene's TSS",
+   "tasks": "Expression and variant-effect prediction in 802 brain contexts (122 region states, 680 cell states); feature attribution",
+   "species": "Human",
+   "interface": "CLI (Python)",
+   "weights": "Yes (Zenodo, CC BY 4.0)",
+   "stars": 2,
+   "starsChecked": "2026-10-18"
+  }
+ }
+}

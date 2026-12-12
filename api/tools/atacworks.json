@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "atacworks",
+  "slug": "atacworks",
+  "name": "AtacWorks",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "NVIDIA's deep learning toolkit that denoises ATAC-seq coverage tracks and calls peaks from low-coverage or low-quality data.",
+  "tags": [
+   "genomics"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/atacworks/",
+   "markdown": "https://toolome.bio/tools/atacworks.md",
+   "json": "https://toolome.bio/api/tools/atacworks.json",
+   "website": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
+   "code": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-021-21765-5",
+   "paperDoi": "https://doi.org/10.1038/s41467-021-21765-5"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-021-21765-5",
+   "doi": "10.1038/s41467-021-21765-5",
+   "venue": "Nature Communications",
+   "year": null
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2019-08-30",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 137,
+  "specs": {
+   "context": "Genomic coverage windows",
+   "resolution": "Base-pair",
+   "species": "Human",
+   "tasks": "ATAC-seq denoising, peak calling",
+   "stars": 137,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

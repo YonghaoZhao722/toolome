@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphagenome",
+  "slug": "alphagenome",
+  "name": "AlphaGenome",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "DeepMind model predicting regulatory effects of DNA variants at base resolution.",
+  "tags": [
+   "regulatory",
+   "variant-effect"
+  ],
+  "license": "Apache-2.0 (client)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "client",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphagenome/",
+   "markdown": "https://toolome.bio/tools/alphagenome.md",
+   "json": "https://toolome.bio/api/tools/alphagenome.json",
+   "website": "https://github.com/google-deepmind/alphagenome",
+   "code": "https://github.com/google-deepmind/alphagenome",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2025.06.25.661532",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.06.25.661532",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-02",
+   "released": null,
+   "firstReleased": "2025-06-25",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 2193,
+  "specs": {
+   "context": "Up to 1M bp",
+   "resolution": "Single bp (most outputs)",
+   "tasks": "Thousands of functional tracks: expression, TSS, accessibility, splicing, contacts; variant effects",
+   "stars": 2193,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

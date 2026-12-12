@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nextflow-frontier",
+  "slug": "nextflow-frontier",
+  "name": "Nextflow Frontier",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Seqera's closed-loop discovery system: AI agents design computational experiments, run thousands of them as Nextflow pipelines, score the results and iterate. Offered as a partnership.",
+  "tags": [
+   "agent",
+   "ai-scientist",
+   "nextflow",
+   "pipelines"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nextflow-frontier/",
+   "markdown": "https://toolome.bio/tools/nextflow-frontier.md",
+   "json": "https://toolome.bio/api/tools/nextflow-frontier.json",
+   "website": "https://nextflow.com/frontier/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-18",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-13",
+   "firstReleased": "2026-10-13",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "backbone": "Model-agnostic (uses whichever model scores best at each step)",
+   "actions": "Generates hypotheses, turns them into Nextflow pipelines, runs them in parallel, scores and refines; runs for days under scientist supervision",
+   "wetlab": "No (computational)"
+  }
+ }
+}

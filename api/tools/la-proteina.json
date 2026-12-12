@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "la-proteina",
+  "slug": "la-proteina",
+  "name": "La-Proteina",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "NVIDIA latent flow model for joint atomistic protein sequence-structure generation.",
+  "tags": [
+   "design",
+   "flow-matching",
+   "all-atom"
+  ],
+  "license": "Apache-2.0 (code; NVIDIA Open Model License weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "NVIDIA Open Model License weights",
+  "licenseNote": "code; NVIDIA Open Model License weights",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/la-proteina/",
+   "markdown": "https://toolome.bio/tools/la-proteina.md",
+   "json": "https://toolome.bio/api/tools/la-proteina.json",
+   "website": "https://github.com/NVIDIA-BioNeMo/la-proteina",
+   "code": "https://github.com/NVIDIA-BioNeMo/la-proteina",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2507.09466",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2507.09466",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-07-13",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 313,
+  "specs": {
+   "task": "Joint sequence–structure (atomistic) generation",
+   "weights": "Yes",
+   "stars": 313,
+   "interface": "Package",
+   "starsChecked": "2026-10-16",
+   "modalities": "Protein sequence + all-atom structure (motif scaffolding)"
+  }
+ }
+}

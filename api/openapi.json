@@ -1,0 +1,1320 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Toolome static data API",
+  "version": "1.0",
+  "description": "Read-only JSON, generated at build time from the Toolome directory of AI tools for biology (370 tools, data version 2026-12-12). Static files: no authentication, no query parameters; filter client-side. Documentation: https://toolome.bio/api/. The same data is exposed to agents as WebMCP tools in every page (https://toolome.bio/webmcp.js) and as the MCP stdio server toolome-mcp on npm (npx -y toolome-mcp)."
+ },
+ "servers": [
+  {
+   "url": "https://toolome.bio"
+  }
+ ],
+ "paths": {
+  "/api/tools.json": {
+   "get": {
+    "operationId": "listTools",
+    "summary": "All tools",
+    "responses": {
+     "200": {
+      "description": "All tools",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schemaVersion": {
+           "type": "string",
+           "const": "1.0"
+          },
+          "dataVersion": {
+           "type": "string"
+          },
+          "site": {
+           "type": "object"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "tools": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/Tool"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/tools/{slug}.json": {
+   "get": {
+    "operationId": "getTool",
+    "summary": "One tool",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "scgpt",
+        "geneformer",
+        "scvi-tools",
+        "celltypist",
+        "scanpy",
+        "seurat",
+        "scfoundation",
+        "uce-universal-cell-embeddings",
+        "cellrank",
+        "scvelo",
+        "mudata-muon",
+        "archr",
+        "celloracle",
+        "gears",
+        "harmony",
+        "tangram",
+        "paste",
+        "moscot",
+        "cell2location",
+        "squidpy",
+        "spatialdata",
+        "stagate",
+        "graphst",
+        "bayesspace",
+        "rctd-spacexr",
+        "giotto-suite",
+        "nicheformer",
+        "alphafold-server-alphafold-3",
+        "alphafold-db",
+        "rfdiffusion",
+        "proteinmpnn",
+        "ligandmpnn",
+        "esm3",
+        "esm-2-esmfold",
+        "boltz",
+        "chai-1",
+        "openfold",
+        "colabfold",
+        "rosettafold-all-atom",
+        "bindcraft",
+        "foldseek",
+        "protenix",
+        "tamarind-bio",
+        "evo-2",
+        "alphagenome",
+        "enformer",
+        "spliceai",
+        "nucleotide-transformer",
+        "hyenadna",
+        "dnabert-2",
+        "borzoi",
+        "alphamissense",
+        "deepvariant",
+        "caduceus",
+        "rdkit",
+        "deepchem",
+        "diffdock",
+        "reinvent-4",
+        "chemprop",
+        "torchdrug",
+        "autodock-vina",
+        "openmm",
+        "nvidia-bionemo",
+        "rowan",
+        "biomni",
+        "futurehouse-platform",
+        "paperqa2",
+        "biochatter",
+        "elicit",
+        "consensus",
+        "benchling",
+        "latch-bio",
+        "adaptyv-bio",
+        "emerald-cloud-lab",
+        "ginkgo-bioworks",
+        "twist-bioscience",
+        "strateos",
+        "science-exchange",
+        "cellpose",
+        "stardist",
+        "napari",
+        "qupath",
+        "uni",
+        "conch",
+        "prov-gigapath",
+        "cellprofiler",
+        "micro-sam",
+        "cz-cellxgene",
+        "human-cell-atlas-data-portal",
+        "tahoe-100m",
+        "protein-data-bank-rcsb",
+        "uniprot",
+        "proteingym",
+        "therapeutics-data-commons",
+        "casp",
+        "open-problems-in-single-cell",
+        "posebusters",
+        "polaris",
+        "10x-genomics-datasets",
+        "hugging-face-bio-models",
+        "pie",
+        "alphaprotein-novo",
+        "spliceai2",
+        "carbon-a",
+        "prompteina",
+        "dorado",
+        "bonito",
+        "medaka",
+        "remora",
+        "clair3",
+        "deepconsensus",
+        "pepper-margin-deepvariant",
+        "sniffles2",
+        "basenji",
+        "chrombpnet",
+        "bpnet",
+        "sei",
+        "selene",
+        "scbasset",
+        "eve",
+        "primateai-3d",
+        "gpn-msa",
+        "dia-nn",
+        "alphapeptdeep",
+        "alphadia",
+        "ms2pip",
+        "deeplc",
+        "casanovo",
+        "instanovo",
+        "sirius",
+        "ms2deepscore",
+        "matchms",
+        "dreams",
+        "mzmine",
+        "crispor",
+        "chopchop",
+        "rule-set-3",
+        "pridict",
+        "crispresso2",
+        "opencrispr",
+        "igfold",
+        "ablang",
+        "ablang2",
+        "immunebuilder",
+        "antiberty",
+        "rfantibody",
+        "biophi",
+        "rhofold",
+        "rna-fm",
+        "ribonanzanet",
+        "eternafold",
+        "spot-rna",
+        "ufold",
+        "viennarna",
+        "grnade",
+        "metaphlan",
+        "humann",
+        "kraken2",
+        "gtdb-tk",
+        "genomad",
+        "checkm2",
+        "semibin",
+        "vamb",
+        "qiime2",
+        "meditron",
+        "medgemma",
+        "llava-med",
+        "biomedparse",
+        "biomistral",
+        "coscientist",
+        "chemcrow",
+        "pylabrobot",
+        "opentrons",
+        "biodiscoveryagent",
+        "robin",
+        "aviary",
+        "alphafold2",
+        "bioemu",
+        "proteina",
+        "la-proteina",
+        "progen2",
+        "evo",
+        "state",
+        "transcriptformer",
+        "rfdiffusion2",
+        "boltzgen",
+        "openfold3",
+        "tahoe-x1",
+        "kosmos",
+        "rfdiffusion3",
+        "nucleotide-transformer-v3-ntv3",
+        "atlas-2",
+        "rnapro",
+        "stack",
+        "bios",
+        "biomni-lab",
+        "isodde",
+        "ginkgo-cloud-lab",
+        "perturbai-brain-wide-crispr-atlas",
+        "genbio-pathfm",
+        "eva",
+        "gpt-rosalind",
+        "seqera-co-scientist",
+        "esmfold2-esmc-biohub",
+        "claude-science",
+        "opendde",
+        "nesso-1",
+        "openbind-model",
+        "instanovo-fm",
+        "torchx",
+        "deepsomatic",
+        "deeppolisher",
+        "clairs-to",
+        "herro",
+        "novae",
+        "scgpt-spatial",
+        "loki",
+        "banksy",
+        "cellcharter",
+        "sylph",
+        "glm",
+        "glm2",
+        "comebin",
+        "crispr-gpt",
+        "deepprime",
+        "medsam",
+        "medsam2",
+        "huatuogpt-o1",
+        "biomedclip",
+        "cellsam",
+        "titan",
+        "chief",
+        "rinalmo",
+        "omol25",
+        "metagene-1",
+        "baichuan-m2",
+        "lingshu",
+        "optiprime",
+        "protein2pam",
+        "hitsv",
+        "svpg",
+        "cellart",
+        "cellist",
+        "orthrus",
+        "rnabpflow",
+        "metacat",
+        "gigatime",
+        "merlin",
+        "meditronfo",
+        "nv-reason-ct",
+        "amazon-bio-discovery",
+        "illumina-bioinsight",
+        "virtual-cell-challenge-2026",
+        "virtues",
+        "prottrans",
+        "spagcn",
+        "cytotrace2",
+        "rosettafold",
+        "hest",
+        "sidechainnet",
+        "deepcell-tf",
+        "glue",
+        "cellbender",
+        "geodiff",
+        "ivis",
+        "paddlehelix",
+        "masif",
+        "diffsbdd",
+        "singlecellnet",
+        "thermompnn",
+        "scdblfinder",
+        "scdeepsort",
+        "deeptime",
+        "saprot",
+        "efficient-evolution",
+        "foldingdiff",
+        "torchani",
+        "starling",
+        "biomedgpt",
+        "cell2sentence",
+        "tape",
+        "torchmd",
+        "disco",
+        "pocket2mol",
+        "raygun",
+        "odesign",
+        "atacworks",
+        "pocketgen",
+        "nichecompass",
+        "se3-diffusion",
+        "cytovi",
+        "carbon",
+        "seal",
+        "nextflow-frontier",
+        "massnet",
+        "tangermeme",
+        "bioemu2",
+        "gpn-star",
+        "rfd4-proteina",
+        "chaperone",
+        "carbon-x",
+        "pinal",
+        "ling-3-0-flash-sante",
+        "recamplify",
+        "mol-1",
+        "helical",
+        "vcpi",
+        "cherimoya",
+        "scientific-agent-skills",
+        "hyinv",
+        "hyplm-flash",
+        "structrfm",
+        "autodna",
+        "biosimbench",
+        "rexzyme",
+        "coral",
+        "chemeleon",
+        "sentira-single-cell",
+        "dirac",
+        "science-skills",
+        "bolero",
+        "plsi-longevity-grok",
+        "novaatom-lite",
+        "alphagenome-2",
+        "oridynamics",
+        "frontierbioml",
+        "pyrite",
+        "llm-bioseq-probe",
+        "tmol",
+        "cellularai",
+        "deva",
+        "genesispotency-2026",
+        "erp-benchmark",
+        "tsf",
+        "yeastsam",
+        "descent",
+        "tabbiomed",
+        "threads",
+        "bioreason-pro-2",
+        "bloom-allen",
+        "lingsante-3-1-flash",
+        "lingsante-3-1-air-vl",
+        "oridtp",
+        "prodit",
+        "artios",
+        "rawsci-bench",
+        "omigator",
+        "hybiobench",
+        "codonfm",
+        "luna",
+        "multichat",
+        "cellgemma",
+        "bridgerna",
+        "profluent-design-studio",
+        "anfinsenbench",
+        "step",
+        "peint",
+        "medgemma-2",
+        "nucleo",
+        "biomnibench-da",
+        "labopsbench",
+        "coatl-1",
+        "mimic",
+        "zo-1",
+        "simplefold2",
+        "iceberg-2",
+        "alphafold-kinome",
+        "benchbench-nanobodydesign",
+        "latent-x3",
+        "replixdb"
+       ]
+      },
+      "description": "Tool slug"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "One tool",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schemaVersion": {
+           "type": "string",
+           "const": "1.0"
+          },
+          "dataVersion": {
+           "type": "string"
+          },
+          "site": {
+           "type": "object"
+          },
+          "tool": {
+           "$ref": "#/components/schemas/Tool"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/categories.json": {
+   "get": {
+    "operationId": "listCategories",
+    "summary": "Categories with counts",
+    "responses": {
+     "200": {
+      "description": "Categories",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schemaVersion": {
+           "type": "string",
+           "const": "1.0"
+          },
+          "dataVersion": {
+           "type": "string"
+          },
+          "site": {
+           "type": "object"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "categories": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/Category"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/categories/{category}.json": {
+   "get": {
+    "operationId": "getCategory",
+    "summary": "Tools in one category (includes tools listed via alsoIn)",
+    "parameters": [
+     {
+      "name": "category",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "single-cell",
+        "spatial",
+        "protein",
+        "genomics",
+        "drug-discovery",
+        "agents",
+        "cloud-labs",
+        "imaging",
+        "datasets",
+        "sequencing",
+        "proteomics",
+        "crispr",
+        "rna",
+        "microbiome",
+        "clinical",
+        "platforms"
+       ]
+      },
+      "description": "Category id"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Category and its tools",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schemaVersion": {
+           "type": "string",
+           "const": "1.0"
+          },
+          "dataVersion": {
+           "type": "string"
+          },
+          "site": {
+           "type": "object"
+          },
+          "category": {
+           "$ref": "#/components/schemas/Category"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "tools": {
+           "type": "array",
+           "items": {
+            "$ref": "#/components/schemas/Tool"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/tools/{slug}.md": {
+   "get": {
+    "operationId": "getToolMarkdown",
+    "summary": "One tool as Markdown",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "scgpt",
+        "geneformer",
+        "scvi-tools",
+        "celltypist",
+        "scanpy",
+        "seurat",
+        "scfoundation",
+        "uce-universal-cell-embeddings",
+        "cellrank",
+        "scvelo",
+        "mudata-muon",
+        "archr",
+        "celloracle",
+        "gears",
+        "harmony",
+        "tangram",
+        "paste",
+        "moscot",
+        "cell2location",
+        "squidpy",
+        "spatialdata",
+        "stagate",
+        "graphst",
+        "bayesspace",
+        "rctd-spacexr",
+        "giotto-suite",
+        "nicheformer",
+        "alphafold-server-alphafold-3",
+        "alphafold-db",
+        "rfdiffusion",
+        "proteinmpnn",
+        "ligandmpnn",
+        "esm3",
+        "esm-2-esmfold",
+        "boltz",
+        "chai-1",
+        "openfold",
+        "colabfold",
+        "rosettafold-all-atom",
+        "bindcraft",
+        "foldseek",
+        "protenix",
+        "tamarind-bio",
+        "evo-2",
+        "alphagenome",
+        "enformer",
+        "spliceai",
+        "nucleotide-transformer",
+        "hyenadna",
+        "dnabert-2",
+        "borzoi",
+        "alphamissense",
+        "deepvariant",
+        "caduceus",
+        "rdkit",
+        "deepchem",
+        "diffdock",
+        "reinvent-4",
+        "chemprop",
+        "torchdrug",
+        "autodock-vina",
+        "openmm",
+        "nvidia-bionemo",
+        "rowan",
+        "biomni",
+        "futurehouse-platform",
+        "paperqa2",
+        "biochatter",
+        "elicit",
+        "consensus",
+        "benchling",
+        "latch-bio",
+        "adaptyv-bio",
+        "emerald-cloud-lab",
+        "ginkgo-bioworks",
+        "twist-bioscience",
+        "strateos",
+        "science-exchange",
+        "cellpose",
+        "stardist",
+        "napari",
+        "qupath",
+        "uni",
+        "conch",
+        "prov-gigapath",
+        "cellprofiler",
+        "micro-sam",
+        "cz-cellxgene",
+        "human-cell-atlas-data-portal",
+        "tahoe-100m",
+        "protein-data-bank-rcsb",
+        "uniprot",
+        "proteingym",
+        "therapeutics-data-commons",
+        "casp",
+        "open-problems-in-single-cell",
+        "posebusters",
+        "polaris",
+        "10x-genomics-datasets",
+        "hugging-face-bio-models",
+        "pie",
+        "alphaprotein-novo",
+        "spliceai2",
+        "carbon-a",
+        "prompteina",
+        "dorado",
+        "bonito",
+        "medaka",
+        "remora",
+        "clair3",
+        "deepconsensus",
+        "pepper-margin-deepvariant",
+        "sniffles2",
+        "basenji",
+        "chrombpnet",
+        "bpnet",
+        "sei",
+        "selene",
+        "scbasset",
+        "eve",
+        "primateai-3d",
+        "gpn-msa",
+        "dia-nn",
+        "alphapeptdeep",
+        "alphadia",
+        "ms2pip",
+        "deeplc",
+        "casanovo",
+        "instanovo",
+        "sirius",
+        "ms2deepscore",
+        "matchms",
+        "dreams",
+        "mzmine",
+        "crispor",
+        "chopchop",
+        "rule-set-3",
+        "pridict",
+        "crispresso2",
+        "opencrispr",
+        "igfold",
+        "ablang",
+        "ablang2",
+        "immunebuilder",
+        "antiberty",
+        "rfantibody",
+        "biophi",
+        "rhofold",
+        "rna-fm",
+        "ribonanzanet",
+        "eternafold",
+        "spot-rna",
+        "ufold",
+        "viennarna",
+        "grnade",
+        "metaphlan",
+        "humann",
+        "kraken2",
+        "gtdb-tk",
+        "genomad",
+        "checkm2",
+        "semibin",
+        "vamb",
+        "qiime2",
+        "meditron",
+        "medgemma",
+        "llava-med",
+        "biomedparse",
+        "biomistral",
+        "coscientist",
+        "chemcrow",
+        "pylabrobot",
+        "opentrons",
+        "biodiscoveryagent",
+        "robin",
+        "aviary",
+        "alphafold2",
+        "bioemu",
+        "proteina",
+        "la-proteina",
+        "progen2",
+        "evo",
+        "state",
+        "transcriptformer",
+        "rfdiffusion2",
+        "boltzgen",
+        "openfold3",
+        "tahoe-x1",
+        "kosmos",
+        "rfdiffusion3",
+        "nucleotide-transformer-v3-ntv3",
+        "atlas-2",
+        "rnapro",
+        "stack",
+        "bios",
+        "biomni-lab",
+        "isodde",
+        "ginkgo-cloud-lab",
+        "perturbai-brain-wide-crispr-atlas",
+        "genbio-pathfm",
+        "eva",
+        "gpt-rosalind",
+        "seqera-co-scientist",
+        "esmfold2-esmc-biohub",
+        "claude-science",
+        "opendde",
+        "nesso-1",
+        "openbind-model",
+        "instanovo-fm",
+        "torchx",
+        "deepsomatic",
+        "deeppolisher",
+        "clairs-to",
+        "herro",
+        "novae",
+        "scgpt-spatial",
+        "loki",
+        "banksy",
+        "cellcharter",
+        "sylph",
+        "glm",
+        "glm2",
+        "comebin",
+        "crispr-gpt",
+        "deepprime",
+        "medsam",
+        "medsam2",
+        "huatuogpt-o1",
+        "biomedclip",
+        "cellsam",
+        "titan",
+        "chief",
+        "rinalmo",
+        "omol25",
+        "metagene-1",
+        "baichuan-m2",
+        "lingshu",
+        "optiprime",
+        "protein2pam",
+        "hitsv",
+        "svpg",
+        "cellart",
+        "cellist",
+        "orthrus",
+        "rnabpflow",
+        "metacat",
+        "gigatime",
+        "merlin",
+        "meditronfo",
+        "nv-reason-ct",
+        "amazon-bio-discovery",
+        "illumina-bioinsight",
+        "virtual-cell-challenge-2026",
+        "virtues",
+        "prottrans",
+        "spagcn",
+        "cytotrace2",
+        "rosettafold",
+        "hest",
+        "sidechainnet",
+        "deepcell-tf",
+        "glue",
+        "cellbender",
+        "geodiff",
+        "ivis",
+        "paddlehelix",
+        "masif",
+        "diffsbdd",
+        "singlecellnet",
+        "thermompnn",
+        "scdblfinder",
+        "scdeepsort",
+        "deeptime",
+        "saprot",
+        "efficient-evolution",
+        "foldingdiff",
+        "torchani",
+        "starling",
+        "biomedgpt",
+        "cell2sentence",
+        "tape",
+        "torchmd",
+        "disco",
+        "pocket2mol",
+        "raygun",
+        "odesign",
+        "atacworks",
+        "pocketgen",
+        "nichecompass",
+        "se3-diffusion",
+        "cytovi",
+        "carbon",
+        "seal",
+        "nextflow-frontier",
+        "massnet",
+        "tangermeme",
+        "bioemu2",
+        "gpn-star",
+        "rfd4-proteina",
+        "chaperone",
+        "carbon-x",
+        "pinal",
+        "ling-3-0-flash-sante",
+        "recamplify",
+        "mol-1",
+        "helical",
+        "vcpi",
+        "cherimoya",
+        "scientific-agent-skills",
+        "hyinv",
+        "hyplm-flash",
+        "structrfm",
+        "autodna",
+        "biosimbench",
+        "rexzyme",
+        "coral",
+        "chemeleon",
+        "sentira-single-cell",
+        "dirac",
+        "science-skills",
+        "bolero",
+        "plsi-longevity-grok",
+        "novaatom-lite",
+        "alphagenome-2",
+        "oridynamics",
+        "frontierbioml",
+        "pyrite",
+        "llm-bioseq-probe",
+        "tmol",
+        "cellularai",
+        "deva",
+        "genesispotency-2026",
+        "erp-benchmark",
+        "tsf",
+        "yeastsam",
+        "descent",
+        "tabbiomed",
+        "threads",
+        "bioreason-pro-2",
+        "bloom-allen",
+        "lingsante-3-1-flash",
+        "lingsante-3-1-air-vl",
+        "oridtp",
+        "prodit",
+        "artios",
+        "rawsci-bench",
+        "omigator",
+        "hybiobench",
+        "codonfm",
+        "luna",
+        "multichat",
+        "cellgemma",
+        "bridgerna",
+        "profluent-design-studio",
+        "anfinsenbench",
+        "step",
+        "peint",
+        "medgemma-2",
+        "nucleo",
+        "biomnibench-da",
+        "labopsbench",
+        "coatl-1",
+        "mimic",
+        "zo-1",
+        "simplefold2",
+        "iceberg-2",
+        "alphafold-kinome",
+        "benchbench-nanobodydesign",
+        "latent-x3",
+        "replixdb"
+       ]
+      },
+      "description": "Tool slug"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Markdown",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/category/{category}.md": {
+   "get": {
+    "operationId": "getCategoryMarkdown",
+    "summary": "One category as a Markdown list",
+    "parameters": [
+     {
+      "name": "category",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "single-cell",
+        "spatial",
+        "protein",
+        "genomics",
+        "drug-discovery",
+        "agents",
+        "cloud-labs",
+        "imaging",
+        "datasets",
+        "sequencing",
+        "proteomics",
+        "crispr",
+        "rna",
+        "microbiome",
+        "clinical",
+        "platforms"
+       ]
+      },
+      "description": "Category id"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Markdown",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/llms-full.txt": {
+   "get": {
+    "operationId": "getFullList",
+    "summary": "All tools, one Markdown line each",
+    "responses": {
+     "200": {
+      "description": "Markdown text",
+      "content": {
+       "text/plain": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Tool": {
+    "type": "object",
+    "required": [
+     "id",
+     "slug",
+     "name",
+     "category",
+     "description",
+     "license",
+     "links",
+     "dates"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Stable identifier; equal to slug"
+     },
+     "slug": {
+      "type": "string",
+      "description": "URL slug, stable across releases"
+     },
+     "name": {
+      "type": "string",
+      "description": "Tool name"
+     },
+     "category": {
+      "type": "string",
+      "description": "Primary category id (see /api/categories.json)"
+     },
+     "categoryName": {
+      "type": "string",
+      "description": "Primary category display name"
+     },
+     "alsoIn": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Additional category ids"
+     },
+     "description": {
+      "type": "string",
+      "description": "One-line description"
+     },
+     "tags": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "license": {
+      "type": "string",
+      "description": "License as published, e.g. MIT, Apache-2.0, or a custom-terms summary"
+     },
+     "licenseSpdx": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "SPDX identifier when the license is a standard one"
+     },
+     "licenseClass": {
+      "type": "string",
+      "enum": [
+       "permissive",
+       "copyleft",
+       "proprietary",
+       "non-commercial",
+       "mixed",
+       "unknown"
+      ],
+      "description": "Toolome's classification of the license"
+     },
+     "commercialUse": {
+      "type": "string",
+      "description": "Human-readable commercial-use label derived from licenseClass"
+     },
+     "licenseCode": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "License of the code, when code and weights differ"
+     },
+     "licenseWeights": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "License of model weights, when stated"
+     },
+     "licenseNote": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "description": "Additional license note, as text"
+     },
+     "pricing": {
+      "type": "string",
+      "description": "Open source, Open source (non-commercial), Paid, Contact, and similar"
+     },
+     "links": {
+      "type": "object",
+      "properties": {
+       "toolome": {
+        "type": "string",
+        "description": "Toolome HTML page",
+        "format": "uri"
+       },
+       "markdown": {
+        "type": "string",
+        "description": "Markdown version",
+        "format": "uri"
+       },
+       "json": {
+        "type": "string",
+        "description": "This record as JSON",
+        "format": "uri"
+       },
+       "website": {
+        "type": "string",
+        "description": "Official website or primary URL",
+        "format": "uri"
+       },
+       "code": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "GitHub repository",
+        "format": "uri"
+       },
+       "licenseSource": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Page where the license was verified",
+        "format": "uri"
+       },
+       "paper": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Paper URL",
+        "format": "uri"
+       },
+       "paperDoi": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Paper DOI as https://doi.org/... when the paper link is a DOI",
+        "format": "uri"
+       }
+      }
+     },
+     "paper": {
+      "type": [
+       "object",
+       "null"
+      ],
+      "properties": {
+       "url": {
+        "type": "string",
+        "description": "Paper URL"
+       },
+       "doi": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Bare DOI, e.g. 10.1038/s41592-024-02201-0"
+       },
+       "venue": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Journal or conference"
+       },
+       "year": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       }
+      }
+     },
+     "dates": {
+      "type": "object",
+      "properties": {
+       "added": {
+        "type": "string",
+        "description": "Date added to Toolome (YYYY-MM-DD)"
+       },
+       "lastChecked": {
+        "type": "string",
+        "description": "Last date the links were verified"
+       },
+       "released": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "Release date for newly released tools"
+       },
+       "firstReleased": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "description": "First public date"
+       },
+       "lastModified": {
+        "type": "string",
+        "description": "Last real data change"
+       }
+      }
+     },
+     "archived": {
+      "type": "boolean",
+      "description": "GitHub repository is archived"
+     },
+     "githubStars": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "specs": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Category-specific specs (architecture, species, interface, ...); keys vary"
+     }
+    }
+   },
+   "Category": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "description": {
+      "type": "string"
+     },
+     "count": {
+      "type": "integer"
+     },
+     "links": {
+      "type": "object",
+      "properties": {
+       "toolome": {
+        "type": "string"
+       },
+       "markdown": {
+        "type": "string"
+       },
+       "json": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

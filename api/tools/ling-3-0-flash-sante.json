@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ling-3-0-flash-sante",
+  "slug": "ling-3-0-flash-sante",
+  "name": "Ling-3.0-flash-Sante",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Ant Group inclusionAI's open-weight healthcare MoE model (124B total, 5.1B active, 256K context) for medical reasoning, evidence synthesis and tool-using research agents; research use, not a medical device.",
+  "tags": [
+   "llm",
+   "medical",
+   "reasoning",
+   "moe"
+  ],
+  "license": "MIT (MIT (weights, Hugging Face model card); no separate code repository)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT (weights, Hugging Face model card)",
+  "licenseNote": "MIT (weights, Hugging Face model card); no separate code repository",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ling-3-0-flash-sante/",
+   "markdown": "https://toolome.bio/tools/ling-3-0-flash-sante.md",
+   "json": "https://toolome.bio/api/tools/ling-3-0-flash-sante.json",
+   "website": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Sante",
+   "code": null,
+   "licenseSource": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Sante",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-24",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-22",
+   "firstReleased": "2026-09-04",
+   "lastModified": "2026-10-27"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "params": "124B total, 5.1B active per token (MoE)",
+   "baseModel": "Ling-3.0-flash",
+   "architecture": "Hybrid-linear MoE: Kimi Delta Attention, gated MLA, sparse MoE layers",
+   "context": "256K tokens",
+   "modality": "Text",
+   "weights": "Yes (Hugging Face and ModelScope inclusionAI/Ling-3.0-flash-Sante)",
+   "interface": "SGLang OpenAI-compatible server; hosted API on Vercel AI Gateway"
+  }
+ }
+}

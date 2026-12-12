@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hyinv",
+  "slug": "hyinv",
+  "name": "HyInv (Tencent Hyra)",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [
+   "agents"
+  ],
+  "description": "Tiny 1.96M-parameter ProteinMPNN-style inverse-folding model (backbone to sequence) trained with structure-reward RL by Tencent's Hyra 2.0 agent; CPU/GPU, fixed-position design, fused Triton fast path.",
+  "tags": [
+   "inverse-folding",
+   "design",
+   "reinforcement-learning"
+  ],
+  "license": "MIT (code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "bundled weights ship in the MIT-licensed package",
+  "licenseNote": "code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hyinv/",
+   "markdown": "https://toolome.bio/tools/hyinv.md",
+   "json": "https://toolome.bio/api/tools/hyinv.json",
+   "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyinv",
+   "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+   "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyinv/README.md",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-02",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-11-02",
+   "lastModified": "2026-11-02"
+  },
+  "archived": false,
+  "githubStars": 177,
+  "specs": {
+   "task": "Inverse folding (sequence design)",
+   "parameters": "1.96M",
+   "weights": "Yes (in repo, 7.8 MB safetensors)",
+   "interface": "CLI and Python package",
+   "modalities": "Protein backbone (N, CA, C, O), single or multiple chains",
+   "stars": 177,
+   "starsChecked": "2026-11-02",
+   "gpu": "Optional (runs on CPU or GPU)"
+  }
+ }
+}

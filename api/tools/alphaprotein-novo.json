@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphaprotein-novo",
+  "slug": "alphaprotein-novo",
+  "name": "AlphaProtein Novo",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Google DeepMind diffusion pipeline for de novo enzyme design via catalytic motif scaffolding.",
+  "tags": [
+   "enzyme-design",
+   "diffusion"
+  ],
+  "license": "Apache-2.0 (code; non-commercial weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": null,
+  "licenseWeights": "Apache-2.0 (non-commercial weights)",
+  "licenseNote": "code; non-commercial weights",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphaprotein-novo/",
+   "markdown": "https://toolome.bio/tools/alphaprotein-novo.md",
+   "json": "https://toolome.bio/api/tools/alphaprotein-novo.json",
+   "website": "https://github.com/google-deepmind/alphaprotein-novo",
+   "code": "https://github.com/google-deepmind/alphaprotein-novo",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-02",
+   "released": "2026-10-05",
+   "firstReleased": "2026-10-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 296,
+  "specs": {
+   "task": "Enzyme design (catalytic motif scaffolding)",
+   "modalities": "Protein + ligand context",
+   "stars": 296,
+   "interface": "Package",
+   "starsChecked": "2026-10-16",
+   "weights": "Separate download under weights terms of use",
+   "gpu": "JAX with CUDA 12 (CPU possible)"
+  }
+ }
+}

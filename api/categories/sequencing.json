@@ -1,0 +1,872 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "sequencing",
+  "name": "Sequencing & variant calling",
+  "description": "Basecallers, long-read and short-read variant callers, polishing and modified-base detection.",
+  "count": 16,
+  "links": {
+   "toolome": "https://toolome.bio/category/sequencing/",
+   "markdown": "https://toolome.bio/category/sequencing.md",
+   "json": "https://toolome.bio/api/categories/sequencing.json"
+  }
+ },
+ "count": 16,
+ "tools": [
+  {
+   "id": "cherimoya",
+   "slug": "cherimoya",
+   "name": "Cherimoya",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "sequencing"
+   ],
+   "description": "Compact BPNet-family sequence-to-function model with an end-to-end CLI (peak calling, training, attribution, motif discovery); ships pretrained atlases CATv1 (accessibility) and BATv1 (17,145 TF-binding models).",
+   "tags": [
+    "sequence-to-function",
+    "dna-model",
+    "tf-binding",
+    "chromatin-accessibility"
+   ],
+   "license": "MIT (code MIT; CATv1 and BATv1 weights CC-BY-4.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "CATv1 and BATv1 weights CC-BY-4.0",
+   "licenseNote": "code MIT; CATv1 and BATv1 weights CC-BY-4.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cherimoya/",
+    "markdown": "https://toolome.bio/tools/cherimoya.md",
+    "json": "https://toolome.bio/api/tools/cherimoya.json",
+    "website": "https://github.com/jmschrei/cherimoya",
+    "code": "https://github.com/jmschrei/cherimoya",
+    "licenseSource": "https://huggingface.co/programmable-genomics/BATv1",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-01",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-30",
+    "firstReleased": "2026-04-30",
+    "lastModified": "2026-11-01"
+   },
+   "archived": false,
+   "githubStars": 71,
+   "specs": {
+    "tasks": "TF binding (ChIP-seq), chromatin accessibility (DNase/ATAC-seq) and other sequencing readouts from DNA sequence",
+    "context": "2,114 bp input",
+    "resolution": "Base-resolution 1,000 bp profile plus total count",
+    "species": "Human (GRCh38) for pretrained atlases",
+    "params": "~610K (default 9-layer model); ~46K per BATv1 model",
+    "pretrained": "CATv1: ~7,500 models on ~1,500 ENCODE DNase/ATAC-seq; BATv1: 17,145 models on 3,429 ENCODE TF ChIP-seq (1,139 targets, 183 biosamples)",
+    "stars": 71,
+    "starsChecked": "2026-11-01"
+   }
+  },
+  {
+   "id": "hitsv",
+   "slug": "hitsv",
+   "name": "HitSV",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Structural variant caller with haplotype-resolved local assembly that works on PacBio HiFi, ONT, hybrid and short-read data.",
+   "tags": [
+    "structural-variants",
+    "long-read",
+    "variant-calling"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hitsv/",
+    "markdown": "https://toolome.bio/tools/hitsv.md",
+    "json": "https://toolome.bio/api/tools/hitsv.json",
+    "website": "https://github.com/hitbc/HitSV",
+    "code": "https://github.com/hitbc/HitSV",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-026-03332-9",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-026-03332-9",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 40,
+   "specs": {
+    "platform": "PacBio HiFi, ONT, Illumina, hybrid",
+    "task": "Structural variant calling and genotyping",
+    "variants": "SVs",
+    "stars": 40,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "svpg",
+   "slug": "svpg",
+   "name": "SVPG",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Pangenome-guided structural variant caller for long reads that can also add new samples to an existing pangenome graph.",
+   "tags": [
+    "structural-variants",
+    "pangenome",
+    "long-read"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/svpg/",
+    "markdown": "https://toolome.bio/tools/svpg.md",
+    "json": "https://toolome.bio/api/tools/svpg.json",
+    "website": "https://github.com/coopsor/SVPG",
+    "code": "https://github.com/coopsor/SVPG",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-026-03219-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-026-03219-2",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-07-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 43,
+   "specs": {
+    "platform": "ONT, PacBio HiFi",
+    "task": "Pangenome-based SV calling and graph augmentation",
+    "variants": "SVs",
+    "stars": 43,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "clairs-to",
+   "slug": "clairs-to",
+   "name": "ClairS-TO",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Deep-learning tumor-only somatic small-variant caller for long reads, from the Clair3 team.",
+   "tags": [
+    "variant-calling",
+    "somatic",
+    "long-read"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/clairs-to/",
+    "markdown": "https://toolome.bio/tools/clairs-to.md",
+    "json": "https://toolome.bio/api/tools/clairs-to.json",
+    "website": "https://github.com/HKU-BAL/ClairS-TO",
+    "code": "https://github.com/HKU-BAL/ClairS-TO",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-025-64547-z",
+    "paperDoi": "https://doi.org/10.1038/s41467-025-64547-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-025-64547-z",
+    "doi": "10.1038/s41467-025-64547-z",
+    "venue": "Nature Communications",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-03-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 98,
+   "specs": {
+    "stars": 98,
+    "platform": "Oxford Nanopore, PacBio",
+    "task": "Tumor-only somatic calling",
+    "variants": "SNVs, indels",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deeppolisher",
+   "slug": "deeppolisher",
+   "name": "DeepPolisher",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Transformer-based polisher that reduces base errors in PacBio HiFi genome assemblies.",
+   "tags": [
+    "assembly",
+    "polishing",
+    "transformer"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deeppolisher/",
+    "markdown": "https://toolome.bio/tools/deeppolisher.md",
+    "json": "https://toolome.bio/api/tools/deeppolisher.json",
+    "website": "https://github.com/google/deeppolisher",
+    "code": "https://github.com/google/deeppolisher",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/gr.280149.124",
+    "paperDoi": "https://doi.org/10.1101/gr.280149.124"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/gr.280149.124",
+    "doi": "10.1101/gr.280149.124",
+    "venue": "Genome Research",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-09-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 111,
+   "specs": {
+    "stars": 111,
+    "platform": "PacBio HiFi",
+    "task": "Assembly polishing",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepsomatic",
+   "slug": "deepsomatic",
+   "name": "DeepSomatic",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "Google's deep-learning somatic small-variant caller for tumor/normal data across Illumina, PacBio and Oxford Nanopore.",
+   "tags": [
+    "variant-calling",
+    "somatic",
+    "cancer"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepsomatic/",
+    "markdown": "https://toolome.bio/tools/deepsomatic.md",
+    "json": "https://toolome.bio/api/tools/deepsomatic.json",
+    "website": "https://github.com/google/deepsomatic",
+    "code": "https://github.com/google/deepsomatic",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.08.16.608331",
+    "paperDoi": "https://doi.org/10.1101/2024.08.16.608331"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.08.16.608331",
+    "doi": "10.1101/2024.08.16.608331",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-08-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 325,
+   "specs": {
+    "stars": 325,
+    "platform": "Illumina, PacBio HiFi, Oxford Nanopore",
+    "task": "Somatic small-variant calling",
+    "variants": "SNVs, small indels",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "herro",
+   "slug": "herro",
+   "name": "HERRO",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Deep-learning error correction of nanopore simplex reads that enables telomere-to-telomere phased assemblies.",
+   "tags": [
+    "error-correction",
+    "nanopore",
+    "assembly"
+   ],
+   "license": "Oxford Nanopore Public License 1.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/herro/",
+    "markdown": "https://toolome.bio/tools/herro.md",
+    "json": "https://toolome.bio/api/tools/herro.json",
+    "website": "https://github.com/lbcb-sci/herro",
+    "code": "https://github.com/lbcb-sci/herro",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-026-10563-y",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-10563-y"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-10563-y",
+    "doi": "10.1038/s41586-026-10563-y",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-05-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 265,
+   "specs": {
+    "stars": 265,
+    "platform": "Oxford Nanopore",
+    "task": "Read error correction for T2T assembly",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "dorado",
+   "slug": "dorado",
+   "name": "Dorado",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Oxford Nanopore's production basecaller: transformer/LSTM models turning raw nanopore signal into reads, with modified-base calling and duplex.",
+   "tags": [
+    "basecalling",
+    "nanopore",
+    "long-read"
+   ],
+   "license": "Oxford Nanopore Public License 1.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/dorado/",
+    "markdown": "https://toolome.bio/tools/dorado.md",
+    "json": "https://toolome.bio/api/tools/dorado.json",
+    "website": "https://github.com/nanoporetech/dorado",
+    "code": "https://github.com/nanoporetech/dorado",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-10-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 881,
+   "specs": {
+    "stars": 881,
+    "platform": "Oxford Nanopore",
+    "task": "Basecalling incl. modified bases",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "sniffles2",
+   "slug": "sniffles2",
+   "name": "Sniffles2",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Fast structural-variant caller for long reads with population-scale and mosaic SV detection.",
+   "tags": [
+    "structural-variants",
+    "long-read",
+    "population"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/sniffles2/",
+    "markdown": "https://toolome.bio/tools/sniffles2.md",
+    "json": "https://toolome.bio/api/tools/sniffles2.json",
+    "website": "https://github.com/fritzsedlazeck/Sniffles",
+    "code": "https://github.com/fritzsedlazeck/Sniffles",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-023-02024-y",
+    "paperDoi": "https://doi.org/10.1038/s41587-023-02024-y"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-023-02024-y",
+    "doi": "10.1038/s41587-023-02024-y",
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2022-04-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 684,
+   "specs": {
+    "stars": 684,
+    "interface": "Package",
+    "platform": "PacBio HiFi, ONT",
+    "task": "SV calling (germline, somatic, population, mosaic)",
+    "variants": "Structural variants",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepconsensus",
+   "slug": "deepconsensus",
+   "name": "DeepConsensus",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Transformer that corrects PacBio HiFi consensus reads, increasing yield and accuracy.",
+   "tags": [
+    "pacbio",
+    "hifi",
+    "error-correction"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepconsensus/",
+    "markdown": "https://toolome.bio/tools/deepconsensus.md",
+    "json": "https://toolome.bio/api/tools/deepconsensus.json",
+    "website": "https://github.com/google/deepconsensus",
+    "code": "https://github.com/google/deepconsensus",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-022-01435-7",
+    "paperDoi": "https://doi.org/10.1038/s41587-022-01435-7"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-022-01435-7",
+    "doi": "10.1038/s41587-022-01435-7",
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-01-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 265,
+   "specs": {
+    "stars": 265,
+    "interface": "Package, Docker",
+    "platform": "PacBio (CCS / HiFi)",
+    "task": "Consensus read correction",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "remora",
+   "slug": "remora",
+   "name": "Remora",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Models for detecting modified bases (e.g. 5mC, 6mA) from nanopore signal.",
+   "tags": [
+    "methylation",
+    "nanopore",
+    "epigenomics"
+   ],
+   "license": "Oxford Nanopore Public License 1.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/remora/",
+    "markdown": "https://toolome.bio/tools/remora.md",
+    "json": "https://toolome.bio/api/tools/remora.json",
+    "website": "https://github.com/nanoporetech/remora",
+    "code": "https://github.com/nanoporetech/remora",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-12-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 190,
+   "specs": {
+    "stars": 190,
+    "interface": "Package",
+    "platform": "Oxford Nanopore",
+    "task": "Modified-base detection (methylation)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "clair3",
+   "slug": "clair3",
+   "name": "Clair3",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Deep-learning germline small-variant caller for long reads (ONT, PacBio) and short reads.",
+   "tags": [
+    "variant-calling",
+    "long-read",
+    "deep-learning"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/clair3/",
+    "markdown": "https://toolome.bio/tools/clair3.md",
+    "json": "https://toolome.bio/api/tools/clair3.json",
+    "website": "https://github.com/HKU-BAL/Clair3",
+    "code": "https://github.com/HKU-BAL/Clair3",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s43588-022-00387-x",
+    "paperDoi": "https://doi.org/10.1038/s43588-022-00387-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s43588-022-00387-x",
+    "doi": "10.1038/s43588-022-00387-x",
+    "venue": "Nature Computational Science",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-05-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 394,
+   "specs": {
+    "stars": 394,
+    "interface": "Package, Docker",
+    "platform": "Long reads (ONT, PacBio) and short reads",
+    "task": "Germline variant calling",
+    "variants": "Small variants (SNPs, indels)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "pepper-margin-deepvariant",
+   "slug": "pepper-margin-deepvariant",
+   "name": "PEPPER-Margin-DeepVariant",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Haplotype-aware variant calling pipeline for nanopore reads combining PEPPER, Margin and DeepVariant.",
+   "tags": [
+    "variant-calling",
+    "nanopore",
+    "phasing"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pepper-margin-deepvariant/",
+    "markdown": "https://toolome.bio/tools/pepper-margin-deepvariant.md",
+    "json": "https://toolome.bio/api/tools/pepper-margin-deepvariant.json",
+    "website": "https://github.com/kishwarshafin/pepper",
+    "code": "https://github.com/kishwarshafin/pepper",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-021-01299-w",
+    "paperDoi": "https://doi.org/10.1038/s41592-021-01299-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-021-01299-w",
+    "doi": "10.1038/s41592-021-01299-w",
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-10-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 261,
+   "specs": {
+    "stars": 261,
+    "interface": "Docker",
+    "platform": "Oxford Nanopore",
+    "task": "Haplotype-aware variant calling, polishing",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "bonito",
+   "slug": "bonito",
+   "name": "Bonito",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Oxford Nanopore's research basecaller for training and testing new basecalling models.",
+   "tags": [
+    "basecalling",
+    "nanopore",
+    "training"
+   ],
+   "license": "Oxford Nanopore Public License 1.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bonito/",
+    "markdown": "https://toolome.bio/tools/bonito.md",
+    "json": "https://toolome.bio/api/tools/bonito.json",
+    "website": "https://github.com/nanoporetech/bonito",
+    "code": "https://github.com/nanoporetech/bonito",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-02-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 435,
+   "specs": {
+    "stars": 435,
+    "interface": "Package",
+    "platform": "Oxford Nanopore",
+    "task": "Basecaller training / research",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "medaka",
+   "slug": "medaka",
+   "name": "Medaka",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Neural-network consensus polishing and variant calling for nanopore assemblies.",
+   "tags": [
+    "polishing",
+    "nanopore",
+    "variant-calling"
+   ],
+   "license": "Oxford Nanopore Public License 1.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/medaka/",
+    "markdown": "https://toolome.bio/tools/medaka.md",
+    "json": "https://toolome.bio/api/tools/medaka.json",
+    "website": "https://github.com/nanoporetech/medaka",
+    "code": "https://github.com/nanoporetech/medaka",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2017-09-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 530,
+   "specs": {
+    "stars": 530,
+    "interface": "Package",
+    "platform": "Oxford Nanopore",
+    "task": "Consensus polishing, variant calling",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepvariant",
+   "slug": "deepvariant",
+   "name": "DeepVariant",
+   "category": "sequencing",
+   "categoryName": "Sequencing & variant calling",
+   "alsoIn": [],
+   "description": "Google deep learning variant caller for Illumina, PacBio HiFi and ONT data.",
+   "tags": [
+    "variant-calling",
+    "long-read",
+    "short-read"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepvariant/",
+    "markdown": "https://toolome.bio/tools/deepvariant.md",
+    "json": "https://toolome.bio/api/tools/deepvariant.json",
+    "website": "https://github.com/google/deepvariant",
+    "code": "https://github.com/google/deepvariant",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/nbt.4235",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/nbt.4235",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2018
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2016-12-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 3822,
+   "specs": {
+    "stars": 3822,
+    "interface": "Docker",
+    "platform": "Illumina, Element, PacBio, ONT R10.4.1",
+    "task": "Variant calling",
+    "variants": "Small variants (SNVs, indels)",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

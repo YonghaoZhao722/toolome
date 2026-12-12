@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "virtues",
+  "slug": "virtues",
+  "name": "VirTues",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [
+   "imaging"
+  ],
+  "description": "Bunne lab's spatial proteomics foundation model for multiplexed tissue imaging, from molecules to cells to tissue, for diagnostics and case retrieval.",
+  "tags": [
+   "spatial-proteomics",
+   "foundation-model",
+   "multiplexed-imaging"
+  ],
+  "license": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+  "licenseSpdx": null,
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": null,
+  "licenseWeights": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights)",
+  "licenseNote": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/virtues/",
+   "markdown": "https://toolome.bio/tools/virtues.md",
+   "json": "https://toolome.bio/api/tools/virtues.json",
+   "website": "https://github.com/bunnelab/virtues",
+   "code": "https://github.com/bunnelab/virtues",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-026-10884-y",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-026-10884-y",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-01-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 160,
+  "specs": {
+   "platforms": "Multiplexed imaging (IMC, CODEX and others)",
+   "resolution": "Subcellular to tissue",
+   "tasks": "Cell/niche embedding, diagnosis, case retrieval",
+   "stars": 160,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

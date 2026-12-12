@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bioemu2",
+  "slug": "bioemu2",
+  "name": "BioEmu2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Foundation model for biomolecular structure and dynamics: structure prediction, equilibrium ensemble sampling and time-lagged trajectory generation for proteins, nucleic acids and ligands.",
+  "tags": [
+   "dynamics",
+   "ensembles",
+   "generative",
+   "structure-prediction"
+  ],
+  "license": "MIT (code and bioemu2-preview weights MIT (README and Hugging Face model card))",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "code and bioemu2-preview weights MIT (README and Hugging Face model card)",
+  "licenseNote": "code and bioemu2-preview weights MIT (README and Hugging Face model card)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bioemu2/",
+   "markdown": "https://toolome.bio/tools/bioemu2.md",
+   "json": "https://toolome.bio/api/tools/bioemu2.json",
+   "website": "https://github.com/microsoft/bioemu2",
+   "code": "https://github.com/microsoft/bioemu2",
+   "licenseSource": "https://github.com/microsoft/bioemu2#license",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-20",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-10-20",
+   "lastModified": "2026-10-20"
+  },
+  "archived": false,
+  "githubStars": 249,
+  "specs": {
+   "task": "Structure prediction, equilibrium sampling, trajectory propagation, steering",
+   "modalities": "Proteins, nucleic acids, ligands and other chemical components",
+   "weights": "Yes (bioemu2-preview, Hugging Face)",
+   "gpu": "Linux + NVIDIA GPU (compute capability 7.0+)",
+   "interface": "Package, CLI",
+   "stars": 249,
+   "starsChecked": "2026-10-20"
+  }
+ }
+}

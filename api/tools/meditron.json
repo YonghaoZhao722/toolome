@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "meditron",
+  "slug": "meditron",
+  "name": "Meditron",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Open medical LLMs (7B/70B) adapted from Llama 2 on curated medical corpora.",
+  "tags": [
+   "llm",
+   "medical",
+   "open-weights"
+  ],
+  "license": "Apache-2.0 (code; Llama 2 license (weights))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Llama 2 license (weights)",
+  "licenseNote": "code; Llama 2 license (weights)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/meditron/",
+   "markdown": "https://toolome.bio/tools/meditron.md",
+   "json": "https://toolome.bio/api/tools/meditron.json",
+   "website": "https://github.com/epfLLM/meditron",
+   "code": "https://github.com/epfLLM/meditron",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2311.16079",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2311.16079",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-11-27",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2212,
+  "specs": {
+   "stars": 2212,
+   "modality": "Text",
+   "baseModel": "Llama 2",
+   "params": "7B, 70B",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

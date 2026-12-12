@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "vcpi",
+  "slug": "vcpi",
+  "name": "VCPI (Virtual Cell Pharmacology Initiative)",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "drug-discovery",
+   "single-cell"
+  ],
+  "description": "Ginkgo Datapoints' open arrayed DRUG-seq resource for virtual cell models: 26,000+ compounds profiled in THP-1 cells, including the 12,949-compound ReFRAME library.",
+  "tags": [
+   "perturbation",
+   "dataset",
+   "drug-seq",
+   "virtual-cell"
+  ],
+  "license": "CC-BY-4.0",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/vcpi/",
+   "markdown": "https://toolome.bio/tools/vcpi.md",
+   "json": "https://toolome.bio/api/tools/vcpi.json",
+   "website": "https://thevirtualcell.com/",
+   "code": null,
+   "licenseSource": "https://datapoints.ginkgo.bio/updates/vcpi-releases-drug-seq-profiles-for-the-reframe-library",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-30",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-27",
+   "firstReleased": "2026-03-18",
+   "lastModified": "2026-11-08"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "26,000+ compounds total; ReFRAME release 12,949 compounds at 10 µM, 2 replicates, 24 h",
+   "modality": "Arrayed bulk DRUG-seq transcriptomics (one compound per barcoded well), ~10,000 genes per well",
+   "cellLine": "THP-1 human monocytic cells",
+   "access": "Browser download or VCPI Python client after registration"
+  }
+ }
+}

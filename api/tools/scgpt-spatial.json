@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scgpt-spatial",
+  "slug": "scgpt-spatial",
+  "name": "scGPT-spatial",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "scGPT continually pretrained on spatial transcriptomics for spatial-aware embeddings, deconvolution and imputation.",
+  "tags": [
+   "foundation-model",
+   "scgpt"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scgpt-spatial/",
+   "markdown": "https://toolome.bio/tools/scgpt-spatial.md",
+   "json": "https://toolome.bio/api/tools/scgpt-spatial.json",
+   "website": "https://github.com/bowang-lab/scGPT-spatial",
+   "code": "https://github.com/bowang-lab/scGPT-spatial",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2025.02.05.636714",
+   "paperDoi": "https://doi.org/10.1101/2025.02.05.636714"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2025.02.05.636714",
+   "doi": "10.1101/2025.02.05.636714",
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-02-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 143,
+  "specs": {
+   "tasks": "Foundation model (spatial transcriptomics)",
+   "stars": 143,
+   "starsChecked": "2026-10-16",
+   "platforms": "Visium, Visium HD, Xenium, MERFISH"
+  }
+ }
+}

@@ -1,0 +1,2591 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "single-cell",
+  "name": "Single-cell & foundation models",
+  "description": "Foundation models and toolkits for single-cell RNA-seq and multi-omics: cell annotation, integration, embeddings and perturbation prediction.",
+  "count": 47,
+  "links": {
+   "toolome": "https://toolome.bio/category/single-cell/",
+   "markdown": "https://toolome.bio/category/single-cell.md",
+   "json": "https://toolome.bio/api/categories/single-cell.json"
+  }
+ },
+ "count": 47,
+ "tools": [
+  {
+   "id": "coatl-1",
+   "slug": "coatl-1",
+   "name": "Coatl-1",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "single-cell"
+   ],
+   "description": "Recension's 2.9B open-weight LLM trained from scratch on text, papers, DNA, RNA, proteins, structures and single-cell data in one vocabulary. Answers questions about biological data, scores DNA and protein variants, generates sequences from descriptions and predicts protein structures.",
+   "tags": [
+    "dna-model",
+    "protein-language-model",
+    "multimodal",
+    "llm",
+    "variant-effect"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 for weights, model code, tokenizer code and bundled inference engine)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "licenseNote": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/coatl-1/",
+    "markdown": "https://toolome.bio/tools/coatl-1.md",
+    "json": "https://toolome.bio/api/tools/coatl-1.json",
+    "website": "https://huggingface.co/Recension/Coatl-1",
+    "code": null,
+    "licenseSource": "https://huggingface.co/Recension/Coatl-1#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-05",
+    "lastChecked": "2026-12-05",
+    "released": "2026-12-02",
+    "firstReleased": "2026-12-02",
+    "lastModified": "2026-12-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "2.89B (40 layers, width 2,560, 5:1 GQA)",
+    "architecture": "Llama-style decoder with Wall Attention (learned forget gates, no positional encoding), QK-Norm, output gates, Peri-LN",
+    "resolution": "Case-agnostic 16,384-token BPE vocabulary shared across text and sequences",
+    "corpus": "160B tokens: internet text 43B, DNA 32.3B, proteins 17.7B, papers 14.9B, single-cell 14.2B, perturbations 12.1B, RNA 10B, conversations 9.5B, protein structures 6.4B; then online RL",
+    "tasks": "Biology Q&A, DNA/RNA/protein likelihood scoring (ClinVar, ProteinGym, TraitGym), text-conditioned sequence generation, protein structure prediction (FoldingBench 0.433), gene-property probing, single-cell clustering",
+    "weights": "Yes (Hugging Face Recension/Coatl-1, bfloat16 ~5.8 GB)",
+    "gpu": "Fits on an 8 GB GPU (bfloat16)",
+    "interface": "Transformers (trust_remote_code), coatl-serve OpenAI-compatible server"
+   }
+  },
+  {
+   "id": "step",
+   "slug": "step",
+   "name": "STEP",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Hybrid probabilistic and deep-learning framework that integrates histology, sequencing- and imaging-based spatial transcriptomics and single-cell or multi-omics references to map whole tissue sections at single-cell resolution, imputing unmeasured areas and omics layers (including protein) and stitching sections into 3D spatial multi-omics atlases.",
+   "tags": [
+    "spatial-transcriptomics",
+    "multiomics",
+    "histology",
+    "super-resolution",
+    "integration"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub license); paper states source also archived on Zenodo 10.5281/zenodo.23182583)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "Code Apache-2.0 (GitHub license); paper states source also archived on Zenodo 10.5281/zenodo.23182583",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/step/",
+    "markdown": "https://toolome.bio/tools/step.md",
+    "json": "https://toolome.bio/api/tools/step.json",
+    "website": "https://github.com/childishHU/STEP",
+    "code": "https://github.com/childishHU/STEP",
+    "licenseSource": "https://api.github.com/repos/childishHU/STEP",
+    "paper": "https://doi.org/10.1038/s41588-026-02846-x",
+    "paperDoi": "https://doi.org/10.1038/s41588-026-02846-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41588-026-02846-x",
+    "doi": "10.1038/s41588-026-02846-x",
+    "venue": "Nature Genetics",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-02",
+    "firstReleased": null,
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 4,
+   "specs": {
+    "architecture": "Probabilistic inference combined with deep learning; nuclei segmentation via StarDist/QuPath and CLAM tissue patches",
+    "input": "H&E histology, sequencing-based or imaging-based SRT (.h5ad), single-cell / multi-omics references (e.g. CITE-seq, IMC, snRNA-seq, inCITE-seq)",
+    "output": "Single-cell-resolution cell identities and transcriptome-wide or protein profiles across whole sections, including unsequenced regions; 2D and 3D atlases",
+    "interface": "Python package (PyTorch, torch_sparse); web app announced at stepsinglecell.top",
+    "stars": 4,
+    "starsChecked": "2026-12-02"
+   }
+  },
+  {
+   "id": "zo-1",
+   "slug": "zo-1",
+   "name": "Zo-1",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Zo Labs single-cell perturbation-response model with no pretraining: a 0.52M-parameter retrieval-and-rescaling operator fitted in closed form in seconds on a CPU. Predicts unseen genetic and chemical perturbations, cross-context transfer and zero-shot cell lines, with a reliability head that can decline queries.",
+   "tags": [
+    "perturbation",
+    "virtual-cell",
+    "retrieval",
+    "closed-form"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo)",
+   "licenseNote": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/zo-1/",
+    "markdown": "https://toolome.bio/tools/zo-1.md",
+    "json": "https://toolome.bio/api/tools/zo-1.json",
+    "website": "https://huggingface.co/zolabs/zo1",
+    "code": null,
+    "licenseSource": "https://huggingface.co/zolabs/zo1",
+    "paper": "https://arxiv.org/abs/2612.04139",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.04139",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "released": "2026-12-02",
+    "firstReleased": "2026-12-02",
+    "lastModified": "2026-12-07"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "0.52M",
+    "architecture": "Kernel-weighted retrieval of measured responses to related perturbations plus a reduced-rank operator mapping them into the query context; recentred flow head for cell-level shape; count decoder; reliability head",
+    "training": "No pretraining corpus; operator fitted in closed form (about six seconds on a CPU) on each benchmark's measured perturbations (Replogle/Nadig, Systema: Adamson, Norman, K562, RPE1; Tahoe-100M)",
+    "tasks": "Unseen single-gene perturbations, cross-context genetic transfer, held-out drug-dose conditions, zero-shot cell lines",
+    "weights": "Yes (Hugging Face zolabs/zo1, safetensors per dataset and cell line; gated, manual review)",
+    "interface": "Python code in the Hugging Face repo (code/infer.py, code/train.py)",
+    "validation": "Systema benchmark (leads 14 of 16 columns), 86 of 92 paired cross-context comparisons vs a released foundation model, Tahoe-100M zero-shot split vs Arc State (0.756 vs 0.597 Pearson delta); computational benchmarks only"
+   }
+  },
+  {
+   "id": "cellgemma",
+   "slug": "cellgemma",
+   "name": "CellGemma",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Google DeepMind open language model on the Gemma 4 E4B architecture (4.5B effective parameters) that predicts how human cells respond to small-molecule, CRISPR, cytokine and clinical perturbations; genes are single dedicated tokens and pretrained expression decoders turn the ranked gene output into expression changes. Used to prioritise drugs that raise surface GPNMB on thyroid cancer cells for GPNMB CAR T killing in cell-line experiments.",
+   "tags": [
+    "foundation-model",
+    "perturbation",
+    "virtual-cell",
+    "language-model",
+    "car-t"
+   ],
+   "license": "Apache-2.0 (Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog",
+   "licenseNote": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellgemma/",
+    "markdown": "https://toolome.bio/tools/cellgemma.md",
+    "json": "https://toolome.bio/api/tools/cellgemma.json",
+    "website": "https://huggingface.co/google/cellgemma-e4b",
+    "code": null,
+    "licenseSource": "https://huggingface.co/google/cellgemma-e4b",
+    "paper": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "8B total with per-layer embeddings, 4.5B effective (7.73B BF16 tensors in the Hugging Face checkpoint)",
+    "architecture": "Gemma 4 E4B decoder-only LM, 42 layers, 16K context, 282K vocabulary extended with 19,881 human protein-coding gene tokens; two-stage with dataset-specific MLP ExpressionDecoders",
+    "training": "Pretrained on more than 564 million single-cell profiles (about 500B tokens), fine-tuned on 10 public perturbation datasets (15,905 perturbations, 235 cell lines, 20 tissue lineages)",
+    "input": "Text prompt: perturbation (drug name, SMILES and concentration, gene knockdown, cytokine or clinical treatment) plus the baseline cell as its top 1,000 expressed genes and a mean-shift prediction",
+    "output": "Ranked residual differentially expressed genes (+GENE / -GENE), converted to expression and log-fold-change by an ExpressionDecoder",
+    "weights": "Yes (google/cellgemma-e4b on Hugging Face, with pretrained decoders for Tahoe, L1000, EmeraldBay, SciPlex, Nadig/Replogle, VCC, Norman, Parse, Dong and TISCH)",
+    "interface": "Hugging Face Transformers (AutoModelForCausalLM, bfloat16), Google Colab, Hugging Face Space demo, Google AI Studio app",
+    "validation": "32 held-out settings across 10 datasets; only broad-coverage method to beat the population-mean baseline; prospective lab test in GPNMB-low/negative thyroid carcinoma lines (B-CPAP, IHH-4, TPC-1) with two donors' GPNMB CAR T cells; limitations: research only, predictions need lab validation"
+   }
+  },
+  {
+   "id": "luna",
+   "slug": "luna",
+   "name": "LUNA",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Diffusion model that reconstructs tissue architecture from dissociated single-cell gene expression by learning spatial priors from spatial transcriptomics, generating 2D cell coordinates for cells without spatial information.",
+   "tags": [
+    "spatial-transcriptomics",
+    "diffusion",
+    "tissue-reconstruction",
+    "generative"
+   ],
+   "license": "MIT (Code MIT (LICENSE, Copyright 2025 Tingyang Yu; also stated in paper Code availability); Zenodo archive 10.5281/zenodo.21203881)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "Code MIT (LICENSE, Copyright 2025 Tingyang Yu; also stated in paper Code availability); Zenodo archive 10.5281/zenodo.21203881",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/luna/",
+    "markdown": "https://toolome.bio/tools/luna.md",
+    "json": "https://toolome.bio/api/tools/luna.json",
+    "website": "https://brbiclab.epfl.ch/projects/LUNA/",
+    "code": "https://github.com/mlbio-epfl/LUNA",
+    "licenseSource": "https://raw.githubusercontent.com/mlbio-epfl/LUNA/main/LICENSE",
+    "paper": "https://doi.org/10.1038/s41592-026-03332-2",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03332-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03332-2",
+    "doi": "10.1038/s41592-026-03332-2",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2025-02-17",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 32,
+   "specs": {
+    "architecture": "Diffusion model denoising cell coordinates conditioned on gene expression (PyTorch, PyTorch Geometric, Lightning, Hydra configs)",
+    "input": "Training: spatial transcriptomics expression matrix + cell coordinates + section labels (.csv); inference: dissociated scRNA-seq expression with the same genes",
+    "output": "Generated 2D spatial coordinates per cell (.csv)",
+    "validation": "MERFISH whole mouse brain atlas (>1.2M cells), mouse CNS scRNA-seq atlas, Slide-tags nuclei imputation, Parkinson's disease mouse model",
+    "interface": "Python (main.py with Hydra config; example notebook)",
+    "stars": 32,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "multichat",
+   "slug": "multichat",
+   "name": "MultiChat",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Self-supervised heterogeneous graph attention framework that infers spatially resolved intercellular and intracellular signalling from single-cell or spatial transcriptomics plus chromatin accessibility, linking ligand-receptor activity to downstream transcription-factor regulation and two-hop relayed signals.",
+   "tags": [
+    "cell-cell-communication",
+    "multiomics",
+    "graph-neural-network",
+    "spatial-transcriptomics",
+    "atac"
+   ],
+   "license": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/multichat/",
+    "markdown": "https://toolome.bio/tools/multichat.md",
+    "json": "https://toolome.bio/api/tools/multichat.json",
+    "website": "https://multichat.readthedocs.io/en/latest/",
+    "code": "https://github.com/zcaiwei/MultiChat",
+    "licenseSource": "https://api.github.com/repos/zcaiwei/MultiChat",
+    "paper": "https://doi.org/10.1038/s41556-026-02127-z",
+    "paperDoi": "https://doi.org/10.1038/s41556-026-02127-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41556-026-02127-z",
+    "doi": "10.1038/s41556-026-02127-z",
+    "venue": "Nature Cell Biology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-11-30",
+    "firstReleased": "2026-01-28",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 1,
+   "specs": {
+    "architecture": "Heterogeneous graph attention network over multimodal molecular features with attention-based signalling scoring and transcriptional regulatory potential",
+    "input": "Paired or unpaired single-cell / spatial transcriptomics and chromatin accessibility (ATAC); RNA-only ligand-receptor mode",
+    "output": "Spatially resolved cell-cell communication networks, ligand-receptor-TF-target signalling paths, two-hop relayed signalling",
+    "interface": "Python package (pip install scMultiChat; Scanpy, PyTorch, PyG); optional R/Bioconductor for ATAC regulatory module",
+    "stars": 1,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "bloom-allen",
+   "slug": "bloom-allen",
+   "name": "Bloom (Allen Institute)",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Allen Institute cell foundation model that embeds single-cell RNA and ATAC profiles into a shared 1,024-d space, trained on whole mouse brain data; inference CLI for cell embeddings.",
+   "tags": [
+    "foundation-model",
+    "scrna-seq",
+    "scatac-seq",
+    "multimodal",
+    "brain"
+   ],
+   "license": "MIT (Code MIT (repository LICENSE); model weights, reference tables and example data CC BY-NC 4.0 (README))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "MIT",
+   "licenseWeights": "model weights, reference tables and example data CC BY-NC 4.0 (README)",
+   "licenseNote": "Code MIT (repository LICENSE); model weights, reference tables and example data CC BY-NC 4.0 (README)",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bloom-allen/",
+    "markdown": "https://toolome.bio/tools/bloom-allen.md",
+    "json": "https://toolome.bio/api/tools/bloom-allen.json",
+    "website": "https://alleninstitute.github.io/bloom-preview",
+    "code": "https://github.com/AllenInstitute/bloom-biorxiv",
+    "licenseSource": "https://github.com/AllenInstitute/bloom-biorxiv#license",
+    "paper": "https://doi.org/10.64898/2026.11.11.765881",
+    "paperDoi": "https://doi.org/10.64898/2026.11.11.765881"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.11.11.765881",
+    "doi": "10.64898/2026.11.11.765881",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-25",
+    "lastChecked": "2026-11-25",
+    "released": "2026-11-24",
+    "firstReleased": "2026-11-13",
+    "lastModified": "2026-11-25"
+   },
+   "archived": false,
+   "githubStars": 1,
+   "specs": {
+    "params": "~130M",
+    "modality": "scRNA-seq and scATAC-seq (mouse mm10; human genes via ortholog mapping)",
+    "architecture": "Tokens from gLM-encoded sequence, genomic coordinates and measured values; sequence/position/standard attention heads, Perceiver latents, mean pooling",
+    "output": "1,024-d cell embeddings (X_bloom_rna, X_bloom_atac); attention internals",
+    "weights": "Yes (model 'hyacinth', 497 MB, public S3 bucket via bloom download)",
+    "interface": "bloom CLI (download, prepare, embed, info) and PyTorch module; CPU or GPU",
+    "stars": 1,
+    "starsChecked": "2026-11-25",
+    "corpus": "~300,000 cells from whole mouse brain (chromatin accessibility + transcriptomics)",
+    "species": "Mouse (mm10); human input via ortholog mapping",
+    "tasks": "Cell embedding of RNA and/or ATAC profiles; cross-modality and cross-study cell matching; gene–peak attention for hypothesis generation"
+   }
+  },
+  {
+   "id": "cellularai",
+   "slug": "cellularai",
+   "name": "CellularAI",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Illumina BioInsight AI Lab algorithm that predicts transcriptome-wide single-cell responses to genetic perturbations in unseen cell types and synthesizes integer-count perturbed cells; winning method of the Arc Institute Virtual Cell Challenge 2026.",
+   "tags": [
+    "perturbation-prediction",
+    "virtual-cell",
+    "perturb-seq",
+    "single-cell",
+    "crispr"
+   ],
+   "license": "Apache-2.0 (code Apache-2.0 (GitHub); the training summary bundle derived from the Illumina Billion Cell Atlas is access-controlled and requested from Illumina, so full predictions need that bundle, while the synthetic example runs without it)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "code Apache-2.0 (GitHub); the training summary bundle derived from the Illumina Billion Cell Atlas is access-controlled and requested from Illumina, so full predictions need that bundle, while the synthetic example runs without it",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellularai/",
+    "markdown": "https://toolome.bio/tools/cellularai.md",
+    "json": "https://toolome.bio/api/tools/cellularai.json",
+    "website": "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html",
+    "code": "https://github.com/Illumina/CellularAI",
+    "licenseSource": "https://api.github.com/repos/Illumina/CellularAI",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-20",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-19",
+    "firstReleased": null,
+    "lastModified": "2026-11-20"
+   },
+   "archived": false,
+   "githubStars": 35,
+   "specs": {
+    "task": "Predict CRISPRi perturbation responses for unseen cellular contexts; output prediction.h5ad with 400 synthetic cells per perturbation by default",
+    "interface": "Python 3.12 package (pip install -e .), task YAML, h5ad inputs",
+    "gpu": "Not required (CPU; Linux for multi-worker stages)",
+    "performance": "2x vs mean-expression baseline (Illumina blog)",
+    "stars": 35,
+    "starsChecked": "2026-11-20"
+   }
+  },
+  {
+   "id": "alphagenome-2",
+   "slug": "alphagenome-2",
+   "name": "AlphaGenome 2",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Google DeepMind's cell-type-conditioned DNA model: from 1 Mb of sequence it predicts expression, accessibility, histone marks, splicing and methylation per cell type, and adapts to your own scRNA-seq without retraining.",
+   "tags": [
+    "variant-effect",
+    "sequence-to-function",
+    "single-cell",
+    "regulatory-genomics",
+    "api"
+   ],
+   "license": "Apache-2.0 SDK; model API-only (alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "alphagenome Python SDK (v2.0.0) is Apache-2.0; model weights not released; API access and outputs may be used for non-commercial purposes under the AlphaGenome Terms of Service (no training other models on outputs); commercial use via private preview / Google Cloud",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphagenome-2/",
+    "markdown": "https://toolome.bio/tools/alphagenome-2.md",
+    "json": "https://toolome.bio/api/tools/alphagenome-2.json",
+    "website": "https://deepmind.google/science/alphagenome/",
+    "code": null,
+    "licenseSource": "https://github.com/google-deepmind/alphagenome",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-12",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-11",
+    "firstReleased": "2026-11-11",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Cell-type- and state-conditioned prediction of gene expression, chromatin accessibility, histone marks, splicing and DNA methylation; variant and interval scoring; enhancer-to-gene linking",
+    "representation": "1 Mb DNA sequence input, conditioned at every layer on a biological condition from a reference catalog or a cell-state embedding from user scRNA-seq",
+    "trainingData": "Human and mouse bulk and single-cell data, 107M+ cell profiles across 68 tissues (637 human and 311 mouse cell types)",
+    "weights": "Not released (AlphaGenome API, alphagenome.models.v2)"
+   }
+  },
+  {
+   "id": "biosimbench",
+   "slug": "biosimbench",
+   "name": "BioSimBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "single-cell"
+   ],
+   "description": "CellType benchmark that scores language models on predicting held-out cellular responses to drugs, gene knockdowns and immune signals against real lab measurements; paired with BioSimGym RL training environments.",
+   "tags": [
+    "benchmark",
+    "perturbation",
+    "virtual-cell",
+    "drug"
+   ],
+   "license": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biosimbench/",
+    "markdown": "https://toolome.bio/tools/biosimbench.md",
+    "json": "https://toolome.bio/api/tools/biosimbench.json",
+    "website": "https://www.celltype.com/biosimbench",
+    "code": null,
+    "licenseSource": "https://www.celltype.com/biosimbench",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-05",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-04",
+    "firstReleased": "2026-11-04",
+    "lastModified": "2026-11-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "tracks": "Five: new drugs/cell contexts, gene knockdown, drug-response, immune-signal response, research agent with tools",
+    "scoring": "Perturbation-specific F1 vs held-out lab measurements; research-agent episode reward separate",
+    "size": "About 60 cases per prediction track (immune 27; drug-response extended panel 820); 296 research-agent episodes",
+    "training": "BioSimGym RL environments (NVIDIA NeMo RL interfaces)",
+    "access": "Web leaderboard at celltype.com/biosimbench"
+   }
+  },
+  {
+   "id": "vcpi",
+   "slug": "vcpi",
+   "name": "VCPI (Virtual Cell Pharmacology Initiative)",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "single-cell"
+   ],
+   "description": "Ginkgo Datapoints' open arrayed DRUG-seq resource for virtual cell models: 26,000+ compounds profiled in THP-1 cells, including the 12,949-compound ReFRAME library.",
+   "tags": [
+    "perturbation",
+    "dataset",
+    "drug-seq",
+    "virtual-cell"
+   ],
+   "license": "CC-BY-4.0",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/vcpi/",
+    "markdown": "https://toolome.bio/tools/vcpi.md",
+    "json": "https://toolome.bio/api/tools/vcpi.json",
+    "website": "https://thevirtualcell.com/",
+    "code": null,
+    "licenseSource": "https://datapoints.ginkgo.bio/updates/vcpi-releases-drug-seq-profiles-for-the-reframe-library",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-30",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-27",
+    "firstReleased": "2026-03-18",
+    "lastModified": "2026-11-08"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "26,000+ compounds total; ReFRAME release 12,949 compounds at 10 µM, 2 replicates, 24 h",
+    "modality": "Arrayed bulk DRUG-seq transcriptomics (one compound per barcoded well), ~10,000 genes per well",
+    "cellLine": "THP-1 human monocytic cells",
+    "access": "Browser download or VCPI Python client after registration"
+   }
+  },
+  {
+   "id": "pie",
+   "slug": "pie",
+   "name": "PIE (Arc Institute)",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Virtual-cell model using curated biological knowledge to predict perturbation responses in unseen contexts.",
+   "tags": [
+    "virtual-cell",
+    "perturbation"
+   ],
+   "license": "CC-BY-NC-SA-4.0",
+   "licenseSpdx": "CC-BY-NC-SA-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-SA-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pie/",
+    "markdown": "https://toolome.bio/tools/pie.md",
+    "json": "https://toolome.bio/api/tools/pie.json",
+    "website": "https://arcinstitute.org/news/pie",
+    "code": "https://github.com/ArcInstitute/pie",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.64898/2026.10.02.756297",
+    "paperDoi": "https://doi.org/10.64898/2026.10.02.756297"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.10.02.756297",
+    "doi": "10.64898/2026.10.02.756297",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": "2026-10-05",
+    "firstReleased": "2026-10-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 54,
+   "specs": {
+    "tasks": "Perturbation-response prediction in unseen contexts",
+    "stars": 54,
+    "starsChecked": "2026-10-16",
+    "architecture": "Perceiver IO with curated knowledge sources"
+   }
+  },
+  {
+   "id": "virtual-cell-challenge-2026",
+   "slug": "virtual-cell-challenge-2026",
+   "name": "Virtual Cell Challenge 2026",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Arc Institute's perturbation benchmark: predict CRISPRi knockdown responses in six cell lines never seen perturbed, from their unperturbed state alone.",
+   "tags": [
+    "perturb-seq",
+    "benchmark",
+    "virtual-cell"
+   ],
+   "license": "NOASSERTION",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/virtual-cell-challenge-2026/",
+    "markdown": "https://toolome.bio/tools/virtual-cell-challenge-2026.md",
+    "json": "https://toolome.bio/api/tools/virtual-cell-challenge-2026.json",
+    "website": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-08-20",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "Six held-out cell lines; 300 CRISPRi targets per validation line",
+    "modality": "Single-cell Perturb-seq (CRISPRi)",
+    "access": "Registration; download via VCC CLI"
+   }
+  },
+  {
+   "id": "descent",
+   "slug": "descent",
+   "name": "DeSCENT",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Generates reference-informed single-cell profiles from bulk RNA-seq for cancer survival prediction; on eight TCGA cohorts, average C-index improved versus a bulk-only baseline, while integrated Brier scores were mixed.",
+   "tags": [
+    "survival-analysis",
+    "deconvolution",
+    "scrna-seq",
+    "tcga"
+   ],
+   "license": "MIT (The Bioinformatics article is under CC BY 4.0 (Crossref); that applies to the paper, not the code. Demo data and the scimilarity checkpoint come from separate Zenodo records.)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "The Bioinformatics article is under CC BY 4.0 (Crossref); that applies to the paper, not the code. Demo data and the scimilarity checkpoint come from separate Zenodo records.",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/descent/",
+    "markdown": "https://toolome.bio/tools/descent.md",
+    "json": "https://toolome.bio/api/tools/descent.json",
+    "website": "https://github.com/YonghaoZhao722/DeSCENT",
+    "code": "https://github.com/YonghaoZhao722/DeSCENT",
+    "licenseSource": "https://raw.githubusercontent.com/YonghaoZhao722/DeSCENT/main/LICENSE",
+    "paper": "https://doi.org/10.1093/bioinformatics/btag810",
+    "paperDoi": "https://doi.org/10.1093/bioinformatics/btag810"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/bioinformatics/btag810",
+    "doi": "10.1093/bioinformatics/btag810",
+    "venue": "Bioinformatics",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-21",
+    "lastChecked": "2026-11-21",
+    "released": null,
+    "firstReleased": "2026-02-28",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 8,
+   "specs": {
+    "modality": "Bulk RNA-seq plus a scRNA-seq reference, used to generate synthetic single-cell gene-expression profiles for survival prediction",
+    "baseModel": "ReDeconv cell-type fractions, scDiffusion (VAE fine-tuned from scimilarity annotation_model_v1; diffusion backbone and classifier trained from scratch), and multimodal survival heads",
+    "task": "Transcriptome-based cancer survival analysis",
+    "interface": "Python conda env descent, shell scripts, and a Jupyter demo notebook; archival snapshot DOI 10.5281/zenodo.22073099",
+    "size": "Evaluated on eight TCGA cohorts (README lists BRCA, COAD, HNSC, KIRC, LGG, LIHC, LUAD, STAD) with three survival models",
+    "performance": "Improved average C-index and generally improved time-dependent AUC versus a bulk-only baseline; integrated Brier score results were mixed. External validation had a higher average C-index than three baselines but was lower than internal evaluation",
+    "access": "Code on GitHub; archival snapshot DOI 10.5281/zenodo.22073099; BRCA demo data cited at Zenodo record 19182224; scimilarity checkpoint at Zenodo record 8286452",
+    "stars": 8,
+    "starsChecked": "2026-11-21"
+   }
+  },
+  {
+   "id": "stack",
+   "slug": "stack",
+   "name": "Stack",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Arc Institute model trained on 149M human cells using tabular attention for in-context learning; used to generate the Perturb Sapiens atlas (28 tissues, 201 perturbations).",
+   "tags": [
+    "foundation-model",
+    "in-context-learning",
+    "perturbation"
+   ],
+   "license": "CC-BY-NC-SA-4.0 (code); Arc non-commercial (model)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-SA-4.0",
+   "licenseWeights": "Arc non-commercial (model)",
+   "licenseNote": "CC-BY-NC-SA-4.0 (code); Arc non-commercial (model)",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/stack/",
+    "markdown": "https://toolome.bio/tools/stack.md",
+    "json": "https://toolome.bio/api/tools/stack.json",
+    "website": "https://arcinstitute.org/news/foundation-model-stack",
+    "code": "https://github.com/ArcInstitute/stack",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.64898/2026.01.09.698608",
+    "paperDoi": "https://doi.org/10.64898/2026.01.09.698608"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.01.09.698608",
+    "doi": "10.64898/2026.01.09.698608",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2026-01-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 167,
+   "specs": {
+    "corpus": "149M human cells",
+    "architecture": "Tabular-attention transformer",
+    "tasks": "Zero-shot embedding, in-context perturbation prediction",
+    "stars": 167,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "tahoe-x1",
+   "slug": "tahoe-x1",
+   "name": "Tahoe-x1",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Perturbation-trained single-cell foundation models up to 3B parameters, pretrained on Tahoe-100M and fine-tuned for cancer tasks.",
+   "tags": [
+    "foundation-model",
+    "perturbation",
+    "transformer"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tahoe-x1/",
+    "markdown": "https://toolome.bio/tools/tahoe-x1.md",
+    "json": "https://toolome.bio/api/tools/tahoe-x1.json",
+    "website": "https://github.com/tahoebio/tahoe-x1",
+    "code": "https://github.com/tahoebio/tahoe-x1",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2025.10.23.683759",
+    "paperDoi": "https://doi.org/10.1101/2025.10.23.683759"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.10.23.683759",
+    "doi": "10.1101/2025.10.23.683759",
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-10-23",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 165,
+   "specs": {
+    "corpus": "Tahoe-100M + single-cell corpora",
+    "architecture": "Transformer (70M / 1.3B / 3B)",
+    "stars": 165,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cytovi",
+   "slug": "cytovi",
+   "name": "CytoVI",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Deep generative model in scvi-tools that integrates flow cytometry, mass cytometry and CITE-seq data across panels, with protein imputation, differential expression and annotation.",
+   "tags": [
+    "cytometry",
+    "vae",
+    "integration"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cytovi/",
+    "markdown": "https://toolome.bio/tools/cytovi.md",
+    "json": "https://toolome.bio/api/tools/cytovi.json",
+    "website": "https://docs.scvi-tools.org/en/stable/user_guide/models/cytovi.html",
+    "code": "https://github.com/scverse/scvi-tools",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-026-03224-5",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03224-5"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03224-5",
+    "doi": "10.1038/s41592-026-03224-5",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-17",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2025-09-12",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 1713,
+   "specs": {
+    "architecture": "Probabilistic generative model (VAE)",
+    "tasks": "Cross-panel/technology integration, protein imputation, differential expression, annotation",
+    "interface": "Package (scvi-tools)",
+    "stars": 1713,
+    "starsChecked": "2026-10-17"
+   }
+  },
+  {
+   "id": "state",
+   "slug": "state",
+   "name": "State",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Arc Institute virtual-cell model predicting transcriptomic responses to perturbations across cell contexts.",
+   "tags": [
+    "virtual-cell",
+    "perturbation",
+    "transformer"
+   ],
+   "license": "CC-BY-NC-SA-4.0",
+   "licenseSpdx": "CC-BY-NC-SA-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-SA-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/state/",
+    "markdown": "https://toolome.bio/tools/state.md",
+    "json": "https://toolome.bio/api/tools/state.json",
+    "website": "https://github.com/ArcInstitute/state",
+    "code": "https://github.com/ArcInstitute/state",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2025.06.26.661135",
+    "paperDoi": "https://doi.org/10.1101/2025.06.26.661135"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.06.26.661135",
+    "doi": "10.1101/2025.06.26.661135",
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-05-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 726,
+   "specs": {
+    "architecture": "Transformer",
+    "tasks": "Perturbation effects across cell contexts",
+    "stars": 726,
+    "interface": "Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "transcriptformer",
+   "slug": "transcriptformer",
+   "name": "TranscriptFormer",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "CZI cross-species generative single-cell foundation model trained on 112M cells from 12 species.",
+   "tags": [
+    "foundation-model",
+    "cross-species",
+    "generative"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/transcriptformer/",
+    "markdown": "https://toolome.bio/tools/transcriptformer.md",
+    "json": "https://toolome.bio/api/tools/transcriptformer.json",
+    "website": "https://github.com/czi-ai/transcriptformer",
+    "code": "https://github.com/czi-ai/transcriptformer",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2025.04.25.650731",
+    "paperDoi": "https://doi.org/10.1101/2025.04.25.650731"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2025.04.25.650731",
+    "doi": "10.1101/2025.04.25.650731",
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-04-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 168,
+   "specs": {
+    "corpus": "Up to 112M cells, 12 species",
+    "architecture": "Generative transformer, 444M trainable params",
+    "species": "12 species",
+    "stars": 168,
+    "interface": "Package",
+    "tasks": "Cell-type classification, zero-shot disease state, cross-species annotation transfer",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "helical",
+   "slug": "helical",
+   "name": "Helical",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "single-cell",
+    "genomics"
+   ],
+   "description": "Python framework that runs bio foundation models such as Geneformer, scGPT, UCE and Evo 2 through one interface for embedding and fine-tuning, with an MCP integration for OpenAI Codex.",
+   "tags": [
+    "foundation-model",
+    "framework",
+    "mcp"
+   ],
+   "license": "AGPL-3.0 (Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": "wrapped model weights keep their own upstream licenses",
+   "licenseNote": "Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/helical/",
+    "markdown": "https://toolome.bio/tools/helical.md",
+    "json": "https://toolome.bio/api/tools/helical.json",
+    "website": "https://github.com/helicalAI/helical",
+    "code": "https://github.com/helicalAI/helical",
+    "licenseSource": "https://github.com/helicalAI/helical/blob/main/LICENSE",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-29",
+    "lastChecked": "2026-12-12",
+    "released": "2024-07-29",
+    "firstReleased": "2024-07-29",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 235,
+   "specs": {
+    "task": "Unified inference, embedding and fine-tuning for bio foundation models",
+    "modalities": "RNA (single-cell, mRNA) and DNA",
+    "models": "Helix-mRNA, Mamba2-mRNA, Geneformer, scGPT, UCE, TranscriptFormer, Tahoe-x1, HyenaDNA, Caduceus, Evo 2",
+    "interface": "Python package (pip install helical), MCP for OpenAI Codex",
+    "stars": 235,
+    "starsChecked": "2026-10-29",
+    "focus": "Inference and fine-tuning of RNA and DNA foundation models",
+    "access": "Open-source Python package; MCP integration for OpenAI Codex",
+    "compute": "GPU with CUDA (per README installation notes)"
+   }
+  },
+  {
+   "id": "scfoundation",
+   "slug": "scfoundation",
+   "name": "scFoundation",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "100M-parameter foundation model trained on 50M human single-cell transcriptomes.",
+   "tags": [
+    "foundation-model"
+   ],
+   "license": "Apache-2.0 (code; model weights under separate terms)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model weights under separate terms",
+   "licenseNote": "code; model weights under separate terms",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scfoundation/",
+    "markdown": "https://toolome.bio/tools/scfoundation.md",
+    "json": "https://toolome.bio/api/tools/scfoundation.json",
+    "website": "https://github.com/biomap-research/scFoundation",
+    "code": "https://github.com/biomap-research/scFoundation",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02305-7",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02305-7",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-06-06",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 434,
+   "specs": {
+    "corpus": "50M+ human cells",
+    "architecture": "xTrimoGene transformer, 100M params",
+    "tasks": "Embeddings, annotation, fine-tuning",
+    "species": "Human",
+    "stars": 434,
+    "interface": "Docker",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "nicheformer",
+   "slug": "nicheformer",
+   "name": "Nicheformer",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Foundation model pretrained on dissociated and spatial single-cell data.",
+   "tags": [
+    "foundation-model"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nicheformer/",
+    "markdown": "https://toolome.bio/tools/nicheformer.md",
+    "json": "https://toolome.bio/api/tools/nicheformer.json",
+    "website": "https://github.com/theislab/nicheformer",
+    "code": "https://github.com/theislab/nicheformer",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-04-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 176,
+   "specs": {
+    "tasks": "Foundation model (dissociated + spatial)",
+    "stars": 176,
+    "interface": "Package",
+    "platforms": "Targeted spatial transcriptomics + dissociated scRNA (human, mouse)",
+    "resolution": "Single cell",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cytotrace2",
+   "slug": "cytotrace2",
+   "name": "CytoTRACE 2",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Interpretable deep learning model that predicts cellular potency and absolute developmental potential from scRNA-seq.",
+   "tags": [
+    "single-cell"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cytotrace2/",
+    "markdown": "https://toolome.bio/tools/cytotrace2.md",
+    "json": "https://toolome.bio/api/tools/cytotrace2.json",
+    "website": "https://github.com/digitalcytometry/cytotrace2",
+    "code": "https://github.com/digitalcytometry/cytotrace2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-025-02857-2",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02857-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02857-2",
+    "doi": "10.1038/s41592-025-02857-2",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 269,
+   "specs": {
+    "corpus": "34 human and mouse scRNA-seq datasets, 24 tissues",
+    "architecture": "Ensemble of gene-set binary networks (interpretable DL)",
+    "tasks": "Potency / developmental potential prediction",
+    "species": "Human, mouse",
+    "stars": 269,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "uce-universal-cell-embeddings",
+   "slug": "uce-universal-cell-embeddings",
+   "name": "UCE (Universal Cell Embeddings)",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Cross-species zero-shot universal cell embedding foundation model.",
+   "tags": [
+    "foundation-model",
+    "cross-species"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/uce-universal-cell-embeddings/",
+    "markdown": "https://toolome.bio/tools/uce-universal-cell-embeddings.md",
+    "json": "https://toolome.bio/api/tools/uce-universal-cell-embeddings.json",
+    "website": "https://github.com/snap-stanford/UCE",
+    "code": "https://github.com/snap-stanford/UCE",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2023.11.28.568918",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2023.11.28.568918",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-11-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 349,
+   "specs": {
+    "architecture": "Transformer",
+    "tasks": "Zero-shot embeddings",
+    "species": "Multi-species (species flag)",
+    "stars": 349,
+    "interface": "Package",
+    "corpus": "Cell atlas data from human and other species (self-supervised)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cell2sentence",
+   "slug": "cell2sentence",
+   "name": "Cell2Sentence (C2S-Scale)",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Turns expression profiles into ranked gene \"cell sentences\" so LLMs (up to 27B) can model and generate single-cell data.",
+   "tags": [
+    "single-cell"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cell2sentence/",
+    "markdown": "https://toolome.bio/tools/cell2sentence.md",
+    "json": "https://toolome.bio/api/tools/cell2sentence.json",
+    "website": "https://github.com/vandijklab/cell2sentence",
+    "code": "https://github.com/vandijklab/cell2sentence",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2023.09.11.557287",
+    "paperDoi": "https://doi.org/10.1101/2023.09.11.557287"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2023.09.11.557287",
+    "doi": "10.1101/2023.09.11.557287",
+    "venue": "bioRxiv preprint",
+    "year": null
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-09-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 889,
+   "specs": {
+    "corpus": "57M+ human and mouse cells (CELLxGENE, HCA) plus text",
+    "architecture": "LLMs (Pythia, Gemma) on cell sentences",
+    "tasks": "Cell generation, annotation, perturbation, QA",
+    "species": "Human, mouse",
+    "stars": 889,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "gears",
+   "slug": "gears",
+   "name": "GEARS",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Graph-based prediction of transcriptional outcomes of genetic perturbations.",
+   "tags": [
+    "perturbation",
+    "gnn"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gears/",
+    "markdown": "https://toolome.bio/tools/gears.md",
+    "json": "https://toolome.bio/api/tools/gears.json",
+    "website": "https://github.com/snap-stanford/GEARS",
+    "code": "https://github.com/snap-stanford/GEARS",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-023-01905-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-023-01905-6",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-08-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 418,
+   "specs": {
+    "architecture": "Deep learning + gene–gene knowledge graph",
+    "tasks": "Perturbation (single and multi-gene)",
+    "stars": 418,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "geneformer",
+   "slug": "geneformer",
+   "name": "Geneformer",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Transformer pretrained on ~30M single-cell transcriptomes for network biology predictions.",
+   "tags": [
+    "foundation-model",
+    "transfer-learning"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/geneformer/",
+    "markdown": "https://toolome.bio/tools/geneformer.md",
+    "json": "https://toolome.bio/api/tools/geneformer.json",
+    "website": "https://huggingface.co/ctheodoris/Geneformer",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-023-06139-9",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-023-06139-9",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-05-31",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "corpus": "~30M (original) / ~104M transcriptomes",
+    "architecture": "Transformer",
+    "species": "Human",
+    "tasks": "In silico perturbation, cell + gene classification (fine-tuning)"
+   }
+  },
+  {
+   "id": "moscot",
+   "slug": "moscot",
+   "name": "moscot",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Multi-omics single-cell optimal transport for space and time mapping.",
+   "tags": [
+    "optimal-transport",
+    "scverse"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/moscot/",
+    "markdown": "https://toolome.bio/tools/moscot.md",
+    "json": "https://toolome.bio/api/tools/moscot.json",
+    "website": "https://moscot.readthedocs.io",
+    "code": "https://github.com/theislab/moscot",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-024-08453-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-024-08453-2",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-05-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 217,
+   "specs": {
+    "tasks": "Slide alignment, space/time mapping",
+    "stars": 217,
+    "interface": "Package",
+    "resolution": "Single cell",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scgpt",
+   "slug": "scgpt",
+   "name": "scGPT",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Generative pretrained transformer foundation model for single-cell multi-omics.",
+   "tags": [
+    "foundation-model",
+    "transformer",
+    "annotation"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scgpt/",
+    "markdown": "https://toolome.bio/tools/scgpt.md",
+    "json": "https://toolome.bio/api/tools/scgpt.json",
+    "website": "https://github.com/bowang-lab/scGPT",
+    "code": "https://github.com/bowang-lab/scGPT",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02201-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02201-0",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-05-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1654,
+   "specs": {
+    "corpus": "33M human cells (whole-human checkpoint)",
+    "architecture": "Generative transformer",
+    "tasks": "Annotation, integration, reference mapping, perturbation",
+    "species": "Human",
+    "stars": 1654,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cz-cellxgene",
+   "slug": "cz-cellxgene",
+   "name": "CZ CELLxGENE",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "single-cell"
+   ],
+   "description": "Curated single-cell data portal and Census API with 100M+ cells.",
+   "tags": [
+    "atlas",
+    "single-cell"
+   ],
+   "license": "CC-BY-4.0 (data); MIT (Census code)",
+   "licenseSpdx": null,
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "CC-BY-4.0 (data); MIT (Census code)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cz-cellxgene/",
+    "markdown": "https://toolome.bio/tools/cz-cellxgene.md",
+    "json": "https://toolome.bio/api/tools/cz-cellxgene.json",
+    "website": "https://cellxgene.cziscience.com",
+    "code": "https://github.com/chanzuckerberg/cellxgene-census",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-12-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 128,
+   "specs": {
+    "stars": 128,
+    "size": "33M+ unique cells, 436 datasets (site, Oct 2026)",
+    "modality": "Single-cell",
+    "access": "Open; data CC-BY; Census API (R, Python)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scbasset",
+   "slug": "scbasset",
+   "name": "scBasset",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Sequence-based deep learning model for single-cell ATAC-seq representation and TF activity.",
+   "tags": [
+    "scatac",
+    "epigenomics",
+    "embeddings"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scbasset/",
+    "markdown": "https://toolome.bio/tools/scbasset.md",
+    "json": "https://toolome.bio/api/tools/scbasset.json",
+    "website": "https://github.com/calico/scBasset",
+    "code": "https://github.com/calico/scBasset",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-022-01562-8",
+    "paperDoi": "https://doi.org/10.1038/s41592-022-01562-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-022-01562-8",
+    "doi": "10.1038/s41592-022-01562-8",
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2021-09-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 103,
+   "specs": {
+    "architecture": "Sequence CNN",
+    "tasks": "scATAC / multiome representation, TF activity",
+    "stars": 103,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "glue",
+   "slug": "glue",
+   "name": "GLUE",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Graph-linked variational autoencoders that integrate unpaired single-cell multi-omics data and infer regulatory interactions.",
+   "tags": [
+    "bioinformatics",
+    "deep-learning",
+    "single-cell"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/glue/",
+    "markdown": "https://toolome.bio/tools/glue.md",
+    "json": "https://toolome.bio/api/tools/glue.json",
+    "website": "https://github.com/gao-lab/GLUE",
+    "code": "https://github.com/gao-lab/GLUE",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-022-01284-4",
+    "paperDoi": "https://doi.org/10.1038/s41587-022-01284-4"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-022-01284-4",
+    "doi": "10.1038/s41587-022-01284-4",
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-08-22",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 482,
+   "specs": {
+    "corpus": "Per-dataset training",
+    "architecture": "Graph-guided VAEs with adversarial alignment",
+    "tasks": "Multi-omics integration, regulatory inference",
+    "species": "Human, mouse",
+    "stars": 482,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "mudata-muon",
+   "slug": "mudata-muon",
+   "name": "MuData / muon",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Multimodal omics framework for single-cell multi-omics in Python.",
+   "tags": [
+    "multimodal",
+    "scverse"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mudata-muon/",
+    "markdown": "https://toolome.bio/tools/mudata-muon.md",
+    "json": "https://toolome.bio/api/tools/mudata-muon.json",
+    "website": "https://muon.scverse.org",
+    "code": "https://github.com/scverse/muon",
+    "licenseSource": null,
+    "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02577-8",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02577-8",
+    "doi": null,
+    "venue": "Genome Biology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-06-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 280,
+   "specs": {
+    "stars": 280,
+    "starsChecked": "2026-10-16",
+    "corpus": "N/A (analysis framework)",
+    "architecture": "Python framework on MuData/AnnData",
+    "tasks": "Multimodal omics analysis (e.g. RNA + ATAC)"
+   }
+  },
+  {
+   "id": "celltypist",
+   "slug": "celltypist",
+   "name": "CellTypist",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Automated cell type annotation with logistic regression models trained on curated atlases.",
+   "tags": [
+    "annotation",
+    "immune"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/celltypist/",
+    "markdown": "https://toolome.bio/tools/celltypist.md",
+    "json": "https://toolome.bio/api/tools/celltypist.json",
+    "website": "https://github.com/Teichlab/celltypist",
+    "code": "https://github.com/Teichlab/celltypist",
+    "licenseSource": null,
+    "paper": "https://www.science.org/doi/10.1126/science.abl5197",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.abl5197",
+    "doi": null,
+    "venue": "Science",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-04-28",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 513,
+   "specs": {
+    "architecture": "Logistic regression",
+    "tasks": "Annotation",
+    "stars": 513,
+    "interface": "Package, Docker, Colab",
+    "species": "Human",
+    "corpus": "Trained on curated atlases incl. ~360k immune cells (16 tissues)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "celloracle",
+   "slug": "celloracle",
+   "name": "CellOracle",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "In silico gene perturbation via GRN inference from single-cell multi-omics.",
+   "tags": [
+    "grn",
+    "perturbation"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/celloracle/",
+    "markdown": "https://toolome.bio/tools/celloracle.md",
+    "json": "https://toolome.bio/api/tools/celloracle.json",
+    "website": "https://github.com/morris-lab/CellOracle",
+    "code": "https://github.com/morris-lab/CellOracle",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-022-05688-9",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-022-05688-9",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-12-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 505,
+   "specs": {
+    "architecture": "GRN models",
+    "tasks": "In silico perturbation",
+    "species": "Human, mouse, yeast, zebrafish, Xenopus, rat, …",
+    "stars": 505,
+    "interface": "Docker",
+    "corpus": "Uses unperturbed wild-type multi-omics data",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellrank",
+   "slug": "cellrank",
+   "name": "CellRank",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Cell fate mapping using Markov chains on single-cell data.",
+   "tags": [
+    "trajectory",
+    "fate"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellrank/",
+    "markdown": "https://toolome.bio/tools/cellrank.md",
+    "json": "https://toolome.bio/api/tools/cellrank.json",
+    "website": "https://cellrank.readthedocs.io",
+    "code": "https://github.com/scverse/cellrank",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-021-01346-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-021-01346-6",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-10-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 459,
+   "specs": {
+    "stars": 459,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "corpus": "N/A (analysis framework, no pretraining)",
+    "architecture": "Markov state modelling (pyGPCCA backend)",
+    "tasks": "Fate mapping from RNA velocity, pseudotime, time points"
+   }
+  },
+  {
+   "id": "scvi-tools",
+   "slug": "scvi-tools",
+   "name": "scvi-tools",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Probabilistic deep generative models for single-cell omics (scVI, totalVI, scANVI...).",
+   "tags": [
+    "vae",
+    "integration",
+    "python"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scvi-tools/",
+    "markdown": "https://toolome.bio/tools/scvi-tools.md",
+    "json": "https://toolome.bio/api/tools/scvi-tools.json",
+    "website": "https://scvi-tools.org",
+    "code": "https://github.com/scverse/scvi-tools",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-021-01206-w",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-021-01206-w",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-09-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1713,
+   "specs": {
+    "architecture": "Probabilistic generative models (VAE)",
+    "tasks": "Dimensionality reduction, integration, differential expression, annotation",
+    "stars": 1713,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "archr",
+   "slug": "archr",
+   "name": "ArchR",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Scalable single-cell chromatin accessibility (scATAC-seq) analysis in R.",
+   "tags": [
+    "atac",
+    "epigenomics"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/archr/",
+    "markdown": "https://toolome.bio/tools/archr.md",
+    "json": "https://toolome.bio/api/tools/archr.json",
+    "website": "https://www.archrproject.com",
+    "code": "https://github.com/GreenleafLab/ArchR",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41588-021-00790-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41588-021-00790-6",
+    "doi": null,
+    "venue": "Nature Genetics",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-04-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 467,
+   "specs": {
+    "tasks": "scATAC clustering, trajectories, peak-to-gene linkage (>1M cells on a laptop)",
+    "stars": 467,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16",
+    "corpus": "N/A (analysis toolkit)",
+    "architecture": "R package"
+   }
+  },
+  {
+   "id": "scdeepsort",
+   "slug": "scdeepsort",
+   "name": "scDeepSort",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Pretrained weighted graph neural network for cell-type annotation of scRNA-seq data.",
+   "tags": [
+    "single-cell",
+    "transcriptomics",
+    "deep-learning"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scdeepsort/",
+    "markdown": "https://toolome.bio/tools/scdeepsort.md",
+    "json": "https://toolome.bio/api/tools/scdeepsort.json",
+    "website": "https://doi.org/10.1093/nar/gkab775",
+    "code": "https://github.com/ZJUFanLab/scDeepSort",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/nar/gkab775",
+    "paperDoi": "https://doi.org/10.1093/nar/gkab775"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/nar/gkab775",
+    "doi": "10.1093/nar/gkab775",
+    "venue": "Nucleic Acids Research",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-04-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 112,
+   "specs": {
+    "corpus": "Human and mouse reference atlases",
+    "architecture": "Weighted graph neural network",
+    "tasks": "Cell-type annotation",
+    "species": "Human, mouse",
+    "stars": 112,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scvelo",
+   "slug": "scvelo",
+   "name": "scVelo",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "RNA velocity estimation with dynamical modeling.",
+   "tags": [
+    "velocity",
+    "trajectory"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scvelo/",
+    "markdown": "https://toolome.bio/tools/scvelo.md",
+    "json": "https://toolome.bio/api/tools/scvelo.json",
+    "website": "https://scvelo.org",
+    "code": "https://github.com/theislab/scvelo",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-020-0591-3",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-020-0591-3",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2020
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2019-10-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 513,
+   "specs": {
+    "tasks": "RNA velocity",
+    "stars": 513,
+    "architecture": "Dynamical model of transcription kinetics",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scdblfinder",
+   "slug": "scdblfinder",
+   "name": "scDblFinder",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Doublet detection for single-cell data using gradient-boosted trees trained on artificial doublets.",
+   "tags": [
+    "single-cell",
+    "doublets"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scdblfinder/",
+    "markdown": "https://toolome.bio/tools/scdblfinder.md",
+    "json": "https://toolome.bio/api/tools/scdblfinder.json",
+    "website": "https://plger.github.io/scDblFinder/",
+    "code": "https://github.com/plger/scDblFinder",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.12688/f1000research.73600.2",
+    "paperDoi": "https://doi.org/10.12688/f1000research.73600.2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.12688/f1000research.73600.2",
+    "doi": "10.12688/f1000research.73600.2",
+    "venue": "F1000Research",
+    "year": null
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-05-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 274,
+   "specs": {
+    "corpus": "Per-dataset (simulated doublets)",
+    "architecture": "Gradient boosting (xgboost)",
+    "tasks": "Doublet detection",
+    "species": "Any",
+    "stars": 274,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellbender",
+   "slug": "cellbender",
+   "name": "CellBender",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Deep generative model that removes ambient RNA and other technical background from droplet scRNA-seq count matrices.",
+   "tags": [
+    "single-cell"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellbender/",
+    "markdown": "https://toolome.bio/tools/cellbender.md",
+    "json": "https://toolome.bio/api/tools/cellbender.json",
+    "website": "https://cellbender.rtfd.io",
+    "code": "https://github.com/broadinstitute/CellBender",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-023-01943-7",
+    "paperDoi": "https://doi.org/10.1038/s41592-023-01943-7"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-023-01943-7",
+    "doi": "10.1038/s41592-023-01943-7",
+    "venue": "Nature Methods",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-02-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 426,
+   "specs": {
+    "corpus": "Per-dataset training",
+    "architecture": "Deep generative model (VAE, Pyro)",
+    "tasks": "Ambient RNA removal, cell calling",
+    "species": "Any",
+    "stars": 426,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "harmony",
+   "slug": "harmony",
+   "name": "Harmony",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Fast, sensitive batch integration of single-cell data.",
+   "tags": [
+    "integration",
+    "batch"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/harmony/",
+    "markdown": "https://toolome.bio/tools/harmony.md",
+    "json": "https://toolome.bio/api/tools/harmony.json",
+    "website": "https://github.com/immunogenomics/harmony",
+    "code": "https://github.com/immunogenomics/harmony",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-019-0619-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-019-0619-0",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-11-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 677,
+   "specs": {
+    "tasks": "Batch integration (~10^6 cells on a PC); scRNA + spatial",
+    "stars": 677,
+    "interface": "Package",
+    "architecture": "Iterative embedding correction",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ivis",
+   "slug": "ivis",
+   "name": "ivis",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Siamese neural network for structure-preserving dimensionality reduction of very large single-cell datasets.",
+   "tags": [
+    "machine-learning",
+    "data-visualization",
+    "dimensionality-reduction"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ivis/",
+    "markdown": "https://toolome.bio/tools/ivis.md",
+    "json": "https://toolome.bio/api/tools/ivis.json",
+    "website": "https://beringresearch.github.io/ivis/",
+    "code": "https://github.com/beringresearch/ivis",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.21105/joss.01596",
+    "paperDoi": "https://doi.org/10.21105/joss.01596"
+   },
+   "paper": {
+    "url": "https://doi.org/10.21105/joss.01596",
+    "doi": "10.21105/joss.01596",
+    "venue": "Journal of Open Source Software",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-08-13",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 345,
+   "specs": {
+    "corpus": "Per-dataset training",
+    "architecture": "Siamese neural network (triplet loss)",
+    "tasks": "Dimensionality reduction, visualization",
+    "species": "Any",
+    "stars": 345,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "scanpy",
+   "slug": "scanpy",
+   "name": "Scanpy",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Scalable Python toolkit for single-cell gene expression analysis.",
+   "tags": [
+    "python",
+    "scverse",
+    "clustering"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scanpy/",
+    "markdown": "https://toolome.bio/tools/scanpy.md",
+    "json": "https://toolome.bio/api/tools/scanpy.json",
+    "website": "https://scanpy.readthedocs.io",
+    "code": "https://github.com/scverse/scanpy",
+    "licenseSource": null,
+    "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1382-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1382-0",
+    "doi": null,
+    "venue": "Genome Biology",
+    "year": 2018
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2017-08-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2590,
+   "specs": {
+    "tasks": "General analysis (>1M cells)",
+    "stars": 2590,
+    "starsChecked": "2026-10-16",
+    "corpus": "N/A (analysis toolkit, no pretraining)",
+    "architecture": "Python toolkit built on AnnData"
+   }
+  },
+  {
+   "id": "singlecellnet",
+   "slug": "singlecellnet",
+   "name": "SingleCellNet",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "Random-forest classifier on gene pairs that assigns cell types to scRNA-seq data across species and platforms.",
+   "tags": [
+    "single-cell"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/singlecellnet/",
+    "markdown": "https://toolome.bio/tools/singlecellnet.md",
+    "json": "https://toolome.bio/api/tools/singlecellnet.json",
+    "website": "https://github.com/CahanLab/singleCellNet",
+    "code": "https://github.com/CahanLab/singleCellNet",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1016/j.cels.2019.06.004",
+    "paperDoi": "https://doi.org/10.1016/j.cels.2019.06.004"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cels.2019.06.004",
+    "doi": "10.1016/j.cels.2019.06.004",
+    "venue": "Cell Systems",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2017-05-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 142,
+   "specs": {
+    "corpus": "Reference atlases (e.g. Tabula Muris)",
+    "architecture": "Random forest on top-scoring gene pairs",
+    "tasks": "Cell-type classification",
+    "species": "Human, mouse, cross-species",
+    "stars": 142,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "seurat",
+   "slug": "seurat",
+   "name": "Seurat",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [],
+   "description": "R toolkit for single-cell genomics, integration and multimodal analysis.",
+   "tags": [
+    "r",
+    "integration",
+    "multimodal"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/seurat/",
+    "markdown": "https://toolome.bio/tools/seurat.md",
+    "json": "https://toolome.bio/api/tools/seurat.json",
+    "website": "https://satijalab.org/seurat/",
+    "code": "https://github.com/satijalab/seurat",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-023-01767-y",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-023-01767-y",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2015-04-13",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2805,
+   "specs": {
+    "stars": 2805,
+    "tasks": "Integration incl. cross-modality bridge integration, multimodal analysis",
+    "species": "Human, mouse, others",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

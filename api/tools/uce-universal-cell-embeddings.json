@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "uce-universal-cell-embeddings",
+  "slug": "uce-universal-cell-embeddings",
+  "name": "UCE (Universal Cell Embeddings)",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Cross-species zero-shot universal cell embedding foundation model.",
+  "tags": [
+   "foundation-model",
+   "cross-species"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/uce-universal-cell-embeddings/",
+   "markdown": "https://toolome.bio/tools/uce-universal-cell-embeddings.md",
+   "json": "https://toolome.bio/api/tools/uce-universal-cell-embeddings.json",
+   "website": "https://github.com/snap-stanford/UCE",
+   "code": "https://github.com/snap-stanford/UCE",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2023.11.28.568918",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2023.11.28.568918",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-11-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 349,
+  "specs": {
+   "architecture": "Transformer",
+   "tasks": "Zero-shot embeddings",
+   "species": "Multi-species (species flag)",
+   "stars": 349,
+   "interface": "Package",
+   "corpus": "Cell atlas data from human and other species (self-supervised)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

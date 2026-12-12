@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "yeastsam",
+  "slug": "yeastsam",
+  "name": "YeastSAM",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "SAM-based budding-yeast segmentation that keeps mother-bud pairs together; Molecular Biology of the Cell reports more than three-fold higher accuracy on dividing cells, with a GUI and custom µSAM weights.",
+  "tags": [
+   "cell-segmentation",
+   "yeast",
+   "sam",
+   "microscopy"
+  ],
+  "license": "MIT (Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.",
+  "licenseNote": "Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/yeastsam/",
+   "markdown": "https://toolome.bio/tools/yeastsam.md",
+   "json": "https://toolome.bio/api/tools/yeastsam.json",
+   "website": "https://github.com/YonghaoZhao722/YeastSAM",
+   "code": "https://github.com/YonghaoZhao722/YeastSAM",
+   "licenseSource": "https://raw.githubusercontent.com/YonghaoZhao722/YeastSAM/main/LICENSE",
+   "paper": "https://doi.org/10.1091/mbc.E25-09-0454",
+   "paperDoi": "https://doi.org/10.1091/mbc.E25-09-0454"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1091/mbc.E25-09-0454",
+   "doi": "10.1091/mbc.E25-09-0454",
+   "venue": "Molecular Biology of the Cell",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-21",
+   "lastChecked": "2026-11-21",
+   "released": null,
+   "firstReleased": "2025-09-10",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": 12,
+  "specs": {
+   "dims": "2D (napari Annotator 2D and Image Series Annotator)",
+   "modality": "DIC microscopy of budding yeast, with optional smFISH image alignment",
+   "segType": "Instance segmentation of mother-bud pairs, plus CNN/U-Net mother-bud separation",
+   "interface": "Python >=3.9 conda package and yeastsam GUI (napari, Mask2Outline, Mask Editor). Custom weights: vit_b_yeast.pt is inside GitHub Release 1.0.1 fixed_cell.zip (livecell.pt in fixed_live_cell.pt.zip; Separation.pth and classification.pth in Mother-bud.Separation.zip), and can be loaded in napari, BAND, CLI, and QuPath",
+   "weights": "GitHub Release 1.0.1 (2026-03-12): vit_b_yeast.pt in fixed_cell.zip; livecell.pt in fixed_live_cell.pt.zip; Separation.pth and classification.pth in Mother-bud.Separation.zip. Docs tell users to set Custom Weights Path to vit_b_yeast.pt",
+   "performance": "More than three-fold higher accuracy on dividing cells than existing methods (MBoC abstract)",
+   "access": "Code on GitHub; documentation at https://yeastsamdoc.readthedocs.io/en/latest/; training images and masks cited at Zenodo 10.5281/zenodo.17204942",
+   "stars": 12,
+   "starsChecked": "2026-11-21"
+  }
+ }
+}

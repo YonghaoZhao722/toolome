@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphafold-db",
+  "slug": "alphafold-db",
+  "name": "AlphaFold DB",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "200M+ predicted protein structures from DeepMind and EMBL-EBI.",
+  "tags": [
+   "database",
+   "structure"
+  ],
+  "license": "CC-BY-4.0",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphafold-db/",
+   "markdown": "https://toolome.bio/tools/alphafold-db.md",
+   "json": "https://toolome.bio/api/tools/alphafold-db.json",
+   "website": "https://alphafold.ebi.ac.uk",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://academic.oup.com/nar/article/52/D1/D368/7337620",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://academic.oup.com/nar/article/52/D1/D368/7337620",
+   "doi": null,
+   "venue": "Nucleic Acids Research",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Precomputed structure database",
+   "modalities": "Protein structure predictions (200M+, nearly all of UniProt)",
+   "weights": "N/A (database of predictions)",
+   "gpu": "None (web browse / download)"
+  }
+ }
+}

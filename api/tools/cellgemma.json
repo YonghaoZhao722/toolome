@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellgemma",
+  "slug": "cellgemma",
+  "name": "CellGemma",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Google DeepMind open language model on the Gemma 4 E4B architecture (4.5B effective parameters) that predicts how human cells respond to small-molecule, CRISPR, cytokine and clinical perturbations; genes are single dedicated tokens and pretrained expression decoders turn the ranked gene output into expression changes. Used to prioritise drugs that raise surface GPNMB on thyroid cancer cells for GPNMB CAR T killing in cell-line experiments.",
+  "tags": [
+   "foundation-model",
+   "perturbation",
+   "virtual-cell",
+   "language-model",
+   "car-t"
+  ],
+  "license": "Apache-2.0 (Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog",
+  "licenseNote": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellgemma/",
+   "markdown": "https://toolome.bio/tools/cellgemma.md",
+   "json": "https://toolome.bio/api/tools/cellgemma.json",
+   "website": "https://huggingface.co/google/cellgemma-e4b",
+   "code": null,
+   "licenseSource": "https://huggingface.co/google/cellgemma-e4b",
+   "paper": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-01",
+   "lastChecked": "2026-12-01",
+   "released": "2026-12-01",
+   "firstReleased": "2026-12-01",
+   "lastModified": "2026-12-01"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "params": "8B total with per-layer embeddings, 4.5B effective (7.73B BF16 tensors in the Hugging Face checkpoint)",
+   "architecture": "Gemma 4 E4B decoder-only LM, 42 layers, 16K context, 282K vocabulary extended with 19,881 human protein-coding gene tokens; two-stage with dataset-specific MLP ExpressionDecoders",
+   "training": "Pretrained on more than 564 million single-cell profiles (about 500B tokens), fine-tuned on 10 public perturbation datasets (15,905 perturbations, 235 cell lines, 20 tissue lineages)",
+   "input": "Text prompt: perturbation (drug name, SMILES and concentration, gene knockdown, cytokine or clinical treatment) plus the baseline cell as its top 1,000 expressed genes and a mean-shift prediction",
+   "output": "Ranked residual differentially expressed genes (+GENE / -GENE), converted to expression and log-fold-change by an ExpressionDecoder",
+   "weights": "Yes (google/cellgemma-e4b on Hugging Face, with pretrained decoders for Tahoe, L1000, EmeraldBay, SciPlex, Nadig/Replogle, VCC, Norman, Parse, Dong and TISCH)",
+   "interface": "Hugging Face Transformers (AutoModelForCausalLM, bfloat16), Google Colab, Hugging Face Space demo, Google AI Studio app",
+   "validation": "32 held-out settings across 10 datasets; only broad-coverage method to beat the population-mean baseline; prospective lab test in GPNMB-low/negative thyroid carcinoma lines (B-CPAP, IHH-4, TPC-1) with two donors' GPNMB CAR T cells; limitations: research only, predictions need lab validation"
+  }
+ }
+}

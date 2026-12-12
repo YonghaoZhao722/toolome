@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pyrite",
+  "slug": "pyrite",
+  "name": "Pyrite",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "drug-discovery",
+   "agents"
+  ],
+  "description": "Genesis Therapeutics benchmark for protein-ligand pose ranking: 1,500 pairs of docked poses of the same complex (curated and random sets of 750), where the task is to pick the pose closer to the crystal binding mode. Each pose carries 3D ligand coordinates, an interaction fingerprint and physics/geometry descriptors (MM-GBSA, Mogul torsions, strain, PoseBusters), with a post-AlphaFold3-cutoff temporal split. The paper also reports LLM ranking agents (PyriteReasoner, PyriteFeaturizer).",
+  "tags": [
+   "benchmark",
+   "docking",
+   "pose-ranking",
+   "protein-ligand",
+   "agents"
+  ],
+  "license": "CC-BY-4.0 (Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released)",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": "Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pyrite/",
+   "markdown": "https://toolome.bio/tools/pyrite.md",
+   "json": "https://toolome.bio/api/tools/pyrite.json",
+   "website": "https://github.com/genesistherapeutics/pyrite",
+   "code": "https://github.com/genesistherapeutics/pyrite",
+   "licenseSource": "https://raw.githubusercontent.com/genesistherapeutics/pyrite/main/LICENSE",
+   "paper": "https://arxiv.org/abs/2611.14511",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2611.14511",
+   "doi": null,
+   "venue": "NeurIPS 2026 Workshop (Agentic AI for Biological Discovery)",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-15",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-10",
+   "firstReleased": "2026-11-10",
+   "lastModified": "2026-11-15"
+  },
+  "archived": false,
+  "githubStars": 10,
+  "specs": {
+   "size": "1,500 pose pairs: curated 750 (177 structures, 120 proteins) + random 750 (197 structures, 138 proteins); 113 columns",
+   "split": "released_after_af3_cutoff temporal split (pre/post AlphaFold3 training cutoff)",
+   "scoring": "Mean per-structure accuracy, overall and by temporal split",
+   "results": "PyriteReasoner up to 67% and PyriteFeaturizer up to 74% accuracy; expert chemists near chance",
+   "access": "CSV/Parquet on GitHub and Hugging Face (genesisml/pyrite)",
+   "stars": 10,
+   "starsChecked": "2026-11-15"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tahoe-100m",
+  "slug": "tahoe-100m",
+  "name": "Tahoe-100M",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "100M-cell single-cell drug perturbation atlas.",
+  "tags": [
+   "perturbation",
+   "dataset"
+  ],
+  "license": "CC0-1.0",
+  "licenseSpdx": "CC0-1.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC0-1.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tahoe-100m/",
+   "markdown": "https://toolome.bio/tools/tahoe-100m.md",
+   "json": "https://toolome.bio/api/tools/tahoe-100m.json",
+   "website": "https://huggingface.co/datasets/tahoebio/Tahoe-100M",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.02.20.639398",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-02-24",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "100M transcriptomic profiles; 1,100 compounds × 50 cancer cell lines",
+   "modality": "Single-cell drug perturbation",
+   "access": "Open (Hugging Face Datasets)"
+  }
+ }
+}

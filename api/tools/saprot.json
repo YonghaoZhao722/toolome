@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "saprot",
+  "slug": "saprot",
+  "name": "SaProt",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Protein language model with a structure-aware vocabulary combining amino acids with Foldseek 3Di tokens.",
+  "tags": [
+   "alphafold2",
+   "foldseek",
+   "predicted-structures"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/saprot/",
+   "markdown": "https://toolome.bio/tools/saprot.md",
+   "json": "https://toolome.bio/api/tools/saprot.json",
+   "website": "https://github.com/westlake-repl/SaProt",
+   "code": "https://github.com/westlake-repl/SaProt",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2023.10.01.560349",
+   "paperDoi": "https://doi.org/10.1101/2023.10.01.560349"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2023.10.01.560349",
+   "doi": "10.1101/2023.10.01.560349",
+   "venue": "bioRxiv preprint",
+   "year": null
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-10-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 639,
+  "specs": {
+   "task": "Embeddings, fitness and property prediction",
+   "modalities": "Sequence + 3Di structure tokens",
+   "msa": "No",
+   "weights": "Yes (35M-1.3B)",
+   "gpu": "GPU recommended",
+   "stars": 639,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

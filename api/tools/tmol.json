@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tmol",
+  "slug": "tmol",
+  "name": "tmol",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "GPU-native PyTorch implementation of the Rosetta energy function (RosettaGenFF): batched, differentiable all-atom scoring, packing, minimization and FastRelax for proteins, nucleic acids and ligands, usable as a reward in generative design.",
+  "tags": [
+   "energy-function",
+   "rosetta",
+   "differentiable",
+   "pytorch",
+   "protein-design"
+  ],
+  "license": "BSD-3-Clause (code BSD-3-Clause (GitHub license and PyPI metadata); no separate learned model weights (parameterized Rosetta energy function))",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": "no separate learned model weights (parameterized Rosetta energy function)",
+  "licenseNote": "code BSD-3-Clause (GitHub license and PyPI metadata); no separate learned model weights (parameterized Rosetta energy function)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tmol/",
+   "markdown": "https://toolome.bio/tools/tmol.md",
+   "json": "https://toolome.bio/api/tools/tmol.json",
+   "website": "https://rosettacommons.github.io/tmol/",
+   "code": "https://github.com/RosettaCommons/tmol",
+   "licenseSource": "https://api.github.com/repos/RosettaCommons/tmol",
+   "paper": "https://arxiv.org/abs/2611.21857",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2611.21857",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-19",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-11",
+   "firstReleased": null,
+   "lastModified": "2026-11-19"
+  },
+  "archived": false,
+  "githubStars": 166,
+  "specs": {
+   "task": "All-atom scoring (beta2016 / RosettaGenFF), side-chain packing, Cartesian/torsion minimization, FastRelax, gradients through coordinates",
+   "interface": "Python package (pip install tmol; tmol[cu12] / tmol[cu13] for CUDA), Colab tutorial notebooks",
+   "gpu": "Optional: CPU (incl. Apple silicon) or NVIDIA CUDA 12/13; Python 3.12+, PyTorch 2.11+",
+   "performance": "Up to 362-fold batched throughput increase (authors' benchmark)",
+   "stars": 166,
+   "starsChecked": "2026-11-19"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "human-cell-atlas-data-portal",
+  "slug": "human-cell-atlas-data-portal",
+  "name": "Human Cell Atlas Data Portal",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Data portal of the Human Cell Atlas consortium.",
+  "tags": [
+   "atlas"
+  ],
+  "license": "Open",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Open",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/human-cell-atlas-data-portal/",
+   "markdown": "https://toolome.bio/tools/human-cell-atlas-data-portal.md",
+   "json": "https://toolome.bio/api/tools/human-cell-atlas-data-portal.json",
+   "website": "https://data.humancellatlas.org",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "70.9M cells, 11.3k donors, 532 projects",
+   "modality": "Multi-omic single-cell",
+   "access": "Open"
+  }
+ }
+}

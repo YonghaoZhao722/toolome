@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sentira-single-cell",
+  "slug": "sentira-single-cell",
+  "name": "Sentira Single Cell",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Cloud agentic analysis app for 10x Chromium data: ask questions in natural language, review a plan, and get results in an editable Jupyter notebook via Planning, Coding and Reviewer agents.",
+  "tags": [
+   "agent",
+   "single-cell",
+   "chromium",
+   "10x",
+   "cloud"
+  ],
+  "license": "Commercial (proprietary 10x Cloud software; usage billed in 10x Cloud Credits)",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "proprietary 10x Cloud software; usage billed in 10x Cloud Credits",
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sentira-single-cell/",
+   "markdown": "https://toolome.bio/tools/sentira-single-cell.md",
+   "json": "https://toolome.bio/api/tools/sentira-single-cell.json",
+   "website": "https://www.10xgenomics.com/software/sentira",
+   "code": null,
+   "licenseSource": "https://www.10xgenomics.com/support/software/sentira/latest/miscellaneous/billing",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-08",
+   "lastChecked": "2026-11-08",
+   "released": "2026-11-02",
+   "firstReleased": "2026-10-29",
+   "lastModified": "2026-11-08"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "backbone": "Anthropic Claude",
+   "actions": "Natural-language Chromium analysis: Planning Agent drafts a plan, Coding Agent writes and runs a Jupyter notebook, Reviewer Agent checks scientific soundness",
+   "wetlab": "No (analyzes uploaded Chromium data on 10x Cloud)",
+   "interface": "10x Cloud web application"
+  }
+ }
+}

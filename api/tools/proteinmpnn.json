@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "proteinmpnn",
+  "slug": "proteinmpnn",
+  "name": "ProteinMPNN",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Deep-learning inverse folding: designs sequences for given backbones.",
+  "tags": [
+   "inverse-folding",
+   "design"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/proteinmpnn/",
+   "markdown": "https://toolome.bio/tools/proteinmpnn.md",
+   "json": "https://toolome.bio/api/tools/proteinmpnn.json",
+   "website": "https://github.com/dauparas/ProteinMPNN",
+   "code": "https://github.com/dauparas/ProteinMPNN",
+   "licenseSource": null,
+   "paper": "https://www.science.org/doi/10.1126/science.add2187",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.add2187",
+   "doi": null,
+   "venue": "Science",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2022-06-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1878,
+  "specs": {
+   "task": "Inverse folding (sequence design)",
+   "weights": "Yes (in repo)",
+   "stars": 1878,
+   "interface": "Package",
+   "modalities": "Protein, single or multiple chains",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

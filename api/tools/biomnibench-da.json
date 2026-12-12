@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biomnibench-da",
+  "slug": "biomnibench-da",
+  "name": "BiomniBench-DA",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "agents"
+  ],
+  "description": "Phylo's process-level benchmark for LLM agents doing real biomedical data analysis: 100 tasks (50 public, 50 held out) each built from a dataset and open question from a published study (single-cell and bulk RNA-seq, proteomics, genomics, clinical cohorts), graded by expert task-specific rubrics on the full analysis trace, not only the final answer. v2.0.0 (Dec 2026) revises 25 tasks, uses self-contained Harbor 0.25.0 tasks and benchmarks 24 models.",
+  "tags": [
+   "benchmark",
+   "agents",
+   "llm-evaluation",
+   "data-analysis"
+  ],
+  "license": "CC-BY-4.0 (Dataset card license CC-BY-4.0; Hugging Face access gated (accept conditions); bioRxiv preprint CC-BY)",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": "Dataset card license CC-BY-4.0; Hugging Face access gated (accept conditions); bioRxiv preprint CC-BY",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biomnibench-da/",
+   "markdown": "https://toolome.bio/tools/biomnibench-da.md",
+   "json": "https://toolome.bio/api/tools/biomnibench-da.json",
+   "website": "https://huggingface.co/datasets/phylobio/BiomniBench-DA",
+   "code": null,
+   "licenseSource": "https://huggingface.co/api/datasets/phylobio/BiomniBench-DA",
+   "paper": "https://doi.org/10.64898/2026.05.12.724604",
+   "paperDoi": "https://doi.org/10.64898/2026.05.12.724604"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.05.12.724604",
+   "doi": "10.64898/2026.05.12.724604",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "released": "2026-12-03",
+   "firstReleased": "2026-05-14",
+   "lastModified": "2026-12-04"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "100 tasks (50 public, 50 private), 17 task types, 5 disease areas + general biology; full public download ~83 GB",
+   "modality": "Biomedical datasets from published studies (single-cell and bulk RNA-seq, proteomics, genomics, clinical cohorts) + open research questions",
+   "protocol": "Harbor 0.25.0 tasks with agent and verifier containers; agent writes answer.txt and trace.md; LLM judge (default GPT-6.1 Sol, high effort) scores against 100-point expert rubrics; internet allowed",
+   "results": "v2 leaderboard (mean@3): Claude Sonnet 5.5 75.9%, GPT-6 Astra 74.2%, GPT-6.2 Astra 73.8%, Claude Opus 5.5 73.8%; best open model Kimi K3.1 Pro 71.8%",
+   "access": "Hugging Face phylobio/BiomniBench-DA (gated), tag v2.0.0; v1.0.0 preserved at tag v1.0.0"
+  }
+ }
+}

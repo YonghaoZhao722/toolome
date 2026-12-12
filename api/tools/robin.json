@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "robin",
+  "slug": "robin",
+  "name": "Robin",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "FutureHouse multi-agent system automating hypothesis generation and data analysis for drug discovery.",
+  "tags": [
+   "multi-agent",
+   "hypothesis",
+   "discovery"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/robin/",
+   "markdown": "https://toolome.bio/tools/robin.md",
+   "json": "https://toolome.bio/api/tools/robin.json",
+   "website": "https://github.com/Future-House/robin",
+   "code": "https://github.com/Future-House/robin",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2505.13400",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2505.13400",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-05-19",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 743,
+  "specs": {
+   "stars": 743,
+   "interface": "Package, Docker",
+   "backbone": "Configurable LLM provider (e.g. OpenAI) + Edison agents",
+   "actions": "Literature agents, data analysis",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

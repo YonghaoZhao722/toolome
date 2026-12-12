@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "crispr-gpt",
+  "slug": "crispr-gpt",
+  "name": "CRISPR-GPT",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [
+   "agents"
+  ],
+  "description": "LLM agent that plans and automates gene-editing experiments: system selection, guide design, protocols and analysis.",
+  "tags": [
+   "agent",
+   "llm",
+   "guide-design"
+  ],
+  "license": "full code not public",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "full code not public",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/crispr-gpt/",
+   "markdown": "https://toolome.bio/tools/crispr-gpt.md",
+   "json": "https://toolome.bio/api/tools/crispr-gpt.json",
+   "website": "https://github.com/cong-lab/crispr-gpt-pub",
+   "code": "https://github.com/cong-lab/crispr-gpt-pub",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41551-025-01463-z",
+   "paperDoi": "https://doi.org/10.1038/s41551-025-01463-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41551-025-01463-z",
+   "doi": "10.1038/s41551-025-01463-z",
+   "venue": "Nature Biomedical Engineering",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-04-25",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 180,
+  "specs": {
+   "stars": 180,
+   "task": "Agentic gene-editing experiment design",
+   "starsChecked": "2026-10-16",
+   "system": "Knockout, base editing, prime editing, epigenetic editing",
+   "organism": "Human cell lines (demonstrated)"
+  }
+ }
+}

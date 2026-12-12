@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rosettafold",
+  "slug": "rosettafold",
+  "name": "RoseTTAFold",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Baker lab's three-track neural network for protein structure and protein-protein complex prediction.",
+  "tags": [
+   "protein"
+  ],
+  "license": "MIT (code; trained weights non-commercial, Rosetta-DL Software license)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "MIT",
+  "licenseWeights": "trained weights non-commercial, Rosetta-DL Software license",
+  "licenseNote": "code; trained weights non-commercial, Rosetta-DL Software license",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rosettafold/",
+   "markdown": "https://toolome.bio/tools/rosettafold.md",
+   "json": "https://toolome.bio/api/tools/rosettafold.json",
+   "website": "https://github.com/RosettaCommons/RoseTTAFold",
+   "code": "https://github.com/RosettaCommons/RoseTTAFold",
+   "licenseSource": "https://github.com/RosettaCommons/RoseTTAFold#readme",
+   "paper": "https://doi.org/10.1126/science.abj8754",
+   "paperDoi": "https://doi.org/10.1126/science.abj8754"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1126/science.abj8754",
+   "doi": "10.1126/science.abj8754",
+   "venue": "Science",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-06-29",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 2273,
+  "specs": {
+   "task": "Structure prediction",
+   "modalities": "Protein sequence, complexes",
+   "msa": "Yes",
+   "weights": "Yes",
+   "gpu": "GPU required",
+   "stars": 2273,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

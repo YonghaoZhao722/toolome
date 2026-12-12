@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphafold-server-alphafold-3",
+  "slug": "alphafold-server-alphafold-3",
+  "name": "AlphaFold Server (AlphaFold 3)",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Structure prediction of proteins, nucleic acids, ligands and their complexes; hosted web server plus open code, weights on request for non-commercial use.",
+  "tags": [
+   "structure",
+   "complexes"
+  ],
+  "license": "Apache-2.0 (code; AlphaFold 3 model parameters terms (non-commercial weights))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "AlphaFold 3 model parameters terms (non-commercial weights)",
+  "licenseNote": "code; AlphaFold 3 model parameters terms (non-commercial weights)",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphafold-server-alphafold-3/",
+   "markdown": "https://toolome.bio/tools/alphafold-server-alphafold-3.md",
+   "json": "https://toolome.bio/api/tools/alphafold-server-alphafold-3.json",
+   "website": "https://alphafoldserver.com",
+   "code": "https://github.com/google-deepmind/alphafold3",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-024-07487-w",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-024-07487-w",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-05-08",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 8647,
+  "specs": {
+   "task": "Structure prediction",
+   "modalities": "Protein, nucleic acid, small molecule, ion, modified residues, complex",
+   "weights": "On request (terms of use)",
+   "stars": 8647,
+   "interface": "Docker",
+   "msa": "Yes (genetic/template search data pipeline)",
+   "gpu": "GPU required for inference; MSA search is CPU-only",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

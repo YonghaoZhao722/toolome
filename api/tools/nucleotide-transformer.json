@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nucleotide-transformer",
+  "slug": "nucleotide-transformer",
+  "name": "Nucleotide Transformer",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "DNA foundation models pretrained on 3,200+ human and 850 species genomes.",
+  "tags": [
+   "dna-lm"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "licenseSpdx": "CC-BY-NC-SA-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-SA-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nucleotide-transformer/",
+   "markdown": "https://toolome.bio/tools/nucleotide-transformer.md",
+   "json": "https://toolome.bio/api/tools/nucleotide-transformer.json",
+   "website": "https://github.com/instadeepai/nucleotide-transformer",
+   "code": "https://github.com/instadeepai/nucleotide-transformer",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-024-02523-z",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-024-02523-z",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-01-15",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 926,
+  "specs": {
+   "context": "Up to 1 Mb (v3)",
+   "resolution": "Single base",
+   "species": "3,200+ human + 850 species",
+   "tasks": "Embeddings, functional tracks, annotation",
+   "stars": 926,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

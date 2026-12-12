@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "archr",
+  "slug": "archr",
+  "name": "ArchR",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Scalable single-cell chromatin accessibility (scATAC-seq) analysis in R.",
+  "tags": [
+   "atac",
+   "epigenomics"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/archr/",
+   "markdown": "https://toolome.bio/tools/archr.md",
+   "json": "https://toolome.bio/api/tools/archr.json",
+   "website": "https://www.archrproject.com",
+   "code": "https://github.com/GreenleafLab/ArchR",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41588-021-00790-6",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41588-021-00790-6",
+   "doi": null,
+   "venue": "Nature Genetics",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-04-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 467,
+  "specs": {
+   "tasks": "scATAC clustering, trajectories, peak-to-gene linkage (>1M cells on a laptop)",
+   "stars": 467,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16",
+   "corpus": "N/A (analysis toolkit)",
+   "architecture": "R package"
+  }
+ }
+}

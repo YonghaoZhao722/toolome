@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "genesispotency-2026",
+  "slug": "genesispotency-2026",
+  "name": "GenesisPotency-2026",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Genesis Molecular AI's audited protein–ligand potency training set: 5.41M rows (pIC50/pKi/pKd or active/inactive) from ChEMBL, BindingDB and PubChem with row-level provenance, plus potency-ranking and hit-ID benchmarks.",
+  "tags": [
+   "binding-affinity",
+   "potency-prediction",
+   "protein-ligand",
+   "benchmark",
+   "chembl"
+  ],
+  "license": "CC-BY-SA-4.0 (Dataset CC BY-SA 4.0 (GitHub API and HF card); adapts ChEMBL (CC BY-SA 3.0), BindingDB (CC BY 4.0 / CC BY-SA 3.0 for ChEMBL-derived), PubChem and UniProt (CC BY 4.0); benchmark configuration adapts OpenFE/FEP+ (MIT), CACHE (CC BY 4.0), OpenBind (CC0) and CASP16 (no licence stated). Keep NOTICE.md attributions. Ruby model weights/code are not released)",
+  "licenseSpdx": "CC-BY-SA-4.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Dataset CC BY-SA 4.0 (GitHub API and HF card); adapts ChEMBL (CC BY-SA 3.0), BindingDB (CC BY 4.0 / CC BY-SA 3.0 for ChEMBL-derived), PubChem and UniProt (CC BY 4.0); benchmark configuration adapts OpenFE/FEP+ (MIT), CACHE (CC BY 4.0), OpenBind (CC0) and CASP16 (no licence stated). Keep NOTICE.md attributions. Ruby model weights/code are not released",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/genesispotency-2026/",
+   "markdown": "https://toolome.bio/tools/genesispotency-2026.md",
+   "json": "https://toolome.bio/api/tools/genesispotency-2026.json",
+   "website": "https://huggingface.co/datasets/genesisml/GenesisPotency",
+   "code": "https://github.com/Genesis-Molecular-AI/genesis-potency-dataset",
+   "licenseSource": "https://api.github.com/repos/Genesis-Molecular-AI/genesis-potency-dataset",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-21",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-20",
+   "firstReleased": "2026-11-20",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": 11,
+  "specs": {
+   "size": "5,410,616 rows (1,773,271 potency measurements; 3,637,345 binary calls incl. 200,662 synthetic decoys); 1,038,258 compounds, 3,640 protein sequences, 69,939 assay contexts; 49 columns",
+   "split": "Measurements dated before 2023-01-01; targets with ≥90% identity to OpenFE, FEP+4 or hit-ID benchmark targets removed",
+   "benchmarks": "GenesisPotency-2026-benchmarks config: ranking (1,594 potency observations) and hitid (9,364 compounds)",
+   "access": "Single Parquet file on Hugging Face (genesisml/GenesisPotency, revision v2026; ~11 GB RAM to load fully); docs/examples on GitHub",
+   "stars": 11,
+   "starsChecked": "2026-11-21"
+  }
+ }
+}

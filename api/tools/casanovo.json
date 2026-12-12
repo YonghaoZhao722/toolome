@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "casanovo",
+  "slug": "casanovo",
+  "name": "Casanovo",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Transformer for de novo peptide sequencing directly from MS/MS spectra.",
+  "tags": [
+   "de-novo",
+   "transformer",
+   "mass-spec"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/casanovo/",
+   "markdown": "https://toolome.bio/tools/casanovo.md",
+   "json": "https://toolome.bio/api/tools/casanovo.json",
+   "website": "https://github.com/Noble-Lab/casanovo",
+   "code": "https://github.com/Noble-Lab/casanovo",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-024-49731-x",
+   "paperDoi": "https://doi.org/10.1038/s41467-024-49731-x"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-024-49731-x",
+   "doi": "10.1038/s41467-024-49731-x",
+   "venue": "Nature Communications",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-08-23",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 204,
+  "specs": {
+   "stars": 204,
+   "task": "De novo peptide sequencing",
+   "input": "MS/MS spectra",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

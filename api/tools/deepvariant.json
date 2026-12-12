@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deepvariant",
+  "slug": "deepvariant",
+  "name": "DeepVariant",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Google deep learning variant caller for Illumina, PacBio HiFi and ONT data.",
+  "tags": [
+   "variant-calling",
+   "long-read",
+   "short-read"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deepvariant/",
+   "markdown": "https://toolome.bio/tools/deepvariant.md",
+   "json": "https://toolome.bio/api/tools/deepvariant.json",
+   "website": "https://github.com/google/deepvariant",
+   "code": "https://github.com/google/deepvariant",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/nbt.4235",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/nbt.4235",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2018
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2016-12-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 3822,
+  "specs": {
+   "stars": 3822,
+   "interface": "Docker",
+   "platform": "Illumina, Element, PacBio, ONT R10.4.1",
+   "task": "Variant calling",
+   "variants": "Small variants (SNVs, indels)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

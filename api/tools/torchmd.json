@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "torchmd",
+  "slug": "torchmd",
+  "name": "TorchMD",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "PyTorch molecular dynamics engine that mixes classical force fields with neural network potentials.",
+  "tags": [
+   "molecular-dynamics",
+   "coarse-grained-molecular-dynamics",
+   "machine-learning"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/torchmd/",
+   "markdown": "https://toolome.bio/tools/torchmd.md",
+   "json": "https://toolome.bio/api/tools/torchmd.json",
+   "website": "https://github.com/torchmd/torchmd",
+   "code": "https://github.com/torchmd/torchmd",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1021/acs.jctc.0c01343",
+   "paperDoi": "https://doi.org/10.1021/acs.jctc.0c01343"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1021/acs.jctc.0c01343",
+   "doi": "10.1021/acs.jctc.0c01343",
+   "venue": "Journal of Chemical Theory and Computation",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-02-12",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 721,
+  "specs": {
+   "task": "MD with neural network potentials",
+   "representation": "3D atomic coordinates",
+   "weights": "Via TorchMD-Net",
+   "stars": 721,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

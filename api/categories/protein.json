@@ -1,0 +1,4597 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "protein",
+  "name": "Protein structure & design",
+  "description": "Structure prediction, protein language models and generative protein/binder design.",
+  "count": 83,
+  "links": {
+   "toolome": "https://toolome.bio/category/protein/",
+   "markdown": "https://toolome.bio/category/protein.md",
+   "json": "https://toolome.bio/api/categories/protein.json"
+  }
+ },
+ "count": 83,
+ "tools": [
+  {
+   "id": "alphafold-kinome",
+   "slug": "alphafold-kinome",
+   "name": "AlphaFold Kinome",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [
+    "protein",
+    "datasets"
+   ],
+   "description": "Google DeepMind model built on AlphaFold 3 that predicts which kinase phosphorylates a given serine/threonine site, ranking all candidate kinases with calibrated interaction probabilities and a site-level trust score. Kinome-wide predictions for human, mouse, fruit fly, worm, budding and fission yeast are in the AlphaFold Database.",
+   "tags": [
+    "kinase-substrate",
+    "phosphorylation",
+    "cell-signaling",
+    "alphafold",
+    "database"
+   ],
+   "license": "CC-BY-NC-4.0 (AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication))",
+   "licenseSpdx": "CC-BY-NC-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "CC-BY-NC-4.0",
+   "licenseWeights": null,
+   "licenseNote": "AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication)",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphafold-kinome/",
+    "markdown": "https://toolome.bio/tools/alphafold-kinome.md",
+    "json": "https://toolome.bio/api/tools/alphafold-kinome.json",
+    "website": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "code": null,
+    "licenseSource": "https://alphafold.ebi.ac.uk/",
+    "paper": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "doi": null,
+    "venue": "Google DeepMind technical report (preprint)",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-10"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Kinase-substrate interaction prediction: ranks candidate Ser/Thr kinases for each phosphosite",
+    "input": "Amino acid sequences of kinase and full-length substrate plus target site (Mg2+ and ADP cofactors added automatically)",
+    "architecture": "Frozen AlphaFold 3 trunk with LoRA adapters in every layer; ensemble of 16 kinase-substrate heads (router activates 4) predicting interaction strength and uncertainty; structural heads used only in training, so inference is sequence-only",
+    "training": "Curated human and mouse kinase-substrate interactions from GPS 6.0 (PhosphoSitePlus, Phospho.ELM, BioGRID, UniProtKB, literature) plus cell-extract screens",
+    "modalities": "Kinase-substrate pairs across 6 species (human, mouse, D. melanogaster, C. elegans, S. cerevisiae, S. pombe)",
+    "weights": "No (precomputed predictions only; code and weights promised upon final publication)",
+    "gpu": "None (browse/download predictions in AlphaFold DB)",
+    "interface": "AlphaFold DB web pages and downloads; AlphaFold Kinome Science Skill for Google Antigravity"
+   }
+  },
+  {
+   "id": "benchbench-nanobodydesign",
+   "slug": "benchbench-nanobodydesign",
+   "name": "BenchBench-NanobodyDesign",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Divergence Labs and Benchling wet-lab benchmark of seven open-source nanobody design methods on 16 targets under matched conditions and SPR assays; 2,685 designs tested, 176 bound. Open sequences, sensorgrams and code.",
+   "tags": [
+    "benchmark",
+    "nanobody",
+    "antibody-design",
+    "protein-design",
+    "spr",
+    "wet-lab"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub LICENSE); dataset benchling/benchbench-nanobodydesign CC-BY-4.0 (HF card))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "Code Apache-2.0 (GitHub LICENSE); dataset benchling/benchbench-nanobodydesign CC-BY-4.0 (HF card)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/benchbench-nanobodydesign/",
+    "markdown": "https://toolome.bio/tools/benchbench-nanobodydesign.md",
+    "json": "https://toolome.bio/api/tools/benchbench-nanobodydesign.json",
+    "website": "https://www.benchling.com/benchbench/nanobodydesign",
+    "code": "https://github.com/Benchling-Labs/benchbench-nanobodydesign",
+    "licenseSource": "https://github.com/Benchling-Labs/benchbench-nanobodydesign",
+    "paper": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+    "doi": null,
+    "venue": "Divergence Labs preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-11"
+   },
+   "archived": false,
+   "githubStars": 4,
+   "specs": {
+    "task": "Evaluate de novo nanobody (VHH) design methods by experimental binding",
+    "scope": "7 methods (BindCraft2, BoltzGen, ESMFold2, Germinal, mBER, Promera-2, RFD4-Proteina) x 16 therapeutic targets; up to 24 designs per method and target; no epitope specified; 15 shared VHH frameworks; 192 H100 GPU-hours per method and target",
+    "assay": "Every design synthesized and measured by SPR (Carterra LSA, 1,000 nM top concentration) by a CRO; binder calls by the measuring lab",
+    "results": "2,685 designs tested, 176 binders, median apparent KD 310 nM; best methods find binders for up to 14 of 16 targets and reach per-design success up to 14.4%; mean ipTM from an independent cofolding model correlates with per-design success (r = 0.81)",
+    "access": "Code on GitHub; sequences and sensorgrams on Hugging Face (benchling/benchbench-nanobodydesign); leaderboard on benchling.com",
+    "stars": 4,
+    "starsChecked": "2026-12-11",
+    "size": "2,685 designs across 7 methods and 16 targets; 176 binders",
+    "modality": "Nanobody (VHH) sequences, predicted structures, SPR sensorgrams and binder calls"
+   }
+  },
+  {
+   "id": "latent-x3",
+   "slug": "latent-x3",
+   "name": "Latent-X3",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Latent Labs zero-shot antibody design model for membrane targets, specificity against close homologs, and bispecifics; 100% target-level hit rate on 24 antigens. Hosted platform, directed by the Latent-Y agent.",
+   "tags": [
+    "antibody-design",
+    "protein-design",
+    "zero-shot",
+    "bispecific",
+    "gpcr",
+    "generative-model"
+   ],
+   "license": "Proprietary (Hosted proprietary model on the Latent Labs Platform; access by application, non-commercial use subject to approval; commercial partnerships via Latent Labs; code and weights not released)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Hosted proprietary model on the Latent Labs Platform; access by application, non-commercial use subject to approval; commercial partnerships via Latent Labs; code and weights not released",
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/latent-x3/",
+    "markdown": "https://toolome.bio/tools/latent-x3.md",
+    "json": "https://toolome.bio/api/tools/latent-x3.json",
+    "website": "https://www.latentlabs.com/latent-x3/",
+    "code": null,
+    "licenseSource": "https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges",
+    "paper": "https://www.latentlabs.com/wp-content/uploads/2026/12/Latent-X3-Technical-Report.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.latentlabs.com/wp-content/uploads/2026/12/Latent-X3-Technical-Report.pdf",
+    "doi": null,
+    "venue": "Latent Labs technical report",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-11"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Zero-shot design of antibodies (VHH, Fab, IgG, bispecific constructs) against specified targets and functions",
+    "results": "100% target-level hit rate on 24 therapeutic antigens (median top affinity 5.21 nM); GPCR agonists/antagonists and Kv1.3 inhibitors; KRAS G12V pMHC-selective T-cell engagers; 40 bispecifics with dual-target engagement; 3 crystal/cryo-EM structures matching designs",
+    "access": "Latent Labs Platform (platform.latentlabs.com), by application; can be directed in natural language through the Latent-Y agent",
+    "weights": "No (proprietary, hosted)",
+    "modalities": "Antibody sequences and structures: VHH, Fab, IgG and bispecific formats; targets include membrane proteins (GPCRs, ion channels) and peptide-MHC"
+   }
+  },
+  {
+   "id": "replixdb",
+   "slug": "replixdb",
+   "name": "ReplixDB",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Oxford, Cambridge and AITHYRA dataset of 277,886 all-atom implicit-solvent replica-exchange MD simulations of peptide monomers and dimers (about 6.75 TB), generated with Replix, a JAX GPU REMD engine; built for Boltzmann generators and peptide interaction ML.",
+   "tags": [
+    "molecular-dynamics",
+    "peptides",
+    "replica-exchange",
+    "boltzmann-generators",
+    "jax",
+    "peptide-interactions"
+   ],
+   "license": "CC-BY-4.0 (Dataset CC-BY-4.0 (HF card); Replix code Apache-2.0 (GitHub LICENSE), bundled GB99dms and ff14SBonlysc force-field files MIT)",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": "Dataset CC-BY-4.0 (HF card); Replix code Apache-2.0 (GitHub LICENSE), bundled GB99dms and ff14SBonlysc force-field files MIT",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/replixdb/",
+    "markdown": "https://toolome.bio/tools/replixdb.md",
+    "json": "https://toolome.bio/api/tools/replixdb.json",
+    "website": "https://huggingface.co/datasets/transferable-samplers/replixdb",
+    "code": "https://github.com/transferable-samplers/replix",
+    "licenseSource": "https://huggingface.co/datasets/transferable-samplers/replixdb",
+    "paper": "https://arxiv.org/abs/2612.17267",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.17267",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-12"
+   },
+   "archived": false,
+   "githubStars": 12,
+   "specs": {
+    "task": "Training and benchmarking data for peptide conformational ensembles, Boltzmann generators and sequence-to-interaction models",
+    "size": "277,886 REMD simulations of 233,179 systems (127,340 dimers, 28,344 point mutants); about 6.75 TB; 78.8 ms total simulation across replicas",
+    "scope": "Peptide monomers and dimers; small (up to 10 residues, 86,937 sims), medium (11-20, 116,495), large (21-40, dimers only, 74,454); 19% of systems simulated with two force fields",
+    "modality": "All-atom trajectories (HDF5 shards with Parquet indexes), temperature ladder about 300-1000 K",
+    "method": "Replica-exchange MD in implicit solvent with gb99dms or ff14SBonlysc + GBn2, run on Replix (JAX, on-device REMD batching heterogeneous systems); about 25k GPU-hours, estimated 93% cheaper than OpenMM/openmmtools",
+    "access": "Hugging Face dataset transferable-samplers/replixdb; code on GitHub; validation splits with longer simulations to be added",
+    "stars": 12,
+    "starsChecked": "2026-12-12"
+   }
+  },
+  {
+   "id": "simplefold2",
+   "slug": "simplefold2",
+   "name": "SimpleFold2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Apple ML Research flow-matching co-folding model for proteins, DNA/RNA and ligands built only from standard transformer blocks: no pair representation, triangle updates, template stack or recycling, with protein language model (ESMC/E1) sequence embeddings. Runs with PyTorch on GPUs and natively with MLX on Apple silicon.",
+   "tags": [
+    "structure-prediction",
+    "co-folding",
+    "flow-matching",
+    "protein-ligand",
+    "mlx"
+   ],
+   "license": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "licenseSpdx": null,
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": null,
+   "licenseWeights": "released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "licenseNote": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/simplefold2/",
+    "markdown": "https://toolome.bio/tools/simplefold2.md",
+    "json": "https://toolome.bio/api/tools/simplefold2.json",
+    "website": "https://github.com/apple-aiml-research/ml-simplefold",
+    "code": "https://github.com/apple-aiml-research/ml-simplefold",
+    "licenseSource": "https://github.com/apple-aiml-research/ml-simplefold#license",
+    "paper": "https://arxiv.org/abs/2612.08478",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.08478",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "released": "2026-12-05",
+    "firstReleased": "2026-12-05",
+    "lastModified": "2026-12-09"
+   },
+   "archived": false,
+   "githubStars": 1044,
+   "specs": {
+    "params": "155M, 411M, 856M and 3.3B structure models; 3.5B confidence model",
+    "architecture": "Flow-matching generator of standard transformer blocks (attention + MLP) on single-token representations; pretrained pLM embeddings (ESMC-6B, E1); AF3-style 200-step sampler; separate confidence head (pAE, pDE, pLDDT) with a pair representation",
+    "training": "PDB + OpenFold3 monomer distillation (also a PDB-only 3B model)",
+    "modalities": "Proteins (incl. modified residues), DNA, RNA, ligands (CCD or SMILES), covalent bonds",
+    "weights": "Yes (downloaded on first use from Apple CDN; Hugging Face listed as coming soon)",
+    "gpu": "NVIDIA GPU (PyTorch) or Apple silicon (MLX); 4,960-token complex in 42 s/sample on one H100 using 46 GB",
+    "interface": "Package, CLI (simplefold2 predict), OpenFold3 JSON or FASTA input, optional ColabFold MSA server",
+    "stars": 1044,
+    "starsChecked": "2026-12-09"
+   }
+  },
+  {
+   "id": "nucleo",
+   "slug": "nucleo",
+   "name": "Nucleo",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Co-folding model for RNA and its complexes with proteins, DNA and ligands from the Das lab (Stanford/HHMI) with NVIDIA and HHMI Janelia. Builds on AlphaFold 3 via Protenix with RNA-specific alignments and templates, conditioning on 3D templates, contact maps and chemical-mapping reactivity, a reactivity prediction head, and self-distillation from over 800,000 predicted RNA structures; drives 'Agentic Folding', where a coding agent researches the target, curates inputs and selects predictions (used in CASP17).",
+   "tags": [
+    "rna",
+    "structure-prediction",
+    "co-folding",
+    "agents",
+    "casp"
+   ],
+   "license": "Apache-2.0 (Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card)",
+   "licenseNote": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nucleo/",
+    "markdown": "https://toolome.bio/tools/nucleo.md",
+    "json": "https://toolome.bio/api/tools/nucleo.json",
+    "website": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+    "code": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+    "licenseSource": "https://raw.githubusercontent.com/RNA-Structure-AI-HHMI/nucleo/main/README.md",
+    "paper": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-12-03",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": 11,
+   "specs": {
+    "task": "RNA 3D structure prediction (monomers, multimers, RNA-protein/DNA/ligand complexes) and chemical-reactivity prediction",
+    "level": "3D (all-atom co-folding)",
+    "architecture": "AlphaFold 3 architecture as reimplemented in Protenix (from protenix_base_20250630_v1.0.0), plus RNA template module (C1' distances from up to 4 templates + chemical-mapping profiles), contact-map module (4 Pairformer blocks), chemical-mapping head (DMS, 2A3, M2-seq, MOHCA) and pLDDT/PAE confidence head",
+    "training": "5,527 RNA-containing PDB entries (cutoff 2025-06-30) plus distillation sets (Ribonanza-2 782,561; ZWD 13,914; OpenKnot/OpenKnotBench; Rfam)",
+    "input": "RNA/protein/DNA sequences and ligands; optional RNA MSAs, 3D templates, contacts, secondary structure, chemical reactivity",
+    "output": "3D structures with pLDDT/PAE/pTM and predicted chemical reactivity",
+    "checkpoints": "Nucleo post-CASP (default), 5-model CASP fleet, contact and atom-template specialists",
+    "weights": "Yes (Hugging Face RNA-Structure-AI-HHMI/nucleo)",
+    "stars": 11,
+    "starsChecked": "2026-12-04"
+   }
+  },
+  {
+   "id": "coatl-1",
+   "slug": "coatl-1",
+   "name": "Coatl-1",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "single-cell"
+   ],
+   "description": "Recension's 2.9B open-weight LLM trained from scratch on text, papers, DNA, RNA, proteins, structures and single-cell data in one vocabulary. Answers questions about biological data, scores DNA and protein variants, generates sequences from descriptions and predicts protein structures.",
+   "tags": [
+    "dna-model",
+    "protein-language-model",
+    "multimodal",
+    "llm",
+    "variant-effect"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 for weights, model code, tokenizer code and bundled inference engine)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "licenseNote": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/coatl-1/",
+    "markdown": "https://toolome.bio/tools/coatl-1.md",
+    "json": "https://toolome.bio/api/tools/coatl-1.json",
+    "website": "https://huggingface.co/Recension/Coatl-1",
+    "code": null,
+    "licenseSource": "https://huggingface.co/Recension/Coatl-1#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-05",
+    "lastChecked": "2026-12-05",
+    "released": "2026-12-02",
+    "firstReleased": "2026-12-02",
+    "lastModified": "2026-12-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "2.89B (40 layers, width 2,560, 5:1 GQA)",
+    "architecture": "Llama-style decoder with Wall Attention (learned forget gates, no positional encoding), QK-Norm, output gates, Peri-LN",
+    "resolution": "Case-agnostic 16,384-token BPE vocabulary shared across text and sequences",
+    "corpus": "160B tokens: internet text 43B, DNA 32.3B, proteins 17.7B, papers 14.9B, single-cell 14.2B, perturbations 12.1B, RNA 10B, conversations 9.5B, protein structures 6.4B; then online RL",
+    "tasks": "Biology Q&A, DNA/RNA/protein likelihood scoring (ClinVar, ProteinGym, TraitGym), text-conditioned sequence generation, protein structure prediction (FoldingBench 0.433), gene-property probing, single-cell clustering",
+    "weights": "Yes (Hugging Face Recension/Coatl-1, bfloat16 ~5.8 GB)",
+    "gpu": "Fits on an 8 GB GPU (bfloat16)",
+    "interface": "Transformers (trust_remote_code), coatl-serve OpenAI-compatible server"
+   }
+  },
+  {
+   "id": "peint",
+   "slug": "peint",
+   "name": "PEINT",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Encoder-decoder transformer (PEINT, Protein Evolution IN Time) that models how entire protein sequences evolve over time, capturing interactions between residues instead of assuming site independence. Given a source sequence and an evolutionary time, it autoregressively generates the evolved sequence; works on raw unaligned sequences and supports variant-effect prediction and de novo design of novel functional sequences.",
+   "tags": [
+    "protein-evolution",
+    "generative",
+    "variant-effect",
+    "protein-design",
+    "transformer"
+   ],
+   "license": "Academic (non-commercial) (Code under UC Regents academic/non-commercial license (permits educational, research, not-for-profit use without a signed agreement; commercial use requires contacting Berkeley IPIRA); Zenodo checkpoint deposit (10.5281/zenodo.23315010) open access; uses ESM2 (esm2_t30_150M_UR50D) backbone downloaded at load time)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Code under UC Regents academic/non-commercial license (permits educational, research, not-for-profit use without a signed agreement; commercial use requires contacting Berkeley IPIRA); Zenodo checkpoint deposit (10.5281/zenodo.23315010) open access; uses ESM2 (esm2_t30_150M_UR50D) backbone downloaded at load time",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/peint/",
+    "markdown": "https://toolome.bio/tools/peint.md",
+    "json": "https://toolome.bio/api/tools/peint.json",
+    "website": "https://github.com/songlab-cal/peint",
+    "code": "https://github.com/songlab-cal/peint",
+    "licenseSource": "https://api.github.com/repos/songlab-cal/peint/license",
+    "paper": "https://doi.org/10.1038/s41586-026-11370-1",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11370-1"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11370-1",
+    "doi": "10.1038/s41586-026-11370-1",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-03",
+    "lastChecked": "2026-12-03",
+    "released": "2026-12-02",
+    "firstReleased": "2026-10-12",
+    "lastModified": "2026-12-03"
+   },
+   "archived": false,
+   "githubStars": 14,
+   "specs": {
+    "architecture": "Encoder-decoder transformer; source sequence + evolutionary time -> autoregressive generation of evolved sequence; ESM2 (esm2_t30_150M_UR50D) backbone with trained PEINT layers; optional Flash Attention (PyTorch >=2.5)",
+    "input": "Protein sequence (raw, unaligned) and evolutionary time t",
+    "output": "Generated evolved protein sequence; sequence likelihoods; variant-effect scores (vep checkpoint)",
+    "validation": "Trained on millions of sequences across diverse protein families; wet-lab validation of designed carbonic anhydrase variants (6/20 rescued E. coli)",
+    "interface": "Python (peint package; load_model, model.generate; example notebooks)",
+    "stars": 14,
+    "starsChecked": "2026-12-03"
+   }
+  },
+  {
+   "id": "anfinsenbench",
+   "slug": "anfinsenbench",
+   "name": "AnfinsenBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "protein"
+   ],
+   "description": "Ligo Biosciences benchmark that tests general-purpose LLM coding agents on protein structure prediction without pretrained structure models or internet: 730 tasks on 340 systems split into MSA to contacts, contacts to all-atom structure, and MSA to structure, across monomers, low-homology monomers, protein-protein, antibody-antigen, protein-ligand, protein-DNA and protein-RNA complexes; public leaderboard with every attempt.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "structure-prediction",
+    "llm-evaluation",
+    "protein-folding"
+   ],
+   "license": "Proprietary (No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only))",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only)",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/anfinsenbench/",
+    "markdown": "https://toolome.bio/tools/anfinsenbench.md",
+    "json": "https://toolome.bio/api/tools/anfinsenbench.json",
+    "website": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+    "code": null,
+    "licenseSource": "https://leaderboards.ligo.bio/",
+    "paper": "https://papers.ligo.bio/protein-folding",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://papers.ligo.bio/protein-folding",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "730 tasks on 340 systems: 50 post-cutoff 2026 monomers, 50 low-homology 2026 monomers, 50 protein-protein, 50 antibody-antigen, 50 PoseBusters protein-ligand, 50 protein-DNA, 40 protein-RNA",
+    "tasks": "MSA to within-chain contacts; contacts to all-atom structure; MSA to structure end to end",
+    "metric": "Reward 0-1: top-L long-range contact precision; for structures half mean of TM-score and all-atom lDDT, half unit-specific score (DockQ, interface lDDT, ligand pose)",
+    "results": "Overall reward GPT-6.2 Astra 0.44, Claude Fable 5.2 0.34, Gemini 4 Neon 0.33; with true contacts Astra reaches mean TM 0.98 on 2026 monomers vs 0.62 from MSA alone",
+    "access": "Leaderboard with all 730 tasks and 2,190 attempts at leaderboards.ligo.bio; task data/harness not released"
+   }
+  },
+  {
+   "id": "opendde",
+   "slug": "opendde",
+   "name": "OpenDDE",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "All-atom biomolecular co-folding foundation model for structure prediction, constraint-conditioned co-folding and de novo binder design in drug discovery; OpenDDE 2.0.0 (Dec 2026) adds 1B-parameter v2 checkpoints (general-purpose and design-optimized), native distance-constraint conditioning, masked backbone design, single-GPU fine-tuning and optional OpenDDE-Kernel GPU kernels.",
+   "tags": [
+    "co-folding",
+    "all-atom",
+    "antibody"
+   ],
+   "license": "Apache-2.0 (Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+   "licenseNote": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/opendde/",
+    "markdown": "https://toolome.bio/tools/opendde.md",
+    "json": "https://toolome.bio/api/tools/opendde.json",
+    "website": "https://github.com/aurekaresearch/OpenDDE",
+    "code": "https://github.com/aurekaresearch/OpenDDE",
+    "licenseSource": "https://github.com/aurekaresearch/OpenDDE/blob/main/LICENSE-OpenDDE-v2.md",
+    "paper": "https://arxiv.org/abs/2607.03787",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.03787",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2026-07-03",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 570,
+   "specs": {
+    "task": "All-atom co-folding: structure prediction, constraint-conditioned co-folding, de novo binder and backbone design",
+    "params": "1,021M (opendde_v2; c_s = c_z = 512)",
+    "checkpoints": "opendde_v2.pt (general-purpose), opendde_v2_co.pt (design-optimized); v1 opendde.pt and opendde_abag.pt still supported",
+    "modalities": "Proteins, nucleic acids, small molecules",
+    "features": "Native trunk distance constraints (site/pair bounds), TFG epitope guidance, masked polymer backbone design (X/N tokens), single-GPU fine-tuning (runner/finetune.py)",
+    "weights": "Yes (Hugging Face aurekaresearch/OpenDDE)",
+    "interface": "Python package/CLI (opendde pred), Docker aurekaresearch/opendde:v2; Python 3.12-3.14, PyTorch 2.12/CUDA 13.0; optional opendde-kernel",
+    "stars": 570,
+    "starsChecked": "2026-12-02"
+   }
+  },
+  {
+   "id": "profluent-design-studio",
+   "slug": "profluent-design-studio",
+   "name": "Profluent Design Studio",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "platforms"
+   ],
+   "description": "Profluent's protein-engineering platform ('autopilot'): scientists describe a protein and target properties, provide a sequence, variant data or a family, and the Studio proposes design workflows; lab results post-train Profluent's models (an improved unreleased ProGen plus STOMP multi-objective alignment) for the next round. Invitation-only research preview.",
+   "tags": [
+    "protein-engineering",
+    "protein-language-model",
+    "post-training",
+    "lab-in-the-loop",
+    "platform"
+   ],
+   "license": "Proprietary (Hosted proprietary platform; models not released; research preview by request with credits)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Hosted proprietary platform; models not released; research preview by request with credits",
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/profluent-design-studio/",
+    "markdown": "https://toolome.bio/tools/profluent-design-studio.md",
+    "json": "https://toolome.bio/api/tools/profluent-design-studio.json",
+    "website": "https://studio.profluent.bio/",
+    "code": null,
+    "licenseSource": "https://studio.profluent.bio/",
+    "paper": "https://www.profluent.bio/2026-optimization-preprint",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.profluent.bio/2026-optimization-preprint",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "models": "Improved unreleased ProGen trained on the Profluent Protein Atlas, post-trained on lab measurements with STOMP (arXiv 2604.13175)",
+    "input": "Natural-language project description plus protein sequence, optional table of measured variants, or family sequences",
+    "workflows": "De novo family generation, multi-round multi-property optimization, fold/screen/rank variants",
+    "access": "Invitation-only research preview (request access at studio.profluent.bio)"
+   }
+  },
+  {
+   "id": "artios",
+   "slug": "artios",
+   "name": "Artios",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Two-stage de novo enzyme and ligand-binding protein design system from Ligo Biosciences: ArtiosBackbone, an all-atom EDM diffusion model that scaffolds a protein backbone together with its ligand around an atom-level active-site motif, and ArtiosPotts, a ligand-aware Potts-model sequence designer whose explicit energy can be steered at sampling time without retraining.",
+   "tags": [
+    "protein-design",
+    "enzyme-design",
+    "de-novo-design",
+    "diffusion",
+    "ligand-binding",
+    "sequence-design"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub Ligo-Biosciences/artios; derivative of Protenix, see NOTICE); weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts); pinned CCD snapshot distributed as the Ligo-Biosciences/Artios-CCD dataset)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts)",
+   "licenseNote": "Code Apache-2.0 (GitHub Ligo-Biosciences/artios; derivative of Protenix, see NOTICE); weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts); pinned CCD snapshot distributed as the Ligo-Biosciences/Artios-CCD dataset",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/artios/",
+    "markdown": "https://toolome.bio/tools/artios.md",
+    "json": "https://toolome.bio/api/tools/artios.json",
+    "website": "https://github.com/Ligo-Biosciences/artios",
+    "code": "https://github.com/Ligo-Biosciences/artios",
+    "licenseSource": "https://api.github.com/repos/Ligo-Biosciences/artios; https://huggingface.co/api/models/Ligo-Biosciences/ArtiosBackbone; https://huggingface.co/api/models/Ligo-Biosciences/ArtiosPotts",
+    "paper": "https://papers.ligo.bio/artios",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://papers.ligo.bio/artios",
+    "doi": null,
+    "venue": "Ligo Biosciences research preview",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-28",
+    "lastChecked": "2026-11-28",
+    "released": "2026-11-27",
+    "firstReleased": "2026-10-22",
+    "lastModified": "2026-11-28"
+   },
+   "archived": false,
+   "githubStars": 9,
+   "specs": {
+    "task": "All-atom motif scaffolding around catalytic/binding sites with ligands, plus ligand-aware sequence design and scoring of protein-ligand complexes",
+    "architecture": "ArtiosBackbone: all-atom EDM diffusion model (derived from Protenix) generating backbone plus ligand coordinates; ArtiosPotts: Potts model on an MPNN-style GNN encoder over a single protein-ligand-motif graph, sampled from an explicit energy with optional added terms",
+    "input": "Active-site motif CIF plus ligand definitions (JSON) for scaffolding; backbone NPZ or any PDB/mmCIF structure for sequence design",
+    "output": "Backbone structures (NPZ/CIF), designed sequences (FASTA) with Potts energies, per-residue energies, and exported Potts parameters (h, J, neighbour graph)",
+    "weights": "Yes (Apache-2.0 on Hugging Face, ~1.1 GB downloaded on first use; wwPDB CCD snapshot ~550 MB)",
+    "gpu": "CUDA GPU used automatically when available; CPU supported (Apple MPS not supported)",
+    "interface": "artios command line (scaffold / design / score / params) and Python API; pip/uv install from PyPI",
+    "stars": 9,
+    "starsChecked": "2026-11-28"
+   }
+  },
+  {
+   "id": "prodit",
+   "slug": "prodit",
+   "name": "ProDiT",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Multimodal diffusion transformer (ProDiT) that jointly generates protein sequence (discrete diffusion) and structure (continuous diffusion), conditioned on Gene Ontology molecular-function terms, with a multistate sampling protocol for designing proteins with multiple functional states (e.g. allosterically deactivatable active sites).",
+   "tags": [
+    "protein-design",
+    "de-novo-design",
+    "diffusion",
+    "function-conditioning",
+    "multistate"
+   ],
+   "license": "MIT (Code MIT (GitHub bjing2016/ProDiT); 576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo",
+   "licenseNote": "Code MIT (GitHub bjing2016/ProDiT); 576M and 321M checkpoints distributed as .ckpt files on Google Cloud Storage, with no separate weights license stated in the repo",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/prodit/",
+    "markdown": "https://toolome.bio/tools/prodit.md",
+    "json": "https://toolome.bio/api/tools/prodit.json",
+    "website": "https://github.com/bjing2016/ProDiT",
+    "code": "https://github.com/bjing2016/ProDiT",
+    "licenseSource": "https://api.github.com/repos/bjing2016/ProDiT",
+    "paper": "https://www.nature.com/articles/s42256-026-01329-2",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s42256-026-01329-2",
+    "doi": null,
+    "venue": "Nature Machine Intelligence",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-27",
+    "lastChecked": "2026-11-27",
+    "released": "2026-11-27",
+    "firstReleased": "2025-09-04",
+    "lastModified": "2026-11-27"
+   },
+   "archived": false,
+   "githubStars": 25,
+   "specs": {
+    "task": "De novo protein generation (sequence+structure co-design), GO-function-conditioned generation, and multistate scaffolding",
+    "architecture": "Multimodal diffusion transformer combining discrete diffusion over amino-acid tokens and continuous diffusion over 3D coordinates; released at 576M and 321M parameters",
+    "input": "Length and optional conditioning: Gene Ontology molecular-function term(s) or multistate design objective / motif",
+    "output": "Generated protein sequences with matching 3D structures predicted to satisfy the specified function or multistate behavior",
+    "weights": "Yes (576M.ckpt and 321M.ckpt on Google Cloud Storage)",
+    "gpu": "NVIDIA GPU required (inference configs assume 8 GPUs, adjustable)",
+    "stars": 25,
+    "starsChecked": "2026-11-27"
+   }
+  },
+  {
+   "id": "bioreason-pro-2",
+   "slug": "bioreason-pro-2",
+   "name": "BioReason-Pro 2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Multimodal reasoning LLM (Qwen3.5-9B with frozen ESM3 protein encoder) that predicts protein function, writing a reasoning trace, function summary and Gene Ontology terms.",
+   "tags": [
+    "protein-function",
+    "llm",
+    "reasoning",
+    "gene-ontology",
+    "multimodal"
+   ],
+   "license": "MIT (Code MIT (GitHub API); weights OpenMDW-1.1, incl. commercial use per model card; Qwen3.5-9B backbone Apache-2.0; ESM3 open small encoder downloaded separately)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights OpenMDW-1.1, incl. commercial use per model card",
+   "licenseNote": "Code MIT (GitHub API); weights OpenMDW-1.1, incl. commercial use per model card; Qwen3.5-9B backbone Apache-2.0; ESM3 open small encoder downloaded separately",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bioreason-pro-2/",
+    "markdown": "https://toolome.bio/tools/bioreason-pro-2.md",
+    "json": "https://toolome.bio/api/tools/bioreason-pro-2.json",
+    "website": "https://huggingface.co/nvidia/BioReason-Pro-2-9B-RL",
+    "code": "https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2",
+    "licenseSource": "https://huggingface.co/nvidia/BioReason-Pro-2-9B-RL",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-25",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-24",
+    "firstReleased": "2026-11-24",
+    "lastModified": "2026-11-25"
+   },
+   "archived": false,
+   "githubStars": 8,
+   "specs": {
+    "params": "~9B (Qwen3.5-9B backbone; ESM3 encoder separate)",
+    "architecture": "Qwen3.5-9B LLM + frozen ESM3 (layer 37) protein embeddings + GO graph encoder; prompt carries GO-GPT predictions, organism, partners, optional InterPro features and structure",
+    "training": "SFT on 272,688 reasoning traces, then GRPO with an LLM-judge reward (RL checkpoint)",
+    "input": "Protein sequence (first 2,000 residues), organism; optional partners, PDB/mmCIF structure, InterPro features",
+    "output": "Reasoning trace, function summary, InterPro entries, GO terms, hypothesized interaction partners",
+    "weights": "Yes (nvidia/BioReason-Pro-2-9B-SFT and -RL on Hugging Face)",
+    "stars": 8,
+    "starsChecked": "2026-11-25",
+    "task": "Protein function prediction: reasoning trace, function summary, GO terms, interaction partners",
+    "modalities": "Protein sequence (ESM3 embeddings), optional structure (PDB/mmCIF), text context (organism, GO-GPT predictions, partners, InterPro features)",
+    "gpu": "One CUDA GPU; inference fits one 80 GB card",
+    "interface": "predict.py and evaluation scripts (vLLM)"
+   }
+  },
+  {
+   "id": "deva",
+   "slug": "deva",
+   "name": "dEVA",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Design by EVolutionary Algorithm: multi-objective genetic-algorithm protein design that scores sequence proposals on several objectives (e.g. LigandMPNN sequence likelihood plus Metal3D-Cat catalytic-metal probability) and returns the Pareto front; used for zero-shot design of a de novo dizinc metalloenzyme without a natural template.",
+   "tags": [
+    "protein-design",
+    "enzyme-design",
+    "metalloprotein",
+    "genetic-algorithm",
+    "ligandmpnn"
+   ],
+   "license": "MIT (code MIT (GitHub gelnesr/dEVA and ProteinDesignLab/dEVA); Metal3D-Cat checkpoint licensing not stated in fetched sources)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "code MIT (GitHub gelnesr/dEVA and ProteinDesignLab/dEVA); Metal3D-Cat checkpoint licensing not stated in fetched sources",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deva/",
+    "markdown": "https://toolome.bio/tools/deva.md",
+    "json": "https://toolome.bio/api/tools/deva.json",
+    "website": "https://github.com/gelnesr/dEVA",
+    "code": "https://github.com/gelnesr/dEVA",
+    "licenseSource": "https://api.github.com/repos/gelnesr/dEVA",
+    "paper": "https://www.science.org/doi/10.1126/science.aej3009",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.aej3009",
+    "doi": null,
+    "venue": "Science",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-20",
+    "lastChecked": "2026-11-20",
+    "released": "2026-11-19",
+    "firstReleased": null,
+    "lastModified": "2026-11-20"
+   },
+   "archived": false,
+   "githubStars": 28,
+   "specs": {
+    "task": "Multi-objective sequence design on a fixed or flexible backbone; any sequence/structure score can be an objective",
+    "interface": "Python CLI (python run.py -c config.yml --models seq_model …)",
+    "stars": 28,
+    "starsChecked": "2026-11-20"
+   }
+  },
+  {
+   "id": "llm-bioseq-probe",
+   "slug": "llm-bioseq-probe",
+   "name": "LLM-bioseq-probe",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "API-based probe for protein and DNA sequences in LLM training data: next-amino-acid accuracy on 668 little-studied DUF-family proteins versus residue-shuffled controls, with test sets, all replies and a CLI.",
+   "tags": [
+    "benchmark",
+    "protein-language-models",
+    "llm-evaluation",
+    "training-data",
+    "dna"
+   ],
+   "license": "MIT (Code, test sets and model outputs under MIT (LICENSE, Copyright 2026 Xinming Tu); no model weights involved)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "no model weights involved",
+   "licenseNote": "Code, test sets and model outputs under MIT (LICENSE, Copyright 2026 Xinming Tu); no model weights involved",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/llm-bioseq-probe/",
+    "markdown": "https://toolome.bio/tools/llm-bioseq-probe.md",
+    "json": "https://toolome.bio/api/tools/llm-bioseq-probe.json",
+    "website": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+    "code": "https://github.com/XinmingTu/LLM-bioseq-probe",
+    "licenseSource": "https://raw.githubusercontent.com/XinmingTu/LLM-bioseq-probe/main/LICENSE",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-18",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-17",
+    "firstReleased": "2026-11-17",
+    "lastModified": "2026-11-18"
+   },
+   "archived": false,
+   "githubStars": 9,
+   "specs": {
+    "size": "668 proteins from 167 DUF Pfam families (5 cuts each, 6,680 questions with shuffled controls); 257 families in the extended family-size set",
+    "scoring": "Next-amino-acid accuracy on real minus residue-shuffled sequences (percentage-point gap, 95% CI)",
+    "results": "Claude Fable 5.2 54.1% vs 9.0% (+45.1); Claude Opus 5.5 +27.4; GPT, Gemini and 7 open-weight models +2.9 or less; ProGen3-3B +32.5, ESM-2 650M +7.0",
+    "access": "GitHub repo (TSV test sets, gzipped JSONL replies); probe-model CLI for Anthropic, OpenAI, Gemini, Fireworks APIs",
+    "stars": 9,
+    "starsChecked": "2026-11-18"
+   }
+  },
+  {
+   "id": "frontierbioml",
+   "slug": "frontierbioml",
+   "name": "FrontierBioML",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "protein"
+   ],
+   "description": "Valen Labs benchmark of 25 long-horizon ML tasks in computational biology (antibody development, protein engineering, structural biology, binder design, functional genomics): an agent works offline for up to ~6 hours, submits a prediction script, and is scored on held-out experimental data.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "antibody",
+    "protein-design",
+    "functional-genomics"
+   ],
+   "license": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/frontierbioml/",
+    "markdown": "https://toolome.bio/tools/frontierbioml.md",
+    "json": "https://toolome.bio/api/tools/frontierbioml.json",
+    "website": "https://www.frontierbioml.com/",
+    "code": null,
+    "licenseSource": "https://hub.harborframework.com/datasets/valenlabs/frontierbioml",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-14",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-12",
+    "firstReleased": "2026-11-12",
+    "lastModified": "2026-11-14"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "25 tasks (4 public preview tasks: t01, t09, t22, t25)",
+    "scoring": "0-100 per task, rescaled between a simple baseline and a perfect answer; script run twice in a grading sandbox on held-out data",
+    "environment": "Offline sandbox, 4-32 CPUs, no GPU, ~6 h wall clock",
+    "access": "Leaderboard at frontierbioml.com; preview tasks via harbor run -d valenlabs/frontierbioml and Prime Intellect Environment Hub"
+   }
+  },
+  {
+   "id": "tmol",
+   "slug": "tmol",
+   "name": "tmol",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "GPU-native PyTorch implementation of the Rosetta energy function (RosettaGenFF): batched, differentiable all-atom scoring, packing, minimization and FastRelax for proteins, nucleic acids and ligands, usable as a reward in generative design.",
+   "tags": [
+    "energy-function",
+    "rosetta",
+    "differentiable",
+    "pytorch",
+    "protein-design"
+   ],
+   "license": "BSD-3-Clause (code BSD-3-Clause (GitHub license and PyPI metadata); no separate learned model weights (parameterized Rosetta energy function))",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": "no separate learned model weights (parameterized Rosetta energy function)",
+   "licenseNote": "code BSD-3-Clause (GitHub license and PyPI metadata); no separate learned model weights (parameterized Rosetta energy function)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tmol/",
+    "markdown": "https://toolome.bio/tools/tmol.md",
+    "json": "https://toolome.bio/api/tools/tmol.json",
+    "website": "https://rosettacommons.github.io/tmol/",
+    "code": "https://github.com/RosettaCommons/tmol",
+    "licenseSource": "https://api.github.com/repos/RosettaCommons/tmol",
+    "paper": "https://arxiv.org/abs/2611.21857",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.21857",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-19",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-11",
+    "firstReleased": null,
+    "lastModified": "2026-11-19"
+   },
+   "archived": false,
+   "githubStars": 166,
+   "specs": {
+    "task": "All-atom scoring (beta2016 / RosettaGenFF), side-chain packing, Cartesian/torsion minimization, FastRelax, gradients through coordinates",
+    "interface": "Python package (pip install tmol; tmol[cu12] / tmol[cu13] for CUDA), Colab tutorial notebooks",
+    "gpu": "Optional: CPU (incl. Apple silicon) or NVIDIA CUDA 12/13; Python 3.12+, PyTorch 2.11+",
+    "performance": "Up to 362-fold batched throughput increase (authors' benchmark)",
+    "stars": 166,
+    "starsChecked": "2026-11-19"
+   }
+  },
+  {
+   "id": "novaatom-lite",
+   "slug": "novaatom-lite",
+   "name": "NovaAtom-Lite",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Geodesic Intelligence all-atom structure predictor for proteins, DNA, RNA and small-molecule ligands, with pLDDT, PAE and ipTM confidence; strongest on antibody–antigen and protein–ligand interfaces, available through the Geodesic API and the NovaDDE web platform.",
+   "tags": [
+    "co-folding",
+    "all-atom",
+    "antibody",
+    "proprietary"
+   ],
+   "license": "Proprietary (Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API",
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/novaatom-lite/",
+    "markdown": "https://toolome.bio/tools/novaatom-lite.md",
+    "json": "https://toolome.bio/api/tools/novaatom-lite.json",
+    "website": "https://www.geodesiclab.com/models/novaatom",
+    "code": null,
+    "licenseSource": "https://www.geodesiclab.com/pricing",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-11",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-10",
+    "firstReleased": "2026-11-10",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "All-atom biomolecular structure prediction (protein, DNA, RNA, ligands, metals/ions), with cyclic/covalent bonds and contact/pocket hints",
+    "representation": "Pairformer trunk with recycling plus atom-level diffusion; reads sequence, MSAs and optional templates",
+    "weights": "Not released (API and NovaDDE web platform only)",
+    "trainingCutoff": "2021-09-30 (same as AlphaFold 3)"
+   }
+  },
+  {
+   "id": "oridynamics",
+   "slug": "oridynamics",
+   "name": "OriDynamics",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Generative model that samples all-atom conformational ensembles for protein monomers, protein–ligand complexes and protein–protein assemblies, from sequences plus MSAs (an input structure is optional; a Protenix cofolding backbone predicts one).",
+   "tags": [
+    "dynamics",
+    "ensembles",
+    "generative",
+    "protein-ligand",
+    "protein-protein"
+   ],
+   "license": "Apache-2.0 (Inference code Apache-2.0 (GitHub); checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0; the Protenix cofolding backbone and CCD files keep their own upstream terms)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0",
+   "licenseNote": "Inference code Apache-2.0 (GitHub); checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0; the Protenix cofolding backbone and CCD files keep their own upstream terms",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/oridynamics/",
+    "markdown": "https://toolome.bio/tools/oridynamics.md",
+    "json": "https://toolome.bio/api/tools/oridynamics.json",
+    "website": "https://github.com/LG-FrontierAI/oridynamics",
+    "code": "https://github.com/LG-FrontierAI/oridynamics",
+    "licenseSource": "https://huggingface.co/LG-FrontierAI/oridynamics",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-13",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-09",
+    "firstReleased": "2026-11-09",
+    "lastModified": "2026-11-13"
+   },
+   "archived": false,
+   "githubStars": 16,
+   "specs": {
+    "task": "All-atom conformational ensemble generation for protein monomers, protein–ligand and protein–protein complexes, including alternative functional states and ligand-dissociation configurations",
+    "representation": "Latent ensemble decomposition: latent flow in a compact structural autoencoder space for broad exploration, then local all-atom coordinate refinement; input protein sequences with MSAs, ligands by CCD, SMILES or file",
+    "weights": "Released on Hugging Face (LG-FrontierAI/oridynamics: ae.ckpt, oridynamics.ckpt), Apache-2.0",
+    "stars": 16,
+    "starsChecked": "2026-11-13"
+   }
+  },
+  {
+   "id": "rexzyme",
+   "slug": "rexzyme",
+   "name": "REXzyme",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Reaction-to-enzyme translation model (Efficient T5, ~770M) that generates amino-acid sequences from a user-specified chemical reaction in SMILES; Colab notebook for inference.",
+   "tags": [
+    "enzyme-design",
+    "generative",
+    "reaction-conditioned",
+    "protein-language-model"
+   ],
+   "license": "Apache-2.0 (model card and weights Apache-2.0 on Hugging Face)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model card and weights Apache-2.0 on Hugging Face",
+   "licenseNote": "model card and weights Apache-2.0 on Hugging Face",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rexzyme/",
+    "markdown": "https://toolome.bio/tools/rexzyme.md",
+    "json": "https://toolome.bio/api/tools/rexzyme.json",
+    "website": "https://huggingface.co/AI4PD/REXzyme",
+    "code": null,
+    "licenseSource": "https://huggingface.co/AI4PD/REXzyme/raw/main/README.md",
+    "paper": "https://www.biorxiv.org/content/10.64898/2026.11.04.764151v1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764151v1",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-06",
+    "lastChecked": "2026-12-02",
+    "released": "2026-11-05",
+    "firstReleased": "2023-05-19",
+    "lastModified": "2026-11-06"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Reaction-conditioned enzyme sequence generation (SMILES reaction -> AA sequence)",
+    "params": "~770M (Efficient T5 Large, 48 layers, d_model 1024)",
+    "interface": "Hugging Face Transformers; Google Colab notebook",
+    "weights": "Yes (Hugging Face AI4PD/REXzyme checkpoints)",
+    "training": "RHEA reaction–enzyme pairs (card cites ~20.9M pairs / 16,011 unique reactions)"
+   }
+  },
+  {
+   "id": "hyinv",
+   "slug": "hyinv",
+   "name": "HyInv (Tencent Hyra)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "Tiny 1.96M-parameter ProteinMPNN-style inverse-folding model (backbone to sequence) trained with structure-reward RL by Tencent's Hyra 2.0 agent; CPU/GPU, fixed-position design, fused Triton fast path.",
+   "tags": [
+    "inverse-folding",
+    "design",
+    "reinforcement-learning"
+   ],
+   "license": "MIT (code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "bundled weights ship in the MIT-licensed package",
+   "licenseNote": "code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hyinv/",
+    "markdown": "https://toolome.bio/tools/hyinv.md",
+    "json": "https://toolome.bio/api/tools/hyinv.json",
+    "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyinv",
+    "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+    "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyinv/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-02",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-11-02",
+    "lastModified": "2026-11-02"
+   },
+   "archived": false,
+   "githubStars": 177,
+   "specs": {
+    "task": "Inverse folding (sequence design)",
+    "parameters": "1.96M",
+    "weights": "Yes (in repo, 7.8 MB safetensors)",
+    "interface": "CLI and Python package",
+    "modalities": "Protein backbone (N, CA, C, O), single or multiple chains",
+    "stars": 177,
+    "starsChecked": "2026-11-02",
+    "gpu": "Optional (runs on CPU or GPU)"
+   }
+  },
+  {
+   "id": "hyplm-flash",
+   "slug": "hyplm-flash",
+   "name": "HyPLM-Flash (Tencent Hyra)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "650M-parameter protein language model trained by Tencent's Hyra 2.0 agent, with an INT8 engine embedding ~130k residues/s on one H20; ProteinGym zero-shot Spearman 0.409, tied with ESM-2 650M and ESM C 600M.",
+   "tags": [
+    "protein-language-model",
+    "embeddings",
+    "variant-effect"
+   ],
+   "license": "MIT (code MIT; FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated; repo-level license Apache-2.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated",
+   "licenseNote": "code MIT; FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated; repo-level license Apache-2.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hyplm-flash/",
+    "markdown": "https://toolome.bio/tools/hyplm-flash.md",
+    "json": "https://toolome.bio/api/tools/hyplm-flash.json",
+    "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyplm_flash",
+    "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+    "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyplm_flash/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-02",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-11-02",
+    "lastModified": "2026-11-02"
+   },
+   "archived": false,
+   "githubStars": 177,
+   "specs": {
+    "task": "Protein embeddings, masked-LM zero-shot mutation scoring",
+    "parameters": "650M",
+    "weights": "Yes (GitHub Release)",
+    "interface": "Python package and CLI; CUDA GPU required",
+    "maxLength": "8,190 residues",
+    "stars": 177,
+    "starsChecked": "2026-11-02",
+    "modalities": "Protein sequence",
+    "msa": "No (single sequence)",
+    "gpu": "CUDA GPU required (Hopper such as H20/H100 recommended)"
+   }
+  },
+  {
+   "id": "mol-1",
+   "slug": "mol-1",
+   "name": "Mol-1",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Molence Bio's open all-atom structure prediction model, derived from Protenix, for protein, nucleic acid, ligand and ion complexes, tuned for antibody–antigen, protein–ligand and peptide accuracy, with fine-tuning code.",
+   "tags": [
+    "structure",
+    "co-folding",
+    "antibody"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+   "licenseNote": "Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mol-1/",
+    "markdown": "https://toolome.bio/tools/mol-1.md",
+    "json": "https://toolome.bio/api/tools/mol-1.json",
+    "website": "https://github.com/molence/Mol-1",
+    "code": "https://github.com/molence/Mol-1",
+    "licenseSource": "https://github.com/molence/Mol-1#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-28",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-27",
+    "firstReleased": "2026-10-27",
+    "lastModified": "2026-10-28"
+   },
+   "archived": false,
+   "githubStars": 136,
+   "specs": {
+    "task": "All-atom biomolecular complex structure prediction (AlphaFold 3-style co-folding)",
+    "modalities": "Protein, DNA, RNA, ligand, ion, covalent bonds and modifications",
+    "msa": "Yes (ColabFold MMseqs2 protein MSA; optional HMMER templates and RNA MSA)",
+    "interface": "CLI (mol pred), Python package, Web (Molence Lab)",
+    "weights": "Yes (mol-1-base checkpoint, 2.2 GB)",
+    "code": "Derived from ByteDance Protenix; fine-tuning scripts included",
+    "stars": 136,
+    "starsChecked": "2026-10-28"
+   }
+  },
+  {
+   "id": "pinal",
+   "slug": "pinal",
+   "name": "Pinal",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Westlake University model that designs protein sequences from a natural-language description: a text-to-structure model (T2struc) proposes structure tokens, then SaProt-T writes the sequence.",
+   "tags": [
+    "protein-design",
+    "text-to-protein",
+    "protein-language-model"
+   ],
+   "license": "Apache-2.0 (code Apache-2.0 (GitHub LICENSE))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "code Apache-2.0 (GitHub LICENSE)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pinal/",
+    "markdown": "https://toolome.bio/tools/pinal.md",
+    "json": "https://toolome.bio/api/tools/pinal.json",
+    "website": "https://github.com/westlake-repl/Denovo-Pinal",
+    "code": "https://github.com/westlake-repl/Denovo-Pinal",
+    "licenseSource": "https://github.com/westlake-repl/Denovo-Pinal",
+    "paper": "https://doi.org/10.1038/s41586-026-11205-z",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11205-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11205-z",
+    "doi": "10.1038/s41586-026-11205-z",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-23",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-21",
+    "firstReleased": "2025-01-08",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 138,
+   "specs": {
+    "task": "Protein sequence design from natural-language instructions",
+    "params": "16B (T2struc-15B + SaProt-T 760M); 1.2B variant available",
+    "interface": "Python API, web server",
+    "weights": "Yes (Hugging Face westlake-repl/Pinal)",
+    "stars": 138,
+    "starsChecked": "2026-10-23"
+   }
+  },
+  {
+   "id": "bioemu2",
+   "slug": "bioemu2",
+   "name": "BioEmu2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Foundation model for biomolecular structure and dynamics: structure prediction, equilibrium ensemble sampling and time-lagged trajectory generation for proteins, nucleic acids and ligands.",
+   "tags": [
+    "dynamics",
+    "ensembles",
+    "generative",
+    "structure-prediction"
+   ],
+   "license": "MIT (code and bioemu2-preview weights MIT (README and Hugging Face model card))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "code and bioemu2-preview weights MIT (README and Hugging Face model card)",
+   "licenseNote": "code and bioemu2-preview weights MIT (README and Hugging Face model card)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bioemu2/",
+    "markdown": "https://toolome.bio/tools/bioemu2.md",
+    "json": "https://toolome.bio/api/tools/bioemu2.json",
+    "website": "https://github.com/microsoft/bioemu2",
+    "code": "https://github.com/microsoft/bioemu2",
+    "licenseSource": "https://github.com/microsoft/bioemu2#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-20",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-10-20",
+    "lastModified": "2026-10-20"
+   },
+   "archived": false,
+   "githubStars": 249,
+   "specs": {
+    "task": "Structure prediction, equilibrium sampling, trajectory propagation, steering",
+    "modalities": "Proteins, nucleic acids, ligands and other chemical components",
+    "weights": "Yes (bioemu2-preview, Hugging Face)",
+    "gpu": "Linux + NVIDIA GPU (compute capability 7.0+)",
+    "interface": "Package, CLI",
+    "stars": 249,
+    "starsChecked": "2026-10-20"
+   }
+  },
+  {
+   "id": "recamplify",
+   "slug": "recamplify",
+   "name": "recAMPLIFY",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Chandar Lab's recursive masked protein language model: a weight-tied recurrent core refines residue embeddings over several cycles, so you can spend more compute per sequence at inference without adding parameters.",
+   "tags": [
+    "protein-language-model",
+    "embeddings",
+    "recursive-transformer"
+   ],
+   "license": "MIT (MIT (Hugging Face model card; AMPLIFY GitHub repo))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "MIT (Hugging Face model card; AMPLIFY GitHub repo)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/recamplify/",
+    "markdown": "https://toolome.bio/tools/recamplify.md",
+    "json": "https://toolome.bio/api/tools/recamplify.json",
+    "website": "https://huggingface.co/chandar-lab/recamplify",
+    "code": "https://github.com/chandar-lab/AMPLIFY",
+    "licenseSource": "https://huggingface.co/chandar-lab/recamplify",
+    "paper": "https://arxiv.org/abs/2610.26747",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.26747",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-26",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-19",
+    "firstReleased": "2026-10-19",
+    "lastModified": "2026-10-26"
+   },
+   "archived": false,
+   "githubStars": 136,
+   "specs": {
+    "task": "Masked protein language modeling and residue embeddings",
+    "params": "133M-155M (recAMPLIFY variants); AMPLIFY baselines 118M/354M",
+    "interface": "Transformers (trust_remote_code)",
+    "weights": "Yes (Hugging Face chandar-lab/recamplify, 11 checkpoints)",
+    "stars": 136,
+    "starsChecked": "2026-10-26",
+    "code": "recamplify branch of chandar-lab/AMPLIFY"
+   }
+  },
+  {
+   "id": "rfd4-proteina",
+   "slug": "rfd4-proteina",
+   "name": "RFD4-Proteina",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Flow-matching model from the Baker lab and NVIDIA that co-designs protein sequence and all-atom structure, covering binders, antibodies, enzymes and small-molecule pockets, with reward-guided search.",
+   "tags": [
+    "protein-design",
+    "flow-matching",
+    "all-atom",
+    "antibody"
+   ],
+   "license": "BSD-3-Clause (code BSD-3-Clause; Hugging Face weights BSD-3-Clause)",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": "Hugging Face weights BSD-3-Clause",
+   "licenseNote": "code BSD-3-Clause; Hugging Face weights BSD-3-Clause",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rfd4-proteina/",
+    "markdown": "https://toolome.bio/tools/rfd4-proteina.md",
+    "json": "https://toolome.bio/api/tools/rfd4-proteina.json",
+    "website": "https://rfd4-proteina.org/",
+    "code": "https://github.com/RosettaCommons/RFD4-Proteina",
+    "licenseSource": "https://huggingface.co/nvidia/RFD4-Proteina",
+    "paper": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-22",
+    "lastChecked": "2026-11-30",
+    "released": null,
+    "firstReleased": "2026-10-19",
+    "lastModified": "2026-11-16"
+   },
+   "archived": false,
+   "githubStars": 333,
+   "specs": {
+    "task": "Monomers, protein/DNA binders, antibodies and nanobodies, enzymes, motif scaffolding, small-molecule binders, partial diffusion, inverse folding",
+    "params": "~436M",
+    "interface": "Package (pip install rfd4-proteina), CLI, Python API, Hugging Face Diffusers, NVIDIA NIM",
+    "gpu": "NVIDIA GPU, CUDA 12/13, Linux",
+    "stars": 333,
+    "starsChecked": "2026-10-22",
+    "weights": "Yes (Hugging Face nvidia/RFD4-Proteina)",
+    "modalities": "Proteins, nucleic acids, small molecules (unified autoencoder)"
+   }
+  },
+  {
+   "id": "prompteina",
+   "slug": "prompteina",
+   "name": "Prompteina",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Text-to-structure all-atom protein design: generate monomers and binders from natural-language prompts.",
+   "tags": [
+    "text-conditioned",
+    "binder-design"
+   ],
+   "license": "Apache-2.0 (code; NVIDIA Open Model License weights)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "NVIDIA Open Model License weights",
+   "licenseNote": "code; NVIDIA Open Model License weights",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/prompteina/",
+    "markdown": "https://toolome.bio/tools/prompteina.md",
+    "json": "https://toolome.bio/api/tools/prompteina.json",
+    "website": "https://github.com/jleechung/prompteina",
+    "code": "https://github.com/jleechung/prompteina",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2610.13917",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2610.13917",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-09",
+    "firstReleased": "2026-10-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 55,
+   "specs": {
+    "task": "Text-to-structure design (monomers, binders)",
+    "weights": "Yes (Hugging Face)",
+    "gpu": "~32 GB GPU memory",
+    "stars": 55,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphaprotein-novo",
+   "slug": "alphaprotein-novo",
+   "name": "AlphaProtein Novo",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Google DeepMind diffusion pipeline for de novo enzyme design via catalytic motif scaffolding.",
+   "tags": [
+    "enzyme-design",
+    "diffusion"
+   ],
+   "license": "Apache-2.0 (code; non-commercial weights)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": null,
+   "licenseWeights": "Apache-2.0 (non-commercial weights)",
+   "licenseNote": "code; non-commercial weights",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphaprotein-novo/",
+    "markdown": "https://toolome.bio/tools/alphaprotein-novo.md",
+    "json": "https://toolome.bio/api/tools/alphaprotein-novo.json",
+    "website": "https://github.com/google-deepmind/alphaprotein-novo",
+    "code": "https://github.com/google-deepmind/alphaprotein-novo",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-02",
+    "released": "2026-10-05",
+    "firstReleased": "2026-10-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 296,
+   "specs": {
+    "task": "Enzyme design (catalytic motif scaffolding)",
+    "modalities": "Protein + ligand context",
+    "stars": 296,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "weights": "Separate download under weights terms of use",
+    "gpu": "JAX with CUDA 12 (CPU possible)"
+   }
+  },
+  {
+   "id": "torchx",
+   "slug": "torchx",
+   "name": "TorchX",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Changping Lab × Huawei NPU-native all-atom biomolecular model suite: TorchFold (antibody–antigen), TorchScore and TorchCraft (design); MIT weights + training data.",
+   "tags": [
+    "antibody",
+    "all-atom",
+    "npu"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "MIT",
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/torchx/",
+    "markdown": "https://toolome.bio/tools/torchx.md",
+    "json": "https://toolome.bio/api/tools/torchx.json",
+    "website": "https://laoyaoba.com/n/1110147",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-09-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "weights": "Yes (MIT)",
+    "gpu": "Native Huawei Ascend NPU",
+    "task": "Antibody–antigen structure prediction (TorchFold), scoring (TorchScore), design (TorchCraft)",
+    "modalities": "All-atom: miniproteins, VHH, cyclic peptides, small-molecule pockets"
+   }
+  },
+  {
+   "id": "esmfold2-esmc-biohub",
+   "slug": "esmfold2-esmc-biohub",
+   "name": "ESMFold2 & ESMC (Biohub)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Biohub's protein 'world model': ESMC language model (~2.8B sequences), ESMFold2 complex structure prediction/design, and ESM Atlas (6.8B sequences).",
+   "tags": [
+    "protein-language-model",
+    "structure-prediction",
+    "binder-design"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/esmfold2-esmc-biohub/",
+    "markdown": "https://toolome.bio/tools/esmfold2-esmc-biohub.md",
+    "json": "https://toolome.bio/api/tools/esmfold2-esmc-biohub.json",
+    "website": "https://biohub.ai/esm/protein/",
+    "code": "https://github.com/Biohub/esm",
+    "licenseSource": "https://huggingface.co/biohub/esmc-300m-2024-12",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-05-27",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 2993,
+   "specs": {
+    "task": "Structure prediction, design, embeddings",
+    "msa": "No",
+    "modalities": "Sequence → all-atom 3D structure, incl. complexes",
+    "weights": "Yes (Hugging Face)",
+    "stars": 2993,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "mimic",
+   "slug": "mimic",
+   "name": "MIMIC",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "rna"
+   ],
+   "description": "Polymathic AI's generative multimodal model of DNA, RNA and protein with structure, splicing, conservation and text tracks. Given any subset of modalities it generates the rest: splicing, inverse folding, binder design.",
+   "tags": [
+    "foundation-model",
+    "multimodal",
+    "generative",
+    "dna-model",
+    "protein-language-model",
+    "rna-structure"
+   ],
+   "license": "MIT (Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights MIT (Hugging Face model card license: mit)",
+   "licenseNote": "Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mimic/",
+    "markdown": "https://toolome.bio/tools/mimic.md",
+    "json": "https://toolome.bio/api/tools/mimic.json",
+    "website": "https://github.com/PolymathicAI/MIMIC",
+    "code": "https://github.com/PolymathicAI/MIMIC",
+    "licenseSource": "https://huggingface.co/polymathic-ai/MIMIC",
+    "paper": "https://arxiv.org/abs/2604.24506",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2604.24506",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "released": "2026-04-28",
+    "firstReleased": "2026-04-28",
+    "lastModified": "2026-12-06"
+   },
+   "archived": false,
+   "githubStars": 47,
+   "specs": {
+    "params": "~1.25B",
+    "architecture": "Encoder-decoder transformer (20-layer encoder and 12-layer decoder, width 1536), split-track multimodal tokens, rotary positions, mixed uni/bidirectional attention, 5 register tokens",
+    "context": "Curriculum-scaled 1k to 10k tokens",
+    "species": "6,000+ organisms (LORE)",
+    "modalities": "26: nucleotide/amino-acid sequence, codons, splice junctions/regions, coding annotation, phyloP conservation, protein structure tokens (ESM3 VQ-VAE), DSSP, SASA, MaSIF surface features, protein abundance, RNA reactivity, natural-language text context",
+    "training": "LORE: 13M RNA transcripts, 15.5M proteins, 4B+ natural-language tokens, 6,000+ organisms",
+    "tasks": "Any-to-any embedding and generation; splicing prediction and design, inverse folding, binder design, RNA reactivity; transfer on PFMBench and mRNABench",
+    "weights": "Yes (Hugging Face polymathic-ai/MIMIC, bfloat16 safetensors)",
+    "interface": "Python package (pip install from GitHub, from mimic import load_pretrained)",
+    "stars": 47,
+    "starsChecked": "2026-12-06"
+   }
+  },
+  {
+   "id": "disco",
+   "slug": "disco",
+   "name": "DISCO",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Diffusion model that co-designs protein sequence and structure conditioned on ligands, DNA or RNA.",
+   "tags": [
+    "diffusion-models",
+    "enzyme-design",
+    "protein-design"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/disco/",
+    "markdown": "https://toolome.bio/tools/disco.md",
+    "json": "https://toolome.bio/api/tools/disco.json",
+    "website": "https://disco-design.github.io/",
+    "code": "https://github.com/DISCO-design/DISCO",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-04-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 221,
+   "specs": {
+    "task": "Sequence-structure co-design, binder design",
+    "modalities": "Protein with ligand/DNA/RNA",
+    "msa": "No",
+    "gpu": "GPU required",
+    "stars": 221,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "isodde",
+   "slug": "isodde",
+   "name": "IsoDDE",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Isomorphic Labs Drug Design Engine: proprietary system predicting protein–ligand and antibody–antigen structures, binding affinity and cryptic pockets beyond AlphaFold 3.",
+   "tags": [
+    "co-folding",
+    "binding-affinity",
+    "proprietary"
+   ],
+   "license": "Proprietary",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/isodde/",
+    "markdown": "https://toolome.bio/tools/isodde.md",
+    "json": "https://toolome.bio/api/tools/isodde.json",
+    "website": "https://www.isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Protein-ligand structure prediction, binding affinity prediction, pocket identification",
+    "representation": "Sequence input; protein–ligand and antibody–antigen complexes",
+    "weights": "Not released (used in Isomorphic Labs programs)"
+   }
+  },
+  {
+   "id": "protein2pam",
+   "slug": "protein2pam",
+   "name": "Protein2PAM",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Profluent's protein language model that predicts a Cas enzyme's PAM specificity from its sequence and guides PAM-engineering of Cas9 variants.",
+   "tags": [
+    "pam",
+    "cas-engineering",
+    "protein-language-model"
+   ],
+   "license": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "PolyForm Noncommercial",
+   "licenseWeights": "CC BY-NC 4.0 (weights)",
+   "licenseNote": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/protein2pam/",
+    "markdown": "https://toolome.bio/tools/protein2pam.md",
+    "json": "https://toolome.bio/api/tools/protein2pam.json",
+    "website": "https://protein2pam.profluent.bio",
+    "code": "https://github.com/Profluent-AI/protein2pam",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-025-02995-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-025-02995-0",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 15,
+   "specs": {
+    "system": "Type I, II and V CRISPR-Cas",
+    "task": "PAM specificity prediction and Cas variant design",
+    "organism": "Any (sequence-based)",
+    "stars": 15,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "bios",
+   "slug": "bios",
+   "name": "BIOS",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "AI scientist from BIO with planning, literature, data-analysis and novelty-detection subagents; hosted at chat.bio.xyz (the earlier open BioAgents framework is archived).",
+   "tags": [
+    "ai-scientist",
+    "literature",
+    "multi-agent"
+   ],
+   "license": "Proprietary",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bios/",
+    "markdown": "https://toolome.bio/tools/bios.md",
+    "json": "https://toolome.bio/api/tools/bios.json",
+    "website": "https://ai.bio.xyz",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-01-28",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "actions": "Literature-search and data-analysis subagents; multi-step research workflows",
+    "wetlab": "Autonomous lab: peptide synthesis box + robotic arm cell assays"
+   }
+  },
+  {
+   "id": "odesign",
+   "slug": "odesign",
+   "name": "ODesign",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "All-atom generative world model for designing proteins, ligands, nucleic acids and cyclic peptides that bind a given target.",
+   "tags": [
+    "protein"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/odesign/",
+    "markdown": "https://toolome.bio/tools/odesign.md",
+    "json": "https://toolome.bio/api/tools/odesign.json",
+    "website": "https://github.com/OTeam-AI4S/ODesign",
+    "code": "https://github.com/OTeam-AI4S/ODesign",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-12-03",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 349,
+   "specs": {
+    "task": "Binder design across molecule types",
+    "modalities": "Protein, small molecule, DNA/RNA, peptides",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU required",
+    "stars": 349,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "boltzgen",
+   "slug": "boltzgen",
+   "name": "BoltzGen",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Open generative model for designing protein and peptide binders against diverse targets.",
+   "tags": [
+    "binder-design",
+    "generative",
+    "open"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/boltzgen/",
+    "markdown": "https://toolome.bio/tools/boltzgen.md",
+    "json": "https://toolome.bio/api/tools/boltzgen.json",
+    "website": "https://github.com/HannesStark/boltzgen",
+    "code": "https://github.com/HannesStark/boltzgen",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-11-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1081,
+   "specs": {
+    "task": "Binder design (protein, peptide)",
+    "weights": "Yes (auto-download)",
+    "gpu": "NVIDIA GPU (CUDA 13 driver for ESMFold2)",
+    "stars": 1081,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "openfold3",
+   "slug": "openfold3",
+   "name": "OpenFold3",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Open-source AlphaFold3-style model predicting structures of proteins, nucleic acids and small-molecule complexes (preview release).",
+   "tags": [
+    "structure-prediction",
+    "co-folding",
+    "all-atom"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/openfold3/",
+    "markdown": "https://toolome.bio/tools/openfold3.md",
+    "json": "https://toolome.bio/api/tools/openfold3.json",
+    "website": "https://github.com/aqlaboratory/openfold-3",
+    "code": "https://github.com/aqlaboratory/openfold-3",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-10-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 897,
+   "specs": {
+    "task": "Biomolecular complex structure prediction",
+    "weights": "Yes (Hugging Face)",
+    "interface": "Package, Docker",
+    "stars": 897,
+    "starsChecked": "2026-10-16",
+    "modalities": "Protein, RNA, DNA, small molecules",
+    "msa": "Yes (ColabFold server or local)",
+    "gpu": "GPU; low-memory mode and multi-GPU"
+   }
+  },
+  {
+   "id": "rfdiffusion3",
+   "slug": "rfdiffusion3",
+   "name": "RFdiffusion3",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "All-atom diffusion model from the Baker lab for designing protein binders to DNA, proteins and small molecules, plus enzymes; ~10x faster than RFdiffusion2.",
+   "tags": [
+    "protein-design",
+    "diffusion",
+    "all-atom"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rfdiffusion3/",
+    "markdown": "https://toolome.bio/tools/rfdiffusion3.md",
+    "json": "https://toolome.bio/api/tools/rfdiffusion3.json",
+    "website": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
+    "code": "https://github.com/RosettaCommons/foundry",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1126/science.aeh2982",
+    "paperDoi": "https://doi.org/10.1126/science.aeh2982"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1126/science.aeh2982",
+    "doi": "10.1126/science.aeh2982",
+    "venue": "Science",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-17",
+    "released": null,
+    "firstReleased": "2025-09-18",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 1003,
+   "specs": {
+    "task": "All-atom protein design",
+    "interface": "Package (foundry)",
+    "weights": "Yes (foundry install base-models)",
+    "stars": 1003,
+    "starsChecked": "2026-10-16",
+    "modalities": "All-atom protein design; nucleic-acid design via extension",
+    "gpu": "CUDA GPU; inference also on Apple Silicon MPS"
+   }
+  },
+  {
+   "id": "la-proteina",
+   "slug": "la-proteina",
+   "name": "La-Proteina",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "NVIDIA latent flow model for joint atomistic protein sequence-structure generation.",
+   "tags": [
+    "design",
+    "flow-matching",
+    "all-atom"
+   ],
+   "license": "Apache-2.0 (code; NVIDIA Open Model License weights)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "NVIDIA Open Model License weights",
+   "licenseNote": "code; NVIDIA Open Model License weights",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/la-proteina/",
+    "markdown": "https://toolome.bio/tools/la-proteina.md",
+    "json": "https://toolome.bio/api/tools/la-proteina.json",
+    "website": "https://github.com/NVIDIA-BioNeMo/la-proteina",
+    "code": "https://github.com/NVIDIA-BioNeMo/la-proteina",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2507.09466",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2507.09466",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-07-13",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 313,
+   "specs": {
+    "task": "Joint sequence–structure (atomistic) generation",
+    "weights": "Yes",
+    "stars": 313,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "modalities": "Protein sequence + all-atom structure (motif scaffolding)"
+   }
+  },
+  {
+   "id": "rfdiffusion2",
+   "slug": "rfdiffusion2",
+   "name": "RFdiffusion2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Atom-level enzyme active-site scaffolding with diffusion, no sequence-position constraints.",
+   "tags": [
+    "enzyme-design",
+    "diffusion",
+    "all-atom"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rfdiffusion2/",
+    "markdown": "https://toolome.bio/tools/rfdiffusion2.md",
+    "json": "https://toolome.bio/api/tools/rfdiffusion2.json",
+    "website": "https://github.com/RosettaCommons/RFdiffusion2",
+    "code": "https://github.com/RosettaCommons/RFdiffusion2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-025-02975-x",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02975-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02975-x",
+    "doi": "10.1038/s41592-025-02975-x",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-04-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 450,
+   "specs": {
+    "task": "Enzyme active-site scaffolding",
+    "weights": "Yes",
+    "stars": 450,
+    "modalities": "Enzyme from functional-group geometry",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "proteina",
+   "slug": "proteina",
+   "name": "Proteina",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "NVIDIA flow-matching model for large-scale protein backbone generation.",
+   "tags": [
+    "design",
+    "flow-matching",
+    "backbone"
+   ],
+   "license": "NVIDIA License (non-commercial)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "NVIDIA License (non-commercial)",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/proteina/",
+    "markdown": "https://toolome.bio/tools/proteina.md",
+    "json": "https://toolome.bio/api/tools/proteina.json",
+    "website": "https://github.com/NVIDIA-BioNeMo/proteina",
+    "code": "https://github.com/NVIDIA-BioNeMo/proteina",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2503.00710",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2503.00710",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-03-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 280,
+   "specs": {
+    "task": "Backbone generation",
+    "weights": "Yes (NVIDIA non-commercial)",
+    "stars": 280,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "modalities": "Protein backbone (fold-class conditioning)",
+    "gpu": "GPU (single-GPU local runs supported)"
+   }
+  },
+  {
+   "id": "protenix",
+   "slug": "protenix",
+   "name": "Protenix",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Trainable PyTorch reproduction of AlphaFold 3 by ByteDance.",
+   "tags": [
+    "structure"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/protenix/",
+    "markdown": "https://toolome.bio/tools/protenix.md",
+    "json": "https://toolome.bio/api/tools/protenix.json",
+    "website": "https://github.com/bytedance/Protenix",
+    "code": "https://github.com/bytedance/Protenix",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-02",
+    "released": null,
+    "firstReleased": "2024-12-12",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2080,
+   "specs": {
+    "task": "Structure prediction (trainable AlphaFold 3)",
+    "modalities": "Protein, ligand, nucleic acid",
+    "stars": 2080,
+    "interface": "Package, Web",
+    "starsChecked": "2026-10-16",
+    "msa": "Yes (protein + RNA MSA, templates)",
+    "weights": "v1.0 open (368M); v2 (464M) proprietary"
+   }
+  },
+  {
+   "id": "bioemu",
+   "slug": "bioemu",
+   "name": "BioEmu",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Generative model emulating protein equilibrium structural ensembles.",
+   "tags": [
+    "dynamics",
+    "ensembles",
+    "generative"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bioemu/",
+    "markdown": "https://toolome.bio/tools/bioemu.md",
+    "json": "https://toolome.bio/api/tools/bioemu.json",
+    "website": "https://github.com/microsoft/bioemu",
+    "code": "https://github.com/microsoft/bioemu",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1126/science.adv9817",
+    "paperDoi": "https://doi.org/10.1126/science.adv9817"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1126/science.adv9817",
+    "doi": "10.1126/science.adv9817",
+    "venue": "Science",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-12-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 889,
+   "specs": {
+    "task": "Structural ensemble generation",
+    "msa": "Yes (ColabFold MMseqs2 or own A3M)",
+    "weights": "Yes",
+    "stars": 889,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "boltz",
+   "slug": "boltz",
+   "name": "Boltz",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Open biomolecular interaction models (Boltz-1, Boltz-2) for complex structure and binding-affinity prediction.",
+   "tags": [
+    "structure",
+    "affinity"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "MIT",
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/boltz/",
+    "markdown": "https://toolome.bio/tools/boltz.md",
+    "json": "https://toolome.bio/api/tools/boltz.json",
+    "website": "https://github.com/jwohlwend/boltz",
+    "code": "https://github.com/jwohlwend/boltz",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2024.11.19.624167",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2024.11.19.624167",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-30",
+    "released": null,
+    "firstReleased": "2024-11-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 4254,
+   "specs": {
+    "task": "Structure + binding-affinity prediction",
+    "weights": "Yes (MIT)",
+    "msa": "Optional (MSA server flag)",
+    "gpu": "Recommended; CPU supported but much slower",
+    "stars": 4254,
+    "interface": "Package",
+    "modalities": "Biomolecular complexes",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "bindcraft",
+   "slug": "bindcraft",
+   "name": "BindCraft",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "One-shot de novo binder design pipeline with AF2 hallucination.",
+   "tags": [
+    "binder",
+    "design"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bindcraft/",
+    "markdown": "https://toolome.bio/tools/bindcraft.md",
+    "json": "https://toolome.bio/api/tools/bindcraft.json",
+    "website": "https://github.com/martinpacesa/BindCraft",
+    "code": "https://github.com/martinpacesa/BindCraft",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-025-09429-6",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-025-09429-6",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-09-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1249,
+   "specs": {
+    "task": "Binder design",
+    "gpu": "Large GPU memory needed",
+    "stars": 1249,
+    "interface": "Colab",
+    "modalities": "Protein binders",
+    "weights": "Uses AlphaFold2 weights",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "chai-1",
+   "slug": "chai-1",
+   "name": "Chai-1",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Multimodal foundation model for molecular structure prediction.",
+   "tags": [
+    "structure",
+    "complexes"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0",
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chai-1/",
+    "markdown": "https://toolome.bio/tools/chai-1.md",
+    "json": "https://toolome.bio/api/tools/chai-1.json",
+    "website": "https://www.chaidiscovery.com",
+    "code": "https://github.com/chaidiscovery/chai-lab",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2024.10.10.615955",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2024.10.10.615955",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-30",
+    "released": null,
+    "firstReleased": "2024-09-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2003,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Protein, nucleotides, ligands (SMILES), modified residues, complex",
+    "msa": "Optional (single-sequence mode supported)",
+    "gpu": "Required: CUDA + bfloat16; A100/H100/L40S recommended",
+    "stars": 2003,
+    "interface": "Package, Docker, Web",
+    "weights": "Yes (Apache-2.0); web interface incl. commercial",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "raygun",
+   "slug": "raygun",
+   "name": "Raygun",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Template-based protein design: edits an existing protein by insertions, deletions and substitutions while keeping its fold and function.",
+   "tags": [
+    "protein"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/raygun/",
+    "markdown": "https://toolome.bio/tools/raygun.md",
+    "json": "https://toolome.bio/api/tools/raygun.json",
+    "website": "https://github.com/rohitsinghlab/raygun",
+    "code": "https://github.com/rohitsinghlab/raygun",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-026-10842-8",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-10842-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-10842-8",
+    "doi": "10.1038/s41586-026-10842-8",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-08-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 157,
+   "specs": {
+    "task": "Template-based redesign",
+    "modalities": "Sequence",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU recommended",
+    "stars": 157,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "esm3",
+   "slug": "esm3",
+   "name": "ESM3 / EvolutionaryScale",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Multimodal generative protein language model over sequence, structure and function (ESM3; also ESM C embeddings).",
+   "tags": [
+    "plm",
+    "generative"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "MIT",
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/esm3/",
+    "markdown": "https://toolome.bio/tools/esm3.md",
+    "json": "https://toolome.bio/api/tools/esm3.json",
+    "website": "https://www.evolutionaryscale.ai",
+    "code": "https://github.com/Biohub/esm",
+    "licenseSource": "https://huggingface.co/biohub/esm3-sm-open-v1",
+    "paper": "https://www.science.org/doi/10.1126/science.ads0018",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.ads0018",
+    "doi": null,
+    "venue": "Science",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-07-02",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 2993,
+   "specs": {
+    "task": "Generative design, embeddings, structure prediction",
+    "weights": "ESM3-open: yes (MIT); larger models via API",
+    "stars": 2993,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "modalities": "Protein sequence, structure and function tracks",
+    "msa": "No (single-sequence generative masked LM)",
+    "gpu": "CUDA or CPU (esm3-sm-open-v1)"
+   }
+  },
+  {
+   "id": "alphafold-server-alphafold-3",
+   "slug": "alphafold-server-alphafold-3",
+   "name": "AlphaFold Server (AlphaFold 3)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Structure prediction of proteins, nucleic acids, ligands and their complexes; hosted web server plus open code, weights on request for non-commercial use.",
+   "tags": [
+    "structure",
+    "complexes"
+   ],
+   "license": "Apache-2.0 (code; AlphaFold 3 model parameters terms (non-commercial weights))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "AlphaFold 3 model parameters terms (non-commercial weights)",
+   "licenseNote": "code; AlphaFold 3 model parameters terms (non-commercial weights)",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphafold-server-alphafold-3/",
+    "markdown": "https://toolome.bio/tools/alphafold-server-alphafold-3.md",
+    "json": "https://toolome.bio/api/tools/alphafold-server-alphafold-3.json",
+    "website": "https://alphafoldserver.com",
+    "code": "https://github.com/google-deepmind/alphafold3",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-024-07487-w",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-024-07487-w",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-05-08",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 8647,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Protein, nucleic acid, small molecule, ion, modified residues, complex",
+    "weights": "On request (terms of use)",
+    "stars": 8647,
+    "interface": "Docker",
+    "msa": "Yes (genetic/template search data pipeline)",
+    "gpu": "GPU required for inference; MSA search is CPU-only",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rfantibody",
+   "slug": "rfantibody",
+   "name": "RFantibody",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Structure-based de novo antibody and nanobody design with fine-tuned RFdiffusion, ProteinMPNN and RF2.",
+   "tags": [
+    "antibody",
+    "design",
+    "diffusion"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rfantibody/",
+    "markdown": "https://toolome.bio/tools/rfantibody.md",
+    "json": "https://toolome.bio/api/tools/rfantibody.json",
+    "website": "https://github.com/RosettaCommons/RFantibody",
+    "code": "https://github.com/RosettaCommons/RFantibody",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.03.14.585103",
+    "paperDoi": "https://doi.org/10.1101/2024.03.14.585103"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.03.14.585103",
+    "doi": "10.1101/2024.03.14.585103",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-03-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 542,
+   "specs": {
+    "task": "De novo antibody / nanobody design",
+    "weights": "Yes",
+    "stars": 542,
+    "interface": "Docker",
+    "modalities": "VHH, scFv",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "starling",
+   "slug": "starling",
+   "name": "STARLING",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Latent diffusion model that predicts coarse-grained conformational ensembles of intrinsically disordered regions from sequence.",
+   "tags": [
+    "protein"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/starling/",
+    "markdown": "https://toolome.bio/tools/starling.md",
+    "json": "https://toolome.bio/api/tools/starling.json",
+    "website": "https://github.com/idptools/starling",
+    "code": "https://github.com/idptools/starling",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-026-10141-2",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-10141-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-10141-2",
+    "doi": "10.1038/s41586-026-10141-2",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 78,
+   "specs": {
+    "task": "Disordered ensemble prediction",
+    "modalities": "Sequence to coarse-grained ensembles",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU, Apple Silicon or CPU",
+    "stars": 78,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ablang2",
+   "slug": "ablang2",
+   "name": "AbLang-2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Paired-chain antibody language model trained to reduce germline bias.",
+   "tags": [
+    "antibody",
+    "language-model",
+    "paired"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ablang2/",
+    "markdown": "https://toolome.bio/tools/ablang2.md",
+    "json": "https://toolome.bio/api/tools/ablang2.json",
+    "website": "https://github.com/oxpig/AbLang2",
+    "code": "https://github.com/oxpig/AbLang2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/bioinformatics/btae618",
+    "paperDoi": "https://doi.org/10.1093/bioinformatics/btae618"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/bioinformatics/btae618",
+    "doi": "10.1093/bioinformatics/btae618",
+    "venue": "Bioinformatics",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-02-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 46,
+   "specs": {
+    "stars": 46,
+    "interface": "Package",
+    "task": "Antibody language model (germline-bias aware)",
+    "modalities": "Paired antibody sequences",
+    "starsChecked": "2026-10-16",
+    "msa": "No (sequence language model)",
+    "gpu": "Runs on CPU (device='cpu')"
+   }
+  },
+  {
+   "id": "ligandmpnn",
+   "slug": "ligandmpnn",
+   "name": "LigandMPNN",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Protein sequence design that explicitly models small molecules, nucleotides and metals, and also outputs side-chain conformations.",
+   "tags": [
+    "inverse-folding",
+    "design",
+    "binder-design"
+   ],
+   "license": "MIT (code and model parameters MIT per README)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "code and model parameters MIT per README",
+   "licenseNote": "code and model parameters MIT per README",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ligandmpnn/",
+    "markdown": "https://toolome.bio/tools/ligandmpnn.md",
+    "json": "https://toolome.bio/api/tools/ligandmpnn.json",
+    "website": "https://github.com/dauparas/LigandMPNN",
+    "code": "https://github.com/dauparas/LigandMPNN",
+    "licenseSource": "https://github.com/dauparas/LigandMPNN#readme",
+    "paper": "https://doi.org/10.1038/s41592-025-02626-1",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02626-1"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02626-1",
+    "doi": "10.1038/s41592-025-02626-1",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-18",
+    "lastChecked": "2026-10-18",
+    "released": null,
+    "firstReleased": "2023-12-23",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 645,
+   "specs": {
+    "task": "Sequence design (inverse folding) with ligand, nucleotide and metal context; side-chain packing",
+    "weights": "Yes (MIT)",
+    "stars": 645,
+    "interface": "Package",
+    "modalities": "Protein with small molecules, nucleotides, metals",
+    "starsChecked": "2026-10-18"
+   }
+  },
+  {
+   "id": "rosettafold-all-atom",
+   "slug": "rosettafold-all-atom",
+   "name": "RoseTTAFold All-Atom",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Generalized biomolecular modeling for proteins, nucleic acids, small molecules.",
+   "tags": [
+    "structure"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rosettafold-all-atom/",
+    "markdown": "https://toolome.bio/tools/rosettafold-all-atom.md",
+    "json": "https://toolome.bio/api/tools/rosettafold-all-atom.json",
+    "website": "https://github.com/baker-laboratory/RoseTTAFold-All-Atom",
+    "code": "https://github.com/baker-laboratory/RoseTTAFold-All-Atom",
+    "licenseSource": null,
+    "paper": "https://www.science.org/doi/10.1126/science.adl2528",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.adl2528",
+    "doi": null,
+    "venue": "Science",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-10-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 826,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Protein, nucleic acid, small molecule, metal, covalent modifications",
+    "stars": 826,
+    "interface": "Docker",
+    "msa": "Yes (UniRef30 etc. for MSA + templates)",
+    "weights": "Yes (RFAA_paper_weights.pt)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "saprot",
+   "slug": "saprot",
+   "name": "SaProt",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Protein language model with a structure-aware vocabulary combining amino acids with Foldseek 3Di tokens.",
+   "tags": [
+    "alphafold2",
+    "foldseek",
+    "predicted-structures"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/saprot/",
+    "markdown": "https://toolome.bio/tools/saprot.md",
+    "json": "https://toolome.bio/api/tools/saprot.json",
+    "website": "https://github.com/westlake-repl/SaProt",
+    "code": "https://github.com/westlake-repl/SaProt",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2023.10.01.560349",
+    "paperDoi": "https://doi.org/10.1101/2023.10.01.560349"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2023.10.01.560349",
+    "doi": "10.1101/2023.10.01.560349",
+    "venue": "bioRxiv preprint",
+    "year": null
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-10-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 639,
+   "specs": {
+    "task": "Embeddings, fitness and property prediction",
+    "modalities": "Sequence + 3Di structure tokens",
+    "msa": "No",
+    "weights": "Yes (35M-1.3B)",
+    "gpu": "GPU recommended",
+    "stars": 639,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "thermompnn",
+   "slug": "thermompnn",
+   "name": "ThermoMPNN",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Graph neural network built on ProteinMPNN that predicts stability changes (ddG) for protein point mutations.",
+   "tags": [
+    "protein"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/thermompnn/",
+    "markdown": "https://toolome.bio/tools/thermompnn.md",
+    "json": "https://toolome.bio/api/tools/thermompnn.json",
+    "website": "https://github.com/Kuhlman-Lab/ThermoMPNN",
+    "code": "https://github.com/Kuhlman-Lab/ThermoMPNN",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1073/pnas.2314853121",
+    "paperDoi": "https://doi.org/10.1073/pnas.2314853121"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1073/pnas.2314853121",
+    "doi": "10.1073/pnas.2314853121",
+    "venue": "Proceedings of the National Academy of Sciences",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-07-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 276,
+   "specs": {
+    "task": "Stability (ddG) prediction",
+    "modalities": "Protein structure",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "CPU or GPU",
+    "stars": 276,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "immunebuilder",
+   "slug": "immunebuilder",
+   "name": "ImmuneBuilder",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Deep learning structure prediction for antibodies, nanobodies and TCRs (ABodyBuilder2 etc.).",
+   "tags": [
+    "antibody",
+    "tcr",
+    "structure"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/immunebuilder/",
+    "markdown": "https://toolome.bio/tools/immunebuilder.md",
+    "json": "https://toolome.bio/api/tools/immunebuilder.json",
+    "website": "https://github.com/oxpig/ImmuneBuilder",
+    "code": "https://github.com/oxpig/ImmuneBuilder",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s42003-023-04927-7",
+    "paperDoi": "https://doi.org/10.1038/s42003-023-04927-7"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s42003-023-04927-7",
+    "doi": "10.1038/s42003-023-04927-7",
+    "venue": "Communications Biology",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-05-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 193,
+   "specs": {
+    "task": "Antibody, nanobody, TCR structure prediction",
+    "stars": 193,
+    "interface": "Package, Colab",
+    "modalities": "Antibody, nanobody, TCR",
+    "starsChecked": "2026-10-16",
+    "weights": "Yes (ABodyBuilder2, NanoBodyBuilder2, TCRBuilder2+)"
+   }
+  },
+  {
+   "id": "igfold",
+   "slug": "igfold",
+   "name": "IgFold",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Fast antibody structure prediction using AntiBERTy embeddings and graph networks.",
+   "tags": [
+    "antibody",
+    "structure",
+    "fast"
+   ],
+   "license": "JHU Academic Software License",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "JHU Academic Software License",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/igfold/",
+    "markdown": "https://toolome.bio/tools/igfold.md",
+    "json": "https://toolome.bio/api/tools/igfold.json",
+    "website": "https://github.com/Graylab/IgFold",
+    "code": "https://github.com/Graylab/IgFold",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-023-38063-x",
+    "paperDoi": "https://doi.org/10.1038/s41467-023-38063-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-023-38063-x",
+    "doi": "10.1038/s41467-023-38063-x",
+    "venue": "Nature Communications",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-03-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 438,
+   "specs": {
+    "task": "Antibody structure prediction",
+    "weights": "Yes (non-commercial)",
+    "stars": 438,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16",
+    "modalities": "Antibody heavy/light chain sequences",
+    "gpu": "CPU or GPU (CUDA, MPS)"
+   }
+  },
+  {
+   "id": "se3-diffusion",
+   "slug": "se3-diffusion",
+   "name": "FrameDiff (SE(3) diffusion)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "SE(3) diffusion model for protein backbone generation over residue frames.",
+   "tags": [
+    "protein"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/se3-diffusion/",
+    "markdown": "https://toolome.bio/tools/se3-diffusion.md",
+    "json": "https://toolome.bio/api/tools/se3-diffusion.json",
+    "website": "https://arxiv.org/abs/2302.02277",
+    "code": "https://github.com/jasonkyuyim/se3_diffusion",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2302.02277",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2302.02277",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-02-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 426,
+   "specs": {
+    "task": "Backbone generation",
+    "modalities": "Backbone frames",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU required",
+    "stars": 426,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rfdiffusion",
+   "slug": "rfdiffusion",
+   "name": "RFdiffusion",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Diffusion model for de novo protein backbone design and binder design.",
+   "tags": [
+    "design",
+    "diffusion"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rfdiffusion/",
+    "markdown": "https://toolome.bio/tools/rfdiffusion.md",
+    "json": "https://toolome.bio/api/tools/rfdiffusion.json",
+    "website": "https://github.com/RosettaCommons/RFdiffusion",
+    "code": "https://github.com/RosettaCommons/RFdiffusion",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-023-06415-8",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-023-06415-8",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2022-12-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 3088,
+   "specs": {
+    "task": "Backbone generation, binder design, motif scaffolding",
+    "weights": "Yes",
+    "stars": 3088,
+    "interface": "Package, Docker, Colab",
+    "modalities": "Protein (binders, symmetric assemblies)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "esm-2-esmfold",
+   "slug": "esm-2-esmfold",
+   "name": "ESM-2 / ESMFold",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Protein language models and single-sequence structure prediction (Meta repo archived; models still widely used via Hugging Face).",
+   "tags": [
+    "plm",
+    "structure"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/esm-2-esmfold/",
+    "markdown": "https://toolome.bio/tools/esm-2-esmfold.md",
+    "json": "https://toolome.bio/api/tools/esm-2-esmfold.json",
+    "website": "https://github.com/facebookresearch/esm",
+    "code": "https://github.com/facebookresearch/esm",
+    "licenseSource": null,
+    "paper": "https://www.science.org/doi/10.1126/science.ade2574",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.ade2574",
+    "doi": null,
+    "venue": "Science",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-07-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": true,
+   "githubStars": 4170,
+   "specs": {
+    "task": "Protein language model, structure prediction",
+    "msa": "No (single sequence)",
+    "weights": "Yes",
+    "stars": 4170,
+    "interface": "Package, Colab",
+    "modalities": "Protein (single chain)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "foldingdiff",
+   "slug": "foldingdiff",
+   "name": "FoldingDiff",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Diffusion model that generates protein backbones by denoising internal backbone angles.",
+   "tags": [
+    "diffusion",
+    "diffusion-models",
+    "protein"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/foldingdiff/",
+    "markdown": "https://toolome.bio/tools/foldingdiff.md",
+    "json": "https://toolome.bio/api/tools/foldingdiff.json",
+    "website": "https://www.nature.com/articles/s41467-024-45051-2",
+    "code": "https://github.com/microsoft/foldingdiff",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2209.15611",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2209.15611",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-06-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 568,
+   "specs": {
+    "task": "Backbone generation",
+    "modalities": "Backbone angles",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU recommended",
+    "stars": 568,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "progen2",
+   "slug": "progen2",
+   "name": "ProGen2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Protein language models (up to 6.4B) for sequence generation and fitness prediction.",
+   "tags": [
+    "language-model",
+    "generative",
+    "fitness"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/progen2/",
+    "markdown": "https://toolome.bio/tools/progen2.md",
+    "json": "https://toolome.bio/api/tools/progen2.json",
+    "website": "https://github.com/salesforce/progen",
+    "code": "https://github.com/salesforce/progen",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1016/j.cels.2023.10.002",
+    "paperDoi": "https://doi.org/10.1016/j.cels.2023.10.002"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cels.2023.10.002",
+    "doi": "10.1016/j.cels.2023.10.002",
+    "venue": "Cell Systems",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-06-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 707,
+   "specs": {
+    "task": "Sequence generation, fitness prediction",
+    "stars": 707,
+    "modalities": "Protein sequence",
+    "starsChecked": "2026-10-16",
+    "msa": "No (autoregressive sequence LM)",
+    "weights": "Yes (BSD-3)"
+   }
+  },
+  {
+   "id": "proteinmpnn",
+   "slug": "proteinmpnn",
+   "name": "ProteinMPNN",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Deep-learning inverse folding: designs sequences for given backbones.",
+   "tags": [
+    "inverse-folding",
+    "design"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/proteinmpnn/",
+    "markdown": "https://toolome.bio/tools/proteinmpnn.md",
+    "json": "https://toolome.bio/api/tools/proteinmpnn.json",
+    "website": "https://github.com/dauparas/ProteinMPNN",
+    "code": "https://github.com/dauparas/ProteinMPNN",
+    "licenseSource": null,
+    "paper": "https://www.science.org/doi/10.1126/science.add2187",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.science.org/doi/10.1126/science.add2187",
+    "doi": null,
+    "venue": "Science",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-06-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1878,
+   "specs": {
+    "task": "Inverse folding (sequence design)",
+    "weights": "Yes (in repo)",
+    "stars": 1878,
+    "interface": "Package",
+    "modalities": "Protein, single or multiple chains",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "efficient-evolution",
+   "slug": "efficient-evolution",
+   "name": "Efficient Evolution",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Uses general protein language models to recommend affinity-improving mutations, applied to human antibodies.",
+   "tags": [
+    "protein"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/efficient-evolution/",
+    "markdown": "https://toolome.bio/tools/efficient-evolution.md",
+    "json": "https://toolome.bio/api/tools/efficient-evolution.json",
+    "website": "https://github.com/brianhie/efficient-evolution",
+    "code": "https://github.com/brianhie/efficient-evolution",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-023-01763-2",
+    "paperDoi": "https://doi.org/10.1038/s41587-023-01763-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-023-01763-2",
+    "doi": "10.1038/s41587-023-01763-2",
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-04-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 227,
+   "specs": {
+    "task": "Mutation recommendation / directed evolution",
+    "modalities": "Sequence",
+    "msa": "No",
+    "weights": "Uses ESM models",
+    "gpu": "CPU or GPU",
+    "stars": 227,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "foldseek",
+   "slug": "foldseek",
+   "name": "Foldseek",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Fast and accurate protein structure search.",
+   "tags": [
+    "search",
+    "structure"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/foldseek/",
+    "markdown": "https://toolome.bio/tools/foldseek.md",
+    "json": "https://toolome.bio/api/tools/foldseek.json",
+    "website": "https://search.foldseek.com",
+    "code": "https://github.com/steineggerlab/foldseek",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-023-01773-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-023-01773-0",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-02-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1313,
+   "specs": {
+    "task": "Structure search, clustering",
+    "modalities": "Monomer, multimer",
+    "stars": 1313,
+    "interface": "Package, Web",
+    "starsChecked": "2026-10-16",
+    "msa": "No (structure search)",
+    "weights": "N/A (search tool)",
+    "gpu": "CPU; optional GPU acceleration"
+   }
+  },
+  {
+   "id": "ablang",
+   "slug": "ablang",
+   "name": "AbLang",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Antibody language model for heavy/light chains, used for residue restoration and embeddings.",
+   "tags": [
+    "antibody",
+    "language-model",
+    "embeddings"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ablang/",
+    "markdown": "https://toolome.bio/tools/ablang.md",
+    "json": "https://toolome.bio/api/tools/ablang.json",
+    "website": "https://github.com/oxpig/AbLang",
+    "code": "https://github.com/oxpig/AbLang",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/bioadv/vbac046",
+    "paperDoi": "https://doi.org/10.1093/bioadv/vbac046"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/bioadv/vbac046",
+    "doi": "10.1093/bioadv/vbac046",
+    "venue": "Bioinformatics Advances",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-01-22",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 173,
+   "specs": {
+    "stars": 173,
+    "interface": "Package",
+    "task": "Antibody language model; residue restoration",
+    "modalities": "Antibody sequences",
+    "starsChecked": "2026-10-16",
+    "msa": "No (sequence language model)"
+   }
+  },
+  {
+   "id": "antiberty",
+   "slug": "antiberty",
+   "name": "AntiBERTy",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "BERT-style antibody language model trained on 558M OAS sequences.",
+   "tags": [
+    "antibody",
+    "language-model",
+    "oas"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/antiberty/",
+    "markdown": "https://toolome.bio/tools/antiberty.md",
+    "json": "https://toolome.bio/api/tools/antiberty.json",
+    "website": "https://github.com/jeffreyruffolo/AntiBERTy",
+    "code": "https://github.com/jeffreyruffolo/AntiBERTy",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2112.07782",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2112.07782",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-12-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 83,
+   "specs": {
+    "task": "Antibody language model (embeddings)",
+    "weights": "Yes (Hugging Face, ~100 MB)",
+    "stars": 83,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "modalities": "Antibody variable-domain sequences",
+    "msa": "No (26M-param BERT LM)",
+    "gpu": "CPU, CUDA or MPS"
+   }
+  },
+  {
+   "id": "openfold",
+   "slug": "openfold",
+   "name": "OpenFold",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Trainable open-source reproduction of AlphaFold2 in PyTorch.",
+   "tags": [
+    "structure",
+    "pytorch"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache 2.0",
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/openfold/",
+    "markdown": "https://toolome.bio/tools/openfold.md",
+    "json": "https://toolome.bio/api/tools/openfold.json",
+    "website": "https://openfold.io",
+    "code": "https://github.com/aqlaboratory/openfold",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02272-z",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02272-z",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-11-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 3439,
+   "specs": {
+    "task": "Structure prediction (trainable AlphaFold2)",
+    "stars": 3439,
+    "weights": "Yes (Apache 2.0)",
+    "starsChecked": "2026-10-16",
+    "modalities": "Monomer, multimer",
+    "msa": "Yes (alignment databases; precomputed MSAs released)",
+    "gpu": "GPU (fastest on Ampere+); low-memory attention for long chains"
+   }
+  },
+  {
+   "id": "biophi",
+   "slug": "biophi",
+   "name": "BioPhi",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Antibody humanization (Sapiens) and humanness evaluation (OASis) platform.",
+   "tags": [
+    "antibody",
+    "humanization",
+    "web"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biophi/",
+    "markdown": "https://toolome.bio/tools/biophi.md",
+    "json": "https://toolome.bio/api/tools/biophi.json",
+    "website": "https://github.com/Merck/BioPhi",
+    "code": "https://github.com/Merck/BioPhi",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1080/19420862.2021.2020203",
+    "paperDoi": "https://doi.org/10.1080/19420862.2021.2020203"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1080/19420862.2021.2020203",
+    "doi": "10.1080/19420862.2021.2020203",
+    "venue": "mAbs",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-08-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 268,
+   "specs": {
+    "task": "Antibody humanization, humanness evaluation",
+    "stars": 268,
+    "interface": "Package, Docker, Web",
+    "modalities": "Antibody sequences (OAS-based)",
+    "starsChecked": "2026-10-16",
+    "weights": "Sapiens antibody LM (separate repo)"
+   }
+  },
+  {
+   "id": "colabfold",
+   "slug": "colabfold",
+   "name": "ColabFold",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Fast, accessible protein folding with MMseqs2 + AlphaFold in Colab.",
+   "tags": [
+    "structure",
+    "colab"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/colabfold/",
+    "markdown": "https://toolome.bio/tools/colabfold.md",
+    "json": "https://toolome.bio/api/tools/colabfold.json",
+    "website": "https://github.com/sokrypton/ColabFold",
+    "code": "https://github.com/sokrypton/ColabFold",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-022-01488-1",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-022-01488-1",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-07-22",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2964,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Monomer, complex",
+    "msa": "Yes (MMseqs2 server)",
+    "gpu": "One GPU ≈ 1,000 structures/day",
+    "stars": 2964,
+    "interface": "Package, Docker, Colab, Web",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphafold2",
+   "slug": "alphafold2",
+   "name": "AlphaFold 2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "DeepMind's open-source protein structure prediction model (monomer and multimer).",
+   "tags": [
+    "structure",
+    "msa",
+    "deepmind"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphafold2/",
+    "markdown": "https://toolome.bio/tools/alphafold2.md",
+    "json": "https://toolome.bio/api/tools/alphafold2.json",
+    "website": "https://github.com/google-deepmind/alphafold",
+    "code": "https://github.com/google-deepmind/alphafold",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-021-03819-2",
+    "paperDoi": "https://doi.org/10.1038/s41586-021-03819-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-021-03819-2",
+    "doi": "10.1038/s41586-021-03819-2",
+    "venue": "Nature",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-07-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 14890,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Monomer, multimer",
+    "msa": "Yes (genetic databases)",
+    "gpu": "NVIDIA GPU",
+    "stars": 14890,
+    "interface": "Docker, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rosettafold",
+   "slug": "rosettafold",
+   "name": "RoseTTAFold",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Baker lab's three-track neural network for protein structure and protein-protein complex prediction.",
+   "tags": [
+    "protein"
+   ],
+   "license": "MIT (code; trained weights non-commercial, Rosetta-DL Software license)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "MIT",
+   "licenseWeights": "trained weights non-commercial, Rosetta-DL Software license",
+   "licenseNote": "code; trained weights non-commercial, Rosetta-DL Software license",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rosettafold/",
+    "markdown": "https://toolome.bio/tools/rosettafold.md",
+    "json": "https://toolome.bio/api/tools/rosettafold.json",
+    "website": "https://github.com/RosettaCommons/RoseTTAFold",
+    "code": "https://github.com/RosettaCommons/RoseTTAFold",
+    "licenseSource": "https://github.com/RosettaCommons/RoseTTAFold#readme",
+    "paper": "https://doi.org/10.1126/science.abj8754",
+    "paperDoi": "https://doi.org/10.1126/science.abj8754"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1126/science.abj8754",
+    "doi": "10.1126/science.abj8754",
+    "venue": "Science",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-06-29",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 2273,
+   "specs": {
+    "task": "Structure prediction",
+    "modalities": "Protein sequence, complexes",
+    "msa": "Yes",
+    "weights": "Yes",
+    "gpu": "GPU required",
+    "stars": 2273,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "paddlehelix",
+   "slug": "paddlehelix",
+   "name": "PaddleHelix",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Baidu's bio-computing platform built on PaddlePaddle, including HelixFold structure prediction and molecular representation models.",
+   "tags": [
+    "biocomputing",
+    "machine-learning",
+    "deeplearning"
+   ],
+   "license": "no license detected by GitHub",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license detected by GitHub",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/paddlehelix/",
+    "markdown": "https://toolome.bio/tools/paddlehelix.md",
+    "json": "https://toolome.bio/api/tools/paddlehelix.json",
+    "website": "https://github.com/PaddlePaddle/PaddleHelix",
+    "code": "https://github.com/PaddlePaddle/PaddleHelix",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-11-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1122,
+   "specs": {
+    "task": "Structure prediction (HelixFold), molecular property models",
+    "modalities": "Protein, nucleic acids, small molecules",
+    "msa": "Yes (HelixFold)",
+    "weights": "Yes",
+    "gpu": "GPU required",
+    "stars": 1122,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "prottrans",
+   "slug": "prottrans",
+   "name": "ProtTrans",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Transformer protein language models (ProtT5, ProtBERT and others) pretrained on UniRef and BFD, used for embeddings and fine-tuning.",
+   "tags": [
+    "protein"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "MIT",
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/prottrans/",
+    "markdown": "https://toolome.bio/tools/prottrans.md",
+    "json": "https://toolome.bio/api/tools/prottrans.json",
+    "website": "https://github.com/agemagician/ProtTrans",
+    "code": "https://github.com/agemagician/ProtTrans",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1109/TPAMI.2021.3095381",
+    "paperDoi": "https://doi.org/10.1109/TPAMI.2021.3095381"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1109/TPAMI.2021.3095381",
+    "doi": "10.1109/TPAMI.2021.3095381",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-05-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1324,
+   "specs": {
+    "task": "Protein embeddings / property prediction",
+    "modalities": "Sequence",
+    "msa": "No",
+    "weights": "Yes (MIT)",
+    "gpu": "GPU recommended; CPU works for small models",
+    "stars": 1324,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "tape",
+   "slug": "tape",
+   "name": "TAPE",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Benchmark of five protein tasks with pretraining corpus and pretrained language model weights for evaluating protein embeddings.",
+   "tags": [
+    "deep-learning",
+    "protein-sequences",
+    "protein-structure"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tape/",
+    "markdown": "https://toolome.bio/tools/tape.md",
+    "json": "https://toolome.bio/api/tools/tape.json",
+    "website": "https://www.biorxiv.org/content/10.1101/676825v1",
+    "code": "https://github.com/songlab-cal/tape",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/1906.08230",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/1906.08230",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-01",
+    "released": null,
+    "firstReleased": "2019-06-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 745,
+   "specs": {
+    "task": "Embedding benchmark (structure, homology, fitness)",
+    "modalities": "Sequence",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "GPU recommended",
+    "stars": 745,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "masif",
+   "slug": "masif",
+   "name": "MaSIF",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "Geometric deep learning on protein molecular surfaces to predict interaction sites, ligand pockets and binding partners.",
+   "tags": [
+    "protein-surface",
+    "molecular-surface",
+    "geometric-deep-learning"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/masif/",
+    "markdown": "https://toolome.bio/tools/masif.md",
+    "json": "https://toolome.bio/api/tools/masif.json",
+    "website": "https://github.com/LPDI-EPFL/masif",
+    "code": "https://github.com/LPDI-EPFL/masif",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-019-0666-6",
+    "paperDoi": "https://doi.org/10.1038/s41592-019-0666-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-019-0666-6",
+    "doi": "10.1038/s41592-019-0666-6",
+    "venue": "Nature Methods",
+    "year": 2020
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-03-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 783,
+   "specs": {
+    "task": "Interaction site and binder search",
+    "modalities": "Protein surface (structure)",
+    "msa": "No",
+    "weights": "Yes",
+    "gpu": "CPU or GPU (TensorFlow)",
+    "stars": 783,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphafold-db",
+   "slug": "alphafold-db",
+   "name": "AlphaFold DB",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [],
+   "description": "200M+ predicted protein structures from DeepMind and EMBL-EBI.",
+   "tags": [
+    "database",
+    "structure"
+   ],
+   "license": "CC-BY-4.0",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphafold-db/",
+    "markdown": "https://toolome.bio/tools/alphafold-db.md",
+    "json": "https://toolome.bio/api/tools/alphafold-db.json",
+    "website": "https://alphafold.ebi.ac.uk",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://academic.oup.com/nar/article/52/D1/D368/7337620",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://academic.oup.com/nar/article/52/D1/D368/7337620",
+    "doi": null,
+    "venue": "Nucleic Acids Research",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Precomputed structure database",
+    "modalities": "Protein structure predictions (200M+, nearly all of UniProt)",
+    "weights": "N/A (database of predictions)",
+    "gpu": "None (web browse / download)"
+   }
+  },
+  {
+   "id": "casp",
+   "slug": "casp",
+   "name": "CASP",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Critical Assessment of protein Structure Prediction community experiment.",
+   "tags": [
+    "benchmark",
+    "structure"
+   ],
+   "license": "Open",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Open",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/casp/",
+    "markdown": "https://toolome.bio/tools/casp.md",
+    "json": "https://toolome.bio/api/tools/casp.json",
+    "website": "https://predictioncenter.org",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {}
+  },
+  {
+   "id": "tamarind-bio",
+   "slug": "tamarind-bio",
+   "name": "Tamarind Bio",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "No-code web platform running 100+ protein and molecular ML models.",
+   "tags": [
+    "no-code",
+    "platform"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tamarind-bio/",
+    "markdown": "https://toolome.bio/tools/tamarind-bio.md",
+    "json": "https://toolome.bio/api/tools/tamarind-bio.json",
+    "website": "https://www.tamarind.bio",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "Hosted tools: variant design, de novo binders, molecules",
+    "access": "Web app, API",
+    "compute": "Managed by platform (no local GPU)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "prottrans",
+  "slug": "prottrans",
+  "name": "ProtTrans",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Transformer protein language models (ProtT5, ProtBERT and others) pretrained on UniRef and BFD, used for embeddings and fine-tuning.",
+  "tags": [
+   "protein"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT",
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/prottrans/",
+   "markdown": "https://toolome.bio/tools/prottrans.md",
+   "json": "https://toolome.bio/api/tools/prottrans.json",
+   "website": "https://github.com/agemagician/ProtTrans",
+   "code": "https://github.com/agemagician/ProtTrans",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1109/TPAMI.2021.3095381",
+   "paperDoi": "https://doi.org/10.1109/TPAMI.2021.3095381"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1109/TPAMI.2021.3095381",
+   "doi": "10.1109/TPAMI.2021.3095381",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-05-11",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1324,
+  "specs": {
+   "task": "Protein embeddings / property prediction",
+   "modalities": "Sequence",
+   "msa": "No",
+   "weights": "Yes (MIT)",
+   "gpu": "GPU recommended; CPU works for small models",
+   "stars": 1324,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

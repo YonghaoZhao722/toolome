@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "instanovo-fm",
+  "slug": "instanovo-fm",
+  "name": "InstaNovo-FM",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Self-supervised encoder foundation model trained on 1.63B MS/MS spectra; transferable embeddings for de novo and database-independent identification.",
+  "tags": [
+   "mass-spectrometry",
+   "foundation-model",
+   "de-novo"
+  ],
+  "license": "Apache-2.0 (code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+  "licenseNote": "code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/instanovo-fm/",
+   "markdown": "https://toolome.bio/tools/instanovo-fm.md",
+   "json": "https://toolome.bio/api/tools/instanovo-fm.json",
+   "website": "https://github.com/instadeepai/InstaNovo-FM",
+   "code": "https://github.com/instadeepai/InstaNovo-FM",
+   "licenseSource": "https://github.com/instadeepai/InstaNovo-FM#readme",
+   "paper": "https://doi.org/10.64898/2026.09.03.747733",
+   "paperDoi": "https://doi.org/10.64898/2026.09.03.747733"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.09.03.747733",
+   "doi": "10.64898/2026.09.03.747733",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2026-09-07",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 13,
+  "specs": {
+   "stars": 13,
+   "starsChecked": "2026-10-16",
+   "task": "Self-supervised spectrum embeddings for de novo and database-independent ID",
+   "input": "Tandem MS/MS spectra"
+  }
+ }
+}

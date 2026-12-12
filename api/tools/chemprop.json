@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chemprop",
+  "slug": "chemprop",
+  "name": "Chemprop",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Message passing neural networks for molecular property prediction.",
+  "tags": [
+   "property-prediction",
+   "gnn"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chemprop/",
+   "markdown": "https://toolome.bio/tools/chemprop.md",
+   "json": "https://toolome.bio/api/tools/chemprop.json",
+   "website": "https://github.com/chemprop/chemprop",
+   "code": "https://github.com/chemprop/chemprop",
+   "licenseSource": null,
+   "paper": "https://pubs.acs.org/doi/10.1021/acs.jcim.9b00237",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.9b00237",
+   "doi": null,
+   "venue": "Journal of Chemical Information and Modeling",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2019-02-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2505,
+  "specs": {
+   "stars": 2505,
+   "interface": "Colab, Web",
+   "task": "Property prediction",
+   "representation": "Molecular graph (message passing NN)",
+   "weights": "Yes (Halicin model checkpoints on Zenodo)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

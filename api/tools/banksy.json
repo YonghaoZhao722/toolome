@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "banksy",
+  "slug": "banksy",
+  "name": "BANKSY",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Neighborhood-augmented clustering that unifies cell typing and tissue-domain segmentation in spatial omics.",
+  "tags": [
+   "clustering",
+   "spatial-domains"
+  ],
+  "license": "MIT (for academic use; commercial restrictions)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "for academic use; commercial restrictions",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/banksy/",
+   "markdown": "https://toolome.bio/tools/banksy.md",
+   "json": "https://toolome.bio/api/tools/banksy.json",
+   "website": "https://github.com/prabhakarlab/Banksy",
+   "code": "https://github.com/prabhakarlab/Banksy",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41588-024-01664-3",
+   "paperDoi": "https://doi.org/10.1038/s41588-024-01664-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41588-024-01664-3",
+   "doi": "10.1038/s41588-024-01664-3",
+   "venue": "Nature Genetics",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2022-04-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 167,
+  "specs": {
+   "tasks": "Cell typing + domain segmentation",
+   "stars": 167,
+   "starsChecked": "2026-10-16",
+   "platforms": "10x Visium, Slide-seq, MERFISH, CosMx, CODEX"
+  }
+ }
+}

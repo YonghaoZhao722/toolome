@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "medsam",
+  "slug": "medsam",
+  "name": "MedSAM",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [
+   "imaging"
+  ],
+  "description": "Segment Anything adapted to medical images: promptable segmentation across CT, MRI, ultrasound, endoscopy and more.",
+  "tags": [
+   "segmentation",
+   "foundation-model",
+   "medical-imaging"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/medsam/",
+   "markdown": "https://toolome.bio/tools/medsam.md",
+   "json": "https://toolome.bio/api/tools/medsam.json",
+   "website": "https://github.com/bowang-lab/MedSAM",
+   "code": "https://github.com/bowang-lab/MedSAM",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-024-44824-z",
+   "paperDoi": "https://doi.org/10.1038/s41467-024-44824-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-024-44824-z",
+   "doi": "10.1038/s41467-024-44824-z",
+   "venue": "Nature Communications",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-04-24",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 4416,
+  "specs": {
+   "stars": 4416,
+   "modality": "Medical images (multi-modality)",
+   "baseModel": "Segment Anything (SAM)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

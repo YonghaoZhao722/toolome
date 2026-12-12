@@ -1,0 +1,57 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "adaptyv-bio",
+  "slug": "adaptyv-bio",
+  "name": "Adaptyv Bio",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Cloud lab for protein expression and binding characterization, binder design competitions.",
+  "tags": [
+   "protein",
+   "validation"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/adaptyv-bio/",
+   "markdown": "https://toolome.bio/tools/adaptyv-bio.md",
+   "json": "https://toolome.bio/api/tools/adaptyv-bio.json",
+   "website": "https://www.adaptyvbio.com",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "services": "Protein expression + binding characterization",
+   "ordering": "Web portal (upload sequences)",
+   "turnaround": "As little as 3 days"
+  }
+ }
+}

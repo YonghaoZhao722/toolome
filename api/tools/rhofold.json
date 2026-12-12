@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rhofold",
+  "slug": "rhofold",
+  "name": "RhoFold+",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "RNA language-model-based method for 3D RNA structure prediction.",
+  "tags": [
+   "rna-structure",
+   "3d",
+   "language-model"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rhofold/",
+   "markdown": "https://toolome.bio/tools/rhofold.md",
+   "json": "https://toolome.bio/api/tools/rhofold.json",
+   "website": "https://github.com/ml4bio/RhoFold",
+   "code": "https://github.com/ml4bio/RhoFold",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-024-02487-0",
+   "paperDoi": "https://doi.org/10.1038/s41592-024-02487-0"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-024-02487-0",
+   "doi": "10.1038/s41592-024-02487-0",
+   "venue": "Nature Methods",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-11-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 249,
+  "specs": {
+   "stars": 249,
+   "task": "3D structure prediction",
+   "level": "3D",
+   "input": "Single-chain RNA sequence (+ MSA)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

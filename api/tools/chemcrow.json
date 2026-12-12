@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chemcrow",
+  "slug": "chemcrow",
+  "name": "ChemCrow",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "LLM chemistry agent augmented with 18 expert tools for synthesis and molecule tasks.",
+  "tags": [
+   "chemistry",
+   "tools",
+   "agent"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chemcrow/",
+   "markdown": "https://toolome.bio/tools/chemcrow.md",
+   "json": "https://toolome.bio/api/tools/chemcrow.json",
+   "website": "https://github.com/ur-whitelab/chemcrow-public",
+   "code": "https://github.com/ur-whitelab/chemcrow-public",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s42256-024-00832-8",
+   "paperDoi": "https://doi.org/10.1038/s42256-024-00832-8"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s42256-024-00832-8",
+   "doi": "10.1038/s42256-024-00832-8",
+   "venue": "Nature Machine Intelligence",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-06-19",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 965,
+  "specs": {
+   "stars": 965,
+   "interface": "Package, Docker",
+   "backbone": "GPT-4 (LangChain)",
+   "actions": "18 expert tools incl. RDKit, paper-qa, PubChem",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

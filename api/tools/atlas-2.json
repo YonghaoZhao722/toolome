@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "atlas-2",
+  "slug": "atlas-2",
+  "name": "Atlas 2",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Pathology foundation model family built for clinical deployment (Aignostics and collaborators).",
+  "tags": [
+   "pathology",
+   "foundation-model",
+   "clinical"
+  ],
+  "license": "Proprietary (weights not released; arXiv report only)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "weights not released; arXiv report only",
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/atlas-2/",
+   "markdown": "https://toolome.bio/tools/atlas-2.md",
+   "json": "https://toolome.bio/api/tools/atlas-2.json",
+   "website": "https://arxiv.org/abs/2601.05148",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2601.05148",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2601.05148",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-01-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "dims": "2D (H&E tiles at 5x–40x)",
+   "modality": "H&E histopathology (5.5M WSIs)",
+   "segType": "N/A (tile-level foundation model)"
+  }
+ }
+}

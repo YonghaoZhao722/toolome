@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphadia",
+  "slug": "alphadia",
+  "name": "AlphaDIA",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "DIA proteomics search engine without feature detection, with transfer learning from AlphaPeptDeep.",
+  "tags": [
+   "dia",
+   "mass-spec",
+   "search-engine"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphadia/",
+   "markdown": "https://toolome.bio/tools/alphadia.md",
+   "json": "https://toolome.bio/api/tools/alphadia.json",
+   "website": "https://github.com/MannLabs/alphadia",
+   "code": "https://github.com/MannLabs/alphadia",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2024.05.28.596182",
+   "paperDoi": "https://doi.org/10.1101/2024.05.28.596182"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2024.05.28.596182",
+   "doi": "10.1101/2024.05.28.596182",
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-02-24",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 118,
+  "specs": {
+   "stars": 118,
+   "interface": "Package, Docker",
+   "acquisition": "DIA",
+   "task": "Search engine (empirical or predicted libraries)",
+   "input": "Thermo .raw, Bruker .d, others",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

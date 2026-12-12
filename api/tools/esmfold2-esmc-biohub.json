@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "esmfold2-esmc-biohub",
+  "slug": "esmfold2-esmc-biohub",
+  "name": "ESMFold2 & ESMC (Biohub)",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Biohub's protein 'world model': ESMC language model (~2.8B sequences), ESMFold2 complex structure prediction/design, and ESM Atlas (6.8B sequences).",
+  "tags": [
+   "protein-language-model",
+   "structure-prediction",
+   "binder-design"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/esmfold2-esmc-biohub/",
+   "markdown": "https://toolome.bio/tools/esmfold2-esmc-biohub.md",
+   "json": "https://toolome.bio/api/tools/esmfold2-esmc-biohub.json",
+   "website": "https://biohub.ai/esm/protein/",
+   "code": "https://github.com/Biohub/esm",
+   "licenseSource": "https://huggingface.co/biohub/esmc-300m-2024-12",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-05-27",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 2993,
+  "specs": {
+   "task": "Structure prediction, design, embeddings",
+   "msa": "No",
+   "modalities": "Sequence → all-atom 3D structure, incl. complexes",
+   "weights": "Yes (Hugging Face)",
+   "stars": 2993,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

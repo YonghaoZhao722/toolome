@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "graphst",
+  "slug": "graphst",
+  "name": "GraphST",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Graph self-supervised contrastive learning for spatial transcriptomics.",
+  "tags": [
+   "contrastive",
+   "domains"
+  ],
+  "license": "AGPL-3.0",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "AGPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/graphst/",
+   "markdown": "https://toolome.bio/tools/graphst.md",
+   "json": "https://toolome.bio/api/tools/graphst.json",
+   "website": "https://github.com/JinmiaoChenLab/GraphST",
+   "code": "https://github.com/JinmiaoChenLab/GraphST",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41467-023-36796-3",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41467-023-36796-3",
+   "doi": null,
+   "venue": "Nature Communications",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-07-28",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 165,
+  "specs": {
+   "tasks": "Clustering, integration, deconvolution",
+   "stars": 165,
+   "resolution": "Spot",
+   "platforms": "Multiple technology platforms",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

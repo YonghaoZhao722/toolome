@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "dreams",
+  "slug": "dreams",
+  "name": "DreaMS",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Self-supervised transformer foundation model for tandem mass spectra of small molecules.",
+  "tags": [
+   "metabolomics",
+   "foundation-model",
+   "mass-spec"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/dreams/",
+   "markdown": "https://toolome.bio/tools/dreams.md",
+   "json": "https://toolome.bio/api/tools/dreams.json",
+   "website": "https://github.com/pluskal-lab/DreaMS",
+   "code": "https://github.com/pluskal-lab/DreaMS",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-025-02663-3",
+   "paperDoi": "https://doi.org/10.1038/s41587-025-02663-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-025-02663-3",
+   "doi": "10.1038/s41587-025-02663-3",
+   "venue": "Nature Biotechnology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-12-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 217,
+  "specs": {
+   "stars": 217,
+   "interface": "Package, Colab",
+   "task": "Self-supervised spectrum representations, annotation",
+   "input": "MS/MS spectra",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

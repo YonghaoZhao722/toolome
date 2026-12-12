@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "gpn-star",
+  "slug": "gpn-star",
+  "name": "GPN-Star",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Phylogeny-aware genomic language model over whole-genome alignments and species trees for genome-wide variant effect and constraint prediction.",
+  "tags": [
+   "variant-effect",
+   "dna-lm",
+   "alignment",
+   "evolution"
+  ],
+  "license": "MIT (code MIT; Hugging Face checkpoints MIT)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "Hugging Face checkpoints MIT",
+  "licenseNote": "code MIT; Hugging Face checkpoints MIT",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/gpn-star/",
+   "markdown": "https://toolome.bio/tools/gpn-star.md",
+   "json": "https://toolome.bio/api/tools/gpn-star.json",
+   "website": "https://gpn.readthedocs.io/en/latest/models/gpn-star/",
+   "code": "https://github.com/songlab-cal/gpn",
+   "licenseSource": "https://huggingface.co/songlab/gpn-star-hg38-v100-200m",
+   "paper": "https://doi.org/10.1038/s41586-026-11005-5",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11005-5"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11005-5",
+   "doi": "10.1038/s41586-026-11005-5",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-20",
+   "lastChecked": "2026-10-20",
+   "released": null,
+   "firstReleased": "2025-09-21",
+   "lastModified": "2026-10-20"
+  },
+  "archived": false,
+  "githubStars": 385,
+  "specs": {
+   "tasks": "Coding and non-coding variant effect prediction, constraint scores",
+   "species": "Human (vertebrate, mammal, primate alignments) plus mouse, chicken, fly, worm, Arabidopsis",
+   "params": "25M-200M",
+   "interface": "Package (pip install gpn), CLI, precomputed scores",
+   "stars": 385,
+   "starsChecked": "2026-10-20"
+  }
+ }
+}

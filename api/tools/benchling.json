@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "benchling",
+  "slug": "benchling",
+  "name": "Benchling",
+  "category": "platforms",
+  "categoryName": "R&D & bioinformatics platforms",
+  "alsoIn": [
+   "agents"
+  ],
+  "description": "R&D cloud with ELN, molecular biology and AI tooling.",
+  "tags": [
+   "eln",
+   "platform"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/benchling/",
+   "markdown": "https://toolome.bio/tools/benchling.md",
+   "json": "https://toolome.bio/api/tools/benchling.json",
+   "website": "https://www.benchling.com",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "focus": "ELN / R&D data platform; agents automate data capture and analysis",
+   "access": "Web app, REST API"
+  }
+ }
+}

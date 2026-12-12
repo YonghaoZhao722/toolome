@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "baichuan-m2",
+  "slug": "baichuan-m2",
+  "name": "Baichuan-M2",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Baichuan's open 32B medical reasoning model trained with a patient simulator and clinical-rubric RL; reported as the top open model on HealthBench at release.",
+  "tags": [
+   "llm",
+   "reasoning",
+   "medical"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/baichuan-m2/",
+   "markdown": "https://toolome.bio/tools/baichuan-m2.md",
+   "json": "https://toolome.bio/api/tools/baichuan-m2.json",
+   "website": "https://huggingface.co/baichuan-inc/Baichuan-M2-32B",
+   "code": "https://github.com/baichuan-inc/Baichuan-M2-32B",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2509.02208",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2509.02208",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-09-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 215,
+  "specs": {
+   "stars": 215,
+   "modality": "Text",
+   "baseModel": "Qwen2.5-32B",
+   "params": "32B",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

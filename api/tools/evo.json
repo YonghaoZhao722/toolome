@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "evo",
+  "slug": "evo",
+  "name": "Evo",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "7B genomic foundation model (StripedHyena) for prokaryotic DNA, RNA and protein design at single-nucleotide resolution.",
+  "tags": [
+   "dna-lm",
+   "generative",
+   "foundation-model"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/evo/",
+   "markdown": "https://toolome.bio/tools/evo.md",
+   "json": "https://toolome.bio/api/tools/evo.json",
+   "website": "https://github.com/evo-design/evo",
+   "code": "https://github.com/evo-design/evo",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1126/science.ado9336",
+   "paperDoi": "https://doi.org/10.1126/science.ado9336"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1126/science.ado9336",
+   "doi": "10.1126/science.ado9336",
+   "venue": "Science",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-02-27",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1579,
+  "specs": {
+   "context": "8,192 (base models)",
+   "resolution": "Single nucleotide",
+   "species": "Prokaryotic",
+   "tasks": "Language modeling, design",
+   "stars": 1579,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

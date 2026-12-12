@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "opencrispr",
+  "slug": "opencrispr",
+  "name": "OpenCRISPR-1",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "AI-designed Cas9-like gene editor from Profluent's language models, released openly.",
+  "tags": [
+   "generative",
+   "gene-editor",
+   "protein-lm"
+  ],
+  "license": "Profluent OpenCRISPR license (no cost, incl. commercial)",
+  "licenseSpdx": null,
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Profluent OpenCRISPR license (no cost, incl. commercial)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/opencrispr/",
+   "markdown": "https://toolome.bio/tools/opencrispr.md",
+   "json": "https://toolome.bio/api/tools/opencrispr.json",
+   "website": "https://github.com/Profluent-AI/OpenCRISPR",
+   "code": "https://github.com/Profluent-AI/OpenCRISPR",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41586-025-09298-z",
+   "paperDoi": "https://doi.org/10.1038/s41586-025-09298-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-025-09298-z",
+   "doi": "10.1038/s41586-025-09298-z",
+   "venue": "Nature",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-04-22",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 1209,
+  "specs": {
+   "stars": 1209,
+   "system": "Cas9-like (Type II), NGG PAM",
+   "task": "AI-designed gene editor",
+   "organism": "Human cells (demonstrated)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

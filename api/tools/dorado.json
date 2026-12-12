@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "dorado",
+  "slug": "dorado",
+  "name": "Dorado",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Oxford Nanopore's production basecaller: transformer/LSTM models turning raw nanopore signal into reads, with modified-base calling and duplex.",
+  "tags": [
+   "basecalling",
+   "nanopore",
+   "long-read"
+  ],
+  "license": "Oxford Nanopore Public License 1.0",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/dorado/",
+   "markdown": "https://toolome.bio/tools/dorado.md",
+   "json": "https://toolome.bio/api/tools/dorado.json",
+   "website": "https://github.com/nanoporetech/dorado",
+   "code": "https://github.com/nanoporetech/dorado",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-10-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 881,
+  "specs": {
+   "stars": 881,
+   "platform": "Oxford Nanopore",
+   "task": "Basecalling incl. modified bases",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

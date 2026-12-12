@@ -1,0 +1,16 @@
+# CRISPR & gene editing
+
+CRISPR guide and pegRNA design, editing-outcome analysis and AI-designed gene editors.
+
+10 tools. HTML page: https://toolome.bio/category/crispr/ · JSON: https://toolome.bio/api/categories/crispr.json
+
+- [OptiPrime](https://toolome.bio/tools/optiprime/): David Liu lab's mechanistic ML model that predicts prime-editing efficiency and outcomes for PE2, PE3 and twinPE, with a web server. License: no license file in repo. Code: https://github.com/alvin-hsu/optiprime-src. Paper: https://www.nature.com/articles/s41587-026-03261-7. Website: https://optipri.me/.
+- [Protein2PAM](https://toolome.bio/tools/protein2pam/): Profluent's protein language model that predicts a Cas enzyme's PAM specificity from its sequence and guides PAM-engineering of Cas9 variants. License: PolyForm Noncommercial (code); CC BY-NC 4.0 (weights). Code: https://github.com/Profluent-AI/protein2pam. Paper: https://www.nature.com/articles/s41587-025-02995-0. Website: https://protein2pam.profluent.bio. Also in: Protein structure & design.
+- [CRISPR-GPT](https://toolome.bio/tools/crispr-gpt/): LLM agent that plans and automates gene-editing experiments: system selection, guide design, protocols and analysis. License: full code not public. Code: https://github.com/cong-lab/crispr-gpt-pub. DOI: https://doi.org/10.1038/s41551-025-01463-z. Also in: Bio LLM agents & copilots.
+- [OpenCRISPR-1](https://toolome.bio/tools/opencrispr/): AI-designed Cas9-like gene editor from Profluent's language models, released openly. License: Profluent OpenCRISPR license (no cost, incl. commercial). Code: https://github.com/Profluent-AI/OpenCRISPR. DOI: https://doi.org/10.1038/s41586-025-09298-z.
+- [DeepPrime](https://toolome.bio/tools/deepprime/): Deep-learning prediction of prime-editing efficiency across PE systems and cell types (Hyongbum Kim lab). License: NOASSERTION. Code: https://github.com/hkimlab/DeepPrime. DOI: https://doi.org/10.1016/j.cell.2023.03.034.
+- [PRIDICT](https://toolome.bio/tools/pridict/): Attention-based model predicting prime editing efficiency to design pegRNAs. License: MIT. Code: https://github.com/uzh-dqbm-cmi/PRIDICT. DOI: https://doi.org/10.1038/s41587-022-01613-7.
+- [Rule Set 3 (rs3)](https://toolome.bio/tools/rule-set-3/): Broad GPP model for SpCas9 sgRNA on-target activity, used in CRISPick. License: Apache-2.0. Code: https://github.com/gpp-rnd/rs3. DOI: https://doi.org/10.1038/s41467-022-33024-2.
+- [CHOPCHOP](https://toolome.bio/tools/chopchop/): Web tool for designing CRISPR-Cas9, Cas12 and TALEN targets with efficiency predictions. License: No-cost web service. DOI: https://doi.org/10.1093/nar/gkz365. Website: https://chopchop.cbu.uib.no.
+- [CRISPResso2](https://toolome.bio/tools/crispresso2/): Analysis of genome-editing outcomes from amplicon sequencing, including base and prime editing. License: academic non-commercial. Code: https://github.com/pinellolab/CRISPResso2. DOI: https://doi.org/10.1038/s41587-019-0032-3.
+- [CRISPOR](https://toolome.bio/tools/crispor/): Web tool for CRISPR guide selection with on-target efficiency and off-target scoring for 500+ genomes. License: code non-commercial; website at no cost. Code: https://github.com/maximilianh/crisporWebsite. DOI: https://doi.org/10.1093/nar/gky354. Website: https://crispor.gi.ucsc.edu.

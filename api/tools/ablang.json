@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ablang",
+  "slug": "ablang",
+  "name": "AbLang",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Antibody language model for heavy/light chains, used for residue restoration and embeddings.",
+  "tags": [
+   "antibody",
+   "language-model",
+   "embeddings"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ablang/",
+   "markdown": "https://toolome.bio/tools/ablang.md",
+   "json": "https://toolome.bio/api/tools/ablang.json",
+   "website": "https://github.com/oxpig/AbLang",
+   "code": "https://github.com/oxpig/AbLang",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/bioadv/vbac046",
+   "paperDoi": "https://doi.org/10.1093/bioadv/vbac046"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/bioadv/vbac046",
+   "doi": "10.1093/bioadv/vbac046",
+   "venue": "Bioinformatics Advances",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2022-01-22",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 173,
+  "specs": {
+   "stars": 173,
+   "interface": "Package",
+   "task": "Antibody language model; residue restoration",
+   "modalities": "Antibody sequences",
+   "starsChecked": "2026-10-16",
+   "msa": "No (sequence language model)"
+  }
+ }
+}

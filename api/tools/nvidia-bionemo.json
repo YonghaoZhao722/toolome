@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nvidia-bionemo",
+  "slug": "nvidia-bionemo",
+  "name": "NVIDIA BioNeMo",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "platforms"
+  ],
+  "description": "NVIDIA platform and NIMs for training and deploying biology foundation models.",
+  "tags": [
+   "platform",
+   "gpu"
+  ],
+  "license": "Apache-2.0 (framework)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "framework",
+  "pricing": "No-cost tier + paid plans",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nvidia-bionemo/",
+   "markdown": "https://toolome.bio/tools/nvidia-bionemo.md",
+   "json": "https://toolome.bio/api/tools/nvidia-bionemo.json",
+   "website": "https://www.nvidia.com/en-us/clara/bionemo/",
+   "code": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 870,
+  "specs": {
+   "stars": 870,
+   "interface": "Docker",
+   "starsChecked": "2026-10-16",
+   "task": "Training recipes for biological foundation models (single GPU to multi-node)",
+   "weights": "Model checkpoints with TransformerEngine layers"
+  }
+ }
+}

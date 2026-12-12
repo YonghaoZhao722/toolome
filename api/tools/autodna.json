@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "autodna",
+  "slug": "autodna",
+  "name": "AutoDNA",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [
+   "agents"
+  ],
+  "description": "AI-native autonomous biomolecular lab from SJTU IPADS: six LLM agents co-design protocols and orchestrate 20+ instruments for DNA synthesis, transcription, amplification, sequencing and DNA data storage with minimal human intervention.",
+  "tags": [
+   "autonomous-lab",
+   "multi-agent",
+   "dna",
+   "synthetic-biology"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/autodna/",
+   "markdown": "https://toolome.bio/tools/autodna.md",
+   "json": "https://toolome.bio/api/tools/autodna.json",
+   "website": "https://ipads.sjtu.edu.cn/autodna/",
+   "code": null,
+   "licenseSource": "https://ipads.sjtu.edu.cn/autodna/",
+   "paper": "https://doi.org/10.1038/s41586-026-11228-6",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11228-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11228-6",
+   "doi": "10.1038/s41586-026-11228-6",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-05",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-04",
+   "firstReleased": "2025-07-03",
+   "lastModified": "2026-11-05"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "instruments": "20+ types (site: 25+); nucleic acid synthesis, transcription, amplification, sequencing",
+   "agents": "Six specialized LLM agents for protocol design, hypotheses, reagent management and instrument-control code",
+   "steps": "11,386 autonomous hardware steps reported on project page",
+   "applications": "Enzymatic DNA synthesis optimization, multi-user concurrency, DNA data storage, KRAS G13D diagnostic validation",
+   "access": "Research system (SJTU IPADS); not an open-source software release"
+  }
+ }
+}

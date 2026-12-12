@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "grnade",
+  "slug": "grnade",
+  "name": "gRNAde",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "Geometric deep learning for 3D RNA inverse design (sequence design from backbone).",
+  "tags": [
+   "rna-design",
+   "gnn",
+   "inverse-folding"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/grnade/",
+   "markdown": "https://toolome.bio/tools/grnade.md",
+   "json": "https://toolome.bio/api/tools/grnade.json",
+   "website": "https://github.com/chaitjo/geometric-rna-design",
+   "code": "https://github.com/chaitjo/geometric-rna-design",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2305.14749",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2305.14749",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-05-24",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 320,
+  "specs": {
+   "stars": 320,
+   "interface": "Colab",
+   "task": "Inverse design from 3D structure",
+   "level": "3D",
+   "input": "RNA backbone structure",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "boltz",
+  "slug": "boltz",
+  "name": "Boltz",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Open biomolecular interaction models (Boltz-1, Boltz-2) for complex structure and binding-affinity prediction.",
+  "tags": [
+   "structure",
+   "affinity"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT",
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/boltz/",
+   "markdown": "https://toolome.bio/tools/boltz.md",
+   "json": "https://toolome.bio/api/tools/boltz.json",
+   "website": "https://github.com/jwohlwend/boltz",
+   "code": "https://github.com/jwohlwend/boltz",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2024.11.19.624167",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.11.19.624167",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-11-30",
+   "released": null,
+   "firstReleased": "2024-11-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 4254,
+  "specs": {
+   "task": "Structure + binding-affinity prediction",
+   "weights": "Yes (MIT)",
+   "msa": "Optional (MSA server flag)",
+   "gpu": "Recommended; CPU supported but much slower",
+   "stars": 4254,
+   "interface": "Package",
+   "modalities": "Biomolecular complexes",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

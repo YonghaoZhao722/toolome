@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rawsci-bench",
+  "slug": "rawsci-bench",
+  "name": "RawSci-Bench",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Benchmark that hands frontier general-purpose language models the raw records of 54 scientific benchmarks (protein/RNA/DNA sequences, SMILES, NMR and MS/MS peak lists, single-cell expression, EEG/ECG/fMRI, CIF files, clinical series and images) with no tools, no code execution and no fine-tuning, scores each answer with the benchmark's own metric, and ranks it among 1,667 published domain-specialist scores.",
+  "tags": [
+   "benchmark",
+   "llm-evaluation",
+   "foundation-models",
+   "multimodal",
+   "raw-data"
+  ],
+  "license": "MIT (Code, harness, benchmark cards, native scorers and all result tables under MIT (LICENSE, Copyright 2026 Kejun Albert Ying); each source scientific dataset retains its own license per task card.json and source-manifest.json)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "Code, harness, benchmark cards, native scorers and all result tables under MIT (LICENSE, Copyright 2026 Kejun Albert Ying); each source scientific dataset retains its own license per task card.json and source-manifest.json",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rawsci-bench/",
+   "markdown": "https://toolome.bio/tools/rawsci-bench.md",
+   "json": "https://toolome.bio/api/tools/rawsci-bench.json",
+   "website": "https://kejunying-lab.github.io/RawSci-Bench/",
+   "code": "https://github.com/kejunying-lab/RawSci-Bench",
+   "licenseSource": "https://raw.githubusercontent.com/kejunying-lab/RawSci-Bench/main/LICENSE",
+   "paper": "https://kejunying-lab.github.io/RawSci-Bench/RawSci-Bench_paper.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://kejunying-lab.github.io/RawSci-Bench/RawSci-Bench_paper.pdf",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-29",
+   "lastChecked": "2026-12-10",
+   "released": "2026-11-27",
+   "firstReleased": "2026-11-27",
+   "lastModified": "2026-12-10"
+  },
+  "archived": false,
+  "githubStars": 4,
+  "specs": {
+   "size": "54 raw-record benchmarks across 6 domains and 18 record types, plus 2 post-cutoff controls; 24,020 scored answers; 1,667 verified published specialist scores on 48 ranked benchmarks",
+   "scoring": "Each benchmark keeps its own test split, units, question and native scorer; models answer a sample of test units in a single-turn pure LLM call in an empty directory with tools/code/web disabled; skill rescales each metric so 0 is trivial baseline and 1 is the ceiling, 95% intervals, paired record-removal and ablation controls",
+   "results": "Best of 7 models equals/beats every published specialist on 14 of 48 benchmarks, >=half on 20, >=1 on 34 (903 of 1,667 scores); Claude Fable 5.2 median skill 0.522 (top); 20 of 36 sparse/symbolic benchmarks in upper half vs 0 of 12 dense waveform/image",
+   "access": "GitHub repo (rawbench harness, per-task card.json/checks.json/scorer.py, data CSVs); interactive explorer and paper PDF on the project site",
+   "stars": 4,
+   "starsChecked": "2026-11-29"
+  }
+ }
+}

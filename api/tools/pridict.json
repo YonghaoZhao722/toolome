@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pridict",
+  "slug": "pridict",
+  "name": "PRIDICT",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "Attention-based model predicting prime editing efficiency to design pegRNAs.",
+  "tags": [
+   "prime-editing",
+   "pegrna",
+   "efficiency"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pridict/",
+   "markdown": "https://toolome.bio/tools/pridict.md",
+   "json": "https://toolome.bio/api/tools/pridict.json",
+   "website": "https://github.com/uzh-dqbm-cmi/PRIDICT",
+   "code": "https://github.com/uzh-dqbm-cmi/PRIDICT",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-022-01613-7",
+   "paperDoi": "https://doi.org/10.1038/s41587-022-01613-7"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-022-01613-7",
+   "doi": "10.1038/s41587-022-01613-7",
+   "venue": "Nature Biotechnology",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-01-16",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 10,
+  "specs": {
+   "stars": 10,
+   "interface": "Package",
+   "system": "Prime editing",
+   "task": "pegRNA efficiency / product purity prediction",
+   "organism": "Human (training screen)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

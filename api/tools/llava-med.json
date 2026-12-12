@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "llava-med",
+  "slug": "llava-med",
+  "name": "LLaVA-Med",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Biomedical vision-language assistant trained on PubMed Central figure-caption data.",
+  "tags": [
+   "vlm",
+   "medical-imaging",
+   "assistant"
+  ],
+  "license": "Microsoft Research License",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Microsoft Research License",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/llava-med/",
+   "markdown": "https://toolome.bio/tools/llava-med.md",
+   "json": "https://toolome.bio/api/tools/llava-med.json",
+   "website": "https://github.com/microsoft/LLaVA-Med",
+   "code": "https://github.com/microsoft/LLaVA-Med",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2306.00890",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2306.00890",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-06-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2235,
+  "specs": {
+   "stars": 2235,
+   "interface": "Package, Web",
+   "modality": "Text + biomedical images",
+   "baseModel": "LLaVA (v1.5 on Mistral-7B)",
+   "params": "7B (v1.5)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

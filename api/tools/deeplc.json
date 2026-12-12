@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deeplc",
+  "slug": "deeplc",
+  "name": "DeepLC",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Deep learning retention-time predictor that generalizes to unseen peptide modifications.",
+  "tags": [
+   "retention-time",
+   "mass-spec",
+   "ptm"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deeplc/",
+   "markdown": "https://toolome.bio/tools/deeplc.md",
+   "json": "https://toolome.bio/api/tools/deeplc.json",
+   "website": "https://github.com/CompOmics/DeepLC",
+   "code": "https://github.com/CompOmics/DeepLC",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-021-01301-5",
+   "paperDoi": "https://doi.org/10.1038/s41592-021-01301-5"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-021-01301-5",
+   "doi": "10.1038/s41592-021-01301-5",
+   "venue": "Nature Methods",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2019-12-18",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 80,
+  "specs": {
+   "stars": 80,
+   "interface": "Package, Web",
+   "task": "Retention-time prediction (any modification)",
+   "input": "Peptide sequence + modifications",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

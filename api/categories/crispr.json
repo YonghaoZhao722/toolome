@@ -1,0 +1,568 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "crispr",
+  "name": "CRISPR & gene editing",
+  "description": "CRISPR guide and pegRNA design, editing-outcome analysis and AI-designed gene editors.",
+  "count": 10,
+  "links": {
+   "toolome": "https://toolome.bio/category/crispr/",
+   "markdown": "https://toolome.bio/category/crispr.md",
+   "json": "https://toolome.bio/api/categories/crispr.json"
+  }
+ },
+ "count": 10,
+ "tools": [
+  {
+   "id": "optiprime",
+   "slug": "optiprime",
+   "name": "OptiPrime",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "David Liu lab's mechanistic ML model that predicts prime-editing efficiency and outcomes for PE2, PE3 and twinPE, with a web server.",
+   "tags": [
+    "prime-editing",
+    "guide-design",
+    "web-server"
+   ],
+   "license": "no license file in repo",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no license file in repo",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/optiprime/",
+    "markdown": "https://toolome.bio/tools/optiprime.md",
+    "json": "https://toolome.bio/api/tools/optiprime.json",
+    "website": "https://optipri.me/",
+    "code": "https://github.com/alvin-hsu/optiprime-src",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-026-03261-7",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-026-03261-7",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2026-02-20",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 6,
+   "specs": {
+    "system": "Prime editing (PE2, PE3, twinPE)",
+    "task": "pegRNA efficiency and outcome prediction",
+    "organism": "Human and mouse cells",
+    "stars": 6,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "protein2pam",
+   "slug": "protein2pam",
+   "name": "Protein2PAM",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Profluent's protein language model that predicts a Cas enzyme's PAM specificity from its sequence and guides PAM-engineering of Cas9 variants.",
+   "tags": [
+    "pam",
+    "cas-engineering",
+    "protein-language-model"
+   ],
+   "license": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "PolyForm Noncommercial",
+   "licenseWeights": "CC BY-NC 4.0 (weights)",
+   "licenseNote": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/protein2pam/",
+    "markdown": "https://toolome.bio/tools/protein2pam.md",
+    "json": "https://toolome.bio/api/tools/protein2pam.json",
+    "website": "https://protein2pam.profluent.bio",
+    "code": "https://github.com/Profluent-AI/protein2pam",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-025-02995-0",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-025-02995-0",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 15,
+   "specs": {
+    "system": "Type I, II and V CRISPR-Cas",
+    "task": "PAM specificity prediction and Cas variant design",
+    "organism": "Any (sequence-based)",
+    "stars": 15,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "crispr-gpt",
+   "slug": "crispr-gpt",
+   "name": "CRISPR-GPT",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "LLM agent that plans and automates gene-editing experiments: system selection, guide design, protocols and analysis.",
+   "tags": [
+    "agent",
+    "llm",
+    "guide-design"
+   ],
+   "license": "full code not public",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "full code not public",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/crispr-gpt/",
+    "markdown": "https://toolome.bio/tools/crispr-gpt.md",
+    "json": "https://toolome.bio/api/tools/crispr-gpt.json",
+    "website": "https://github.com/cong-lab/crispr-gpt-pub",
+    "code": "https://github.com/cong-lab/crispr-gpt-pub",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41551-025-01463-z",
+    "paperDoi": "https://doi.org/10.1038/s41551-025-01463-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41551-025-01463-z",
+    "doi": "10.1038/s41551-025-01463-z",
+    "venue": "Nature Biomedical Engineering",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-04-25",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 180,
+   "specs": {
+    "stars": 180,
+    "task": "Agentic gene-editing experiment design",
+    "starsChecked": "2026-10-16",
+    "system": "Knockout, base editing, prime editing, epigenetic editing",
+    "organism": "Human cell lines (demonstrated)"
+   }
+  },
+  {
+   "id": "opencrispr",
+   "slug": "opencrispr",
+   "name": "OpenCRISPR-1",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "AI-designed Cas9-like gene editor from Profluent's language models, released openly.",
+   "tags": [
+    "generative",
+    "gene-editor",
+    "protein-lm"
+   ],
+   "license": "Profluent OpenCRISPR license (no cost, incl. commercial)",
+   "licenseSpdx": null,
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Profluent OpenCRISPR license (no cost, incl. commercial)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/opencrispr/",
+    "markdown": "https://toolome.bio/tools/opencrispr.md",
+    "json": "https://toolome.bio/api/tools/opencrispr.json",
+    "website": "https://github.com/Profluent-AI/OpenCRISPR",
+    "code": "https://github.com/Profluent-AI/OpenCRISPR",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-025-09298-z",
+    "paperDoi": "https://doi.org/10.1038/s41586-025-09298-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-025-09298-z",
+    "doi": "10.1038/s41586-025-09298-z",
+    "venue": "Nature",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-04-22",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 1209,
+   "specs": {
+    "stars": 1209,
+    "system": "Cas9-like (Type II), NGG PAM",
+    "task": "AI-designed gene editor",
+    "organism": "Human cells (demonstrated)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepprime",
+   "slug": "deepprime",
+   "name": "DeepPrime",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Deep-learning prediction of prime-editing efficiency across PE systems and cell types (Hyongbum Kim lab).",
+   "tags": [
+    "prime-editing",
+    "efficiency-prediction"
+   ],
+   "license": "NOASSERTION",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepprime/",
+    "markdown": "https://toolome.bio/tools/deepprime.md",
+    "json": "https://toolome.bio/api/tools/deepprime.json",
+    "website": "https://github.com/hkimlab/DeepPrime",
+    "code": "https://github.com/hkimlab/DeepPrime",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1016/j.cell.2023.03.034",
+    "paperDoi": "https://doi.org/10.1016/j.cell.2023.03.034"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2023.03.034",
+    "doi": "10.1016/j.cell.2023.03.034",
+    "venue": "Cell",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-04-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 15,
+   "specs": {
+    "stars": 15,
+    "system": "Prime editing (multiple PE systems)",
+    "task": "pegRNA efficiency prediction",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "pridict",
+   "slug": "pridict",
+   "name": "PRIDICT",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Attention-based model predicting prime editing efficiency to design pegRNAs.",
+   "tags": [
+    "prime-editing",
+    "pegrna",
+    "efficiency"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pridict/",
+    "markdown": "https://toolome.bio/tools/pridict.md",
+    "json": "https://toolome.bio/api/tools/pridict.json",
+    "website": "https://github.com/uzh-dqbm-cmi/PRIDICT",
+    "code": "https://github.com/uzh-dqbm-cmi/PRIDICT",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-022-01613-7",
+    "paperDoi": "https://doi.org/10.1038/s41587-022-01613-7"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-022-01613-7",
+    "doi": "10.1038/s41587-022-01613-7",
+    "venue": "Nature Biotechnology",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-01-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 10,
+   "specs": {
+    "stars": 10,
+    "interface": "Package",
+    "system": "Prime editing",
+    "task": "pegRNA efficiency / product purity prediction",
+    "organism": "Human (training screen)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rule-set-3",
+   "slug": "rule-set-3",
+   "name": "Rule Set 3 (rs3)",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Broad GPP model for SpCas9 sgRNA on-target activity, used in CRISPick.",
+   "tags": [
+    "guide-design",
+    "on-target",
+    "broad"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rule-set-3/",
+    "markdown": "https://toolome.bio/tools/rule-set-3.md",
+    "json": "https://toolome.bio/api/tools/rule-set-3.json",
+    "website": "https://github.com/gpp-rnd/rs3",
+    "code": "https://github.com/gpp-rnd/rs3",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-022-33024-2",
+    "paperDoi": "https://doi.org/10.1038/s41467-022-33024-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-022-33024-2",
+    "doi": "10.1038/s41467-022-33024-2",
+    "venue": "Nature Communications",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-06-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 18,
+   "specs": {
+    "stars": 18,
+    "interface": "Package",
+    "system": "SpCas9",
+    "task": "sgRNA on-target activity (tracrRNA-aware)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "chopchop",
+   "slug": "chopchop",
+   "name": "CHOPCHOP",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Web tool for designing CRISPR-Cas9, Cas12 and TALEN targets with efficiency predictions.",
+   "tags": [
+    "guide-design",
+    "web",
+    "cas12"
+   ],
+   "license": "No-cost web service",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No-cost web service",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chopchop/",
+    "markdown": "https://toolome.bio/tools/chopchop.md",
+    "json": "https://toolome.bio/api/tools/chopchop.json",
+    "website": "https://chopchop.cbu.uib.no",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/nar/gkz365",
+    "paperDoi": "https://doi.org/10.1093/nar/gkz365"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/nar/gkz365",
+    "doi": "10.1093/nar/gkz365",
+    "venue": "Nucleic Acids Research",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2019-05-20",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "system": "CRISPR-Cas (incl. CRISPRa/i)",
+    "task": "sgRNA target design, Cas9 repair-outcome prediction",
+    "organism": "Diverse organisms"
+   }
+  },
+  {
+   "id": "crispresso2",
+   "slug": "crispresso2",
+   "name": "CRISPResso2",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Analysis of genome-editing outcomes from amplicon sequencing, including base and prime editing.",
+   "tags": [
+    "editing-outcomes",
+    "amplicon",
+    "analysis"
+   ],
+   "license": "academic non-commercial",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "academic non-commercial",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/crispresso2/",
+    "markdown": "https://toolome.bio/tools/crispresso2.md",
+    "json": "https://toolome.bio/api/tools/crispresso2.json",
+    "website": "https://github.com/pinellolab/CRISPResso2",
+    "code": "https://github.com/pinellolab/CRISPResso2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-019-0032-3",
+    "paperDoi": "https://doi.org/10.1038/s41587-019-0032-3"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-019-0032-3",
+    "doi": "10.1038/s41587-019-0032-3",
+    "venue": "Nature Biotechnology",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-08-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 357,
+   "specs": {
+    "stars": 357,
+    "interface": "Docker",
+    "task": "Editing-outcome quantification from amplicon / WGS reads",
+    "starsChecked": "2026-10-16",
+    "system": "Cas9/Cas12a nucleases, base editors, prime editors",
+    "organism": "Any (amplicon or targeted reads)"
+   }
+  },
+  {
+   "id": "crispor",
+   "slug": "crispor",
+   "name": "CRISPOR",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [],
+   "description": "Web tool for CRISPR guide selection with on-target efficiency and off-target scoring for 500+ genomes.",
+   "tags": [
+    "guide-design",
+    "off-target",
+    "web"
+   ],
+   "license": "code non-commercial; website at no cost",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "code non-commercial; website at no cost",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/crispor/",
+    "markdown": "https://toolome.bio/tools/crispor.md",
+    "json": "https://toolome.bio/api/tools/crispor.json",
+    "website": "https://crispor.gi.ucsc.edu",
+    "code": "https://github.com/maximilianh/crisporWebsite",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/nar/gky354",
+    "paperDoi": "https://doi.org/10.1093/nar/gky354"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/nar/gky354",
+    "doi": "10.1093/nar/gky354",
+    "venue": "Nucleic Acids Research",
+    "year": 2018
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2016-06-02",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 91,
+   "specs": {
+    "stars": 91,
+    "interface": "Docker, Web",
+    "system": "CRISPR-Cas9",
+    "task": "Guide design: off-target + on-target scoring, primers, cloning",
+    "organism": "Many genomes (No-genome mode available)",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

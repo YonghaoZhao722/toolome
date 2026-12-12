@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rfdiffusion2",
+  "slug": "rfdiffusion2",
+  "name": "RFdiffusion2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Atom-level enzyme active-site scaffolding with diffusion, no sequence-position constraints.",
+  "tags": [
+   "enzyme-design",
+   "diffusion",
+   "all-atom"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rfdiffusion2/",
+   "markdown": "https://toolome.bio/tools/rfdiffusion2.md",
+   "json": "https://toolome.bio/api/tools/rfdiffusion2.json",
+   "website": "https://github.com/RosettaCommons/RFdiffusion2",
+   "code": "https://github.com/RosettaCommons/RFdiffusion2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-025-02975-x",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02975-x"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02975-x",
+   "doi": "10.1038/s41592-025-02975-x",
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-04-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 450,
+  "specs": {
+   "task": "Enzyme active-site scaffolding",
+   "weights": "Yes",
+   "stars": 450,
+   "modalities": "Enzyme from functional-group geometry",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

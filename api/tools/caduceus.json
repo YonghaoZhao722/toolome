@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "caduceus",
+  "slug": "caduceus",
+  "name": "Caduceus",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Bidirectional, reverse-complement-equivariant DNA language model.",
+  "tags": [
+   "dna-lm",
+   "mamba"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/caduceus/",
+   "markdown": "https://toolome.bio/tools/caduceus.md",
+   "json": "https://toolome.bio/api/tools/caduceus.json",
+   "website": "https://github.com/kuleshov-group/caduceus",
+   "code": "https://github.com/kuleshov-group/caduceus",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2403.03234",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2403.03234",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-03-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 253,
+  "specs": {
+   "species": "Human (hg38 pretraining)",
+   "tasks": "RC-equivariant bidirectional DNA LM; long-range variant effect prediction",
+   "stars": 253,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

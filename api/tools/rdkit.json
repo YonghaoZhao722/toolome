@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rdkit",
+  "slug": "rdkit",
+  "name": "RDKit",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Open-source cheminformatics and machine learning toolkit.",
+  "tags": [
+   "cheminformatics"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rdkit/",
+   "markdown": "https://toolome.bio/tools/rdkit.md",
+   "json": "https://toolome.bio/api/tools/rdkit.json",
+   "website": "https://www.rdkit.org",
+   "code": "https://github.com/rdkit/rdkit",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 3625,
+  "specs": {
+   "stars": 3625,
+   "interface": "Package",
+   "task": "Cheminformatics toolkit",
+   "representation": "2D/3D molecules; descriptors and fingerprints",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

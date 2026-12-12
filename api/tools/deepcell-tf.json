@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deepcell-tf",
+  "slug": "deepcell-tf",
+  "name": "DeepCell",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Van Valen lab deep learning library for cell segmentation (Mesmer) and tracking in 2D/3D biological images.",
+  "tags": [
+   "deep-learning",
+   "tensorflow",
+   "instance-segmentation"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deepcell-tf/",
+   "markdown": "https://toolome.bio/tools/deepcell-tf.md",
+   "json": "https://toolome.bio/api/tools/deepcell-tf.json",
+   "website": "https://deepcell.readthedocs.io",
+   "code": "https://github.com/vanvalenlab/deepcell-tf",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-021-01094-0",
+   "paperDoi": "https://doi.org/10.1038/s41587-021-01094-0"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-021-01094-0",
+   "doi": "10.1038/s41587-021-01094-0",
+   "venue": "Nature Biotechnology",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-05-16",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 481,
+  "specs": {
+   "dims": "2D, 3D, 2D time-lapse",
+   "modality": "Multiplexed tissue, live-cell fluorescence",
+   "segType": "Whole-cell and nuclear instance segmentation, tracking",
+   "stars": 481,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

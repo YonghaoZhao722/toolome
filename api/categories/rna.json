@@ -1,0 +1,971 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "rna",
+  "name": "RNA structure & design",
+  "description": "RNA secondary and 3D structure prediction, RNA foundation models and RNA design.",
+  "count": 17,
+  "links": {
+   "toolome": "https://toolome.bio/category/rna/",
+   "markdown": "https://toolome.bio/category/rna.md",
+   "json": "https://toolome.bio/api/categories/rna.json"
+  }
+ },
+ "count": 17,
+ "tools": [
+  {
+   "id": "nucleo",
+   "slug": "nucleo",
+   "name": "Nucleo",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Co-folding model for RNA and its complexes with proteins, DNA and ligands from the Das lab (Stanford/HHMI) with NVIDIA and HHMI Janelia. Builds on AlphaFold 3 via Protenix with RNA-specific alignments and templates, conditioning on 3D templates, contact maps and chemical-mapping reactivity, a reactivity prediction head, and self-distillation from over 800,000 predicted RNA structures; drives 'Agentic Folding', where a coding agent researches the target, curates inputs and selects predictions (used in CASP17).",
+   "tags": [
+    "rna",
+    "structure-prediction",
+    "co-folding",
+    "agents",
+    "casp"
+   ],
+   "license": "Apache-2.0 (Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card)",
+   "licenseNote": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nucleo/",
+    "markdown": "https://toolome.bio/tools/nucleo.md",
+    "json": "https://toolome.bio/api/tools/nucleo.json",
+    "website": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+    "code": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+    "licenseSource": "https://raw.githubusercontent.com/RNA-Structure-AI-HHMI/nucleo/main/README.md",
+    "paper": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-12-03",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": 11,
+   "specs": {
+    "task": "RNA 3D structure prediction (monomers, multimers, RNA-protein/DNA/ligand complexes) and chemical-reactivity prediction",
+    "level": "3D (all-atom co-folding)",
+    "architecture": "AlphaFold 3 architecture as reimplemented in Protenix (from protenix_base_20250630_v1.0.0), plus RNA template module (C1' distances from up to 4 templates + chemical-mapping profiles), contact-map module (4 Pairformer blocks), chemical-mapping head (DMS, 2A3, M2-seq, MOHCA) and pLDDT/PAE confidence head",
+    "training": "5,527 RNA-containing PDB entries (cutoff 2025-06-30) plus distillation sets (Ribonanza-2 782,561; ZWD 13,914; OpenKnot/OpenKnotBench; Rfam)",
+    "input": "RNA/protein/DNA sequences and ligands; optional RNA MSAs, 3D templates, contacts, secondary structure, chemical reactivity",
+    "output": "3D structures with pLDDT/PAE/pTM and predicted chemical reactivity",
+    "checkpoints": "Nucleo post-CASP (default), 5-model CASP fleet, contact and atom-template specialists",
+    "weights": "Yes (Hugging Face RNA-Structure-AI-HHMI/nucleo)",
+    "stars": 11,
+    "starsChecked": "2026-12-04"
+   }
+  },
+  {
+   "id": "codonfm",
+   "slug": "codonfm",
+   "name": "CodonFM",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "NVIDIA BioNeMo and Arc Institute family of codon-resolution RNA foundation models (EnCodon, 80M to 5B parameters) trained on 130 million protein-coding sequences from over 20,000 species; scores synonymous and missense variant effects and gives embeddings for mRNA design, translation efficiency and expression prediction.",
+   "tags": [
+    "rna",
+    "codon",
+    "foundation-model",
+    "variant-effect",
+    "mrna-design"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+   "licenseNote": "Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/codonfm/",
+    "markdown": "https://toolome.bio/tools/codonfm.md",
+    "json": "https://toolome.bio/api/tools/codonfm.json",
+    "website": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "code": "https://github.com/NVIDIA-BioNeMo/CodonFM",
+    "licenseSource": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+    "paper": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2025-10-28",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 105,
+   "specs": {
+    "params": "EnCodon 80M, 600M, 1B, 1B-CDWT, 5B (4.85e9), 5B-CDWT",
+    "architecture": "Bidirectional masked codon language model (EnCodon); CDWT variants use codon-frequency-weighted masking",
+    "training": "130 million protein-coding sequences from over 20,000 species; human-affecting pathogen sequences excluded",
+    "input": "Protein-coding DNA/mRNA sequence tokenised by codon; context 2,048 tokens (2,046 codons)",
+    "output": "Codon likelihoods (variant likelihood-ratio scores) and embeddings",
+    "tasks": "Synonymous/missense variant effect scoring (ClinVar, COSMIC), de novo variant prioritization, translation efficiency and protein expression prediction from frozen embeddings, codon optimization",
+    "weights": "Yes (nvidia/CodonFM collection on Hugging Face; NGC)",
+    "stars": 105,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "eva",
+   "slug": "eva",
+   "name": "EVA",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "1.4B-parameter long-context generative RNA foundation model trained on 114M full-length RNAs; supports RNA engineering and guide-RNA design.",
+   "tags": [
+    "rna-language-model",
+    "generative",
+    "rna-design"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/eva/",
+    "markdown": "https://toolome.bio/tools/eva.md",
+    "json": "https://toolome.bio/api/tools/eva.json",
+    "website": "https://huggingface.co/GENTEL-Lab/EVA",
+    "code": "https://github.com/GENTEL-lab/EVA",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s42256-026-01321-w",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s42256-026-01321-w",
+    "doi": null,
+    "venue": "Nature Machine Intelligence",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-29",
+    "released": "2026-11-27",
+    "firstReleased": "2026-03-18",
+    "lastModified": "2026-11-29"
+   },
+   "archived": false,
+   "githubStars": 71,
+   "specs": {
+    "task": "Generative RNA design, guide-RNA design",
+    "input": "RNA sequence (8,192-token context)",
+    "stars": 71,
+    "starsChecked": "2026-11-29"
+   }
+  },
+  {
+   "id": "structrfm",
+   "slug": "structrfm",
+   "name": "structRFM",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Open structure-guided RNA foundation model trained on 21 million sequence–structure pairs; uses pair-matching masked LM (MUSES ensemble) for secondary structure, zero-shot homology, Zfold 3D and function tasks.",
+   "tags": [
+    "foundation-model",
+    "rna-structure",
+    "secondary-structure",
+    "language-model"
+   ],
+   "license": "MIT (code MIT; pre-training dataset MIT (Zenodo 10.5281/zenodo.18272040); weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated",
+   "licenseNote": "code MIT; pre-training dataset MIT (Zenodo 10.5281/zenodo.18272040); weights via GitHub Release and Hugging Face heqin-zhu/structRFM with no separate weights license stated",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/structrfm/",
+    "markdown": "https://toolome.bio/tools/structrfm.md",
+    "json": "https://toolome.bio/api/tools/structrfm.json",
+    "website": "https://github.com/heqin-zhu/structRFM",
+    "code": "https://github.com/heqin-zhu/structRFM",
+    "licenseSource": "https://github.com/heqin-zhu/structRFM/blob/master/LICENSE",
+    "paper": "https://doi.org/10.1038/s41586-026-11210-2",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11210-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11210-2",
+    "doi": "10.1038/s41586-026-11210-2",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-05",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-04",
+    "firstReleased": "2025-08-06",
+    "lastModified": "2026-11-05"
+   },
+   "archived": false,
+   "githubStars": 58,
+   "specs": {
+    "task": "RNA secondary/tertiary structure and function prediction from sequence",
+    "corpus": "21 million RNA sequence–structure pairs (MUSES multi-source ensemble)",
+    "architecture": "Structure-guided masked language model (SgMLM) with pair-matching",
+    "params": "BERT-style 768-dim hidden (Hugging Face AutoModel)",
+    "weights": "Yes (GitHub Release ~300 MB; Hugging Face heqin-zhu/structRFM)",
+    "interface": "Python (pip install structRFM), Hugging Face transformers",
+    "stars": 58,
+    "starsChecked": "2026-11-05"
+   }
+  },
+  {
+   "id": "mimic",
+   "slug": "mimic",
+   "name": "MIMIC",
+   "category": "genomics",
+   "categoryName": "Genomics & DNA models",
+   "alsoIn": [
+    "protein",
+    "rna"
+   ],
+   "description": "Polymathic AI's generative multimodal model of DNA, RNA and protein with structure, splicing, conservation and text tracks. Given any subset of modalities it generates the rest: splicing, inverse folding, binder design.",
+   "tags": [
+    "foundation-model",
+    "multimodal",
+    "generative",
+    "dna-model",
+    "protein-language-model",
+    "rna-structure"
+   ],
+   "license": "MIT (Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights MIT (Hugging Face model card license: mit)",
+   "licenseNote": "Code MIT (GitHub LICENSE); weights MIT (Hugging Face model card license: mit)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mimic/",
+    "markdown": "https://toolome.bio/tools/mimic.md",
+    "json": "https://toolome.bio/api/tools/mimic.json",
+    "website": "https://github.com/PolymathicAI/MIMIC",
+    "code": "https://github.com/PolymathicAI/MIMIC",
+    "licenseSource": "https://huggingface.co/polymathic-ai/MIMIC",
+    "paper": "https://arxiv.org/abs/2604.24506",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2604.24506",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "released": "2026-04-28",
+    "firstReleased": "2026-04-28",
+    "lastModified": "2026-12-06"
+   },
+   "archived": false,
+   "githubStars": 47,
+   "specs": {
+    "params": "~1.25B",
+    "architecture": "Encoder-decoder transformer (20-layer encoder and 12-layer decoder, width 1536), split-track multimodal tokens, rotary positions, mixed uni/bidirectional attention, 5 register tokens",
+    "context": "Curriculum-scaled 1k to 10k tokens",
+    "species": "6,000+ organisms (LORE)",
+    "modalities": "26: nucleotide/amino-acid sequence, codons, splice junctions/regions, coding annotation, phyloP conservation, protein structure tokens (ESM3 VQ-VAE), DSSP, SASA, MaSIF surface features, protein abundance, RNA reactivity, natural-language text context",
+    "training": "LORE: 13M RNA transcripts, 15.5M proteins, 4B+ natural-language tokens, 6,000+ organisms",
+    "tasks": "Any-to-any embedding and generation; splicing prediction and design, inverse folding, binder design, RNA reactivity; transfer on PFMBench and mRNABench",
+    "weights": "Yes (Hugging Face polymathic-ai/MIMIC, bfloat16 safetensors)",
+    "interface": "Python package (pip install from GitHub, from mimic import load_pretrained)",
+    "stars": 47,
+    "starsChecked": "2026-12-06"
+   }
+  },
+  {
+   "id": "rnapro",
+   "slug": "rnapro",
+   "name": "RNAPro",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "NVIDIA RNA 3D folding model built with hosts and winners of the Stanford RNA 3D Folding Kaggle competition.",
+   "tags": [
+    "rna-structure",
+    "3d-structure"
+   ],
+   "license": "Apache-2.0 (code; NVIDIA Open Model License (weights))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "NVIDIA Open Model License (weights)",
+   "licenseNote": "code; NVIDIA Open Model License (weights)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rnapro/",
+    "markdown": "https://toolome.bio/tools/rnapro.md",
+    "json": "https://toolome.bio/api/tools/rnapro.json",
+    "website": "https://github.com/NVIDIA-BioNeMo/RNAPro",
+    "code": "https://github.com/NVIDIA-BioNeMo/RNAPro",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-01-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 100,
+   "specs": {
+    "task": "RNA 3D structure prediction",
+    "level": "Tertiary",
+    "stars": 100,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rnabpflow",
+   "slug": "rnabpflow",
+   "name": "RNAbpFlow",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "SE(3) flow-matching model that generates RNA 3D structures and conformer ensembles conditioned on base pairing.",
+   "tags": [
+    "3d-structure",
+    "flow-matching",
+    "generative"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rnabpflow/",
+    "markdown": "https://toolome.bio/tools/rnabpflow.md",
+    "json": "https://toolome.bio/api/tools/rnabpflow.json",
+    "website": "https://github.com/Bhattacharya-Lab/RNAbpFlow",
+    "code": "https://github.com/Bhattacharya-Lab/RNAbpFlow",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-026-03128-4",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-026-03128-4",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-01-26",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 30,
+   "specs": {
+    "task": "RNA 3D structure generation",
+    "level": "Tertiary structure",
+    "input": "Sequence + base pairs",
+    "stars": 30,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rhofold",
+   "slug": "rhofold",
+   "name": "RhoFold+",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "RNA language-model-based method for 3D RNA structure prediction.",
+   "tags": [
+    "rna-structure",
+    "3d",
+    "language-model"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rhofold/",
+    "markdown": "https://toolome.bio/tools/rhofold.md",
+    "json": "https://toolome.bio/api/tools/rhofold.json",
+    "website": "https://github.com/ml4bio/RhoFold",
+    "code": "https://github.com/ml4bio/RhoFold",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-024-02487-0",
+    "paperDoi": "https://doi.org/10.1038/s41592-024-02487-0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-024-02487-0",
+    "doi": "10.1038/s41592-024-02487-0",
+    "venue": "Nature Methods",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-11-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 249,
+   "specs": {
+    "stars": 249,
+    "task": "3D structure prediction",
+    "level": "3D",
+    "input": "Single-chain RNA sequence (+ MSA)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "orthrus",
+   "slug": "orthrus",
+   "name": "Orthrus",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Bo Wang lab's mature-RNA foundation model trained with contrastive learning on splice isoforms and orthologs, for RNA half-life and other property prediction.",
+   "tags": [
+    "foundation-model",
+    "mrna",
+    "contrastive"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/orthrus/",
+    "markdown": "https://toolome.bio/tools/orthrus.md",
+    "json": "https://toolome.bio/api/tools/orthrus.json",
+    "website": "https://github.com/bowang-lab/Orthrus",
+    "code": "https://github.com/bowang-lab/Orthrus",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-026-03064-3",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-026-03064-3",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-10-12",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 131,
+   "specs": {
+    "task": "RNA property prediction (half-life, localization, function)",
+    "level": "Mature mRNA transcripts",
+    "input": "RNA sequence (+ splice/CDS tracks)",
+    "stars": 131,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rinalmo",
+   "slug": "rinalmo",
+   "name": "RiNALMo",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "General-purpose RNA language model that generalizes to unseen RNA families on secondary-structure prediction.",
+   "tags": [
+    "language-model",
+    "structure"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rinalmo/",
+    "markdown": "https://toolome.bio/tools/rinalmo.md",
+    "json": "https://toolome.bio/api/tools/rinalmo.json",
+    "website": "https://github.com/lbcb-sci/RiNALMo",
+    "code": "https://github.com/lbcb-sci/RiNALMo",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-025-60872-5",
+    "paperDoi": "https://doi.org/10.1038/s41467-025-60872-5"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-025-60872-5",
+    "doi": "10.1038/s41467-025-60872-5",
+    "venue": "Nature Communications",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-02-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 178,
+   "specs": {
+    "stars": 178,
+    "task": "RNA language model; secondary structure",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ribonanzanet",
+   "slug": "ribonanzanet",
+   "name": "RibonanzaNet",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "RNA foundation model trained on Ribonanza chemical-mapping data for structure and reactivity.",
+   "tags": [
+    "rna-structure",
+    "chemical-mapping",
+    "foundation-model"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ribonanzanet/",
+    "markdown": "https://toolome.bio/tools/ribonanzanet.md",
+    "json": "https://toolome.bio/api/tools/ribonanzanet.json",
+    "website": "https://github.com/Shujun-He/RibonanzaNet",
+    "code": "https://github.com/Shujun-He/RibonanzaNet",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.02.24.581671",
+    "paperDoi": "https://doi.org/10.1101/2024.02.24.581671"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.02.24.581671",
+    "doi": "10.1101/2024.02.24.581671",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-02-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 60,
+   "specs": {
+    "stars": 60,
+    "interface": "Package",
+    "task": "Chemical reactivity, secondary structure, degradation",
+    "level": "2D",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "grnade",
+   "slug": "grnade",
+   "name": "gRNAde",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Geometric deep learning for 3D RNA inverse design (sequence design from backbone).",
+   "tags": [
+    "rna-design",
+    "gnn",
+    "inverse-folding"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/grnade/",
+    "markdown": "https://toolome.bio/tools/grnade.md",
+    "json": "https://toolome.bio/api/tools/grnade.json",
+    "website": "https://github.com/chaitjo/geometric-rna-design",
+    "code": "https://github.com/chaitjo/geometric-rna-design",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2305.14749",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2305.14749",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-05-24",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 320,
+   "specs": {
+    "stars": 320,
+    "interface": "Colab",
+    "task": "Inverse design from 3D structure",
+    "level": "3D",
+    "input": "RNA backbone structure",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rna-fm",
+   "slug": "rna-fm",
+   "name": "RNA-FM",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "RNA foundation model pretrained on 23M non-coding RNAs for structure and function tasks.",
+   "tags": [
+    "foundation-model",
+    "ncrna",
+    "embeddings"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rna-fm/",
+    "markdown": "https://toolome.bio/tools/rna-fm.md",
+    "json": "https://toolome.bio/api/tools/rna-fm.json",
+    "website": "https://github.com/ml4bio/RNA-FM",
+    "code": "https://github.com/ml4bio/RNA-FM",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2204.00300",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2204.00300",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-04-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 393,
+   "specs": {
+    "stars": 393,
+    "interface": "Package, Colab",
+    "task": "Foundation model (23M+ ncRNAs); mRNA-FM on 45M CDS",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ufold",
+   "slug": "ufold",
+   "name": "UFold",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Fast image-like U-Net for RNA secondary structure prediction.",
+   "tags": [
+    "secondary-structure",
+    "u-net",
+    "fast"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ufold/",
+    "markdown": "https://toolome.bio/tools/ufold.md",
+    "json": "https://toolome.bio/api/tools/ufold.json",
+    "website": "https://github.com/uci-cbcl/UFold",
+    "code": "https://github.com/uci-cbcl/UFold",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/nar/gkab1074",
+    "paperDoi": "https://doi.org/10.1093/nar/gkab1074"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/nar/gkab1074",
+    "doi": "10.1093/nar/gkab1074",
+    "venue": "Nucleic Acids Research",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-08-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 79,
+   "specs": {
+    "stars": 79,
+    "interface": "Web",
+    "task": "Secondary structure prediction",
+    "level": "2D",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "eternafold",
+   "slug": "eternafold",
+   "name": "EternaFold",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "RNA secondary structure model trained via multitask learning on Eterna player data.",
+   "tags": [
+    "secondary-structure",
+    "thermodynamics",
+    "crowdsourced"
+   ],
+   "license": "BSD-style (Stanford)",
+   "licenseSpdx": null,
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "BSD-style (Stanford)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/eternafold/",
+    "markdown": "https://toolome.bio/tools/eternafold.md",
+    "json": "https://toolome.bio/api/tools/eternafold.json",
+    "website": "https://github.com/WaymentSteeleLab/EternaFold",
+    "code": "https://github.com/WaymentSteeleLab/EternaFold",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-022-01605-0",
+    "paperDoi": "https://doi.org/10.1038/s41592-022-01605-0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-022-01605-0",
+    "doi": "10.1038/s41592-022-01605-0",
+    "venue": "Nature Methods",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-05-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 71,
+   "specs": {
+    "stars": 71,
+    "task": "Secondary structure / ensemble prediction",
+    "level": "2D",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "spot-rna",
+   "slug": "spot-rna",
+   "name": "SPOT-RNA",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Deep learning RNA secondary structure prediction including non-canonical pairs and pseudoknots.",
+   "tags": [
+    "secondary-structure",
+    "pseudoknots",
+    "deep-learning"
+   ],
+   "license": "MPL-2.0",
+   "licenseSpdx": "MPL-2.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Weak copyleft (commercial OK, share-alike)",
+   "licenseCode": "MPL-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/spot-rna/",
+    "markdown": "https://toolome.bio/tools/spot-rna.md",
+    "json": "https://toolome.bio/api/tools/spot-rna.json",
+    "website": "https://github.com/jaswindersingh2/SPOT-RNA",
+    "code": "https://github.com/jaswindersingh2/SPOT-RNA",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-019-13395-9",
+    "paperDoi": "https://doi.org/10.1038/s41467-019-13395-9"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-019-13395-9",
+    "doi": "10.1038/s41467-019-13395-9",
+    "venue": "Nature Communications",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-11-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 106,
+   "specs": {
+    "stars": 106,
+    "interface": "Package",
+    "task": "Base pairs incl. non-canonical and pseudoknots",
+    "level": "2D",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "viennarna",
+   "slug": "viennarna",
+   "name": "ViennaRNA",
+   "category": "rna",
+   "categoryName": "RNA structure & design",
+   "alsoIn": [],
+   "description": "Standard RNA secondary structure prediction and design package (RNAfold, RNAinverse).",
+   "tags": [
+    "secondary-structure",
+    "design",
+    "thermodynamics"
+   ],
+   "license": "permissive (ViennaRNA)",
+   "licenseSpdx": null,
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "permissive (ViennaRNA)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/viennarna/",
+    "markdown": "https://toolome.bio/tools/viennarna.md",
+    "json": "https://toolome.bio/api/tools/viennarna.json",
+    "website": "https://www.tbi.univie.ac.at/RNA/",
+    "code": "https://github.com/ViennaRNA/ViennaRNA",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1186/1748-7188-6-26",
+    "paperDoi": "https://doi.org/10.1186/1748-7188-6-26"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1186/1748-7188-6-26",
+    "doi": "10.1186/1748-7188-6-26",
+    "venue": "Algorithms for Molecular Biology",
+    "year": 2011
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2011-11-24",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 438,
+   "specs": {
+    "stars": 438,
+    "interface": "Package",
+    "task": "MFE, partition function, inverse folding",
+    "level": "2D",
+    "input": "RNA sequence",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

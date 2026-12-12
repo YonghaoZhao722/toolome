@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "semibin",
+  "slug": "semibin",
+  "name": "SemiBin2",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Self-supervised deep learning metagenomic binning for short and long reads.",
+  "tags": [
+   "binning",
+   "self-supervised",
+   "mags"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/semibin/",
+   "markdown": "https://toolome.bio/tools/semibin.md",
+   "json": "https://toolome.bio/api/tools/semibin.json",
+   "website": "https://github.com/BigDataBiology/SemiBin",
+   "code": "https://github.com/BigDataBiology/SemiBin",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/bioinformatics/btad209",
+   "paperDoi": "https://doi.org/10.1093/bioinformatics/btad209"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/bioinformatics/btad209",
+   "doi": "10.1093/bioinformatics/btad209",
+   "venue": "Bioinformatics",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-01-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 175,
+  "specs": {
+   "stars": 175,
+   "interface": "Package",
+   "input": "Contigs (short and long reads)",
+   "task": "Metagenomic binning (self-supervised)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

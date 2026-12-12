@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "moscot",
+  "slug": "moscot",
+  "name": "moscot",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Multi-omics single-cell optimal transport for space and time mapping.",
+  "tags": [
+   "optimal-transport",
+   "scverse"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/moscot/",
+   "markdown": "https://toolome.bio/tools/moscot.md",
+   "json": "https://toolome.bio/api/tools/moscot.json",
+   "website": "https://moscot.readthedocs.io",
+   "code": "https://github.com/theislab/moscot",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-024-08453-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-024-08453-2",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-05-11",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 217,
+  "specs": {
+   "tasks": "Slide alignment, space/time mapping",
+   "stars": 217,
+   "interface": "Package",
+   "resolution": "Single cell",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

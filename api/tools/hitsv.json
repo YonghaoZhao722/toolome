@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hitsv",
+  "slug": "hitsv",
+  "name": "HitSV",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Structural variant caller with haplotype-resolved local assembly that works on PacBio HiFi, ONT, hybrid and short-read data.",
+  "tags": [
+   "structural-variants",
+   "long-read",
+   "variant-calling"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hitsv/",
+   "markdown": "https://toolome.bio/tools/hitsv.md",
+   "json": "https://toolome.bio/api/tools/hitsv.json",
+   "website": "https://github.com/hitbc/HitSV",
+   "code": "https://github.com/hitbc/HitSV",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-026-03332-9",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-026-03332-9",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-02-20",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 40,
+  "specs": {
+   "platform": "PacBio HiFi, ONT, Illumina, hybrid",
+   "task": "Structural variant calling and genotyping",
+   "variants": "SVs",
+   "stars": 40,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

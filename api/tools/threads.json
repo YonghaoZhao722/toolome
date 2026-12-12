@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "threads",
+  "slug": "threads",
+  "name": "THREADS",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [
+   "clinical"
+  ],
+  "description": "Mahmood lab slide encoder that turns CONCH v1.5 patch embeddings of H&E whole-slide images into 1,024-d slide embeddings, pretrained by aligning morphology with RNA-seq or DNA panel profiles.",
+  "tags": [
+   "pathology",
+   "foundation-model",
+   "whole-slide-image",
+   "oncology",
+   "multimodal"
+  ],
+  "license": "CC-BY-NC-ND-4.0 (Code CC-BY-NC-ND-4.0 (repository LICENSE); weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required); RNA and DNA encoders used in pretraining are not released)",
+  "licenseSpdx": "CC-BY-NC-ND-4.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "CC-BY-NC-ND-4.0",
+  "licenseWeights": "weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required)",
+  "licenseNote": "Code CC-BY-NC-ND-4.0 (repository LICENSE); weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required); RNA and DNA encoders used in pretraining are not released",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/threads/",
+   "markdown": "https://toolome.bio/tools/threads.md",
+   "json": "https://toolome.bio/api/tools/threads.json",
+   "website": "https://huggingface.co/MahmoodLab/threads",
+   "code": "https://github.com/mahmoodlab/threadsmodel",
+   "licenseSource": "https://github.com/mahmoodlab/threadsmodel#license-and-terms-of-use",
+   "paper": "https://doi.org/10.1038/s43018-026-01252-w",
+   "paperDoi": "https://doi.org/10.1038/s43018-026-01252-w"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s43018-026-01252-w",
+   "doi": "10.1038/s43018-026-01252-w",
+   "venue": "Nature Cancer",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-25",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-20",
+   "firstReleased": "2025-01-28",
+   "lastModified": "2026-11-25"
+  },
+  "archived": false,
+  "githubStars": 1,
+  "specs": {
+   "modality": "H&E whole-slide images (CONCH v1.5 patch embeddings, 512 px patches at 20x)",
+   "training": "MBTG-47K: 47,171 H&E WSIs from 39 organs (MGH, DFCI/BWH, GTEx, TCGA) paired with bulk RNA-seq (26,615) or targeted DNA panel (20,556)",
+   "output": "1,024-dimensional slide (or patient) embedding; attention scores",
+   "evaluation": "107 oncology tasks from 35 cohorts (subtyping, mutation, IHC, prognosis, treatment response); 95 public task splits via Patho-Bench",
+   "dims": "2D (whole-slide images)",
+   "segType": "N/A (slide-level embedding model)",
+   "interface": "Python package threadsmodel (pip install from GitHub); weights via hf_hub:MahmoodLab/threads",
+   "stars": 1,
+   "starsChecked": "2026-11-25"
+  }
+ }
+}

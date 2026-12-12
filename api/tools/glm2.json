@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "glm2",
+  "slug": "glm2",
+  "name": "gLM2 / OMG",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [
+   "genomics"
+  ],
+  "description": "Tatta Bio's mixed-modality (protein + DNA) genomic language model trained on the OMG open metagenomic corpus.",
+  "tags": [
+   "language-model",
+   "metagenomics",
+   "dataset"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/glm2/",
+   "markdown": "https://toolome.bio/tools/glm2.md",
+   "json": "https://toolome.bio/api/tools/glm2.json",
+   "website": "https://huggingface.co/tattabio/gLM2_650M",
+   "code": "https://github.com/TattaBio/gLM2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2024.08.14.607850",
+   "paperDoi": "https://doi.org/10.1101/2024.08.14.607850"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2024.08.14.607850",
+   "doi": "10.1101/2024.08.14.607850",
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-08-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 97,
+  "specs": {
+   "stars": 97,
+   "input": "Metagenomic contigs (protein + DNA)",
+   "task": "Genomic language modelling",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

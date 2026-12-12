@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sei",
+  "slug": "sei",
+  "name": "Sei",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Predicts 21,907 chromatin profiles from sequence and maps variants to regulatory sequence classes.",
+  "tags": [
+   "epigenomics",
+   "regulatory",
+   "variant-effect"
+  ],
+  "license": "Princeton license: academic and research use only; commercial use via Princeton OTL",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Princeton license: academic and research use only; commercial use via Princeton OTL",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sei/",
+   "markdown": "https://toolome.bio/tools/sei.md",
+   "json": "https://toolome.bio/api/tools/sei.json",
+   "website": "https://github.com/FunctionLab/sei-framework",
+   "code": "https://github.com/FunctionLab/sei-framework",
+   "licenseSource": "https://github.com/FunctionLab/sei-framework#readme",
+   "paper": "https://doi.org/10.1038/s41588-022-01102-2",
+   "paperDoi": "https://doi.org/10.1038/s41588-022-01102-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41588-022-01102-2",
+   "doi": "10.1038/s41588-022-01102-2",
+   "venue": "Nature Genetics",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2021-07-30",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 118,
+  "specs": {
+   "tasks": "21,907 chromatin profiles across >1,300 cell lines/tissues; sequence classes",
+   "stars": 118,
+   "interface": "Package",
+   "species": "Human",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

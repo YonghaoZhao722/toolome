@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "remora",
+  "slug": "remora",
+  "name": "Remora",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Models for detecting modified bases (e.g. 5mC, 6mA) from nanopore signal.",
+  "tags": [
+   "methylation",
+   "nanopore",
+   "epigenomics"
+  ],
+  "license": "Oxford Nanopore Public License 1.0",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/remora/",
+   "markdown": "https://toolome.bio/tools/remora.md",
+   "json": "https://toolome.bio/api/tools/remora.json",
+   "website": "https://github.com/nanoporetech/remora",
+   "code": "https://github.com/nanoporetech/remora",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-12-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 190,
+  "specs": {
+   "stars": 190,
+   "interface": "Package",
+   "platform": "Oxford Nanopore",
+   "task": "Modified-base detection (methylation)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

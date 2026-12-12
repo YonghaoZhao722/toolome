@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "humann",
+  "slug": "humann",
+  "name": "HUMAnN 3",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Functional profiling of metagenomes and metatranscriptomes (gene families and pathways).",
+  "tags": [
+   "metagenomics",
+   "functional",
+   "pathways"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/humann/",
+   "markdown": "https://toolome.bio/tools/humann.md",
+   "json": "https://toolome.bio/api/tools/humann.json",
+   "website": "https://github.com/biobakery/humann",
+   "code": "https://github.com/biobakery/humann",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.7554/eLife.65088",
+   "paperDoi": "https://doi.org/10.7554/eLife.65088"
+  },
+  "paper": {
+   "url": "https://doi.org/10.7554/eLife.65088",
+   "doi": "10.7554/eLife.65088",
+   "venue": "eLife",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-11-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 253,
+  "specs": {
+   "stars": 253,
+   "interface": "Package",
+   "input": "Metagenomic / metatranscriptomic reads",
+   "task": "Functional profiling (gene families, pathways)",
+   "database": "ChocoPhlAn",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

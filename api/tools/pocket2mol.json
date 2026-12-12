@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pocket2mol",
+  "slug": "pocket2mol",
+  "name": "Pocket2Mol",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "E(3)-equivariant graph neural network that samples drug-like molecules atom by atom inside 3D protein pockets.",
+  "tags": [
+   "drug-discovery"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pocket2mol/",
+   "markdown": "https://toolome.bio/tools/pocket2mol.md",
+   "json": "https://toolome.bio/api/tools/pocket2mol.json",
+   "website": "https://github.com/pengxingang/Pocket2Mol",
+   "code": "https://github.com/pengxingang/Pocket2Mol",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2205.07249",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2205.07249",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-05-15",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 413,
+  "specs": {
+   "task": "Pocket-conditioned molecule generation",
+   "representation": "3D atoms (pocket-conditioned)",
+   "weights": "Yes",
+   "stars": 413,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

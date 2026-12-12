@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "conch",
+  "slug": "conch",
+  "name": "CONCH",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [
+   "clinical"
+  ],
+  "description": "Vision-language foundation model for histopathology.",
+  "tags": [
+   "pathology",
+   "vlm"
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "licenseSpdx": "CC-BY-NC-ND-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-ND-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/conch/",
+   "markdown": "https://toolome.bio/tools/conch.md",
+   "json": "https://toolome.bio/api/tools/conch.json",
+   "website": "https://github.com/mahmoodlab/CONCH",
+   "code": "https://github.com/mahmoodlab/CONCH",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41591-024-02856-4",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41591-024-02856-4",
+   "doi": null,
+   "venue": "Nature Medicine",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-03-19",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 537,
+  "specs": {
+   "modality": "Histopathology images + text (1.17M image-caption pairs)",
+   "stars": 537,
+   "interface": "Package",
+   "dims": "2D",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "viennarna",
+  "slug": "viennarna",
+  "name": "ViennaRNA",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "Standard RNA secondary structure prediction and design package (RNAfold, RNAinverse).",
+  "tags": [
+   "secondary-structure",
+   "design",
+   "thermodynamics"
+  ],
+  "license": "permissive (ViennaRNA)",
+  "licenseSpdx": null,
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "permissive (ViennaRNA)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/viennarna/",
+   "markdown": "https://toolome.bio/tools/viennarna.md",
+   "json": "https://toolome.bio/api/tools/viennarna.json",
+   "website": "https://www.tbi.univie.ac.at/RNA/",
+   "code": "https://github.com/ViennaRNA/ViennaRNA",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1186/1748-7188-6-26",
+   "paperDoi": "https://doi.org/10.1186/1748-7188-6-26"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1186/1748-7188-6-26",
+   "doi": "10.1186/1748-7188-6-26",
+   "venue": "Algorithms for Molecular Biology",
+   "year": 2011
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2011-11-24",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 438,
+  "specs": {
+   "stars": 438,
+   "interface": "Package",
+   "task": "MFE, partition function, inverse folding",
+   "level": "2D",
+   "input": "RNA sequence",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

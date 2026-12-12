@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cherimoya",
+  "slug": "cherimoya",
+  "name": "Cherimoya",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [
+   "sequencing"
+  ],
+  "description": "Compact BPNet-family sequence-to-function model with an end-to-end CLI (peak calling, training, attribution, motif discovery); ships pretrained atlases CATv1 (accessibility) and BATv1 (17,145 TF-binding models).",
+  "tags": [
+   "sequence-to-function",
+   "dna-model",
+   "tf-binding",
+   "chromatin-accessibility"
+  ],
+  "license": "MIT (code MIT; CATv1 and BATv1 weights CC-BY-4.0)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "CATv1 and BATv1 weights CC-BY-4.0",
+  "licenseNote": "code MIT; CATv1 and BATv1 weights CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cherimoya/",
+   "markdown": "https://toolome.bio/tools/cherimoya.md",
+   "json": "https://toolome.bio/api/tools/cherimoya.json",
+   "website": "https://github.com/jmschrei/cherimoya",
+   "code": "https://github.com/jmschrei/cherimoya",
+   "licenseSource": "https://huggingface.co/programmable-genomics/BATv1",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-01",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-30",
+   "firstReleased": "2026-04-30",
+   "lastModified": "2026-11-01"
+  },
+  "archived": false,
+  "githubStars": 71,
+  "specs": {
+   "tasks": "TF binding (ChIP-seq), chromatin accessibility (DNase/ATAC-seq) and other sequencing readouts from DNA sequence",
+   "context": "2,114 bp input",
+   "resolution": "Base-resolution 1,000 bp profile plus total count",
+   "species": "Human (GRCh38) for pretrained atlases",
+   "params": "~610K (default 9-layer model); ~46K per BATv1 model",
+   "pretrained": "CATv1: ~7,500 models on ~1,500 ENCODE DNase/ATAC-seq; BATv1: 17,145 models on 3,429 ENCODE TF ChIP-seq (1,139 targets, 183 biosamples)",
+   "stars": 71,
+   "starsChecked": "2026-11-01"
+  }
+ }
+}

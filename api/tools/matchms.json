@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "matchms",
+  "slug": "matchms",
+  "name": "matchms",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Python library for importing, cleaning and comparing mass spectra for metabolomics.",
+  "tags": [
+   "metabolomics",
+   "library",
+   "spectra"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/matchms/",
+   "markdown": "https://toolome.bio/tools/matchms.md",
+   "json": "https://toolome.bio/api/tools/matchms.json",
+   "website": "https://github.com/matchms/matchms",
+   "code": "https://github.com/matchms/matchms",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.21105/joss.02411",
+   "paperDoi": "https://doi.org/10.21105/joss.02411"
+  },
+  "paper": {
+   "url": "https://doi.org/10.21105/joss.02411",
+   "doi": "10.21105/joss.02411",
+   "venue": "Journal of Open Source Software",
+   "year": 2020
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-05-26",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 275,
+  "specs": {
+   "stars": 275,
+   "interface": "Package",
+   "task": "Import, clean, compare spectra",
+   "input": "mzML, mzXML, msp, MGF, JSON, USI",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

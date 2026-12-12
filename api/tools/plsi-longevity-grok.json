@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "plsi-longevity-grok",
+  "slug": "plsi-longevity-grok",
+  "name": "PLSI (Longevity Grok)",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Insilico Medicine open-source multi-agent system for Grok Bot that turns personal health records into a normalized longitudinal state, then proposes interventions with scored biomarker and aging-clock predictions.",
+  "tags": [
+   "agent",
+   "longevity",
+   "aging-clocks",
+   "health-records",
+   "insilico"
+  ],
+  "license": "MIT (code MIT (GitHub repository license); no model weights (agent skills and CLI toolbelt))",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "no model weights (agent skills and CLI toolbelt)",
+  "licenseNote": "code MIT (GitHub repository license); no model weights (agent skills and CLI toolbelt)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/plsi-longevity-grok/",
+   "markdown": "https://toolome.bio/tools/plsi-longevity-grok.md",
+   "json": "https://toolome.bio/api/tools/plsi-longevity-grok.json",
+   "website": "https://longevitygrok.si",
+   "code": "https://github.com/Insilico-org/plsi",
+   "licenseSource": "https://github.com/Insilico-org/plsi",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-10",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-06",
+   "firstReleased": "2026-10-30",
+   "lastModified": "2026-11-10"
+  },
+  "archived": false,
+  "githubStars": 69,
+  "specs": {
+   "backbone": "Grok Bot multi-agent team (orchestrator plus up to ~30 specialist bots)",
+   "actions": "Health-record intake and LOINC/RxNorm/UCUM normalization, aging clocks (e.g. PhenoAge), intervention plans with scored next-state predictions, literature and database connectors (PubMed, ClinicalTrials.gov, Open Targets, ChEMBL, UniProt), target dossiers, autoresearch",
+   "wetlab": "No",
+   "interface": "Grok Bot skills plus Python CLI (plsi)",
+   "stars": 69,
+   "starsChecked": "2026-11-10"
+  }
+ }
+}

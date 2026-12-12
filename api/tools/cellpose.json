@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellpose",
+  "slug": "cellpose",
+  "name": "Cellpose",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Generalist deep learning model for cellular segmentation.",
+  "tags": [
+   "segmentation"
+  ],
+  "license": "BSD-3-Clause (code; pretrained-model weights terms unclear)",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": "pretrained-model weights terms unclear",
+  "licenseNote": "code; pretrained-model weights terms unclear",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellpose/",
+   "markdown": "https://toolome.bio/tools/cellpose.md",
+   "json": "https://toolome.bio/api/tools/cellpose.json",
+   "website": "https://cellpose.org",
+   "code": "https://github.com/MouseLand/cellpose",
+   "licenseSource": "https://github.com/MouseLand/cellpose#readme",
+   "paper": "https://www.nature.com/articles/s41592-020-01018-x",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-020-01018-x",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-02-03",
+   "lastModified": "2026-10-22"
+  },
+  "archived": false,
+  "githubStars": 2402,
+  "specs": {
+   "dims": "2D, 3D",
+   "modality": "Microscopy",
+   "segType": "Cell / nucleus instance",
+   "stars": 2402,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

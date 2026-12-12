@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "artios",
+  "slug": "artios",
+  "name": "Artios",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Two-stage de novo enzyme and ligand-binding protein design system from Ligo Biosciences: ArtiosBackbone, an all-atom EDM diffusion model that scaffolds a protein backbone together with its ligand around an atom-level active-site motif, and ArtiosPotts, a ligand-aware Potts-model sequence designer whose explicit energy can be steered at sampling time without retraining.",
+  "tags": [
+   "protein-design",
+   "enzyme-design",
+   "de-novo-design",
+   "diffusion",
+   "ligand-binding",
+   "sequence-design"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (GitHub Ligo-Biosciences/artios; derivative of Protenix, see NOTICE); weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts); pinned CCD snapshot distributed as the Ligo-Biosciences/Artios-CCD dataset)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts)",
+  "licenseNote": "Code Apache-2.0 (GitHub Ligo-Biosciences/artios; derivative of Protenix, see NOTICE); weights also Apache-2.0 on Hugging Face (Ligo-Biosciences/ArtiosBackbone and Ligo-Biosciences/ArtiosPotts); pinned CCD snapshot distributed as the Ligo-Biosciences/Artios-CCD dataset",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/artios/",
+   "markdown": "https://toolome.bio/tools/artios.md",
+   "json": "https://toolome.bio/api/tools/artios.json",
+   "website": "https://github.com/Ligo-Biosciences/artios",
+   "code": "https://github.com/Ligo-Biosciences/artios",
+   "licenseSource": "https://api.github.com/repos/Ligo-Biosciences/artios; https://huggingface.co/api/models/Ligo-Biosciences/ArtiosBackbone; https://huggingface.co/api/models/Ligo-Biosciences/ArtiosPotts",
+   "paper": "https://papers.ligo.bio/artios",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://papers.ligo.bio/artios",
+   "doi": null,
+   "venue": "Ligo Biosciences research preview",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-28",
+   "lastChecked": "2026-11-28",
+   "released": "2026-11-27",
+   "firstReleased": "2026-10-22",
+   "lastModified": "2026-11-28"
+  },
+  "archived": false,
+  "githubStars": 9,
+  "specs": {
+   "task": "All-atom motif scaffolding around catalytic/binding sites with ligands, plus ligand-aware sequence design and scoring of protein-ligand complexes",
+   "architecture": "ArtiosBackbone: all-atom EDM diffusion model (derived from Protenix) generating backbone plus ligand coordinates; ArtiosPotts: Potts model on an MPNN-style GNN encoder over a single protein-ligand-motif graph, sampled from an explicit energy with optional added terms",
+   "input": "Active-site motif CIF plus ligand definitions (JSON) for scaffolding; backbone NPZ or any PDB/mmCIF structure for sequence design",
+   "output": "Backbone structures (NPZ/CIF), designed sequences (FASTA) with Potts energies, per-residue energies, and exported Potts parameters (h, J, neighbour graph)",
+   "weights": "Yes (Apache-2.0 on Hugging Face, ~1.1 GB downloaded on first use; wwPDB CCD snapshot ~550 MB)",
+   "gpu": "CUDA GPU used automatically when available; CPU supported (Apple MPS not supported)",
+   "interface": "artios command line (scaffold / design / score / params) and Python API; pip/uv install from PyPI",
+   "stars": 9,
+   "starsChecked": "2026-11-28"
+  }
+ }
+}

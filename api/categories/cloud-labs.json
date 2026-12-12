@@ -1,0 +1,487 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "cloud-labs",
+  "name": "Cloud labs & wet-lab services",
+  "description": "Cloud labs, protein testing and wet-lab services you can order programmatically.",
+  "count": 10,
+  "links": {
+   "toolome": "https://toolome.bio/category/cloud-labs/",
+   "markdown": "https://toolome.bio/category/cloud-labs.md",
+   "json": "https://toolome.bio/api/categories/cloud-labs.json"
+  }
+ },
+ "count": 10,
+ "tools": [
+  {
+   "id": "labopsbench",
+   "slug": "labopsbench",
+   "name": "LabOpsBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "cloud-labs"
+   ],
+   "description": "Valen benchmark that gives an AI agent a simulated automated wet-lab workcell (robotic arm on a rail, plate hotel, dispensers, incubator, plate readers) for a shift across 28 tasks on different workcell setups; work exceeds capacity and plates and machines run on deadlines, so the agent schedules runs, recovers from faults and files a shift report graded for false claims. Instrument classes follow PyLabRobot.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "lab-automation",
+    "llm-evaluation"
+   ],
+   "license": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/labopsbench/",
+    "markdown": "https://toolome.bio/tools/labopsbench.md",
+    "json": "https://toolome.bio/api/tools/labopsbench.json",
+    "website": "https://valenlabs.com/labopsbench",
+    "code": null,
+    "licenseSource": "https://hub.harborframework.com/orgs/valenlabs/datasets/labopsbench",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-12-03",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "28 tasks (4 public, 24 held out); 3 attempts per model per task",
+    "modality": "Simulated lab workcell (robotic arm, plate hotel, dispensers, incubator, plate readers) driven via PyLabRobot-style instrument APIs",
+    "metric": "0-100 per task: 0 = simple scripted policy, 20 = authors' baseline, 100 = proven upper bound on net value; spoiled plates reported as valid cost double",
+    "results": "GPT-6.2 Astra (Codex CLI) 46.0, Claude Fable 5.2 (Claude Code) 44.9, Gemini 4 Neon 35.7, Claude Opus 5.5 35.6, GPT-6.2 Sol 34.5",
+    "access": "harbor run -d valenlabs/labopsbench (4 sample tasks); leaderboard and traces at valenlabs.com/labopsbench"
+   }
+  },
+  {
+   "id": "autodna",
+   "slug": "autodna",
+   "name": "AutoDNA",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "AI-native autonomous biomolecular lab from SJTU IPADS: six LLM agents co-design protocols and orchestrate 20+ instruments for DNA synthesis, transcription, amplification, sequencing and DNA data storage with minimal human intervention.",
+   "tags": [
+    "autonomous-lab",
+    "multi-agent",
+    "dna",
+    "synthetic-biology"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/autodna/",
+    "markdown": "https://toolome.bio/tools/autodna.md",
+    "json": "https://toolome.bio/api/tools/autodna.json",
+    "website": "https://ipads.sjtu.edu.cn/autodna/",
+    "code": null,
+    "licenseSource": "https://ipads.sjtu.edu.cn/autodna/",
+    "paper": "https://doi.org/10.1038/s41586-026-11228-6",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11228-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11228-6",
+    "doi": "10.1038/s41586-026-11228-6",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-05",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-04",
+    "firstReleased": "2025-07-03",
+    "lastModified": "2026-11-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "instruments": "20+ types (site: 25+); nucleic acid synthesis, transcription, amplification, sequencing",
+    "agents": "Six specialized LLM agents for protocol design, hypotheses, reagent management and instrument-control code",
+    "steps": "11,386 autonomous hardware steps reported on project page",
+    "applications": "Enzymatic DNA synthesis optimization, multi-user concurrency, DNA data storage, KRAS G13D diagnostic validation",
+    "access": "Research system (SJTU IPADS); not an open-source software release"
+   }
+  },
+  {
+   "id": "ginkgo-cloud-lab",
+   "slug": "ginkgo-cloud-lab",
+   "name": "Ginkgo Cloud Lab",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Browser-accessible autonomous biology lab on Ginkgo's automation infrastructure, with an AI agent that checks protocol feasibility and pricing.",
+   "tags": [
+    "autonomous-lab",
+    "cloud-lab"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ginkgo-cloud-lab/",
+    "markdown": "https://toolome.bio/tools/ginkgo-cloud-lab.md",
+    "json": "https://toolome.bio/api/tools/ginkgo-cloud-lab.json",
+    "website": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-launches-ginkgo-cloud-lab-powered-by-autonomous-lab-infrastructure-302700458.html",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-03-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "services": "Remote access to 70+ instruments: sample prep, liquid handling, analytical readouts, storage, incubation",
+    "ordering": "Web protocol submission (feasibility report + quote) via cloud.ginkgo.bio"
+   }
+  },
+  {
+   "id": "adaptyv-bio",
+   "slug": "adaptyv-bio",
+   "name": "Adaptyv Bio",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Cloud lab for protein expression and binding characterization, binder design competitions.",
+   "tags": [
+    "protein",
+    "validation"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/adaptyv-bio/",
+    "markdown": "https://toolome.bio/tools/adaptyv-bio.md",
+    "json": "https://toolome.bio/api/tools/adaptyv-bio.json",
+    "website": "https://www.adaptyvbio.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "services": "Protein expression + binding characterization",
+    "ordering": "Web portal (upload sequences)",
+    "turnaround": "As little as 3 days"
+   }
+  },
+  {
+   "id": "emerald-cloud-lab",
+   "slug": "emerald-cloud-lab",
+   "name": "Emerald Cloud Lab",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Remote-controlled cloud laboratory running 200+ instrument types.",
+   "tags": [
+    "automation"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/emerald-cloud-lab/",
+    "markdown": "https://toolome.bio/tools/emerald-cloud-lab.md",
+    "json": "https://toolome.bio/api/tools/emerald-cloud-lab.json",
+    "website": "https://www.emeraldcloudlab.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "services": "Remote lab, 24/7 on-demand instrumentation"
+   }
+  },
+  {
+   "id": "ginkgo-bioworks",
+   "slug": "ginkgo-bioworks",
+   "name": "Ginkgo Bioworks",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Cell programming platform and automated lab services.",
+   "tags": [
+    "synthetic-biology"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ginkgo-bioworks/",
+    "markdown": "https://toolome.bio/tools/ginkgo-bioworks.md",
+    "json": "https://toolome.bio/api/tools/ginkgo-bioworks.json",
+    "website": "https://www.ginkgo.bio/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-12-11"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {}
+  },
+  {
+   "id": "opentrons",
+   "slug": "opentrons",
+   "name": "Opentrons",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Open-source liquid-handling robots with a Python Protocol API and AI protocol generation.",
+   "tags": [
+    "lab-automation",
+    "liquid-handling",
+    "hardware"
+   ],
+   "license": "Apache-2.0 (software)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "software",
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/opentrons/",
+    "markdown": "https://toolome.bio/tools/opentrons.md",
+    "json": "https://toolome.bio/api/tools/opentrons.json",
+    "website": "https://opentrons.com",
+    "code": "https://github.com/Opentrons/opentrons",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 525,
+   "specs": {
+    "stars": 525,
+    "services": "Liquid-handling robots",
+    "ordering": "Python Protocol API",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "science-exchange",
+   "slug": "science-exchange",
+   "name": "Science Exchange",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Marketplace for outsourced R&D and CRO services.",
+   "tags": [
+    "cro",
+    "marketplace"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/science-exchange/",
+    "markdown": "https://toolome.bio/tools/science-exchange.md",
+    "json": "https://toolome.bio/api/tools/science-exchange.json",
+    "website": "https://www.scienceexchange.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {}
+  },
+  {
+   "id": "strateos",
+   "slug": "strateos",
+   "name": "Strateos",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Robotic cloud lab automation for life sciences.",
+   "tags": [
+    "automation"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/strateos/",
+    "markdown": "https://toolome.bio/tools/strateos.md",
+    "json": "https://toolome.bio/api/tools/strateos.json",
+    "website": "https://strateos.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "services": "Robotic cloud lab; small-molecule discovery"
+   }
+  },
+  {
+   "id": "twist-bioscience",
+   "slug": "twist-bioscience",
+   "name": "Twist Bioscience",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [],
+   "description": "Synthetic DNA, gene fragments and antibody discovery services.",
+   "tags": [
+    "dna-synthesis"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/twist-bioscience/",
+    "markdown": "https://toolome.bio/tools/twist-bioscience.md",
+    "json": "https://toolome.bio/api/tools/twist-bioscience.json",
+    "website": "https://www.twistbioscience.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-11-30",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "services": "Genes, oligo pools, NGS target enrichment, variant libraries, antibodies",
+    "ordering": "Web ordering platform + Twist API"
+   }
+  }
+ ]
+}

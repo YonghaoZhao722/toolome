@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "huatuogpt-o1",
+  "slug": "huatuogpt-o1",
+  "name": "HuatuoGPT-o1",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Open medical reasoning LLMs trained with verifiable medical problems and RL for complex clinical reasoning.",
+  "tags": [
+   "llm",
+   "reasoning",
+   "medical"
+  ],
+  "license": "Apache-2.0 (8B weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": "Apache-2.0 (8B weights)",
+  "licenseNote": "8B weights",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/huatuogpt-o1/",
+   "markdown": "https://toolome.bio/tools/huatuogpt-o1.md",
+   "json": "https://toolome.bio/api/tools/huatuogpt-o1.json",
+   "website": "https://github.com/FreedomIntelligence/HuatuoGPT-o1",
+   "code": "https://github.com/FreedomIntelligence/HuatuoGPT-o1",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2412.18925",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2412.18925",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-12-25",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1364,
+  "specs": {
+   "stars": 1364,
+   "modality": "Text",
+   "starsChecked": "2026-10-16",
+   "baseModel": "LLaMA-3.1-8B/70B; Qwen2.5-7B",
+   "params": "7B, 8B, 70B"
+  }
+ }
+}

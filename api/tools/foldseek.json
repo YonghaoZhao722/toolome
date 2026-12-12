@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "foldseek",
+  "slug": "foldseek",
+  "name": "Foldseek",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Fast and accurate protein structure search.",
+  "tags": [
+   "search",
+   "structure"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/foldseek/",
+   "markdown": "https://toolome.bio/tools/foldseek.md",
+   "json": "https://toolome.bio/api/tools/foldseek.json",
+   "website": "https://search.foldseek.com",
+   "code": "https://github.com/steineggerlab/foldseek",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-023-01773-0",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-023-01773-0",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2022-02-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1313,
+  "specs": {
+   "task": "Structure search, clustering",
+   "modalities": "Monomer, multimer",
+   "stars": 1313,
+   "interface": "Package, Web",
+   "starsChecked": "2026-10-16",
+   "msa": "No (structure search)",
+   "weights": "N/A (search tool)",
+   "gpu": "CPU; optional GPU acceleration"
+  }
+ }
+}

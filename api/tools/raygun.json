@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "raygun",
+  "slug": "raygun",
+  "name": "Raygun",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Template-based protein design: edits an existing protein by insertions, deletions and substitutions while keeping its fold and function.",
+  "tags": [
+   "protein"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/raygun/",
+   "markdown": "https://toolome.bio/tools/raygun.md",
+   "json": "https://toolome.bio/api/tools/raygun.json",
+   "website": "https://github.com/rohitsinghlab/raygun",
+   "code": "https://github.com/rohitsinghlab/raygun",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41586-026-10842-8",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-10842-8"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-10842-8",
+   "doi": "10.1038/s41586-026-10842-8",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-08-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 157,
+  "specs": {
+   "task": "Template-based redesign",
+   "modalities": "Sequence",
+   "msa": "No",
+   "weights": "Yes",
+   "gpu": "GPU recommended",
+   "stars": 157,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

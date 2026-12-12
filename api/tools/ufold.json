@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ufold",
+  "slug": "ufold",
+  "name": "UFold",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "Fast image-like U-Net for RNA secondary structure prediction.",
+  "tags": [
+   "secondary-structure",
+   "u-net",
+   "fast"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ufold/",
+   "markdown": "https://toolome.bio/tools/ufold.md",
+   "json": "https://toolome.bio/api/tools/ufold.json",
+   "website": "https://github.com/uci-cbcl/UFold",
+   "code": "https://github.com/uci-cbcl/UFold",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/nar/gkab1074",
+   "paperDoi": "https://doi.org/10.1093/nar/gkab1074"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/nar/gkab1074",
+   "doi": "10.1093/nar/gkab1074",
+   "venue": "Nucleic Acids Research",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-08-18",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 79,
+  "specs": {
+   "stars": 79,
+   "interface": "Web",
+   "task": "Secondary structure prediction",
+   "level": "2D",
+   "input": "RNA sequence",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

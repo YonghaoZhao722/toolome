@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "helical",
+  "slug": "helical",
+  "name": "Helical",
+  "category": "platforms",
+  "categoryName": "R&D & bioinformatics platforms",
+  "alsoIn": [
+   "single-cell",
+   "genomics"
+  ],
+  "description": "Python framework that runs bio foundation models such as Geneformer, scGPT, UCE and Evo 2 through one interface for embedding and fine-tuning, with an MCP integration for OpenAI Codex.",
+  "tags": [
+   "foundation-model",
+   "framework",
+   "mcp"
+  ],
+  "license": "AGPL-3.0 (Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses)",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "AGPL-3.0",
+  "licenseWeights": "wrapped model weights keep their own upstream licenses",
+  "licenseNote": "Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/helical/",
+   "markdown": "https://toolome.bio/tools/helical.md",
+   "json": "https://toolome.bio/api/tools/helical.json",
+   "website": "https://github.com/helicalAI/helical",
+   "code": "https://github.com/helicalAI/helical",
+   "licenseSource": "https://github.com/helicalAI/helical/blob/main/LICENSE",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-29",
+   "lastChecked": "2026-12-12",
+   "released": "2024-07-29",
+   "firstReleased": "2024-07-29",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": 235,
+  "specs": {
+   "task": "Unified inference, embedding and fine-tuning for bio foundation models",
+   "modalities": "RNA (single-cell, mRNA) and DNA",
+   "models": "Helix-mRNA, Mamba2-mRNA, Geneformer, scGPT, UCE, TranscriptFormer, Tahoe-x1, HyenaDNA, Caduceus, Evo 2",
+   "interface": "Python package (pip install helical), MCP for OpenAI Codex",
+   "stars": 235,
+   "starsChecked": "2026-10-29",
+   "focus": "Inference and fine-tuning of RNA and DNA foundation models",
+   "access": "Open-source Python package; MCP integration for OpenAI Codex",
+   "compute": "GPU with CUDA (per README installation notes)"
+  }
+ }
+}

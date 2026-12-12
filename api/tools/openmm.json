@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "openmm",
+  "slug": "openmm",
+  "name": "OpenMM",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "High-performance molecular dynamics toolkit with GPU support.",
+  "tags": [
+   "molecular-dynamics"
+  ],
+  "license": "MIT/LGPL",
+  "licenseSpdx": null,
+  "licenseClass": "copyleft",
+  "commercialUse": "Weak copyleft (commercial OK, share-alike)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "MIT/LGPL",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/openmm/",
+   "markdown": "https://toolome.bio/tools/openmm.md",
+   "json": "https://toolome.bio/api/tools/openmm.json",
+   "website": "https://openmm.org",
+   "code": "https://github.com/openmm/openmm",
+   "licenseSource": null,
+   "paper": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005659",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005659",
+   "doi": null,
+   "venue": "PLOS Computational Biology",
+   "year": 2017
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2013-10-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2001,
+  "specs": {
+   "stars": 2001,
+   "starsChecked": "2026-10-16",
+   "task": "Molecular dynamics simulation (library or standalone)",
+   "weights": "N/A (physics simulation engine)"
+  }
+ }
+}

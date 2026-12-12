@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "multichat",
+  "slug": "multichat",
+  "name": "MultiChat",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Self-supervised heterogeneous graph attention framework that infers spatially resolved intercellular and intracellular signalling from single-cell or spatial transcriptomics plus chromatin accessibility, linking ligand-receptor activity to downstream transcription-factor regulation and two-hop relayed signals.",
+  "tags": [
+   "cell-cell-communication",
+   "multiomics",
+   "graph-neural-network",
+   "spatial-transcriptomics",
+   "atac"
+  ],
+  "license": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/multichat/",
+   "markdown": "https://toolome.bio/tools/multichat.md",
+   "json": "https://toolome.bio/api/tools/multichat.json",
+   "website": "https://multichat.readthedocs.io/en/latest/",
+   "code": "https://github.com/zcaiwei/MultiChat",
+   "licenseSource": "https://api.github.com/repos/zcaiwei/MultiChat",
+   "paper": "https://doi.org/10.1038/s41556-026-02127-z",
+   "paperDoi": "https://doi.org/10.1038/s41556-026-02127-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41556-026-02127-z",
+   "doi": "10.1038/s41556-026-02127-z",
+   "venue": "Nature Cell Biology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-01",
+   "lastChecked": "2026-12-01",
+   "released": "2026-11-30",
+   "firstReleased": "2026-01-28",
+   "lastModified": "2026-12-01"
+  },
+  "archived": false,
+  "githubStars": 1,
+  "specs": {
+   "architecture": "Heterogeneous graph attention network over multimodal molecular features with attention-based signalling scoring and transcriptional regulatory potential",
+   "input": "Paired or unpaired single-cell / spatial transcriptomics and chromatin accessibility (ATAC); RNA-only ligand-receptor mode",
+   "output": "Spatially resolved cell-cell communication networks, ligand-receptor-TF-target signalling paths, two-hop relayed signalling",
+   "interface": "Python package (pip install scMultiChat; Scanpy, PyTorch, PyG); optional R/Bioconductor for ATAC regulatory module",
+   "stars": 1,
+   "starsChecked": "2026-12-01"
+  }
+ }
+}

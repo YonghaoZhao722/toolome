@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scdeepsort",
+  "slug": "scdeepsort",
+  "name": "scDeepSort",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Pretrained weighted graph neural network for cell-type annotation of scRNA-seq data.",
+  "tags": [
+   "single-cell",
+   "transcriptomics",
+   "deep-learning"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scdeepsort/",
+   "markdown": "https://toolome.bio/tools/scdeepsort.md",
+   "json": "https://toolome.bio/api/tools/scdeepsort.json",
+   "website": "https://doi.org/10.1093/nar/gkab775",
+   "code": "https://github.com/ZJUFanLab/scDeepSort",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/nar/gkab775",
+   "paperDoi": "https://doi.org/10.1093/nar/gkab775"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/nar/gkab775",
+   "doi": "10.1093/nar/gkab775",
+   "venue": "Nucleic Acids Research",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-04-18",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 112,
+  "specs": {
+   "corpus": "Human and mouse reference atlases",
+   "architecture": "Weighted graph neural network",
+   "tasks": "Cell-type annotation",
+   "species": "Human, mouse",
+   "stars": 112,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

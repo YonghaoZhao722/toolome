@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "uni",
+  "slug": "uni",
+  "name": "UNI",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "General-purpose self-supervised foundation model for computational pathology.",
+  "tags": [
+   "pathology",
+   "foundation-model"
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "licenseSpdx": "CC-BY-NC-ND-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-ND-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/uni/",
+   "markdown": "https://toolome.bio/tools/uni.md",
+   "json": "https://toolome.bio/api/tools/uni.json",
+   "website": "https://github.com/mahmoodlab/UNI",
+   "code": "https://github.com/mahmoodlab/UNI",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41591-024-02857-3",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41591-024-02857-3",
+   "doi": null,
+   "venue": "Nature Medicine",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-03-19",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 789,
+  "specs": {
+   "modality": "H&E (UNI: 100M+ images, 100k+ WSIs, 20 tissues); UNI 2 adds IHC",
+   "stars": 789,
+   "interface": "Package",
+   "dims": "2D tiles from WSIs",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

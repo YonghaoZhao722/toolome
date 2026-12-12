@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "prov-gigapath",
+  "slug": "prov-gigapath",
+  "name": "Prov-GigaPath",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Whole-slide digital pathology foundation model.",
+  "tags": [
+   "pathology",
+   "foundation-model"
+  ],
+  "license": "Apache-2.0 (weights Apache-2.0; model card: any deployed use out of scope)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "weights Apache-2.0",
+  "licenseNote": "weights Apache-2.0; model card: any deployed use out of scope",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/prov-gigapath/",
+   "markdown": "https://toolome.bio/tools/prov-gigapath.md",
+   "json": "https://toolome.bio/api/tools/prov-gigapath.json",
+   "website": "https://github.com/prov-gigapath/prov-gigapath",
+   "code": "https://github.com/prov-gigapath/prov-gigapath",
+   "licenseSource": "https://github.com/prov-gigapath/prov-gigapath#readme",
+   "paper": "https://www.nature.com/articles/s41586-024-07441-w",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-024-07441-w",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-05-22",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 641,
+  "specs": {
+   "modality": "Whole-slide pathology",
+   "stars": 641,
+   "interface": "Package",
+   "dims": "2D whole-slide (1.3B 256×256 tiles, 171k slides)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

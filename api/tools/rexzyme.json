@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rexzyme",
+  "slug": "rexzyme",
+  "name": "REXzyme",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Reaction-to-enzyme translation model (Efficient T5, ~770M) that generates amino-acid sequences from a user-specified chemical reaction in SMILES; Colab notebook for inference.",
+  "tags": [
+   "enzyme-design",
+   "generative",
+   "reaction-conditioned",
+   "protein-language-model"
+  ],
+  "license": "Apache-2.0 (model card and weights Apache-2.0 on Hugging Face)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "model card and weights Apache-2.0 on Hugging Face",
+  "licenseNote": "model card and weights Apache-2.0 on Hugging Face",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rexzyme/",
+   "markdown": "https://toolome.bio/tools/rexzyme.md",
+   "json": "https://toolome.bio/api/tools/rexzyme.json",
+   "website": "https://huggingface.co/AI4PD/REXzyme",
+   "code": null,
+   "licenseSource": "https://huggingface.co/AI4PD/REXzyme/raw/main/README.md",
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.11.04.764151v1",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.04.764151v1",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-06",
+   "lastChecked": "2026-12-02",
+   "released": "2026-11-05",
+   "firstReleased": "2023-05-19",
+   "lastModified": "2026-11-06"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Reaction-conditioned enzyme sequence generation (SMILES reaction -> AA sequence)",
+   "params": "~770M (Efficient T5 Large, 48 layers, d_model 1024)",
+   "interface": "Hugging Face Transformers; Google Colab notebook",
+   "weights": "Yes (Hugging Face AI4PD/REXzyme checkpoints)",
+   "training": "RHEA reaction–enzyme pairs (card cites ~20.9M pairs / 16,011 unique reactions)"
+  }
+ }
+}

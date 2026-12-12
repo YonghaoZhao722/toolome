@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scgpt",
+  "slug": "scgpt",
+  "name": "scGPT",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Generative pretrained transformer foundation model for single-cell multi-omics.",
+  "tags": [
+   "foundation-model",
+   "transformer",
+   "annotation"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scgpt/",
+   "markdown": "https://toolome.bio/tools/scgpt.md",
+   "json": "https://toolome.bio/api/tools/scgpt.json",
+   "website": "https://github.com/bowang-lab/scGPT",
+   "code": "https://github.com/bowang-lab/scGPT",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-024-02201-0",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-024-02201-0",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-05-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1654,
+  "specs": {
+   "corpus": "33M human cells (whole-human checkpoint)",
+   "architecture": "Generative transformer",
+   "tasks": "Annotation, integration, reference mapping, perturbation",
+   "species": "Human",
+   "stars": 1654,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

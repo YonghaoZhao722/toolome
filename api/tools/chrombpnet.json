@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chrombpnet",
+  "slug": "chrombpnet",
+  "name": "ChromBPNet",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Bias-corrected base-resolution deep learning models of ATAC/DNase-seq chromatin accessibility and TF motifs.",
+  "tags": [
+   "epigenomics",
+   "atac-seq",
+   "motifs"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chrombpnet/",
+   "markdown": "https://toolome.bio/tools/chrombpnet.md",
+   "json": "https://toolome.bio/api/tools/chrombpnet.json",
+   "website": "https://github.com/kundajelab/chrombpnet",
+   "code": "https://github.com/kundajelab/chrombpnet",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/2024.12.25.630221",
+   "paperDoi": "https://doi.org/10.1101/2024.12.25.630221"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/2024.12.25.630221",
+   "doi": "10.1101/2024.12.25.630221",
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-01-25",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 257,
+  "specs": {
+   "resolution": "Base resolution",
+   "tasks": "Base-resolution accessibility; bias correction; variant effects",
+   "stars": 257,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

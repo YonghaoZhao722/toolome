@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chief",
+  "slug": "chief",
+  "name": "CHIEF",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Pathology foundation model for cancer detection, tumor-origin and molecular-profile prediction and prognosis from whole slides.",
+  "tags": [
+   "pathology",
+   "foundation-model",
+   "cancer"
+  ],
+  "license": "AGPL-3.0 (README: available for non-commercial academic purposes)",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "AGPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": "README: available for non-commercial academic purposes",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chief/",
+   "markdown": "https://toolome.bio/tools/chief.md",
+   "json": "https://toolome.bio/api/tools/chief.json",
+   "website": "https://github.com/hms-dbmi/CHIEF",
+   "code": "https://github.com/hms-dbmi/CHIEF",
+   "licenseSource": "https://github.com/hms-dbmi/CHIEF#readme",
+   "paper": "https://doi.org/10.1038/s41586-024-07894-z",
+   "paperDoi": "https://doi.org/10.1038/s41586-024-07894-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-024-07894-z",
+   "doi": "10.1038/s41586-024-07894-z",
+   "venue": "Nature",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2024-05-16",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 719,
+  "specs": {
+   "stars": 719,
+   "modality": "H&E whole-slide images",
+   "starsChecked": "2026-10-16",
+   "dims": "2D (whole-slide images)",
+   "segType": "N/A (diagnosis/prognosis foundation model)"
+  }
+ }
+}

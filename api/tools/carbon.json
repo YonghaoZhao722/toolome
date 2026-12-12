@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "carbon",
+  "slug": "carbon",
+  "name": "Carbon",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Hugging Face's family of open generative DNA language models (500M, 3B, 8B) with 6-mer tokens and up to ~786 kbp context; zero-shot variant-effect scoring and sequence generation.",
+  "tags": [
+   "dna-model",
+   "foundation-model",
+   "generative"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/carbon/",
+   "markdown": "https://toolome.bio/tools/carbon.md",
+   "json": "https://toolome.bio/api/tools/carbon.json",
+   "website": "https://huggingface.co/HuggingFaceBio/Carbon-3B",
+   "code": "https://github.com/huggingface/carbon",
+   "licenseSource": null,
+   "paper": "https://github.com/huggingface/carbon/blob/06a594b80566fd82f03d64bba7824aeac8cad03e/tech-report.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://github.com/huggingface/carbon/blob/06a594b80566fd82f03d64bba7824aeac8cad03e/tech-report.pdf",
+   "doi": null,
+   "venue": "Technical report",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-17",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-05-19",
+   "lastModified": "2026-10-27"
+  },
+  "archived": false,
+  "githubStars": 222,
+  "specs": {
+   "architecture": "Decoder-only transformer (500M / 3B / 8B)",
+   "context": "Up to ~393 kbp (3B) / ~786 kbp (8B)",
+   "tasks": "DNA generation, zero-shot variant-effect prediction",
+   "weights": "Yes (Hugging Face)",
+   "stars": 222,
+   "starsChecked": "2026-10-17"
+  }
+ }
+}

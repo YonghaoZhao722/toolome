@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "proteingym",
+  "slug": "proteingym",
+  "name": "ProteinGym",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Benchmarks for protein fitness and mutation effect prediction.",
+  "tags": [
+   "benchmark"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/proteingym/",
+   "markdown": "https://toolome.bio/tools/proteingym.md",
+   "json": "https://toolome.bio/api/tools/proteingym.json",
+   "website": "https://proteingym.org",
+   "code": "https://github.com/OATML-Markslab/ProteinGym",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2023.12.07.570727",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2023.12.07.570727",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-12-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 478,
+  "specs": {
+   "stars": 478,
+   "interface": "Docker",
+   "size": "250+ DMS assays, millions of mutated sequences + clinical sets",
+   "modality": "Protein fitness / mutation effects",
+   "access": "Open (MIT code; downloadable benchmarks)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

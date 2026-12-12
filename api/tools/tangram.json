@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tangram",
+  "slug": "tangram",
+  "name": "Tangram",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Maps single-cell profiles onto spatial data with deep learning.",
+  "tags": [
+   "mapping",
+   "deconvolution"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tangram/",
+   "markdown": "https://toolome.bio/tools/tangram.md",
+   "json": "https://toolome.bio/api/tools/tangram.json",
+   "website": "https://github.com/broadinstitute/Tangram",
+   "code": "https://github.com/broadinstitute/Tangram",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-021-01264-7",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-021-01264-7",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-08-30",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 373,
+  "specs": {
+   "platforms": "Visium, Slide-seq, others",
+   "tasks": "Single-cell to spatial mapping",
+   "stars": 373,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

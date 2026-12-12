@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "latch-bio",
+  "slug": "latch-bio",
+  "name": "Latch Bio",
+  "category": "platforms",
+  "categoryName": "R&D & bioinformatics platforms",
+  "alsoIn": [],
+  "description": "Cloud platform for bioinformatics workflows and data.",
+  "tags": [
+   "workflows",
+   "cloud"
+  ],
+  "license": "MIT (SDK; commercial platform)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "SDK; commercial platform",
+  "pricing": "No-cost tier + paid plans",
+  "links": {
+   "toolome": "https://toolome.bio/tools/latch-bio/",
+   "markdown": "https://toolome.bio/tools/latch-bio.md",
+   "json": "https://toolome.bio/api/tools/latch-bio.json",
+   "website": "https://latch.bio",
+   "code": "https://github.com/latchbio/latch",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-02-22",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 174,
+  "specs": {
+   "stars": 174,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16",
+   "focus": "Build and deploy bioinformatics workflows (Flyte) with auto-generated no-code interfaces",
+   "access": "Web (no-code interfaces), Python SDK",
+   "compute": "Managed cloud"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ivis",
+  "slug": "ivis",
+  "name": "ivis",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Siamese neural network for structure-preserving dimensionality reduction of very large single-cell datasets.",
+  "tags": [
+   "machine-learning",
+   "data-visualization",
+   "dimensionality-reduction"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ivis/",
+   "markdown": "https://toolome.bio/tools/ivis.md",
+   "json": "https://toolome.bio/api/tools/ivis.json",
+   "website": "https://beringresearch.github.io/ivis/",
+   "code": "https://github.com/beringresearch/ivis",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.21105/joss.01596",
+   "paperDoi": "https://doi.org/10.21105/joss.01596"
+  },
+  "paper": {
+   "url": "https://doi.org/10.21105/joss.01596",
+   "doi": "10.21105/joss.01596",
+   "venue": "Journal of Open Source Software",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-08-13",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 345,
+  "specs": {
+   "corpus": "Per-dataset training",
+   "architecture": "Siamese neural network (triplet loss)",
+   "tasks": "Dimensionality reduction, visualization",
+   "species": "Any",
+   "stars": 345,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

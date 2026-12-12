@@ -1,0 +1,74 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nucleo",
+  "slug": "nucleo",
+  "name": "Nucleo",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Co-folding model for RNA and its complexes with proteins, DNA and ligands from the Das lab (Stanford/HHMI) with NVIDIA and HHMI Janelia. Builds on AlphaFold 3 via Protenix with RNA-specific alignments and templates, conditioning on 3D templates, contact maps and chemical-mapping reactivity, a reactivity prediction head, and self-distillation from over 800,000 predicted RNA structures; drives 'Agentic Folding', where a coding agent researches the target, curates inputs and selects predictions (used in CASP17).",
+  "tags": [
+   "rna",
+   "structure-prediction",
+   "co-folding",
+   "agents",
+   "casp"
+  ],
+  "license": "Apache-2.0 (Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card)",
+  "licenseNote": "Code, checkpoints and docs Apache-2.0 (README Licence section and HF model card); Protenix-derived parts keep Apache-2.0 notices (LICENSE-PROTENIX)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nucleo/",
+   "markdown": "https://toolome.bio/tools/nucleo.md",
+   "json": "https://toolome.bio/api/tools/nucleo.json",
+   "website": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+   "code": "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+   "licenseSource": "https://raw.githubusercontent.com/RNA-Structure-AI-HHMI/nucleo/main/README.md",
+   "paper": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://daslab.stanford.edu/assets/pdfs/Nucleo.pdf",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "released": "2026-12-03",
+   "firstReleased": "2026-12-03",
+   "lastModified": "2026-12-04"
+  },
+  "archived": false,
+  "githubStars": 11,
+  "specs": {
+   "task": "RNA 3D structure prediction (monomers, multimers, RNA-protein/DNA/ligand complexes) and chemical-reactivity prediction",
+   "level": "3D (all-atom co-folding)",
+   "architecture": "AlphaFold 3 architecture as reimplemented in Protenix (from protenix_base_20250630_v1.0.0), plus RNA template module (C1' distances from up to 4 templates + chemical-mapping profiles), contact-map module (4 Pairformer blocks), chemical-mapping head (DMS, 2A3, M2-seq, MOHCA) and pLDDT/PAE confidence head",
+   "training": "5,527 RNA-containing PDB entries (cutoff 2025-06-30) plus distillation sets (Ribonanza-2 782,561; ZWD 13,914; OpenKnot/OpenKnotBench; Rfam)",
+   "input": "RNA/protein/DNA sequences and ligands; optional RNA MSAs, 3D templates, contacts, secondary structure, chemical reactivity",
+   "output": "3D structures with pLDDT/PAE/pTM and predicted chemical reactivity",
+   "checkpoints": "Nucleo post-CASP (default), 5-model CASP fleet, contact and atom-template specialists",
+   "weights": "Yes (Hugging Face RNA-Structure-AI-HHMI/nucleo)",
+   "stars": 11,
+   "starsChecked": "2026-12-04"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "prompteina",
+  "slug": "prompteina",
+  "name": "Prompteina",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Text-to-structure all-atom protein design: generate monomers and binders from natural-language prompts.",
+  "tags": [
+   "text-conditioned",
+   "binder-design"
+  ],
+  "license": "Apache-2.0 (code; NVIDIA Open Model License weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "NVIDIA Open Model License weights",
+  "licenseNote": "code; NVIDIA Open Model License weights",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/prompteina/",
+   "markdown": "https://toolome.bio/tools/prompteina.md",
+   "json": "https://toolome.bio/api/tools/prompteina.json",
+   "website": "https://github.com/jleechung/prompteina",
+   "code": "https://github.com/jleechung/prompteina",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2610.13917",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2610.13917",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-09",
+   "firstReleased": "2026-10-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 55,
+  "specs": {
+   "task": "Text-to-structure design (monomers, binders)",
+   "weights": "Yes (Hugging Face)",
+   "gpu": "~32 GB GPU memory",
+   "stars": 55,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "therapeutics-data-commons",
+  "slug": "therapeutics-data-commons",
+  "name": "Therapeutics Data Commons",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "ML-ready datasets and benchmarks for therapeutics.",
+  "tags": [
+   "benchmark",
+   "drug"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/therapeutics-data-commons/",
+   "markdown": "https://toolome.bio/tools/therapeutics-data-commons.md",
+   "json": "https://toolome.bio/api/tools/therapeutics-data-commons.json",
+   "website": "https://tdcommons.ai",
+   "code": "https://github.com/mims-harvard/TDC",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2102.09548",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2102.09548",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-02-18",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1297,
+  "specs": {
+   "stars": 1297,
+   "interface": "Package, Colab",
+   "modality": "Therapeutics ML datasets across modalities and stages",
+   "access": "Open (Python library)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

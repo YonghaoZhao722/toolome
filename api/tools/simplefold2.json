@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "simplefold2",
+  "slug": "simplefold2",
+  "name": "SimpleFold2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Apple ML Research flow-matching co-folding model for proteins, DNA/RNA and ligands built only from standard transformer blocks: no pair representation, triangle updates, template stack or recycling, with protein language model (ESMC/E1) sequence embeddings. Runs with PyTorch on GPUs and natively with MLX on Apple silicon.",
+  "tags": [
+   "structure-prediction",
+   "co-folding",
+   "flow-matching",
+   "protein-ligand",
+   "mlx"
+  ],
+  "license": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+  "licenseSpdx": null,
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": null,
+  "licenseWeights": "released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+  "licenseNote": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/simplefold2/",
+   "markdown": "https://toolome.bio/tools/simplefold2.md",
+   "json": "https://toolome.bio/api/tools/simplefold2.json",
+   "website": "https://github.com/apple-aiml-research/ml-simplefold",
+   "code": "https://github.com/apple-aiml-research/ml-simplefold",
+   "licenseSource": "https://github.com/apple-aiml-research/ml-simplefold#license",
+   "paper": "https://arxiv.org/abs/2612.08478",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.08478",
+   "doi": null,
+   "venue": "arXiv",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-09",
+   "lastChecked": "2026-12-09",
+   "released": "2026-12-05",
+   "firstReleased": "2026-12-05",
+   "lastModified": "2026-12-09"
+  },
+  "archived": false,
+  "githubStars": 1044,
+  "specs": {
+   "params": "155M, 411M, 856M and 3.3B structure models; 3.5B confidence model",
+   "architecture": "Flow-matching generator of standard transformer blocks (attention + MLP) on single-token representations; pretrained pLM embeddings (ESMC-6B, E1); AF3-style 200-step sampler; separate confidence head (pAE, pDE, pLDDT) with a pair representation",
+   "training": "PDB + OpenFold3 monomer distillation (also a PDB-only 3B model)",
+   "modalities": "Proteins (incl. modified residues), DNA, RNA, ligands (CCD or SMILES), covalent bonds",
+   "weights": "Yes (downloaded on first use from Apple CDN; Hugging Face listed as coming soon)",
+   "gpu": "NVIDIA GPU (PyTorch) or Apple silicon (MLX); 4,960-token complex in 42 s/sample on one H100 using 46 GB",
+   "interface": "Package, CLI (simplefold2 predict), OpenFold3 JSON or FASTA input, optional ColabFold MSA server",
+   "stars": 1044,
+   "starsChecked": "2026-12-09"
+  }
+ }
+}

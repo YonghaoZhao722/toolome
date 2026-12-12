@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deeptime",
+  "slug": "deeptime",
+  "name": "deeptime",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Python library for learning dynamical models from time series, from Markov state models to VAMPnets and deep MSMs.",
+  "tags": [
+   "time-series-analysis",
+   "markov-state-model",
+   "covariance-estimation"
+  ],
+  "license": "LGPL-3.0",
+  "licenseSpdx": "LGPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Weak copyleft (commercial OK, share-alike)",
+  "licenseCode": "LGPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deeptime/",
+   "markdown": "https://toolome.bio/tools/deeptime.md",
+   "json": "https://toolome.bio/api/tools/deeptime.json",
+   "website": "https://deeptime-ml.github.io/",
+   "code": "https://github.com/deeptime-ml/deeptime",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1088/2632-2153/ac3de0",
+   "paperDoi": "https://doi.org/10.1088/2632-2153/ac3de0"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1088/2632-2153/ac3de0",
+   "doi": "10.1088/2632-2153/ac3de0",
+   "venue": "Machine Learning: Science and Technology",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-03-27",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 893,
+  "specs": {
+   "task": "Kinetic models of MD trajectories",
+   "representation": "Time-series features",
+   "weights": "No (train your own)",
+   "stars": 893,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "novaatom-lite",
+  "slug": "novaatom-lite",
+  "name": "NovaAtom-Lite",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Geodesic Intelligence all-atom structure predictor for proteins, DNA, RNA and small-molecule ligands, with pLDDT, PAE and ipTM confidence; strongest on antibody–antigen and protein–ligand interfaces, available through the Geodesic API and the NovaDDE web platform.",
+  "tags": [
+   "co-folding",
+   "all-atom",
+   "antibody",
+   "proprietary"
+  ],
+  "license": "Proprietary (Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API",
+  "pricing": "No-cost tier + paid plans",
+  "links": {
+   "toolome": "https://toolome.bio/tools/novaatom-lite/",
+   "markdown": "https://toolome.bio/tools/novaatom-lite.md",
+   "json": "https://toolome.bio/api/tools/novaatom-lite.json",
+   "website": "https://www.geodesiclab.com/models/novaatom",
+   "code": null,
+   "licenseSource": "https://www.geodesiclab.com/pricing",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-11",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-10",
+   "firstReleased": "2026-11-10",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "All-atom biomolecular structure prediction (protein, DNA, RNA, ligands, metals/ions), with cyclic/covalent bonds and contact/pocket hints",
+   "representation": "Pairformer trunk with recycling plus atom-level diffusion; reads sequence, MSAs and optional templates",
+   "weights": "Not released (API and NovaDDE web platform only)",
+   "trainingCutoff": "2021-09-30 (same as AlphaFold 3)"
+  }
+ }
+}

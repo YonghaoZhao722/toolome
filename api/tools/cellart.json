@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellart",
+  "slug": "cellart",
+  "name": "CellART",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Unified framework for cell segmentation and cell-type annotation in high-resolution spatial transcriptomics such as Xenium and Visium HD.",
+  "tags": [
+   "segmentation",
+   "annotation",
+   "visium-hd"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellart/",
+   "markdown": "https://toolome.bio/tools/cellart.md",
+   "json": "https://toolome.bio/api/tools/cellart.json",
+   "website": "https://github.com/YangLabHKUST/CellART",
+   "code": "https://github.com/YangLabHKUST/CellART",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s43588-026-01054-1",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s43588-026-01054-1",
+   "doi": null,
+   "venue": "Nature Computational Science",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2026-09-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 17,
+  "specs": {
+   "platforms": "Xenium, Visium HD",
+   "resolution": "Single-cell / subcellular",
+   "tasks": "Cell segmentation and annotation",
+   "stars": 17,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

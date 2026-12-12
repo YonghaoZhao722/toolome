@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "coatl-1",
+  "slug": "coatl-1",
+  "name": "Coatl-1",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [
+   "protein",
+   "single-cell"
+  ],
+  "description": "Recension's 2.9B open-weight LLM trained from scratch on text, papers, DNA, RNA, proteins, structures and single-cell data in one vocabulary. Answers questions about biological data, scores DNA and protein variants, generates sequences from descriptions and predicts protein structures.",
+  "tags": [
+   "dna-model",
+   "protein-language-model",
+   "multimodal",
+   "llm",
+   "variant-effect"
+  ],
+  "license": "Apache-2.0 (Apache-2.0 for weights, model code, tokenizer code and bundled inference engine)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+  "licenseNote": "Apache-2.0 for weights, model code, tokenizer code and bundled inference engine",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/coatl-1/",
+   "markdown": "https://toolome.bio/tools/coatl-1.md",
+   "json": "https://toolome.bio/api/tools/coatl-1.json",
+   "website": "https://huggingface.co/Recension/Coatl-1",
+   "code": null,
+   "licenseSource": "https://huggingface.co/Recension/Coatl-1#license",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-05",
+   "lastChecked": "2026-12-05",
+   "released": "2026-12-02",
+   "firstReleased": "2026-12-02",
+   "lastModified": "2026-12-05"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "params": "2.89B (40 layers, width 2,560, 5:1 GQA)",
+   "architecture": "Llama-style decoder with Wall Attention (learned forget gates, no positional encoding), QK-Norm, output gates, Peri-LN",
+   "resolution": "Case-agnostic 16,384-token BPE vocabulary shared across text and sequences",
+   "corpus": "160B tokens: internet text 43B, DNA 32.3B, proteins 17.7B, papers 14.9B, single-cell 14.2B, perturbations 12.1B, RNA 10B, conversations 9.5B, protein structures 6.4B; then online RL",
+   "tasks": "Biology Q&A, DNA/RNA/protein likelihood scoring (ClinVar, ProteinGym, TraitGym), text-conditioned sequence generation, protein structure prediction (FoldingBench 0.433), gene-property probing, single-cell clustering",
+   "weights": "Yes (Hugging Face Recension/Coatl-1, bfloat16 ~5.8 GB)",
+   "gpu": "Fits on an 8 GB GPU (bfloat16)",
+   "interface": "Transformers (trust_remote_code), coatl-serve OpenAI-compatible server"
+  }
+ }
+}

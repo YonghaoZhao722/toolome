@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "titan",
+  "slug": "titan",
+  "name": "TITAN",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [
+   "clinical"
+  ],
+  "description": "Multimodal whole-slide pathology foundation model pretrained on 335,645 WSIs with vision–language alignment.",
+  "tags": [
+   "pathology",
+   "foundation-model",
+   "vision-language"
+  ],
+  "license": "CC-BY-NC-ND-4.0 (weights)",
+  "licenseSpdx": "CC-BY-NC-ND-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": "CC-BY-NC-ND-4.0 (weights)",
+  "licenseNote": "weights",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/titan/",
+   "markdown": "https://toolome.bio/tools/titan.md",
+   "json": "https://toolome.bio/api/tools/titan.json",
+   "website": "https://huggingface.co/MahmoodLab/TITAN",
+   "code": "https://github.com/mahmoodlab/TITAN",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41591-025-03982-3",
+   "paperDoi": "https://doi.org/10.1038/s41591-025-03982-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41591-025-03982-3",
+   "doi": "10.1038/s41591-025-03982-3",
+   "venue": "Nature Medicine",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-11-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 373,
+  "specs": {
+   "stars": 373,
+   "modality": "H&E whole-slide images + text",
+   "starsChecked": "2026-10-16",
+   "dims": "2D (whole-slide images)",
+   "segType": "N/A (slide-level embedding model)"
+  }
+ }
+}

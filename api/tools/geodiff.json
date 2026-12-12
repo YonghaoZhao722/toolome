@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "geodiff",
+  "slug": "geodiff",
+  "name": "GeoDiff",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Geometric diffusion model that generates 3D molecular conformations from molecular graphs (ICLR 2022).",
+  "tags": [
+   "molecule",
+   "graph-neural-networks",
+   "generative-models"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/geodiff/",
+   "markdown": "https://toolome.bio/tools/geodiff.md",
+   "json": "https://toolome.bio/api/tools/geodiff.json",
+   "website": "https://github.com/MinkaiXu/GeoDiff",
+   "code": "https://github.com/MinkaiXu/GeoDiff",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2203.02923",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2203.02923",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-02-12",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 420,
+  "specs": {
+   "task": "Conformer generation",
+   "representation": "Molecular graph to 3D coordinates",
+   "weights": "Yes (checkpoints provided)",
+   "stars": 420,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

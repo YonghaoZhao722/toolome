@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "virtual-cell-challenge-2026",
+  "slug": "virtual-cell-challenge-2026",
+  "name": "Virtual Cell Challenge 2026",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Arc Institute's perturbation benchmark: predict CRISPRi knockdown responses in six cell lines never seen perturbed, from their unperturbed state alone.",
+  "tags": [
+   "perturb-seq",
+   "benchmark",
+   "virtual-cell"
+  ],
+  "license": "NOASSERTION",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/virtual-cell-challenge-2026/",
+   "markdown": "https://toolome.bio/tools/virtual-cell-challenge-2026.md",
+   "json": "https://toolome.bio/api/tools/virtual-cell-challenge-2026.json",
+   "website": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-08-20",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "Six held-out cell lines; 300 CRISPRi targets per validation line",
+   "modality": "Single-cell Perturb-seq (CRISPRi)",
+   "access": "Registration; download via VCC CLI"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "reinvent-4",
+  "slug": "reinvent-4",
+  "name": "REINVENT 4",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "AstraZeneca's generative molecular design framework.",
+  "tags": [
+   "generative",
+   "de-novo"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/reinvent-4/",
+   "markdown": "https://toolome.bio/tools/reinvent-4.md",
+   "json": "https://toolome.bio/api/tools/reinvent-4.json",
+   "website": "https://github.com/MolecularAI/REINVENT4",
+   "code": "https://github.com/MolecularAI/REINVENT4",
+   "licenseSource": null,
+   "paper": "https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00812-5",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00812-5",
+   "doi": null,
+   "venue": "Journal of Cheminformatics",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-11-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 878,
+  "specs": {
+   "stars": 878,
+   "interface": "Package",
+   "task": "Generative molecule design (RL, transfer, curriculum learning)",
+   "representation": "SMILES (RNN, transformer generators)",
+   "weights": "Yes (open source)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

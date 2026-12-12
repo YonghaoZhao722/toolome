@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "mol-1",
+  "slug": "mol-1",
+  "name": "Mol-1",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Molence Bio's open all-atom structure prediction model, derived from Protenix, for protein, nucleic acid, ligand and ion complexes, tuned for antibody–antigen, protein–ligand and peptide accuracy, with fine-tuning code.",
+  "tags": [
+   "structure",
+   "co-folding",
+   "antibody"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+  "licenseNote": "Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/mol-1/",
+   "markdown": "https://toolome.bio/tools/mol-1.md",
+   "json": "https://toolome.bio/api/tools/mol-1.json",
+   "website": "https://github.com/molence/Mol-1",
+   "code": "https://github.com/molence/Mol-1",
+   "licenseSource": "https://github.com/molence/Mol-1#license",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-28",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-27",
+   "firstReleased": "2026-10-27",
+   "lastModified": "2026-10-28"
+  },
+  "archived": false,
+  "githubStars": 136,
+  "specs": {
+   "task": "All-atom biomolecular complex structure prediction (AlphaFold 3-style co-folding)",
+   "modalities": "Protein, DNA, RNA, ligand, ion, covalent bonds and modifications",
+   "msa": "Yes (ColabFold MMseqs2 protein MSA; optional HMMER templates and RNA MSA)",
+   "interface": "CLI (mol pred), Python package, Web (Molence Lab)",
+   "weights": "Yes (mol-1-base checkpoint, 2.2 GB)",
+   "code": "Derived from ByteDance Protenix; fine-tuning scripts included",
+   "stars": 136,
+   "starsChecked": "2026-10-28"
+  }
+ }
+}

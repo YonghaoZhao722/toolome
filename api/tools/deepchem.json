@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deepchem",
+  "slug": "deepchem",
+  "name": "DeepChem",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Deep learning toolkit for drug discovery, materials and biology.",
+  "tags": [
+   "ml",
+   "molecules"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deepchem/",
+   "markdown": "https://toolome.bio/tools/deepchem.md",
+   "json": "https://toolome.bio/api/tools/deepchem.json",
+   "website": "https://deepchem.io",
+   "code": "https://github.com/deepchem/deepchem",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2016-01-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 7060,
+  "specs": {
+   "stars": 7060,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16",
+   "task": "ML toolkit: molecular property prediction, generative chemistry, materials and bio models",
+   "representation": "SMILES, molecular graphs, fingerprints (built-in featurizers)"
+  }
+ }
+}

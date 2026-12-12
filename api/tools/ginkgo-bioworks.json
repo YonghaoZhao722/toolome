@@ -1,0 +1,52 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ginkgo-bioworks",
+  "slug": "ginkgo-bioworks",
+  "name": "Ginkgo Bioworks",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Cell programming platform and automated lab services.",
+  "tags": [
+   "synthetic-biology"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ginkgo-bioworks/",
+   "markdown": "https://toolome.bio/tools/ginkgo-bioworks.md",
+   "json": "https://toolome.bio/api/tools/ginkgo-bioworks.json",
+   "website": "https://www.ginkgo.bio/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-12-11"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {}
+ }
+}

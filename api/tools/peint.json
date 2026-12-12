@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "peint",
+  "slug": "peint",
+  "name": "PEINT",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Encoder-decoder transformer (PEINT, Protein Evolution IN Time) that models how entire protein sequences evolve over time, capturing interactions between residues instead of assuming site independence. Given a source sequence and an evolutionary time, it autoregressively generates the evolved sequence; works on raw unaligned sequences and supports variant-effect prediction and de novo design of novel functional sequences.",
+  "tags": [
+   "protein-evolution",
+   "generative",
+   "variant-effect",
+   "protein-design",
+   "transformer"
+  ],
+  "license": "Academic (non-commercial) (Code under UC Regents academic/non-commercial license (permits educational, research, not-for-profit use without a signed agreement; commercial use requires contacting Berkeley IPIRA); Zenodo checkpoint deposit (10.5281/zenodo.23315010) open access; uses ESM2 (esm2_t30_150M_UR50D) backbone downloaded at load time)",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Code under UC Regents academic/non-commercial license (permits educational, research, not-for-profit use without a signed agreement; commercial use requires contacting Berkeley IPIRA); Zenodo checkpoint deposit (10.5281/zenodo.23315010) open access; uses ESM2 (esm2_t30_150M_UR50D) backbone downloaded at load time",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/peint/",
+   "markdown": "https://toolome.bio/tools/peint.md",
+   "json": "https://toolome.bio/api/tools/peint.json",
+   "website": "https://github.com/songlab-cal/peint",
+   "code": "https://github.com/songlab-cal/peint",
+   "licenseSource": "https://api.github.com/repos/songlab-cal/peint/license",
+   "paper": "https://doi.org/10.1038/s41586-026-11370-1",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11370-1"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11370-1",
+   "doi": "10.1038/s41586-026-11370-1",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-03",
+   "lastChecked": "2026-12-03",
+   "released": "2026-12-02",
+   "firstReleased": "2026-10-12",
+   "lastModified": "2026-12-03"
+  },
+  "archived": false,
+  "githubStars": 14,
+  "specs": {
+   "architecture": "Encoder-decoder transformer; source sequence + evolutionary time -> autoregressive generation of evolved sequence; ESM2 (esm2_t30_150M_UR50D) backbone with trained PEINT layers; optional Flash Attention (PyTorch >=2.5)",
+   "input": "Protein sequence (raw, unaligned) and evolutionary time t",
+   "output": "Generated evolved protein sequence; sequence likelihoods; variant-effect scores (vep checkpoint)",
+   "validation": "Trained on millions of sequences across diverse protein families; wet-lab validation of designed carbonic anhydrase variants (6/20 rescued E. coli)",
+   "interface": "Python (peint package; load_model, model.generate; example notebooks)",
+   "stars": 14,
+   "starsChecked": "2026-12-03"
+  }
+ }
+}

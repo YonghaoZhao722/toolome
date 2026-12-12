@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "descent",
+  "slug": "descent",
+  "name": "DeSCENT",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Generates reference-informed single-cell profiles from bulk RNA-seq for cancer survival prediction; on eight TCGA cohorts, average C-index improved versus a bulk-only baseline, while integrated Brier scores were mixed.",
+  "tags": [
+   "survival-analysis",
+   "deconvolution",
+   "scrna-seq",
+   "tcga"
+  ],
+  "license": "MIT (The Bioinformatics article is under CC BY 4.0 (Crossref); that applies to the paper, not the code. Demo data and the scimilarity checkpoint come from separate Zenodo records.)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "The Bioinformatics article is under CC BY 4.0 (Crossref); that applies to the paper, not the code. Demo data and the scimilarity checkpoint come from separate Zenodo records.",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/descent/",
+   "markdown": "https://toolome.bio/tools/descent.md",
+   "json": "https://toolome.bio/api/tools/descent.json",
+   "website": "https://github.com/YonghaoZhao722/DeSCENT",
+   "code": "https://github.com/YonghaoZhao722/DeSCENT",
+   "licenseSource": "https://raw.githubusercontent.com/YonghaoZhao722/DeSCENT/main/LICENSE",
+   "paper": "https://doi.org/10.1093/bioinformatics/btag810",
+   "paperDoi": "https://doi.org/10.1093/bioinformatics/btag810"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/bioinformatics/btag810",
+   "doi": "10.1093/bioinformatics/btag810",
+   "venue": "Bioinformatics",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-21",
+   "lastChecked": "2026-11-21",
+   "released": null,
+   "firstReleased": "2026-02-28",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": 8,
+  "specs": {
+   "modality": "Bulk RNA-seq plus a scRNA-seq reference, used to generate synthetic single-cell gene-expression profiles for survival prediction",
+   "baseModel": "ReDeconv cell-type fractions, scDiffusion (VAE fine-tuned from scimilarity annotation_model_v1; diffusion backbone and classifier trained from scratch), and multimodal survival heads",
+   "task": "Transcriptome-based cancer survival analysis",
+   "interface": "Python conda env descent, shell scripts, and a Jupyter demo notebook; archival snapshot DOI 10.5281/zenodo.22073099",
+   "size": "Evaluated on eight TCGA cohorts (README lists BRCA, COAD, HNSC, KIRC, LGG, LIHC, LUAD, STAD) with three survival models",
+   "performance": "Improved average C-index and generally improved time-dependent AUC versus a bulk-only baseline; integrated Brier score results were mixed. External validation had a higher average C-index than three baselines but was lower than internal evaluation",
+   "access": "Code on GitHub; archival snapshot DOI 10.5281/zenodo.22073099; BRCA demo data cited at Zenodo record 19182224; scimilarity checkpoint at Zenodo record 8286452",
+   "stars": 8,
+   "starsChecked": "2026-11-21"
+  }
+ }
+}

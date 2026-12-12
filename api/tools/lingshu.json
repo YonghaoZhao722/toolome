@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "lingshu",
+  "slug": "lingshu",
+  "name": "Lingshu",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Alibaba DAMO's multimodal medical LLMs (7B/32B) for medical image understanding, reasoning, VQA and report generation.",
+  "tags": [
+   "multimodal",
+   "llm",
+   "medical-imaging"
+  ],
+  "license": "MIT (weights)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": "MIT (weights)",
+  "licenseNote": "weights",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/lingshu/",
+   "markdown": "https://toolome.bio/tools/lingshu.md",
+   "json": "https://toolome.bio/api/tools/lingshu.json",
+   "website": "https://alibaba-damo-academy.github.io/lingshu/",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2506.07044",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2506.07044",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-06-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "modality": "Medical images + text",
+   "params": "7B, 32B"
+  }
+ }
+}

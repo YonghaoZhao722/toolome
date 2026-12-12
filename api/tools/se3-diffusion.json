@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "se3-diffusion",
+  "slug": "se3-diffusion",
+  "name": "FrameDiff (SE(3) diffusion)",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "SE(3) diffusion model for protein backbone generation over residue frames.",
+  "tags": [
+   "protein"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/se3-diffusion/",
+   "markdown": "https://toolome.bio/tools/se3-diffusion.md",
+   "json": "https://toolome.bio/api/tools/se3-diffusion.json",
+   "website": "https://arxiv.org/abs/2302.02277",
+   "code": "https://github.com/jasonkyuyim/se3_diffusion",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2302.02277",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2302.02277",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-02-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 426,
+  "specs": {
+   "task": "Backbone generation",
+   "modalities": "Backbone frames",
+   "msa": "No",
+   "weights": "Yes",
+   "gpu": "GPU required",
+   "stars": 426,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "llm-bioseq-probe",
+  "slug": "llm-bioseq-probe",
+  "name": "LLM-bioseq-probe",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "API-based probe for protein and DNA sequences in LLM training data: next-amino-acid accuracy on 668 little-studied DUF-family proteins versus residue-shuffled controls, with test sets, all replies and a CLI.",
+  "tags": [
+   "benchmark",
+   "protein-language-models",
+   "llm-evaluation",
+   "training-data",
+   "dna"
+  ],
+  "license": "MIT (Code, test sets and model outputs under MIT (LICENSE, Copyright 2026 Xinming Tu); no model weights involved)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "no model weights involved",
+  "licenseNote": "Code, test sets and model outputs under MIT (LICENSE, Copyright 2026 Xinming Tu); no model weights involved",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/llm-bioseq-probe/",
+   "markdown": "https://toolome.bio/tools/llm-bioseq-probe.md",
+   "json": "https://toolome.bio/api/tools/llm-bioseq-probe.json",
+   "website": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+   "code": "https://github.com/XinmingTu/LLM-bioseq-probe",
+   "licenseSource": "https://raw.githubusercontent.com/XinmingTu/LLM-bioseq-probe/main/LICENSE",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-18",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-17",
+   "firstReleased": "2026-11-17",
+   "lastModified": "2026-11-18"
+  },
+  "archived": false,
+  "githubStars": 9,
+  "specs": {
+   "size": "668 proteins from 167 DUF Pfam families (5 cuts each, 6,680 questions with shuffled controls); 257 families in the extended family-size set",
+   "scoring": "Next-amino-acid accuracy on real minus residue-shuffled sequences (percentage-point gap, 95% CI)",
+   "results": "Claude Fable 5.2 54.1% vs 9.0% (+45.1); Claude Opus 5.5 +27.4; GPT, Gemini and 7 open-weight models +2.9 or less; ProGen3-3B +32.5, ESM-2 650M +7.0",
+   "access": "GitHub repo (TSV test sets, gzipped JSONL replies); probe-model CLI for Anthropic, OpenAI, Gemini, Fireworks APIs",
+   "stars": 9,
+   "starsChecked": "2026-11-18"
+  }
+ }
+}

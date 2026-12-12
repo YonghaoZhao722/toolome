@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "carbon-a",
+  "slug": "carbon-a",
+  "name": "Carbon-A",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "1.2B DNA model that annotates protein-coding genes across eukaryotes; ships a 48K-assembly annotation database.",
+  "tags": [
+   "genome-annotation",
+   "dna-model"
+  ],
+  "license": "See model card",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "See model card",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/carbon-a/",
+   "markdown": "https://toolome.bio/tools/carbon-a.md",
+   "json": "https://toolome.bio/api/tools/carbon-a.json",
+   "website": "https://huggingface.co/blog/HuggingFaceBio/carbon-annotator-genbank-genome-annotation",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-08",
+   "firstReleased": "2026-10-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "species": "22,617 species (eukaryotes)",
+   "tasks": "Protein-coding gene annotation",
+   "context": "98,304 bp",
+   "resolution": "Nucleotide (both strands)"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "seqera-co-scientist",
+  "slug": "seqera-co-scientist",
+  "name": "Seqera Co-Scientist",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "AI partner inside the Seqera platform for building, launching and debugging Nextflow bioinformatics pipelines.",
+  "tags": [
+   "nextflow",
+   "pipelines",
+   "bioinformatics"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/seqera-co-scientist/",
+   "markdown": "https://toolome.bio/tools/seqera-co-scientist.md",
+   "json": "https://toolome.bio/api/tools/seqera-co-scientist.json",
+   "website": "https://seqera.io/blog/co-scientist-launch/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-04-30",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "backbone": "Seqera-managed or bring-your-own internal LLMs",
+   "actions": "Build, debug and launch Nextflow pipelines; convert bash/CWL/WDL; MCP integration"
+  }
+ }
+}

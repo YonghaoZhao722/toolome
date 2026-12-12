@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sylph",
+  "slug": "sylph",
+  "name": "sylph",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Ultrafast species-level metagenome profiler using abundance-corrected k-mer sketching (ANI-based containment).",
+  "tags": [
+   "profiling",
+   "k-mer",
+   "taxonomy"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sylph/",
+   "markdown": "https://toolome.bio/tools/sylph.md",
+   "json": "https://toolome.bio/api/tools/sylph.json",
+   "website": "https://github.com/bluenote-1577/sylph",
+   "code": "https://github.com/bluenote-1577/sylph",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-024-02412-y",
+   "paperDoi": "https://doi.org/10.1038/s41587-024-02412-y"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-024-02412-y",
+   "doi": "10.1038/s41587-024-02412-y",
+   "venue": "Nature Biotechnology",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-11-20",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 329,
+  "specs": {
+   "stars": 329,
+   "input": "Metagenomic short or long reads",
+   "task": "Species-level profiling + containment ANI",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

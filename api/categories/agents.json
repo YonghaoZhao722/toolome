@@ -1,0 +1,1893 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "agents",
+  "name": "Bio LLM agents & copilots",
+  "description": "LLM agents and research copilots for biology and literature work.",
+  "count": 36,
+  "links": {
+   "toolome": "https://toolome.bio/category/agents/",
+   "markdown": "https://toolome.bio/category/agents.md",
+   "json": "https://toolome.bio/api/categories/agents.json"
+  }
+ },
+ "count": 36,
+ "tools": [
+  {
+   "id": "biomnibench-da",
+   "slug": "biomnibench-da",
+   "name": "BiomniBench-DA",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "Phylo's process-level benchmark for LLM agents doing real biomedical data analysis: 100 tasks (50 public, 50 held out) each built from a dataset and open question from a published study (single-cell and bulk RNA-seq, proteomics, genomics, clinical cohorts), graded by expert task-specific rubrics on the full analysis trace, not only the final answer. v2.0.0 (Dec 2026) revises 25 tasks, uses self-contained Harbor 0.25.0 tasks and benchmarks 24 models.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "llm-evaluation",
+    "data-analysis"
+   ],
+   "license": "CC-BY-4.0 (Dataset card license CC-BY-4.0; Hugging Face access gated (accept conditions); bioRxiv preprint CC-BY)",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": "Dataset card license CC-BY-4.0; Hugging Face access gated (accept conditions); bioRxiv preprint CC-BY",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biomnibench-da/",
+    "markdown": "https://toolome.bio/tools/biomnibench-da.md",
+    "json": "https://toolome.bio/api/tools/biomnibench-da.json",
+    "website": "https://huggingface.co/datasets/phylobio/BiomniBench-DA",
+    "code": null,
+    "licenseSource": "https://huggingface.co/api/datasets/phylobio/BiomniBench-DA",
+    "paper": "https://doi.org/10.64898/2026.05.12.724604",
+    "paperDoi": "https://doi.org/10.64898/2026.05.12.724604"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.05.12.724604",
+    "doi": "10.64898/2026.05.12.724604",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-05-14",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "100 tasks (50 public, 50 private), 17 task types, 5 disease areas + general biology; full public download ~83 GB",
+    "modality": "Biomedical datasets from published studies (single-cell and bulk RNA-seq, proteomics, genomics, clinical cohorts) + open research questions",
+    "protocol": "Harbor 0.25.0 tasks with agent and verifier containers; agent writes answer.txt and trace.md; LLM judge (default GPT-6.1 Sol, high effort) scores against 100-point expert rubrics; internet allowed",
+    "results": "v2 leaderboard (mean@3): Claude Sonnet 5.5 75.9%, GPT-6 Astra 74.2%, GPT-6.2 Astra 73.8%, Claude Opus 5.5 73.8%; best open model Kimi K3.1 Pro 71.8%",
+    "access": "Hugging Face phylobio/BiomniBench-DA (gated), tag v2.0.0; v1.0.0 preserved at tag v1.0.0"
+   }
+  },
+  {
+   "id": "labopsbench",
+   "slug": "labopsbench",
+   "name": "LabOpsBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "cloud-labs"
+   ],
+   "description": "Valen benchmark that gives an AI agent a simulated automated wet-lab workcell (robotic arm on a rail, plate hotel, dispensers, incubator, plate readers) for a shift across 28 tasks on different workcell setups; work exceeds capacity and plates and machines run on deadlines, so the agent schedules runs, recovers from faults and files a shift report graded for false claims. Instrument classes follow PyLabRobot.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "lab-automation",
+    "llm-evaluation"
+   ],
+   "license": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/labopsbench/",
+    "markdown": "https://toolome.bio/tools/labopsbench.md",
+    "json": "https://toolome.bio/api/tools/labopsbench.json",
+    "website": "https://valenlabs.com/labopsbench",
+    "code": null,
+    "licenseSource": "https://hub.harborframework.com/orgs/valenlabs/datasets/labopsbench",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-12-03",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "28 tasks (4 public, 24 held out); 3 attempts per model per task",
+    "modality": "Simulated lab workcell (robotic arm, plate hotel, dispensers, incubator, plate readers) driven via PyLabRobot-style instrument APIs",
+    "metric": "0-100 per task: 0 = simple scripted policy, 20 = authors' baseline, 100 = proven upper bound on net value; spoiled plates reported as valid cost double",
+    "results": "GPT-6.2 Astra (Codex CLI) 46.0, Claude Fable 5.2 (Claude Code) 44.9, Gemini 4 Neon 35.7, Claude Opus 5.5 35.6, GPT-6.2 Sol 34.5",
+    "access": "harbor run -d valenlabs/labopsbench (4 sample tasks); leaderboard and traces at valenlabs.com/labopsbench"
+   }
+  },
+  {
+   "id": "medgemma-2",
+   "slug": "medgemma-2",
+   "name": "MedGemma 2",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "Google's second-generation open health AI models, post-trained from Gemma 4 on de-identified medical text, FHIR EHR data, radiology, histopathology, ophthalmology and dermatology images and (4B only) medical audio. Adds native tool calling for FHIR/SQL record retrieval, clinical-calculator code generation and source-grounded answers with citations; two sizes: E4B for edge/offline use and a 26B Mixture-of-Experts (about 4B active) for hospital servers.",
+   "tags": [
+    "llm",
+    "multimodal",
+    "medical",
+    "tool-calling",
+    "ehr"
+   ],
+   "license": "Weights under Health AI Developer Foundations Terms of Use and Prohibited Use Policy (gated on Hugging Face, license: other); Google-Health/medgemma repository code Apache-2.0",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": "Weights under Health AI Developer Foundations Terms of Use and Prohibited Use Policy (gated on Hugging Face, license: other)",
+   "licenseNote": "Weights under Health AI Developer Foundations Terms of Use and Prohibited Use Policy (gated on Hugging Face, license: other); Google-Health/medgemma repository code Apache-2.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/medgemma-2/",
+    "markdown": "https://toolome.bio/tools/medgemma-2.md",
+    "json": "https://toolome.bio/api/tools/medgemma-2.json",
+    "website": "https://developers.google.com/health-ai-developer-foundations/medgemma",
+    "code": "https://github.com/Google-Health/medgemma",
+    "licenseSource": "https://huggingface.co/google/medgemma-2-E4B-it",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "released": "2026-12-03",
+    "firstReleased": "2026-12-03",
+    "lastModified": "2026-12-04"
+   },
+   "archived": false,
+   "githubStars": 1676,
+   "specs": {
+    "params": "E4B: ~8B total incl. per-layer embeddings (4.5B effective); 26B MoE (A4B): 25.2B total, 3.8B active (8 of 128 experts + 1 shared)",
+    "baseModel": "Gemma 4 (no architecture changes; native Gemma 4 vision encoders, no MedSigLIP)",
+    "modality": "Input text + images, 3D volumes, video (+ audio for E4B); output text",
+    "context": "Validated at 128K tokens (26B architecture supports up to 256K)",
+    "tasks": "Medical VQA and report generation, FHIR/SQL EHR tool calling (MedAgentBench, AgentEHR), clinical calculations via code (MedCalc-Bench), grounded clinical QA with citations, medical dictation (E4B)",
+    "weights": "Yes (gated: google/medgemma-2-E4B-it, google/medgemma-2-26B-A4B-it)",
+    "stars": 1676,
+    "starsChecked": "2026-12-04"
+   }
+  },
+  {
+   "id": "anfinsenbench",
+   "slug": "anfinsenbench",
+   "name": "AnfinsenBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "protein"
+   ],
+   "description": "Ligo Biosciences benchmark that tests general-purpose LLM coding agents on protein structure prediction without pretrained structure models or internet: 730 tasks on 340 systems split into MSA to contacts, contacts to all-atom structure, and MSA to structure, across monomers, low-homology monomers, protein-protein, antibody-antigen, protein-ligand, protein-DNA and protein-RNA complexes; public leaderboard with every attempt.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "structure-prediction",
+    "llm-evaluation",
+    "protein-folding"
+   ],
+   "license": "Proprietary (No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only))",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only)",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/anfinsenbench/",
+    "markdown": "https://toolome.bio/tools/anfinsenbench.md",
+    "json": "https://toolome.bio/api/tools/anfinsenbench.json",
+    "website": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+    "code": null,
+    "licenseSource": "https://leaderboards.ligo.bio/",
+    "paper": "https://papers.ligo.bio/protein-folding",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://papers.ligo.bio/protein-folding",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "730 tasks on 340 systems: 50 post-cutoff 2026 monomers, 50 low-homology 2026 monomers, 50 protein-protein, 50 antibody-antigen, 50 PoseBusters protein-ligand, 50 protein-DNA, 40 protein-RNA",
+    "tasks": "MSA to within-chain contacts; contacts to all-atom structure; MSA to structure end to end",
+    "metric": "Reward 0-1: top-L long-range contact precision; for structures half mean of TM-score and all-atom lDDT, half unit-specific score (DockQ, interface lDDT, ligand pose)",
+    "results": "Overall reward GPT-6.2 Astra 0.44, Claude Fable 5.2 0.34, Gemini 4 Neon 0.33; with true contacts Astra reaches mean TM 0.98 on 2026 monomers vs 0.62 from MSA alone",
+    "access": "Leaderboard with all 730 tasks and 2,190 attempts at leaderboards.ligo.bio; task data/harness not released"
+   }
+  },
+  {
+   "id": "hybiobench",
+   "slug": "hybiobench",
+   "name": "HyBioBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "Tencent agent benchmark of 19 life-science research tasks drawn from lab scientists' daily work: 13 end-to-end research projects scored against expert reference solutions (a run passes only if the primary metric and every biological sub-metric clear the expert bar) and 6 specialized tasks, run from raw data in offline containers.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "llm-evaluation",
+    "end-to-end-research"
+   ],
+   "license": "No license yet: README says license terms will be published with the open-source benchmark code; task packages, grading code and environments not yet released (staged roadmap); third-party datasets keep their original licenses",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "No license yet: README says license terms will be published with the open-source benchmark code; task packages, grading code and environments not yet released (staged roadmap); third-party datasets keep their original licenses",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hybiobench/",
+    "markdown": "https://toolome.bio/tools/hybiobench.md",
+    "json": "https://toolome.bio/api/tools/hybiobench.json",
+    "website": "https://hy.tencent.ai/research/hybiobench",
+    "code": "https://github.com/Tencent-Hunyuan/HyBioBench",
+    "licenseSource": "https://raw.githubusercontent.com/Tencent-Hunyuan/HyBioBench/main/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-11-30",
+    "firstReleased": "2026-11-30",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": 16,
+   "specs": {
+    "size": "19 tasks across 5 domains (microbiology/genomics, single-cell/spatial omics, protein structure/interactions, genetic variants/clinical, drug/small-molecule)",
+    "tracks": "End-to-End Research (13 tasks, pass threshold locked at expert mean minus 2 sigma) and Specialized Tasks (6: zero-shot ADMET, protein-ligand pose/affinity, complex QA with MSA, pedigree co-segregation, genetic counseling, chest X-ray)",
+    "protocol": "Offline containers (Harbor format), 8-hour limit per task, on-demand GPUs, 5 trials per task; 7 models at highest reasoning effort in a Claude Code harness with 1M context",
+    "results": "End-to-end single-run pass rate: GPT-6 Astra 78.5%, GPT-6.1 Sol 72.3%, Qwen4-Max 56.9%, Hy4 50.8%, Kimi K3.1 Pro 41.5%, DeepSeek V4.1 Flash 1017 and GLM-5.3 36.9%",
+    "access": "Blog and results public; task definitions, grading code and runtime environments to be released in stages on GitHub",
+    "stars": 16,
+    "starsChecked": "2026-12-01"
+   }
+  },
+  {
+   "id": "frontierbioml",
+   "slug": "frontierbioml",
+   "name": "FrontierBioML",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "agents",
+    "protein"
+   ],
+   "description": "Valen Labs benchmark of 25 long-horizon ML tasks in computational biology (antibody development, protein engineering, structural biology, binder design, functional genomics): an agent works offline for up to ~6 hours, submits a prediction script, and is scored on held-out experimental data.",
+   "tags": [
+    "benchmark",
+    "agents",
+    "antibody",
+    "protein-design",
+    "functional-genomics"
+   ],
+   "license": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/frontierbioml/",
+    "markdown": "https://toolome.bio/tools/frontierbioml.md",
+    "json": "https://toolome.bio/api/tools/frontierbioml.json",
+    "website": "https://www.frontierbioml.com/",
+    "code": null,
+    "licenseSource": "https://hub.harborframework.com/datasets/valenlabs/frontierbioml",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-14",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-12",
+    "firstReleased": "2026-11-12",
+    "lastModified": "2026-11-14"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "25 tasks (4 public preview tasks: t01, t09, t22, t25)",
+    "scoring": "0-100 per task, rescaled between a simple baseline and a perfect answer; script run twice in a grading sandbox on held-out data",
+    "environment": "Offline sandbox, 4-32 CPUs, no GPU, ~6 h wall clock",
+    "access": "Leaderboard at frontierbioml.com; preview tasks via harbor run -d valenlabs/frontierbioml and Prime Intellect Environment Hub"
+   }
+  },
+  {
+   "id": "pyrite",
+   "slug": "pyrite",
+   "name": "Pyrite",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "agents"
+   ],
+   "description": "Genesis Therapeutics benchmark for protein-ligand pose ranking: 1,500 pairs of docked poses of the same complex (curated and random sets of 750), where the task is to pick the pose closer to the crystal binding mode. Each pose carries 3D ligand coordinates, an interaction fingerprint and physics/geometry descriptors (MM-GBSA, Mogul torsions, strain, PoseBusters), with a post-AlphaFold3-cutoff temporal split. The paper also reports LLM ranking agents (PyriteReasoner, PyriteFeaturizer).",
+   "tags": [
+    "benchmark",
+    "docking",
+    "pose-ranking",
+    "protein-ligand",
+    "agents"
+   ],
+   "license": "CC-BY-4.0 (Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released)",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": "Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pyrite/",
+    "markdown": "https://toolome.bio/tools/pyrite.md",
+    "json": "https://toolome.bio/api/tools/pyrite.json",
+    "website": "https://github.com/genesistherapeutics/pyrite",
+    "code": "https://github.com/genesistherapeutics/pyrite",
+    "licenseSource": "https://raw.githubusercontent.com/genesistherapeutics/pyrite/main/LICENSE",
+    "paper": "https://arxiv.org/abs/2611.14511",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.14511",
+    "doi": null,
+    "venue": "NeurIPS 2026 Workshop (Agentic AI for Biological Discovery)",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-15",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-10",
+    "firstReleased": "2026-11-10",
+    "lastModified": "2026-11-15"
+   },
+   "archived": false,
+   "githubStars": 10,
+   "specs": {
+    "size": "1,500 pose pairs: curated 750 (177 structures, 120 proteins) + random 750 (197 structures, 138 proteins); 113 columns",
+    "split": "released_after_af3_cutoff temporal split (pre/post AlphaFold3 training cutoff)",
+    "scoring": "Mean per-structure accuracy, overall and by temporal split",
+    "results": "PyriteReasoner up to 67% and PyriteFeaturizer up to 74% accuracy; expert chemists near chance",
+    "access": "CSV/Parquet on GitHub and Hugging Face (genesisml/pyrite)",
+    "stars": 10,
+    "starsChecked": "2026-11-15"
+   }
+  },
+  {
+   "id": "plsi-longevity-grok",
+   "slug": "plsi-longevity-grok",
+   "name": "PLSI (Longevity Grok)",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Insilico Medicine open-source multi-agent system for Grok Bot that turns personal health records into a normalized longitudinal state, then proposes interventions with scored biomarker and aging-clock predictions.",
+   "tags": [
+    "agent",
+    "longevity",
+    "aging-clocks",
+    "health-records",
+    "insilico"
+   ],
+   "license": "MIT (code MIT (GitHub repository license); no model weights (agent skills and CLI toolbelt))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "no model weights (agent skills and CLI toolbelt)",
+   "licenseNote": "code MIT (GitHub repository license); no model weights (agent skills and CLI toolbelt)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/plsi-longevity-grok/",
+    "markdown": "https://toolome.bio/tools/plsi-longevity-grok.md",
+    "json": "https://toolome.bio/api/tools/plsi-longevity-grok.json",
+    "website": "https://longevitygrok.si",
+    "code": "https://github.com/Insilico-org/plsi",
+    "licenseSource": "https://github.com/Insilico-org/plsi",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-10",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-06",
+    "firstReleased": "2026-10-30",
+    "lastModified": "2026-11-10"
+   },
+   "archived": false,
+   "githubStars": 69,
+   "specs": {
+    "backbone": "Grok Bot multi-agent team (orchestrator plus up to ~30 specialist bots)",
+    "actions": "Health-record intake and LOINC/RxNorm/UCUM normalization, aging clocks (e.g. PhenoAge), intervention plans with scored next-state predictions, literature and database connectors (PubMed, ClinicalTrials.gov, Open Targets, ChEMBL, UniProt), target dossiers, autoresearch",
+    "wetlab": "No",
+    "interface": "Grok Bot skills plus Python CLI (plsi)",
+    "stars": 69,
+    "starsChecked": "2026-11-10"
+   }
+  },
+  {
+   "id": "autodna",
+   "slug": "autodna",
+   "name": "AutoDNA",
+   "category": "cloud-labs",
+   "categoryName": "Cloud labs & wet-lab services",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "AI-native autonomous biomolecular lab from SJTU IPADS: six LLM agents co-design protocols and orchestrate 20+ instruments for DNA synthesis, transcription, amplification, sequencing and DNA data storage with minimal human intervention.",
+   "tags": [
+    "autonomous-lab",
+    "multi-agent",
+    "dna",
+    "synthetic-biology"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/autodna/",
+    "markdown": "https://toolome.bio/tools/autodna.md",
+    "json": "https://toolome.bio/api/tools/autodna.json",
+    "website": "https://ipads.sjtu.edu.cn/autodna/",
+    "code": null,
+    "licenseSource": "https://ipads.sjtu.edu.cn/autodna/",
+    "paper": "https://doi.org/10.1038/s41586-026-11228-6",
+    "paperDoi": "https://doi.org/10.1038/s41586-026-11228-6"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-026-11228-6",
+    "doi": "10.1038/s41586-026-11228-6",
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-05",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-04",
+    "firstReleased": "2025-07-03",
+    "lastModified": "2026-11-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "instruments": "20+ types (site: 25+); nucleic acid synthesis, transcription, amplification, sequencing",
+    "agents": "Six specialized LLM agents for protocol design, hypotheses, reagent management and instrument-control code",
+    "steps": "11,386 autonomous hardware steps reported on project page",
+    "applications": "Enzymatic DNA synthesis optimization, multi-user concurrency, DNA data storage, KRAS G13D diagnostic validation",
+    "access": "Research system (SJTU IPADS); not an open-source software release"
+   }
+  },
+  {
+   "id": "science-skills",
+   "slug": "science-skills",
+   "name": "Science Skills",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Google DeepMind agent skills for scientific research, spanning genomics, structural biology, cheminformatics and literature search, for use in Google Antigravity or via npx.",
+   "tags": [
+    "agent-skills",
+    "cheminformatics",
+    "genomics",
+    "antigravity",
+    "deepmind"
+   ],
+   "license": "Apache-2.0 (code Apache-2.0; other materials CC-BY-4.0; third-party data sources keep their own terms (SKILL_LICENSES.md))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "code Apache-2.0; other materials CC-BY-4.0; third-party data sources keep their own terms (SKILL_LICENSES.md)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/science-skills/",
+    "markdown": "https://toolome.bio/tools/science-skills.md",
+    "json": "https://toolome.bio/api/tools/science-skills.json",
+    "website": "https://antigravity.google/use-cases/science",
+    "code": "https://github.com/google-deepmind/science-skills",
+    "licenseSource": "https://github.com/google-deepmind/science-skills/blob/main/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-08",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-03",
+    "firstReleased": "2026-05-13",
+    "lastModified": "2026-11-08"
+   },
+   "archived": false,
+   "githubStars": 3431,
+   "specs": {
+    "backbone": "Google Antigravity Science plugin (also installable via npx skills add)",
+    "actions": "Skills for AlphaGenome, AlphaFold Database, UniProt, ChEMBL, PubChem, literature search (arXiv, bioRxiv, EuropePMC, OpenAlex, PubMed) and 30+ life-science databases and tools",
+    "wetlab": "No",
+    "stars": 3431,
+    "starsChecked": "2026-11-08"
+   }
+  },
+  {
+   "id": "hyinv",
+   "slug": "hyinv",
+   "name": "HyInv (Tencent Hyra)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "Tiny 1.96M-parameter ProteinMPNN-style inverse-folding model (backbone to sequence) trained with structure-reward RL by Tencent's Hyra 2.0 agent; CPU/GPU, fixed-position design, fused Triton fast path.",
+   "tags": [
+    "inverse-folding",
+    "design",
+    "reinforcement-learning"
+   ],
+   "license": "MIT (code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "bundled weights ship in the MIT-licensed package",
+   "licenseNote": "code MIT (ProteinMPNN-derived); bundled weights ship in the MIT-licensed package; repo-level license Apache-2.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hyinv/",
+    "markdown": "https://toolome.bio/tools/hyinv.md",
+    "json": "https://toolome.bio/api/tools/hyinv.json",
+    "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyinv",
+    "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+    "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyinv/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-02",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-11-02",
+    "lastModified": "2026-11-02"
+   },
+   "archived": false,
+   "githubStars": 177,
+   "specs": {
+    "task": "Inverse folding (sequence design)",
+    "parameters": "1.96M",
+    "weights": "Yes (in repo, 7.8 MB safetensors)",
+    "interface": "CLI and Python package",
+    "modalities": "Protein backbone (N, CA, C, O), single or multiple chains",
+    "stars": 177,
+    "starsChecked": "2026-11-02",
+    "gpu": "Optional (runs on CPU or GPU)"
+   }
+  },
+  {
+   "id": "hyplm-flash",
+   "slug": "hyplm-flash",
+   "name": "HyPLM-Flash (Tencent Hyra)",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "650M-parameter protein language model trained by Tencent's Hyra 2.0 agent, with an INT8 engine embedding ~130k residues/s on one H20; ProteinGym zero-shot Spearman 0.409, tied with ESM-2 650M and ESM C 600M.",
+   "tags": [
+    "protein-language-model",
+    "embeddings",
+    "variant-effect"
+   ],
+   "license": "MIT (code MIT; FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated; repo-level license Apache-2.0)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated",
+   "licenseNote": "code MIT; FP32 weights (2.6 GB) distributed as a GitHub Release, no separate weights license stated; repo-level license Apache-2.0",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/hyplm-flash/",
+    "markdown": "https://toolome.bio/tools/hyplm-flash.md",
+    "json": "https://toolome.bio/api/tools/hyplm-flash.json",
+    "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyplm_flash",
+    "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+    "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hyplm_flash/README.md",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-02",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-11-02",
+    "lastModified": "2026-11-02"
+   },
+   "archived": false,
+   "githubStars": 177,
+   "specs": {
+    "task": "Protein embeddings, masked-LM zero-shot mutation scoring",
+    "parameters": "650M",
+    "weights": "Yes (GitHub Release)",
+    "interface": "Python package and CLI; CUDA GPU required",
+    "maxLength": "8,190 residues",
+    "stars": 177,
+    "starsChecked": "2026-11-02",
+    "modalities": "Protein sequence",
+    "msa": "No (single sequence)",
+    "gpu": "CUDA GPU required (Hopper such as H20/H100 recommended)"
+   }
+  },
+  {
+   "id": "sentira-single-cell",
+   "slug": "sentira-single-cell",
+   "name": "Sentira Single Cell",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Cloud agentic analysis app for 10x Chromium data: ask questions in natural language, review a plan, and get results in an editable Jupyter notebook via Planning, Coding and Reviewer agents.",
+   "tags": [
+    "agent",
+    "single-cell",
+    "chromium",
+    "10x",
+    "cloud"
+   ],
+   "license": "Commercial (proprietary 10x Cloud software; usage billed in 10x Cloud Credits)",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "proprietary 10x Cloud software; usage billed in 10x Cloud Credits",
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/sentira-single-cell/",
+    "markdown": "https://toolome.bio/tools/sentira-single-cell.md",
+    "json": "https://toolome.bio/api/tools/sentira-single-cell.json",
+    "website": "https://www.10xgenomics.com/software/sentira",
+    "code": null,
+    "licenseSource": "https://www.10xgenomics.com/support/software/sentira/latest/miscellaneous/billing",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-08",
+    "lastChecked": "2026-11-08",
+    "released": "2026-11-02",
+    "firstReleased": "2026-10-29",
+    "lastModified": "2026-11-08"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "backbone": "Anthropic Claude",
+    "actions": "Natural-language Chromium analysis: Planning Agent drafts a plan, Coding Agent writes and runs a Jupyter notebook, Reviewer Agent checks scientific soundness",
+    "wetlab": "No (analyzes uploaded Chromium data on 10x Cloud)",
+    "interface": "10x Cloud web application"
+   }
+  },
+  {
+   "id": "gpt-rosalind",
+   "slug": "gpt-rosalind",
+   "name": "GPT-Rosalind",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "OpenAI's life-sciences reasoning models for biology, genomics and drug discovery; GPT-6 Rosalind (Oct 2026) runs on GPT-6 Astra weights. Trusted access, plus an open Codex research plugin.",
+   "tags": [
+    "llm",
+    "life-sciences",
+    "trusted-access"
+   ],
+   "license": "Proprietary",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gpt-rosalind/",
+    "markdown": "https://toolome.bio/tools/gpt-rosalind.md",
+    "json": "https://toolome.bio/api/tools/gpt-rosalind.json",
+    "website": "https://openai.com/index/introducing-gpt-rosalind/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-30",
+    "firstReleased": "2026-04-16",
+    "lastModified": "2026-10-31"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "backbone": "GPT-6 Rosalind uses the same weights as GPT-6 Astra (no extra training data or post-training); earlier GPT-Rosalind-5.5 remains available",
+    "actions": "Tool use over 50+ scientific databases and tools via the Codex Life Sciences plugin",
+    "access": "Trusted access only: Rosalind Research tier (GPT-6 Rosalind Research, GPT-5.5 Rosalind Research) and Discovery tier; Work, Codex, and API where separately approved"
+   }
+  },
+  {
+   "id": "chaperone",
+   "slug": "chaperone",
+   "name": "Chaperone",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Baker lab harness that wires 50+ protein design, folding and analysis tools into reproducible SLURM pipelines and ships agent skills so coding agents can build and run design campaigns.",
+   "tags": [
+    "agent",
+    "protein-design",
+    "pipeline",
+    "hpc"
+   ],
+   "license": "MIT (code MIT)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "code MIT",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chaperone/",
+    "markdown": "https://toolome.bio/tools/chaperone.md",
+    "json": "https://toolome.bio/api/tools/chaperone.json",
+    "website": "https://github.com/RosettaCommons/chaperone",
+    "code": "https://github.com/RosettaCommons/chaperone",
+    "licenseSource": "https://github.com/RosettaCommons/chaperone/blob/main/LICENSE",
+    "paper": "https://doi.org/10.64898/2026.10.19.759896",
+    "paperDoi": "https://doi.org/10.64898/2026.10.19.759896"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.10.19.759896",
+    "doi": "10.64898/2026.10.19.759896",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-22",
+    "lastChecked": "2026-10-22",
+    "released": null,
+    "firstReleased": "2026-10-20",
+    "lastModified": "2026-10-22"
+   },
+   "archived": false,
+   "githubStars": 117,
+   "specs": {
+    "interface": "Python package with AGENTS.md and agent skills (Claude Code, Codex)",
+    "backbone": "Any coding agent",
+    "actions": "RFD3, BindCraft, BoltzGen, ProteinMPNN, AF3, Boltz2, Chai1 and other blocks; SLURM orchestration",
+    "stars": 117,
+    "starsChecked": "2026-10-22"
+   }
+  },
+  {
+   "id": "nextflow-frontier",
+   "slug": "nextflow-frontier",
+   "name": "Nextflow Frontier",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Seqera's closed-loop discovery system: AI agents design computational experiments, run thousands of them as Nextflow pipelines, score the results and iterate. Offered as a partnership.",
+   "tags": [
+    "agent",
+    "ai-scientist",
+    "nextflow",
+    "pipelines"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nextflow-frontier/",
+    "markdown": "https://toolome.bio/tools/nextflow-frontier.md",
+    "json": "https://toolome.bio/api/tools/nextflow-frontier.json",
+    "website": "https://nextflow.com/frontier/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-18",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-13",
+    "firstReleased": "2026-10-13",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "backbone": "Model-agnostic (uses whichever model scores best at each step)",
+    "actions": "Generates hypotheses, turns them into Nextflow pipelines, runs them in parallel, scores and refines; runs for days under scientist supervision",
+    "wetlab": "No (computational)"
+   }
+  },
+  {
+   "id": "claude-science",
+   "slug": "claude-science",
+   "name": "Claude Science",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Anthropic's AI workbench for scientists: coordinating agent with 60+ skills and connectors for genomics, single-cell, proteomics and more, plus a reviewer agent (beta).",
+   "tags": [
+    "workbench",
+    "multi-agent",
+    "skills"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/claude-science/",
+    "markdown": "https://toolome.bio/tools/claude-science.md",
+    "json": "https://toolome.bio/api/tools/claude-science.json",
+    "website": "https://www.anthropic.com/news/claude-science-ai-workbench",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-06-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "backbone": "Claude",
+    "actions": "Integrated research tools (PubMed, Jupyter, R, cluster terminal), MCPs and skills"
+   }
+  },
+  {
+   "id": "seqera-co-scientist",
+   "slug": "seqera-co-scientist",
+   "name": "Seqera Co-Scientist",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "AI partner inside the Seqera platform for building, launching and debugging Nextflow bioinformatics pipelines.",
+   "tags": [
+    "nextflow",
+    "pipelines",
+    "bioinformatics"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/seqera-co-scientist/",
+    "markdown": "https://toolome.bio/tools/seqera-co-scientist.md",
+    "json": "https://toolome.bio/api/tools/seqera-co-scientist.json",
+    "website": "https://seqera.io/blog/co-scientist-launch/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-04-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "backbone": "Seqera-managed or bring-your-own internal LLMs",
+    "actions": "Build, debug and launch Nextflow pipelines; convert bash/CWL/WDL; MCP integration"
+   }
+  },
+  {
+   "id": "biomni-lab",
+   "slug": "biomni-lab",
+   "name": "Biomni Lab",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Phylo's 'integrated biology environment': a workspace where biologists orchestrate AI agents across 300+ databases, tools and software (preview).",
+   "tags": [
+    "agent-workspace",
+    "biomedical-research"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biomni-lab/",
+    "markdown": "https://toolome.bio/tools/biomni-lab.md",
+    "json": "https://toolome.bio/api/tools/biomni-lab.json",
+    "website": "https://phylo.bio/announcement",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-03",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "actions": "Drug candidate optimization, lab robotics control, experiment design",
+    "wetlab": "Yes (commands lab robotics)"
+   }
+  },
+  {
+   "id": "bios",
+   "slug": "bios",
+   "name": "BIOS",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "AI scientist from BIO with planning, literature, data-analysis and novelty-detection subagents; hosted at chat.bio.xyz (the earlier open BioAgents framework is archived).",
+   "tags": [
+    "ai-scientist",
+    "literature",
+    "multi-agent"
+   ],
+   "license": "Proprietary",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/bios/",
+    "markdown": "https://toolome.bio/tools/bios.md",
+    "json": "https://toolome.bio/api/tools/bios.json",
+    "website": "https://ai.bio.xyz",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-01-28",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "actions": "Literature-search and data-analysis subagents; multi-step research workflows",
+    "wetlab": "Autonomous lab: peptide synthesis box + robotic arm cell assays"
+   }
+  },
+  {
+   "id": "kosmos",
+   "slug": "kosmos",
+   "name": "Kosmos",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Edison Scientific's AI scientist: long autonomous runs that read ~1,500 papers and write tens of thousands of lines of analysis code per run.",
+   "tags": [
+    "ai-scientist",
+    "literature",
+    "data-analysis"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/kosmos/",
+    "markdown": "https://toolome.bio/tools/kosmos.md",
+    "json": "https://toolome.bio/api/tools/kosmos.json",
+    "website": "https://edisonscientific.com/news/announcing-kosmos",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2511.02824",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2511.02824",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-11-05",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "actions": "Structured world model over ~1,500 papers and ~42,000 lines of analysis code per run",
+    "wetlab": "No (computational; findings validated separately)"
+   }
+  },
+  {
+   "id": "scientific-agent-skills",
+   "slug": "scientific-agent-skills",
+   "name": "Scientific Agent Skills (K-Dense)",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Open library of 177 Agent Skills and 100+ scientific database connectors that give coding agents validated procedures for biology, chemistry, medicine and drug discovery.",
+   "tags": [
+    "agent",
+    "agent-skills",
+    "bioinformatics",
+    "drug-discovery"
+   ],
+   "license": "MIT (code MIT)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "code MIT",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scientific-agent-skills/",
+    "markdown": "https://toolome.bio/tools/scientific-agent-skills.md",
+    "json": "https://toolome.bio/api/tools/scientific-agent-skills.json",
+    "website": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "code": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "licenseSource": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "paper": "https://arxiv.org/abs/2609.00065",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.00065",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-01",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-10-22",
+    "lastModified": "2026-11-01"
+   },
+   "archived": false,
+   "githubStars": 55625,
+   "specs": {
+    "interface": "Agent Skills standard (SKILL.md) and agent plugins",
+    "backbone": "Any coding agent (Cursor, Claude Code, Codex, Antigravity)",
+    "actions": "177 skills; 100+ scientific databases",
+    "stars": 55625,
+    "starsChecked": "2026-11-01"
+   }
+  },
+  {
+   "id": "biomni",
+   "slug": "biomni",
+   "name": "Biomni",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "General-purpose biomedical AI agent with 150+ tools and databases.",
+   "tags": [
+    "agent",
+    "llm"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biomni/",
+    "markdown": "https://toolome.bio/tools/biomni.md",
+    "json": "https://toolome.bio/api/tools/biomni.json",
+    "website": "https://biomni.stanford.edu",
+    "code": "https://github.com/snap-stanford/Biomni",
+    "licenseSource": null,
+    "paper": "https://www.biorxiv.org/content/10.1101/2025.05.30.656746",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.biorxiv.org/content/10.1101/2025.05.30.656746",
+    "doi": null,
+    "venue": "bioRxiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2025-06-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 3982,
+   "specs": {
+    "stars": 3982,
+    "interface": "Package",
+    "backbone": "LLM (provider configurable via API keys)",
+    "actions": "Tools, databases, protocols mined from publications; code execution",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "robin",
+   "slug": "robin",
+   "name": "Robin",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "FutureHouse multi-agent system automating hypothesis generation and data analysis for drug discovery.",
+   "tags": [
+    "multi-agent",
+    "hypothesis",
+    "discovery"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/robin/",
+    "markdown": "https://toolome.bio/tools/robin.md",
+    "json": "https://toolome.bio/api/tools/robin.json",
+    "website": "https://github.com/Future-House/robin",
+    "code": "https://github.com/Future-House/robin",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2505.13400",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2505.13400",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-05-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 743,
+   "specs": {
+    "stars": 743,
+    "interface": "Package, Docker",
+    "backbone": "Configurable LLM provider (e.g. OpenAI) + Edison agents",
+    "actions": "Literature agents, data analysis",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "paperqa2",
+   "slug": "paperqa2",
+   "name": "PaperQA2",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "High-accuracy RAG agent over scientific papers.",
+   "tags": [
+    "rag",
+    "literature"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/paperqa2/",
+    "markdown": "https://toolome.bio/tools/paperqa2.md",
+    "json": "https://toolome.bio/api/tools/paperqa2.json",
+    "website": "https://github.com/Future-House/paper-qa",
+    "code": "https://github.com/Future-House/paper-qa",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2409.13740",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2409.13740",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-09-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 9394,
+   "specs": {
+    "stars": 9394,
+    "interface": "Package",
+    "actions": "Paper retrieval, LLM re-ranking + contextual summarization (RAG)",
+    "backbone": "Any LiteLLM-compatible model (examples use GPT-4o, Claude)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "aviary",
+   "slug": "aviary",
+   "name": "Aviary",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Gymnasium for training language agents on scientific tasks (molecular cloning, literature QA).",
+   "tags": [
+    "training",
+    "environments",
+    "rl"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/aviary/",
+    "markdown": "https://toolome.bio/tools/aviary.md",
+    "json": "https://toolome.bio/api/tools/aviary.json",
+    "website": "https://github.com/Future-House/aviary",
+    "code": "https://github.com/Future-House/aviary",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2412.21154",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2412.21154",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-08-30",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 284,
+   "specs": {
+    "stars": 284,
+    "interface": "Package",
+    "actions": "Gym environments (tool calls) for training language agents",
+    "backbone": "Any LLM endpoint (examples: GPT-4o, Claude, Llama)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "biodiscoveryagent",
+   "slug": "biodiscoveryagent",
+   "name": "BioDiscoveryAgent",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "LLM agent that designs genetic perturbation experiments (e.g. CRISPR screens).",
+   "tags": [
+    "experiment-design",
+    "perturbation",
+    "agent"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biodiscoveryagent/",
+    "markdown": "https://toolome.bio/tools/biodiscoveryagent.md",
+    "json": "https://toolome.bio/api/tools/biodiscoveryagent.json",
+    "website": "https://github.com/snap-stanford/BioDiscoveryAgent",
+    "code": "https://github.com/snap-stanford/BioDiscoveryAgent",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2405.17631",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2405.17631",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-05-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 131,
+   "specs": {
+    "stars": 131,
+    "interface": "Package",
+    "backbone": "Claude v1",
+    "actions": "Literature search and other tools for perturbation design",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "crispr-gpt",
+   "slug": "crispr-gpt",
+   "name": "CRISPR-GPT",
+   "category": "crispr",
+   "categoryName": "CRISPR & gene editing",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "LLM agent that plans and automates gene-editing experiments: system selection, guide design, protocols and analysis.",
+   "tags": [
+    "agent",
+    "llm",
+    "guide-design"
+   ],
+   "license": "full code not public",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "full code not public",
+   "pricing": "Research release",
+   "links": {
+    "toolome": "https://toolome.bio/tools/crispr-gpt/",
+    "markdown": "https://toolome.bio/tools/crispr-gpt.md",
+    "json": "https://toolome.bio/api/tools/crispr-gpt.json",
+    "website": "https://github.com/cong-lab/crispr-gpt-pub",
+    "code": "https://github.com/cong-lab/crispr-gpt-pub",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41551-025-01463-z",
+    "paperDoi": "https://doi.org/10.1038/s41551-025-01463-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41551-025-01463-z",
+    "doi": "10.1038/s41551-025-01463-z",
+    "venue": "Nature Biomedical Engineering",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-04-25",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 180,
+   "specs": {
+    "stars": 180,
+    "task": "Agentic gene-editing experiment design",
+    "starsChecked": "2026-10-16",
+    "system": "Knockout, base editing, prime editing, epigenetic editing",
+    "organism": "Human cell lines (demonstrated)"
+   }
+  },
+  {
+   "id": "coscientist",
+   "slug": "coscientist",
+   "name": "Coscientist",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "GPT-4-driven agent that plans and executes chemistry experiments on lab hardware.",
+   "tags": [
+    "lab-automation",
+    "chemistry",
+    "autonomous"
+   ],
+   "license": "Apache-2.0 (+ Commons Clause)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "+ Commons Clause",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/coscientist/",
+    "markdown": "https://toolome.bio/tools/coscientist.md",
+    "json": "https://toolome.bio/api/tools/coscientist.json",
+    "website": "https://github.com/gomesgroup/coscientist",
+    "code": "https://github.com/gomesgroup/coscientist",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41586-023-06792-0",
+    "paperDoi": "https://doi.org/10.1038/s41586-023-06792-0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-023-06792-0",
+    "doi": "10.1038/s41586-023-06792-0",
+    "venue": "Nature",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-12-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 212,
+   "specs": {
+    "stars": 212,
+    "backbone": "GPT-4",
+    "actions": "Plans and runs experiments; reaction optimization",
+    "wetlab": "Yes (lab hardware)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "pylabrobot",
+   "slug": "pylabrobot",
+   "name": "PyLabRobot",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Hardware-agnostic Python interface for liquid-handling robots and lab automation.",
+   "tags": [
+    "lab-automation",
+    "liquid-handling",
+    "python"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pylabrobot/",
+    "markdown": "https://toolome.bio/tools/pylabrobot.md",
+    "json": "https://toolome.bio/api/tools/pylabrobot.json",
+    "website": "https://docs.pylabrobot.org",
+    "code": "https://github.com/PyLabRobot/pylabrobot",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1016/j.device.2023.100111",
+    "paperDoi": "https://doi.org/10.1016/j.device.2023.100111"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.device.2023.100111",
+    "doi": "10.1016/j.device.2023.100111",
+    "venue": "Device",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-07-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 575,
+   "specs": {
+    "stars": 575,
+    "actions": "Liquid handlers, plate readers, pumps, scales, heater shakers",
+    "wetlab": "Yes (hardware-agnostic robot control)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "biochatter",
+   "slug": "biochatter",
+   "name": "BioChatter",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "Framework for LLM-based conversational biomedical research.",
+   "tags": [
+    "llm",
+    "framework"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biochatter/",
+    "markdown": "https://toolome.bio/tools/biochatter.md",
+    "json": "https://toolome.bio/api/tools/biochatter.json",
+    "website": "https://biochatter.org",
+    "code": "https://github.com/biocypher/biochatter",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41587-024-02534-3",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41587-024-02534-3",
+    "doi": null,
+    "venue": "Nature Biotechnology",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-06-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 221,
+   "specs": {
+    "stars": 221,
+    "interface": "Package, Docker",
+    "backbone": "Multiple LLM providers, incl. open-source via Xorbits Inference",
+    "starsChecked": "2026-10-16",
+    "actions": "LLM backend for biomedical apps; BioCypher knowledge-graph connection; benchmarking"
+   }
+  },
+  {
+   "id": "chemcrow",
+   "slug": "chemcrow",
+   "name": "ChemCrow",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "LLM chemistry agent augmented with 18 expert tools for synthesis and molecule tasks.",
+   "tags": [
+    "chemistry",
+    "tools",
+    "agent"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chemcrow/",
+    "markdown": "https://toolome.bio/tools/chemcrow.md",
+    "json": "https://toolome.bio/api/tools/chemcrow.json",
+    "website": "https://github.com/ur-whitelab/chemcrow-public",
+    "code": "https://github.com/ur-whitelab/chemcrow-public",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s42256-024-00832-8",
+    "paperDoi": "https://doi.org/10.1038/s42256-024-00832-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-024-00832-8",
+    "doi": "10.1038/s42256-024-00832-8",
+    "venue": "Nature Machine Intelligence",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-06-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 965,
+   "specs": {
+    "stars": 965,
+    "interface": "Package, Docker",
+    "backbone": "GPT-4 (LangChain)",
+    "actions": "18 expert tools incl. RDKit, paper-qa, PubChem",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "benchling",
+   "slug": "benchling",
+   "name": "Benchling",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "R&D cloud with ELN, molecular biology and AI tooling.",
+   "tags": [
+    "eln",
+    "platform"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/benchling/",
+    "markdown": "https://toolome.bio/tools/benchling.md",
+    "json": "https://toolome.bio/api/tools/benchling.json",
+    "website": "https://www.benchling.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "ELN / R&D data platform; agents automate data capture and analysis",
+    "access": "Web app, REST API"
+   }
+  },
+  {
+   "id": "consensus",
+   "slug": "consensus",
+   "name": "Consensus",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "AI search engine over peer-reviewed research.",
+   "tags": [
+    "literature",
+    "search"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/consensus/",
+    "markdown": "https://toolome.bio/tools/consensus.md",
+    "json": "https://toolome.bio/api/tools/consensus.json",
+    "website": "https://consensus.app",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {}
+  },
+  {
+   "id": "futurehouse-platform",
+   "slug": "futurehouse-platform",
+   "name": "Edison Scientific Platform (FutureHouse)",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "FutureHouse's hosted AI scientist agents (Crow, Falcon, Owl, Phoenix) for literature search, precedent search and chemistry.",
+   "tags": [
+    "agent",
+    "literature"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/futurehouse-platform/",
+    "markdown": "https://toolome.bio/tools/futurehouse-platform.md",
+    "json": "https://toolome.bio/api/tools/futurehouse-platform.json",
+    "website": "https://platform.edisonscientific.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {}
+  },
+  {
+   "id": "elicit",
+   "slug": "elicit",
+   "name": "Elicit",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [],
+   "description": "AI research assistant for literature search and data extraction.",
+   "tags": [
+    "literature"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/elicit/",
+    "markdown": "https://toolome.bio/tools/elicit.md",
+    "json": "https://toolome.bio/api/tools/elicit.json",
+    "website": "https://elicit.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "actions": "Evidence gathering across scientific databases, journals, uploaded documents; reports"
+   }
+  }
+ ]
+}

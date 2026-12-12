@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rfd4-proteina",
+  "slug": "rfd4-proteina",
+  "name": "RFD4-Proteina",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Flow-matching model from the Baker lab and NVIDIA that co-designs protein sequence and all-atom structure, covering binders, antibodies, enzymes and small-molecule pockets, with reward-guided search.",
+  "tags": [
+   "protein-design",
+   "flow-matching",
+   "all-atom",
+   "antibody"
+  ],
+  "license": "BSD-3-Clause (code BSD-3-Clause; Hugging Face weights BSD-3-Clause)",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": "Hugging Face weights BSD-3-Clause",
+  "licenseNote": "code BSD-3-Clause; Hugging Face weights BSD-3-Clause",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rfd4-proteina/",
+   "markdown": "https://toolome.bio/tools/rfd4-proteina.md",
+   "json": "https://toolome.bio/api/tools/rfd4-proteina.json",
+   "website": "https://rfd4-proteina.org/",
+   "code": "https://github.com/RosettaCommons/RFD4-Proteina",
+   "licenseSource": "https://huggingface.co/nvidia/RFD4-Proteina",
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.11.12.766037v1",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-22",
+   "lastChecked": "2026-11-30",
+   "released": null,
+   "firstReleased": "2026-10-19",
+   "lastModified": "2026-11-16"
+  },
+  "archived": false,
+  "githubStars": 333,
+  "specs": {
+   "task": "Monomers, protein/DNA binders, antibodies and nanobodies, enzymes, motif scaffolding, small-molecule binders, partial diffusion, inverse folding",
+   "params": "~436M",
+   "interface": "Package (pip install rfd4-proteina), CLI, Python API, Hugging Face Diffusers, NVIDIA NIM",
+   "gpu": "NVIDIA GPU, CUDA 12/13, Linux",
+   "stars": 333,
+   "starsChecked": "2026-10-22",
+   "weights": "Yes (Hugging Face nvidia/RFD4-Proteina)",
+   "modalities": "Proteins, nucleic acids, small molecules (unified autoencoder)"
+  }
+ }
+}

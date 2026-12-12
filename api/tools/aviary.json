@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "aviary",
+  "slug": "aviary",
+  "name": "Aviary",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Gymnasium for training language agents on scientific tasks (molecular cloning, literature QA).",
+  "tags": [
+   "training",
+   "environments",
+   "rl"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/aviary/",
+   "markdown": "https://toolome.bio/tools/aviary.md",
+   "json": "https://toolome.bio/api/tools/aviary.json",
+   "website": "https://github.com/Future-House/aviary",
+   "code": "https://github.com/Future-House/aviary",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2412.21154",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2412.21154",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-08-30",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 284,
+  "specs": {
+   "stars": 284,
+   "interface": "Package",
+   "actions": "Gym environments (tool calls) for training language agents",
+   "backbone": "Any LLM endpoint (examples: GPT-4o, Claude, Llama)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

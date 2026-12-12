@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "basenji",
+  "slug": "basenji",
+  "name": "Basenji",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Sequence-to-function CNNs predicting chromatin accessibility, histone marks and expression tracks from DNA.",
+  "tags": [
+   "epigenomics",
+   "sequence-to-function",
+   "chromatin"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/basenji/",
+   "markdown": "https://toolome.bio/tools/basenji.md",
+   "json": "https://toolome.bio/api/tools/basenji.json",
+   "website": "https://github.com/calico/basenji",
+   "code": "https://github.com/calico/basenji",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1101/gr.227819.117",
+   "paperDoi": "https://doi.org/10.1101/gr.227819.117"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1101/gr.227819.117",
+   "doi": "10.1101/gr.227819.117",
+   "venue": "Genome Research",
+   "year": 2018
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2017-07-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 477,
+  "specs": {
+   "resolution": "Bins",
+   "tasks": "Cell-type-specific epigenetic + transcriptional profiles",
+   "stars": 477,
+   "interface": "Package",
+   "species": "Mammalian genomes (human, mouse)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

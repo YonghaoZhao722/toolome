@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bayesspace",
+  "slug": "bayesspace",
+  "name": "BayesSpace",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Bayesian clustering and resolution enhancement of spatial transcriptomics.",
+  "tags": [
+   "clustering",
+   "r"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bayesspace/",
+   "markdown": "https://toolome.bio/tools/bayesspace.md",
+   "json": "https://toolome.bio/api/tools/bayesspace.json",
+   "website": "https://github.com/edward130603/BayesSpace",
+   "code": "https://github.com/edward130603/BayesSpace",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-021-00935-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-021-00935-2",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-09-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 189,
+  "specs": {
+   "resolution": "Spot → sub-spot enhancement",
+   "tasks": "Clustering, resolution enhancement",
+   "stars": 189,
+   "interface": "Package",
+   "platforms": "Spatial transcriptomics (spot-based)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

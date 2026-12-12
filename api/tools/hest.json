@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hest",
+  "slug": "hest",
+  "name": "HEST",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "HEST-1k dataset of 1,276 paired spatial transcriptomics and H&E whole-slide samples, plus a library and benchmark for histology foundation models.",
+  "tags": [
+   "spatial-transcriptomics",
+   "computational-pathology",
+   "histology"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hest/",
+   "markdown": "https://toolome.bio/tools/hest.md",
+   "json": "https://toolome.bio/api/tools/hest.json",
+   "website": "https://github.com/mahmoodlab/HEST",
+   "code": "https://github.com/mahmoodlab/HEST",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2406.16192",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2406.16192",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-03-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 445,
+  "specs": {
+   "platforms": "Visium, Visium HD, Xenium, ST",
+   "resolution": "Spot / cell, paired H&E",
+   "tasks": "Dataset, gene expression prediction benchmark",
+   "stars": 445,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

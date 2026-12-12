@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "instanovo",
+  "slug": "instanovo",
+  "name": "InstaNovo",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Transformer and diffusion models for de novo peptide sequencing from tandem mass spectra.",
+  "tags": [
+   "de-novo",
+   "diffusion",
+   "mass-spec"
+  ],
+  "license": "Apache-2.0 (code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+  "licenseNote": "code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/instanovo/",
+   "markdown": "https://toolome.bio/tools/instanovo.md",
+   "json": "https://toolome.bio/api/tools/instanovo.json",
+   "website": "https://github.com/instadeepai/InstaNovo",
+   "code": "https://github.com/instadeepai/InstaNovo",
+   "licenseSource": "https://github.com/instadeepai/InstaNovo#readme",
+   "paper": "https://doi.org/10.21203/rs.3.rs-3376248/v1",
+   "paperDoi": "https://doi.org/10.21203/rs.3.rs-3376248/v1"
+  },
+  "paper": {
+   "url": "https://doi.org/10.21203/rs.3.rs-3376248/v1",
+   "doi": "10.21203/rs.3.rs-3376248/v1",
+   "venue": "Research Square preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-09-01",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 135,
+  "specs": {
+   "stars": 135,
+   "interface": "Colab",
+   "task": "De novo peptide sequencing (transformer + diffusion)",
+   "input": "MS/MS spectra",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

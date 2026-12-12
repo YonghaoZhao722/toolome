@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "mzmine",
+  "slug": "mzmine",
+  "name": "MZmine",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Open-source platform for LC-MS and imaging-MS data processing in metabolomics.",
+  "tags": [
+   "metabolomics",
+   "lc-ms",
+   "processing"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/mzmine/",
+   "markdown": "https://toolome.bio/tools/mzmine.md",
+   "json": "https://toolome.bio/api/tools/mzmine.json",
+   "website": "https://mzmine.org",
+   "code": "https://github.com/mzmine/mzmine",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-023-01690-2",
+   "paperDoi": "https://doi.org/10.1038/s41587-023-01690-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-023-01690-2",
+   "doi": "10.1038/s41587-023-01690-2",
+   "venue": "Nature Biotechnology",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2006-01-11",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 306,
+  "specs": {
+   "stars": 306,
+   "acquisition": "DDA and DIA",
+   "task": "Feature detection, alignment, annotation",
+   "input": "Vendor raw files: LC-MS, GC-MS, ion mobility, MS imaging",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

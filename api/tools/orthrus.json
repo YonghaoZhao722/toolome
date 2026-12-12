@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "orthrus",
+  "slug": "orthrus",
+  "name": "Orthrus",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "Bo Wang lab's mature-RNA foundation model trained with contrastive learning on splice isoforms and orthologs, for RNA half-life and other property prediction.",
+  "tags": [
+   "foundation-model",
+   "mrna",
+   "contrastive"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/orthrus/",
+   "markdown": "https://toolome.bio/tools/orthrus.md",
+   "json": "https://toolome.bio/api/tools/orthrus.json",
+   "website": "https://github.com/bowang-lab/Orthrus",
+   "code": "https://github.com/bowang-lab/Orthrus",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-026-03064-3",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-026-03064-3",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-10-12",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 131,
+  "specs": {
+   "task": "RNA property prediction (half-life, localization, function)",
+   "level": "Mature mRNA transcripts",
+   "input": "RNA sequence (+ splice/CDS tracks)",
+   "stars": 131,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

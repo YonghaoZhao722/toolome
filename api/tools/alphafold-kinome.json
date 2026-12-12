@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphafold-kinome",
+  "slug": "alphafold-kinome",
+  "name": "AlphaFold Kinome",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [
+   "protein",
+   "datasets"
+  ],
+  "description": "Google DeepMind model built on AlphaFold 3 that predicts which kinase phosphorylates a given serine/threonine site, ranking all candidate kinases with calibrated interaction probabilities and a site-level trust score. Kinome-wide predictions for human, mouse, fruit fly, worm, budding and fission yeast are in the AlphaFold Database.",
+  "tags": [
+   "kinase-substrate",
+   "phosphorylation",
+   "cell-signaling",
+   "alphafold",
+   "database"
+  ],
+  "license": "CC-BY-NC-4.0 (AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication))",
+  "licenseSpdx": "CC-BY-NC-4.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "CC-BY-NC-4.0",
+  "licenseWeights": null,
+  "licenseNote": "AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication)",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphafold-kinome/",
+   "markdown": "https://toolome.bio/tools/alphafold-kinome.md",
+   "json": "https://toolome.bio/api/tools/alphafold-kinome.json",
+   "website": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "code": null,
+   "licenseSource": "https://alphafold.ebi.ac.uk/",
+   "paper": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+   "doi": null,
+   "venue": "Google DeepMind technical report (preprint)",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-10",
+   "lastChecked": "2026-12-10",
+   "released": "2026-12-10",
+   "firstReleased": "2026-12-10",
+   "lastModified": "2026-12-10"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Kinase-substrate interaction prediction: ranks candidate Ser/Thr kinases for each phosphosite",
+   "input": "Amino acid sequences of kinase and full-length substrate plus target site (Mg2+ and ADP cofactors added automatically)",
+   "architecture": "Frozen AlphaFold 3 trunk with LoRA adapters in every layer; ensemble of 16 kinase-substrate heads (router activates 4) predicting interaction strength and uncertainty; structural heads used only in training, so inference is sequence-only",
+   "training": "Curated human and mouse kinase-substrate interactions from GPS 6.0 (PhosphoSitePlus, Phospho.ELM, BioGRID, UniProtKB, literature) plus cell-extract screens",
+   "modalities": "Kinase-substrate pairs across 6 species (human, mouse, D. melanogaster, C. elegans, S. cerevisiae, S. pombe)",
+   "weights": "No (precomputed predictions only; code and weights promised upon final publication)",
+   "gpu": "None (browse/download predictions in AlphaFold DB)",
+   "interface": "AlphaFold DB web pages and downloads; AlphaFold Kinome Science Skill for Google Antigravity"
+  }
+ }
+}

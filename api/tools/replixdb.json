@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "replixdb",
+  "slug": "replixdb",
+  "name": "ReplixDB",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Oxford, Cambridge and AITHYRA dataset of 277,886 all-atom implicit-solvent replica-exchange MD simulations of peptide monomers and dimers (about 6.75 TB), generated with Replix, a JAX GPU REMD engine; built for Boltzmann generators and peptide interaction ML.",
+  "tags": [
+   "molecular-dynamics",
+   "peptides",
+   "replica-exchange",
+   "boltzmann-generators",
+   "jax",
+   "peptide-interactions"
+  ],
+  "license": "CC-BY-4.0 (Dataset CC-BY-4.0 (HF card); Replix code Apache-2.0 (GitHub LICENSE), bundled GB99dms and ff14SBonlysc force-field files MIT)",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": "Dataset CC-BY-4.0 (HF card); Replix code Apache-2.0 (GitHub LICENSE), bundled GB99dms and ff14SBonlysc force-field files MIT",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/replixdb/",
+   "markdown": "https://toolome.bio/tools/replixdb.md",
+   "json": "https://toolome.bio/api/tools/replixdb.json",
+   "website": "https://huggingface.co/datasets/transferable-samplers/replixdb",
+   "code": "https://github.com/transferable-samplers/replix",
+   "licenseSource": "https://huggingface.co/datasets/transferable-samplers/replixdb",
+   "paper": "https://arxiv.org/abs/2612.17267",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.17267",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-12",
+   "lastChecked": "2026-12-12",
+   "released": "2026-12-10",
+   "firstReleased": "2026-12-10",
+   "lastModified": "2026-12-12"
+  },
+  "archived": false,
+  "githubStars": 12,
+  "specs": {
+   "task": "Training and benchmarking data for peptide conformational ensembles, Boltzmann generators and sequence-to-interaction models",
+   "size": "277,886 REMD simulations of 233,179 systems (127,340 dimers, 28,344 point mutants); about 6.75 TB; 78.8 ms total simulation across replicas",
+   "scope": "Peptide monomers and dimers; small (up to 10 residues, 86,937 sims), medium (11-20, 116,495), large (21-40, dimers only, 74,454); 19% of systems simulated with two force fields",
+   "modality": "All-atom trajectories (HDF5 shards with Parquet indexes), temperature ladder about 300-1000 K",
+   "method": "Replica-exchange MD in implicit solvent with gb99dms or ff14SBonlysc + GBn2, run on Replix (JAX, on-device REMD batching heterogeneous systems); about 25k GPU-hours, estimated 93% cheaper than OpenMM/openmmtools",
+   "access": "Hugging Face dataset transferable-samplers/replixdb; code on GitHub; validation splits with longer simulations to be added",
+   "stars": 12,
+   "starsChecked": "2026-12-12"
+  }
+ }
+}

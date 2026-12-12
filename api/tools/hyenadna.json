@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hyenadna",
+  "slug": "hyenadna",
+  "name": "HyenaDNA",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Long-range genomic foundation model at single-nucleotide resolution.",
+  "tags": [
+   "dna-lm",
+   "long-context"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hyenadna/",
+   "markdown": "https://toolome.bio/tools/hyenadna.md",
+   "json": "https://toolome.bio/api/tools/hyenadna.json",
+   "website": "https://github.com/HazyResearch/hyena-dna",
+   "code": "https://github.com/HazyResearch/hyena-dna",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2306.15794",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2306.15794",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-06-27",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 810,
+  "specs": {
+   "context": "Up to 1M tokens",
+   "resolution": "Single nucleotide",
+   "species": "Human (hg38)",
+   "tasks": "Language modeling, fine-tuning",
+   "stars": 810,
+   "interface": "Package, Docker, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

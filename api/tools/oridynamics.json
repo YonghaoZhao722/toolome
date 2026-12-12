@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "oridynamics",
+  "slug": "oridynamics",
+  "name": "OriDynamics",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Generative model that samples all-atom conformational ensembles for protein monomers, protein–ligand complexes and protein–protein assemblies, from sequences plus MSAs (an input structure is optional; a Protenix cofolding backbone predicts one).",
+  "tags": [
+   "dynamics",
+   "ensembles",
+   "generative",
+   "protein-ligand",
+   "protein-protein"
+  ],
+  "license": "Apache-2.0 (Inference code Apache-2.0 (GitHub); checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0; the Protenix cofolding backbone and CCD files keep their own upstream terms)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0",
+  "licenseNote": "Inference code Apache-2.0 (GitHub); checkpoints ae.ckpt and oridynamics.ckpt on Hugging Face also tagged Apache-2.0; the Protenix cofolding backbone and CCD files keep their own upstream terms",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/oridynamics/",
+   "markdown": "https://toolome.bio/tools/oridynamics.md",
+   "json": "https://toolome.bio/api/tools/oridynamics.json",
+   "website": "https://github.com/LG-FrontierAI/oridynamics",
+   "code": "https://github.com/LG-FrontierAI/oridynamics",
+   "licenseSource": "https://huggingface.co/LG-FrontierAI/oridynamics",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-13",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-09",
+   "firstReleased": "2026-11-09",
+   "lastModified": "2026-11-13"
+  },
+  "archived": false,
+  "githubStars": 16,
+  "specs": {
+   "task": "All-atom conformational ensemble generation for protein monomers, protein–ligand and protein–protein complexes, including alternative functional states and ligand-dissociation configurations",
+   "representation": "Latent ensemble decomposition: latent flow in a compact structural autoencoder space for broad exploration, then local all-atom coordinate refinement; input protein sequences with MSAs, ligands by CCD, SMILES or file",
+   "weights": "Released on Hugging Face (LG-FrontierAI/oridynamics: ae.ckpt, oridynamics.ckpt), Apache-2.0",
+   "stars": 16,
+   "starsChecked": "2026-11-13"
+  }
+ }
+}

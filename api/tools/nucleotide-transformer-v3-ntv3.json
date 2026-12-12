@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nucleotide-transformer-v3-ntv3",
+  "slug": "nucleotide-transformer-v3-ntv3",
+  "name": "Nucleotide Transformer v3 (NTv3)",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Multi-species DNA foundation model with 1 Mb single-base context; predicts ~16k functional tracks, annotates genomes, and designs enhancers.",
+  "tags": [
+   "dna-language-model",
+   "long-context",
+   "sequence-design"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "licenseSpdx": "CC-BY-NC-SA-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-SA-4.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nucleotide-transformer-v3-ntv3/",
+   "markdown": "https://toolome.bio/tools/nucleotide-transformer-v3-ntv3.md",
+   "json": "https://toolome.bio/api/tools/nucleotide-transformer-v3-ntv3.json",
+   "website": "https://huggingface.co/spaces/InstaDeepAI/ntv3",
+   "code": "https://github.com/instadeepai/nucleotide-transformer",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.64898/2025.12.22.695963",
+   "paperDoi": "https://doi.org/10.64898/2025.12.22.695963"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2025.12.22.695963",
+   "doi": "10.64898/2025.12.22.695963",
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-12-25",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 926,
+  "specs": {
+   "context": "1 Mb",
+   "resolution": "Single base",
+   "species": "24 animal & plant species (post-training)",
+   "tasks": "Functional tracks, annotation, enhancer design",
+   "stars": 926,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

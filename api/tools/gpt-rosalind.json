@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "gpt-rosalind",
+  "slug": "gpt-rosalind",
+  "name": "GPT-Rosalind",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "OpenAI's life-sciences reasoning models for biology, genomics and drug discovery; GPT-6 Rosalind (Oct 2026) runs on GPT-6 Astra weights. Trusted access, plus an open Codex research plugin.",
+  "tags": [
+   "llm",
+   "life-sciences",
+   "trusted-access"
+  ],
+  "license": "Proprietary",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/gpt-rosalind/",
+   "markdown": "https://toolome.bio/tools/gpt-rosalind.md",
+   "json": "https://toolome.bio/api/tools/gpt-rosalind.json",
+   "website": "https://openai.com/index/introducing-gpt-rosalind/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-30",
+   "firstReleased": "2026-04-16",
+   "lastModified": "2026-10-31"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "backbone": "GPT-6 Rosalind uses the same weights as GPT-6 Astra (no extra training data or post-training); earlier GPT-Rosalind-5.5 remains available",
+   "actions": "Tool use over 50+ scientific databases and tools via the Codex Life Sciences plugin",
+   "access": "Trusted access only: Rosalind Research tier (GPT-6 Rosalind Research, GPT-5.5 Rosalind Research) and Discovery tier; Work, Codex, and API where separately approved"
+  }
+ }
+}

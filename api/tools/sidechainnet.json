@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sidechainnet",
+  "slug": "sidechainnet",
+  "name": "SidechainNet",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "All-atom protein structure dataset extending ProteinNet with sidechain angles and coordinates, with PyTorch loaders for ML.",
+  "tags": [
+   "machine-learning",
+   "structural-biology",
+   "protein-structure"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sidechainnet/",
+   "markdown": "https://toolome.bio/tools/sidechainnet.md",
+   "json": "https://toolome.bio/api/tools/sidechainnet.json",
+   "website": "https://github.com/jonathanking/sidechainnet",
+   "code": "https://github.com/jonathanking/sidechainnet",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1002/prot.26169",
+   "paperDoi": "https://doi.org/10.1002/prot.26169"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1002/prot.26169",
+   "doi": "10.1002/prot.26169",
+   "venue": "Proteins: Structure, Function, and Bioinformatics",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2020-03-12",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 365,
+  "specs": {
+   "size": "ProteinNet splits (CASP7-12), all-atom coordinates",
+   "modality": "Protein structure",
+   "access": "pip package / download",
+   "stars": 365,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

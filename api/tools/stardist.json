@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "stardist",
+  "slug": "stardist",
+  "name": "StarDist",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Star-convex object detection for nuclei segmentation.",
+  "tags": [
+   "segmentation",
+   "nuclei"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/stardist/",
+   "markdown": "https://toolome.bio/tools/stardist.md",
+   "json": "https://toolome.bio/api/tools/stardist.json",
+   "website": "https://github.com/stardist/stardist",
+   "code": "https://github.com/stardist/stardist",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/1806.03535",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/1806.03535",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2018
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2018-06-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1284,
+  "specs": {
+   "dims": "2D, 3D",
+   "modality": "Microscopy, histopathology",
+   "segType": "Nucleus instance (star-convex)",
+   "stars": 1284,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "metaphlan",
+  "slug": "metaphlan",
+  "name": "MetaPhlAn 4",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Marker-gene-based taxonomic profiling of metagenomes, including uncharacterized species.",
+  "tags": [
+   "metagenomics",
+   "profiling",
+   "taxonomy"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/metaphlan/",
+   "markdown": "https://toolome.bio/tools/metaphlan.md",
+   "json": "https://toolome.bio/api/tools/metaphlan.json",
+   "website": "https://github.com/biobakery/MetaPhlAn",
+   "code": "https://github.com/biobakery/MetaPhlAn",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-023-01688-w",
+   "paperDoi": "https://doi.org/10.1038/s41587-023-01688-w"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-023-01688-w",
+   "doi": "10.1038/s41587-023-01688-w",
+   "venue": "Nature Biotechnology",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-02-23",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 427,
+  "specs": {
+   "stars": 427,
+   "interface": "Package, Docker",
+   "input": "Metagenomic shotgun reads",
+   "task": "Species-level taxonomic profiling (bacteria, archaea, eukaryotes, viruses)",
+   "database": "Marker genes from 1.01M reference genomes + MAGs (26,970 SGBs)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "omigator",
+  "slug": "omigator",
+  "name": "Omigator",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Turns a plain-language request into an NCBI GEO search and checklist, then uses a decision model to rank candidate series as include, unclear, or exclude.",
+  "tags": [
+   "geo",
+   "dataset-discovery",
+   "llm",
+   "omics"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/omigator/",
+   "markdown": "https://toolome.bio/tools/omigator.md",
+   "json": "https://toolome.bio/api/tools/omigator.json",
+   "website": "https://omigator.rickinto.place",
+   "code": "https://github.com/rickintoplace/Omigator",
+   "licenseSource": "https://api.github.com/repos/rickintoplace/Omigator",
+   "paper": "https://doi.org/10.5281/zenodo.19020074",
+   "paperDoi": "https://doi.org/10.5281/zenodo.19020074"
+  },
+  "paper": {
+   "url": "https://doi.org/10.5281/zenodo.19020074",
+   "doi": "10.5281/zenodo.19020074",
+   "venue": "Zenodo",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-29",
+   "lastChecked": "2026-11-29",
+   "released": null,
+   "firstReleased": "2026-03-14",
+   "lastModified": "2026-11-29"
+  },
+  "archived": false,
+  "githubStars": 0,
+  "specs": {
+   "tasks": "Plain-language NCBI GEO search and include / unclear / exclude triage of candidate series",
+   "species": "Any organism indexed in NCBI GEO (applied as a query filter)",
+   "input": "A short description of the desired data, or an editable GEO query and checklist",
+   "interface": "Browser app at omigator.rickinto.place; npm run eval CLI for the same core",
+   "stars": 0,
+   "starsChecked": "2026-11-29"
+  }
+ }
+}

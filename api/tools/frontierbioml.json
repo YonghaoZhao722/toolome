@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "frontierbioml",
+  "slug": "frontierbioml",
+  "name": "FrontierBioML",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "agents",
+   "protein"
+  ],
+  "description": "Valen Labs benchmark of 25 long-horizon ML tasks in computational biology (antibody development, protein engineering, structural biology, binder design, functional genomics): an agent works offline for up to ~6 hours, submits a prediction script, and is scored on held-out experimental data.",
+  "tags": [
+   "benchmark",
+   "agents",
+   "antibody",
+   "protein-design",
+   "functional-genomics"
+  ],
+  "license": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Public preview of 4 of 25 tasks on Harbor and Prime Intellect Environment Hub (full set on request); each task redistributes third-party data under its own licence (t01 AVIDa-hIL6 CC BY-NC 4.0 non-commercial; t09, t22, t25 CC BY 4.0); held-out labels and scorers are not released",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/frontierbioml/",
+   "markdown": "https://toolome.bio/tools/frontierbioml.md",
+   "json": "https://toolome.bio/api/tools/frontierbioml.json",
+   "website": "https://www.frontierbioml.com/",
+   "code": null,
+   "licenseSource": "https://hub.harborframework.com/datasets/valenlabs/frontierbioml",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-14",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-12",
+   "firstReleased": "2026-11-12",
+   "lastModified": "2026-11-14"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "25 tasks (4 public preview tasks: t01, t09, t22, t25)",
+   "scoring": "0-100 per task, rescaled between a simple baseline and a perfect answer; script run twice in a grading sandbox on held-out data",
+   "environment": "Offline sandbox, 4-32 CPUs, no GPU, ~6 h wall clock",
+   "access": "Leaderboard at frontierbioml.com; preview tasks via harbor run -d valenlabs/frontierbioml and Prime Intellect Environment Hub"
+  }
+ }
+}

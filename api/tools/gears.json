@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "gears",
+  "slug": "gears",
+  "name": "GEARS",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Graph-based prediction of transcriptional outcomes of genetic perturbations.",
+  "tags": [
+   "perturbation",
+   "gnn"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/gears/",
+   "markdown": "https://toolome.bio/tools/gears.md",
+   "json": "https://toolome.bio/api/tools/gears.json",
+   "website": "https://github.com/snap-stanford/GEARS",
+   "code": "https://github.com/snap-stanford/GEARS",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-023-01905-6",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-023-01905-6",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-08-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 418,
+  "specs": {
+   "architecture": "Deep learning + gene–gene knowledge graph",
+   "tasks": "Perturbation (single and multi-gene)",
+   "stars": 418,
+   "interface": "Package, Colab",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

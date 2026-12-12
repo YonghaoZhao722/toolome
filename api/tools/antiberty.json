@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "antiberty",
+  "slug": "antiberty",
+  "name": "AntiBERTy",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "BERT-style antibody language model trained on 558M OAS sequences.",
+  "tags": [
+   "antibody",
+   "language-model",
+   "oas"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/antiberty/",
+   "markdown": "https://toolome.bio/tools/antiberty.md",
+   "json": "https://toolome.bio/api/tools/antiberty.json",
+   "website": "https://github.com/jeffreyruffolo/AntiBERTy",
+   "code": "https://github.com/jeffreyruffolo/AntiBERTy",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2112.07782",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2112.07782",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-12-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 83,
+  "specs": {
+   "task": "Antibody language model (embeddings)",
+   "weights": "Yes (Hugging Face, ~100 MB)",
+   "stars": 83,
+   "interface": "Package",
+   "starsChecked": "2026-10-16",
+   "modalities": "Antibody variable-domain sequences",
+   "msa": "No (26M-param BERT LM)",
+   "gpu": "CPU, CUDA or MPS"
+  }
+ }
+}

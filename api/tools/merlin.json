@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "merlin",
+  "slug": "merlin",
+  "name": "Merlin",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [
+   "imaging"
+  ],
+  "description": "Stanford's 3D vision-language model for abdominal CT, pretrained on scans, EHR codes and radiology reports for classification, retrieval and report generation.",
+  "tags": [
+   "ct",
+   "vision-language",
+   "radiology"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/merlin/",
+   "markdown": "https://toolome.bio/tools/merlin.md",
+   "json": "https://toolome.bio/api/tools/merlin.json",
+   "website": "https://github.com/StanfordMIMI/Merlin",
+   "code": "https://github.com/StanfordMIMI/Merlin",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-026-10181-8",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-026-10181-8",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-06-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 490,
+  "specs": {
+   "modality": "3D CT + EHR + reports",
+   "stars": 490,
+   "starsChecked": "2026-10-16",
+   "baseModel": "I3D ResNet image encoder + Clinical-Longformer text encoder"
+  }
+ }
+}

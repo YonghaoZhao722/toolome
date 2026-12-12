@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nicheformer",
+  "slug": "nicheformer",
+  "name": "Nicheformer",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Foundation model pretrained on dissociated and spatial single-cell data.",
+  "tags": [
+   "foundation-model"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nicheformer/",
+   "markdown": "https://toolome.bio/tools/nicheformer.md",
+   "json": "https://toolome.bio/api/tools/nicheformer.json",
+   "website": "https://github.com/theislab/nicheformer",
+   "code": "https://github.com/theislab/nicheformer",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2024.04.15.589472",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-04-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 176,
+  "specs": {
+   "tasks": "Foundation model (dissociated + spatial)",
+   "stars": 176,
+   "interface": "Package",
+   "platforms": "Targeted spatial transcriptomics + dissociated scRNA (human, mouse)",
+   "resolution": "Single cell",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "chaperone",
+  "slug": "chaperone",
+  "name": "Chaperone",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Baker lab harness that wires 50+ protein design, folding and analysis tools into reproducible SLURM pipelines and ships agent skills so coding agents can build and run design campaigns.",
+  "tags": [
+   "agent",
+   "protein-design",
+   "pipeline",
+   "hpc"
+  ],
+  "license": "MIT (code MIT)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "code MIT",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/chaperone/",
+   "markdown": "https://toolome.bio/tools/chaperone.md",
+   "json": "https://toolome.bio/api/tools/chaperone.json",
+   "website": "https://github.com/RosettaCommons/chaperone",
+   "code": "https://github.com/RosettaCommons/chaperone",
+   "licenseSource": "https://github.com/RosettaCommons/chaperone/blob/main/LICENSE",
+   "paper": "https://doi.org/10.64898/2026.10.19.759896",
+   "paperDoi": "https://doi.org/10.64898/2026.10.19.759896"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.10.19.759896",
+   "doi": "10.64898/2026.10.19.759896",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-22",
+   "lastChecked": "2026-10-22",
+   "released": null,
+   "firstReleased": "2026-10-20",
+   "lastModified": "2026-10-22"
+  },
+  "archived": false,
+  "githubStars": 117,
+  "specs": {
+   "interface": "Python package with AGENTS.md and agent skills (Claude Code, Codex)",
+   "backbone": "Any coding agent",
+   "actions": "RFD3, BindCraft, BoltzGen, ProteinMPNN, AF3, Boltz2, Chai1 and other blocks; SLURM orchestration",
+   "stars": 117,
+   "starsChecked": "2026-10-22"
+  }
+ }
+}

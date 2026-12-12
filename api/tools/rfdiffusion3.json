@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rfdiffusion3",
+  "slug": "rfdiffusion3",
+  "name": "RFdiffusion3",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "All-atom diffusion model from the Baker lab for designing protein binders to DNA, proteins and small molecules, plus enzymes; ~10x faster than RFdiffusion2.",
+  "tags": [
+   "protein-design",
+   "diffusion",
+   "all-atom"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rfdiffusion3/",
+   "markdown": "https://toolome.bio/tools/rfdiffusion3.md",
+   "json": "https://toolome.bio/api/tools/rfdiffusion3.json",
+   "website": "https://www.ipd.uw.edu/2025/12/rfdiffusion3-now-available/",
+   "code": "https://github.com/RosettaCommons/foundry",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1126/science.aeh2982",
+   "paperDoi": "https://doi.org/10.1126/science.aeh2982"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1126/science.aeh2982",
+   "doi": "10.1126/science.aeh2982",
+   "venue": "Science",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-17",
+   "released": null,
+   "firstReleased": "2025-09-18",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 1003,
+  "specs": {
+   "task": "All-atom protein design",
+   "interface": "Package (foundry)",
+   "weights": "Yes (foundry install base-models)",
+   "stars": 1003,
+   "starsChecked": "2026-10-16",
+   "modalities": "All-atom protein design; nucleic-acid design via extension",
+   "gpu": "CUDA GPU; inference also on Apple Silicon MPS"
+  }
+ }
+}

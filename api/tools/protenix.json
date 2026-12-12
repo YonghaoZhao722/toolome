@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "protenix",
+  "slug": "protenix",
+  "name": "Protenix",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Trainable PyTorch reproduction of AlphaFold 3 by ByteDance.",
+  "tags": [
+   "structure"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/protenix/",
+   "markdown": "https://toolome.bio/tools/protenix.md",
+   "json": "https://toolome.bio/api/tools/protenix.json",
+   "website": "https://github.com/bytedance/Protenix",
+   "code": "https://github.com/bytedance/Protenix",
+   "licenseSource": null,
+   "paper": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.01.08.631967",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-02",
+   "released": null,
+   "firstReleased": "2024-12-12",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2080,
+  "specs": {
+   "task": "Structure prediction (trainable AlphaFold 3)",
+   "modalities": "Protein, ligand, nucleic acid",
+   "stars": 2080,
+   "interface": "Package, Web",
+   "starsChecked": "2026-10-16",
+   "msa": "Yes (protein + RNA MSA, templates)",
+   "weights": "v1.0 open (368M); v2 (464M) proprietary"
+  }
+ }
+}

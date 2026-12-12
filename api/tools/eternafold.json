@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "eternafold",
+  "slug": "eternafold",
+  "name": "EternaFold",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "RNA secondary structure model trained via multitask learning on Eterna player data.",
+  "tags": [
+   "secondary-structure",
+   "thermodynamics",
+   "crowdsourced"
+  ],
+  "license": "BSD-style (Stanford)",
+  "licenseSpdx": null,
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "BSD-style (Stanford)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/eternafold/",
+   "markdown": "https://toolome.bio/tools/eternafold.md",
+   "json": "https://toolome.bio/api/tools/eternafold.json",
+   "website": "https://github.com/WaymentSteeleLab/EternaFold",
+   "code": "https://github.com/WaymentSteeleLab/EternaFold",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-022-01605-0",
+   "paperDoi": "https://doi.org/10.1038/s41592-022-01605-0"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-022-01605-0",
+   "doi": "10.1038/s41592-022-01605-0",
+   "venue": "Nature Methods",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-05-30",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 71,
+  "specs": {
+   "stars": 71,
+   "task": "Secondary structure / ensemble prediction",
+   "level": "2D",
+   "input": "RNA sequence",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

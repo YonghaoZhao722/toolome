@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "odesign",
+  "slug": "odesign",
+  "name": "ODesign",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "All-atom generative world model for designing proteins, ligands, nucleic acids and cyclic peptides that bind a given target.",
+  "tags": [
+   "protein"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/odesign/",
+   "markdown": "https://toolome.bio/tools/odesign.md",
+   "json": "https://toolome.bio/api/tools/odesign.json",
+   "website": "https://github.com/OTeam-AI4S/ODesign",
+   "code": "https://github.com/OTeam-AI4S/ODesign",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-12-03",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 349,
+  "specs": {
+   "task": "Binder design across molecule types",
+   "modalities": "Protein, small molecule, DNA/RNA, peptides",
+   "msa": "No",
+   "weights": "Yes",
+   "gpu": "GPU required",
+   "stars": 349,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

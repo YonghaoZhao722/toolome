@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphamissense",
+  "slug": "alphamissense",
+  "name": "AlphaMissense",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Proteome-wide pathogenicity predictions for 71M missense variants (repo archived; precomputed scores available).",
+  "tags": [
+   "variant-effect"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphamissense/",
+   "markdown": "https://toolome.bio/tools/alphamissense.md",
+   "json": "https://toolome.bio/api/tools/alphamissense.json",
+   "website": "https://github.com/google-deepmind/alphamissense",
+   "code": "https://github.com/google-deepmind/alphamissense",
+   "licenseSource": null,
+   "paper": "https://www.science.org/doi/10.1126/science.adg7492",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.adg7492",
+   "doi": null,
+   "venue": "Science",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-09-22",
+   "lastModified": "2026-10-16"
+  },
+  "archived": true,
+  "githubStars": 636,
+  "specs": {
+   "species": "Human",
+   "tasks": "Missense pathogenicity (precomputed; no weights)",
+   "stars": 636,
+   "interface": "Package",
+   "resolution": "Per amino-acid substitution",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

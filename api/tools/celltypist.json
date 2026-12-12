@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "celltypist",
+  "slug": "celltypist",
+  "name": "CellTypist",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Automated cell type annotation with logistic regression models trained on curated atlases.",
+  "tags": [
+   "annotation",
+   "immune"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/celltypist/",
+   "markdown": "https://toolome.bio/tools/celltypist.md",
+   "json": "https://toolome.bio/api/tools/celltypist.json",
+   "website": "https://github.com/Teichlab/celltypist",
+   "code": "https://github.com/Teichlab/celltypist",
+   "licenseSource": null,
+   "paper": "https://www.science.org/doi/10.1126/science.abl5197",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.abl5197",
+   "doi": null,
+   "venue": "Science",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-04-28",
+   "lastModified": "2026-12-02"
+  },
+  "archived": false,
+  "githubStars": 513,
+  "specs": {
+   "architecture": "Logistic regression",
+   "tasks": "Annotation",
+   "stars": 513,
+   "interface": "Package, Docker, Colab",
+   "species": "Human",
+   "corpus": "Trained on curated atlases incl. ~360k immune cells (16 tissues)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

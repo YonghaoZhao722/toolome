@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "efficient-evolution",
+  "slug": "efficient-evolution",
+  "name": "Efficient Evolution",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Uses general protein language models to recommend affinity-improving mutations, applied to human antibodies.",
+  "tags": [
+   "protein"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/efficient-evolution/",
+   "markdown": "https://toolome.bio/tools/efficient-evolution.md",
+   "json": "https://toolome.bio/api/tools/efficient-evolution.json",
+   "website": "https://github.com/brianhie/efficient-evolution",
+   "code": "https://github.com/brianhie/efficient-evolution",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-023-01763-2",
+   "paperDoi": "https://doi.org/10.1038/s41587-023-01763-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-023-01763-2",
+   "doi": "10.1038/s41587-023-01763-2",
+   "venue": "Nature Biotechnology",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-04-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 227,
+  "specs": {
+   "task": "Mutation recommendation / directed evolution",
+   "modalities": "Sequence",
+   "msa": "No",
+   "weights": "Uses ESM models",
+   "gpu": "CPU or GPU",
+   "stars": 227,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

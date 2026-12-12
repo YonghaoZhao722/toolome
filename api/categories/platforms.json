@@ -1,0 +1,475 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "platforms",
+  "name": "R&D & bioinformatics platforms",
+  "description": "Hosted R&D, computational-chemistry and bioinformatics workflow platforms that bundle many tools behind one interface.",
+  "count": 9,
+  "links": {
+   "toolome": "https://toolome.bio/category/platforms/",
+   "markdown": "https://toolome.bio/category/platforms.md",
+   "json": "https://toolome.bio/api/categories/platforms.json"
+  }
+ },
+ "count": 9,
+ "tools": [
+  {
+   "id": "profluent-design-studio",
+   "slug": "profluent-design-studio",
+   "name": "Profluent Design Studio",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "platforms"
+   ],
+   "description": "Profluent's protein-engineering platform ('autopilot'): scientists describe a protein and target properties, provide a sequence, variant data or a family, and the Studio proposes design workflows; lab results post-train Profluent's models (an improved unreleased ProGen plus STOMP multi-objective alignment) for the next round. Invitation-only research preview.",
+   "tags": [
+    "protein-engineering",
+    "protein-language-model",
+    "post-training",
+    "lab-in-the-loop",
+    "platform"
+   ],
+   "license": "Proprietary (Hosted proprietary platform; models not released; research preview by request with credits)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Hosted proprietary platform; models not released; research preview by request with credits",
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/profluent-design-studio/",
+    "markdown": "https://toolome.bio/tools/profluent-design-studio.md",
+    "json": "https://toolome.bio/api/tools/profluent-design-studio.json",
+    "website": "https://studio.profluent.bio/",
+    "code": null,
+    "licenseSource": "https://studio.profluent.bio/",
+    "paper": "https://www.profluent.bio/2026-optimization-preprint",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.profluent.bio/2026-optimization-preprint",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-02",
+    "lastChecked": "2026-12-02",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "models": "Improved unreleased ProGen trained on the Profluent Protein Atlas, post-trained on lab measurements with STOMP (arXiv 2604.13175)",
+    "input": "Natural-language project description plus protein sequence, optional table of measured variants, or family sequences",
+    "workflows": "De novo family generation, multi-round multi-property optimization, fold/screen/rank variants",
+    "access": "Invitation-only research preview (request access at studio.profluent.bio)"
+   }
+  },
+  {
+   "id": "illumina-bioinsight",
+   "slug": "illumina-bioinsight",
+   "name": "Illumina BioInsight Platform",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [],
+   "description": "Illumina's unified cloud environment for genomic and multiomic analysis, bundling DRAGEN, BaseSpace, Emedgene, Connected Multiomics and curated data under one usage-based credit system.",
+   "tags": [
+    "genomics",
+    "cloud",
+    "dragen"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/illumina-bioinsight/",
+    "markdown": "https://toolome.bio/tools/illumina-bioinsight.md",
+    "json": "https://toolome.bio/api/tools/illumina-bioinsight.json",
+    "website": "https://www.illumina.com/products/by-type/informatics-products.html",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-10-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "Genomic and multiomic secondary/tertiary analysis and data management",
+    "access": "Web app, CLI/API",
+    "compute": "Managed cloud or local DRAGEN; pay-per-use credits (30-day trial)"
+   }
+  },
+  {
+   "id": "amazon-bio-discovery",
+   "slug": "amazon-bio-discovery",
+   "name": "Amazon Bio Discovery",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "AWS antibody-design platform: 40+ hosted biological AI models, agents and no-code pipelines, with wet-lab ordering through partner CROs and results fed back for model refinement.",
+   "tags": [
+    "antibody",
+    "lab-in-the-loop",
+    "aws"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/amazon-bio-discovery/",
+    "markdown": "https://toolome.bio/tools/amazon-bio-discovery.md",
+    "json": "https://toolome.bio/api/tools/amazon-bio-discovery.json",
+    "website": "https://aws.amazon.com/biodiscovery/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-04-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "AI antibody design with lab-in-the-loop testing",
+    "access": "Web app (AWS)",
+    "compute": "Managed AWS; outcome-based pricing"
+   }
+  },
+  {
+   "id": "helical",
+   "slug": "helical",
+   "name": "Helical",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "single-cell",
+    "genomics"
+   ],
+   "description": "Python framework that runs bio foundation models such as Geneformer, scGPT, UCE and Evo 2 through one interface for embedding and fine-tuning, with an MCP integration for OpenAI Codex.",
+   "tags": [
+    "foundation-model",
+    "framework",
+    "mcp"
+   ],
+   "license": "AGPL-3.0 (Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": "wrapped model weights keep their own upstream licenses",
+   "licenseNote": "Package code AGPL-3.0 (GitHub LICENSE, PyPI); wrapped model weights keep their own upstream licenses",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/helical/",
+    "markdown": "https://toolome.bio/tools/helical.md",
+    "json": "https://toolome.bio/api/tools/helical.json",
+    "website": "https://github.com/helicalAI/helical",
+    "code": "https://github.com/helicalAI/helical",
+    "licenseSource": "https://github.com/helicalAI/helical/blob/main/LICENSE",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-29",
+    "lastChecked": "2026-12-12",
+    "released": "2024-07-29",
+    "firstReleased": "2024-07-29",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 235,
+   "specs": {
+    "task": "Unified inference, embedding and fine-tuning for bio foundation models",
+    "modalities": "RNA (single-cell, mRNA) and DNA",
+    "models": "Helix-mRNA, Mamba2-mRNA, Geneformer, scGPT, UCE, TranscriptFormer, Tahoe-x1, HyenaDNA, Caduceus, Evo 2",
+    "interface": "Python package (pip install helical), MCP for OpenAI Codex",
+    "stars": 235,
+    "starsChecked": "2026-10-29",
+    "focus": "Inference and fine-tuning of RNA and DNA foundation models",
+    "access": "Open-source Python package; MCP integration for OpenAI Codex",
+    "compute": "GPU with CUDA (per README installation notes)"
+   }
+  },
+  {
+   "id": "latch-bio",
+   "slug": "latch-bio",
+   "name": "Latch Bio",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [],
+   "description": "Cloud platform for bioinformatics workflows and data.",
+   "tags": [
+    "workflows",
+    "cloud"
+   ],
+   "license": "MIT (SDK; commercial platform)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "SDK; commercial platform",
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/latch-bio/",
+    "markdown": "https://toolome.bio/tools/latch-bio.md",
+    "json": "https://toolome.bio/api/tools/latch-bio.json",
+    "website": "https://latch.bio",
+    "code": "https://github.com/latchbio/latch",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-02-22",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 174,
+   "specs": {
+    "stars": 174,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16",
+    "focus": "Build and deploy bioinformatics workflows (Flyte) with auto-generated no-code interfaces",
+    "access": "Web (no-code interfaces), Python SDK",
+    "compute": "Managed cloud"
+   }
+  },
+  {
+   "id": "benchling",
+   "slug": "benchling",
+   "name": "Benchling",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "agents"
+   ],
+   "description": "R&D cloud with ELN, molecular biology and AI tooling.",
+   "tags": [
+    "eln",
+    "platform"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/benchling/",
+    "markdown": "https://toolome.bio/tools/benchling.md",
+    "json": "https://toolome.bio/api/tools/benchling.json",
+    "website": "https://www.benchling.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "ELN / R&D data platform; agents automate data capture and analysis",
+    "access": "Web app, REST API"
+   }
+  },
+  {
+   "id": "nvidia-bionemo",
+   "slug": "nvidia-bionemo",
+   "name": "NVIDIA BioNeMo",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "platforms"
+   ],
+   "description": "NVIDIA platform and NIMs for training and deploying biology foundation models.",
+   "tags": [
+    "platform",
+    "gpu"
+   ],
+   "license": "Apache-2.0 (framework)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "framework",
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nvidia-bionemo/",
+    "markdown": "https://toolome.bio/tools/nvidia-bionemo.md",
+    "json": "https://toolome.bio/api/tools/nvidia-bionemo.json",
+    "website": "https://www.nvidia.com/en-us/clara/bionemo/",
+    "code": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 870,
+   "specs": {
+    "stars": 870,
+    "interface": "Docker",
+    "starsChecked": "2026-10-16",
+    "task": "Training recipes for biological foundation models (single GPU to multi-node)",
+    "weights": "Model checkpoints with TransformerEngine layers"
+   }
+  },
+  {
+   "id": "rowan",
+   "slug": "rowan",
+   "name": "Rowan",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Cloud computational chemistry platform with ML-accelerated simulations.",
+   "tags": [
+    "quantum-chemistry",
+    "cloud"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rowan/",
+    "markdown": "https://toolome.bio/tools/rowan.md",
+    "json": "https://toolome.bio/api/tools/rowan.json",
+    "website": "https://rowansci.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "Cloud comp-chem incl. RBFE binding affinity",
+    "access": "Web app, Python API"
+   }
+  },
+  {
+   "id": "tamarind-bio",
+   "slug": "tamarind-bio",
+   "name": "Tamarind Bio",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "No-code web platform running 100+ protein and molecular ML models.",
+   "tags": [
+    "no-code",
+    "platform"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/tamarind-bio/",
+    "markdown": "https://toolome.bio/tools/tamarind-bio.md",
+    "json": "https://toolome.bio/api/tools/tamarind-bio.json",
+    "website": "https://www.tamarind.bio",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "Hosted tools: variant design, de novo binders, molecules",
+    "access": "Web app, API",
+    "compute": "Managed by platform (no local GPU)"
+   }
+  }
+ ]
+}

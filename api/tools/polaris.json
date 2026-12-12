@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "polaris",
+  "slug": "polaris",
+  "name": "Polaris",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Benchmarking platform for ML in drug discovery.",
+  "tags": [
+   "benchmark",
+   "drug"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/polaris/",
+   "markdown": "https://toolome.bio/tools/polaris.md",
+   "json": "https://toolome.bio/api/tools/polaris.json",
+   "website": "https://polarishub.io",
+   "code": "https://github.com/polaris-hub/polaris",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-06-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 145,
+  "specs": {
+   "stars": 145,
+   "interface": "Package",
+   "modality": "Drug discovery datasets and benchmarks",
+   "access": "Open hub (download via polaris-lib)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

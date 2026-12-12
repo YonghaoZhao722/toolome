@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biophi",
+  "slug": "biophi",
+  "name": "BioPhi",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Antibody humanization (Sapiens) and humanness evaluation (OASis) platform.",
+  "tags": [
+   "antibody",
+   "humanization",
+   "web"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biophi/",
+   "markdown": "https://toolome.bio/tools/biophi.md",
+   "json": "https://toolome.bio/api/tools/biophi.json",
+   "website": "https://github.com/Merck/BioPhi",
+   "code": "https://github.com/Merck/BioPhi",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1080/19420862.2021.2020203",
+   "paperDoi": "https://doi.org/10.1080/19420862.2021.2020203"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1080/19420862.2021.2020203",
+   "doi": "10.1080/19420862.2021.2020203",
+   "venue": "mAbs",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-08-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 268,
+  "specs": {
+   "task": "Antibody humanization, humanness evaluation",
+   "stars": 268,
+   "interface": "Package, Docker, Web",
+   "modalities": "Antibody sequences (OAS-based)",
+   "starsChecked": "2026-10-16",
+   "weights": "Sapiens antibody LM (separate repo)"
+  }
+ }
+}

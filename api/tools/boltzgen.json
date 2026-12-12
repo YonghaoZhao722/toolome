@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "boltzgen",
+  "slug": "boltzgen",
+  "name": "BoltzGen",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Open generative model for designing protein and peptide binders against diverse targets.",
+  "tags": [
+   "binder-design",
+   "generative",
+   "open"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/boltzgen/",
+   "markdown": "https://toolome.bio/tools/boltzgen.md",
+   "json": "https://toolome.bio/api/tools/boltzgen.json",
+   "website": "https://github.com/HannesStark/boltzgen",
+   "code": "https://github.com/HannesStark/boltzgen",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-11-18",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1081,
+  "specs": {
+   "task": "Binder design (protein, peptide)",
+   "weights": "Yes (auto-download)",
+   "gpu": "NVIDIA GPU (CUDA 13 driver for ESMFold2)",
+   "stars": 1081,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

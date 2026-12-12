@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "science-skills",
+  "slug": "science-skills",
+  "name": "Science Skills",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Google DeepMind agent skills for scientific research, spanning genomics, structural biology, cheminformatics and literature search, for use in Google Antigravity or via npx.",
+  "tags": [
+   "agent-skills",
+   "cheminformatics",
+   "genomics",
+   "antigravity",
+   "deepmind"
+  ],
+  "license": "Apache-2.0 (code Apache-2.0; other materials CC-BY-4.0; third-party data sources keep their own terms (SKILL_LICENSES.md))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "code Apache-2.0; other materials CC-BY-4.0; third-party data sources keep their own terms (SKILL_LICENSES.md)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/science-skills/",
+   "markdown": "https://toolome.bio/tools/science-skills.md",
+   "json": "https://toolome.bio/api/tools/science-skills.json",
+   "website": "https://antigravity.google/use-cases/science",
+   "code": "https://github.com/google-deepmind/science-skills",
+   "licenseSource": "https://github.com/google-deepmind/science-skills/blob/main/README.md",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-08",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-03",
+   "firstReleased": "2026-05-13",
+   "lastModified": "2026-11-08"
+  },
+  "archived": false,
+  "githubStars": 3431,
+  "specs": {
+   "backbone": "Google Antigravity Science plugin (also installable via npx skills add)",
+   "actions": "Skills for AlphaGenome, AlphaFold Database, UniProt, ChEMBL, PubChem, literature search (arXiv, bioRxiv, EuropePMC, OpenAlex, PubMed) and 30+ life-science databases and tools",
+   "wetlab": "No",
+   "stars": 3431,
+   "starsChecked": "2026-11-08"
+  }
+ }
+}

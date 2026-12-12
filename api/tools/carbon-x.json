@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "carbon-x",
+  "slug": "carbon-x",
+  "name": "Carbon-X",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Hugging Face's 14.8B DNA-and-English chat model built on Qwen3-14B: paste up to ~50 kbp of DNA and ask about variant effects, regulatory regions, organism group or sequence continuation, with explanations.",
+  "tags": [
+   "dna-model",
+   "variant-effect",
+   "llm",
+   "chat"
+  ],
+  "license": "Apache-2.0 (Apache-2.0 (weights and GGUF quantizations))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Apache-2.0 (weights and GGUF quantizations)",
+  "licenseNote": "Apache-2.0 (weights and GGUF quantizations)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/carbon-x/",
+   "markdown": "https://toolome.bio/tools/carbon-x.md",
+   "json": "https://toolome.bio/api/tools/carbon-x.json",
+   "website": "https://huggingface.co/HuggingFaceBio/Carbon-X",
+   "code": null,
+   "licenseSource": "https://huggingface.co/HuggingFaceBio/Carbon-X#license",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-22",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-22",
+   "firstReleased": "2026-10-22",
+   "lastModified": "2026-10-22"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "context": "~50 kbp of DNA (trained on 8,192-token windows, ≈49 kbp); 40,960-token context",
+   "resolution": "6-mer DNA tokens (hybrid tokenizer: Qwen3 BPE for text)",
+   "species": "Eukaryotes (vertebrates incl. mammals, invertebrates, plants, fungi, protozoa) and prokaryotes; eukaryote-infecting viruses excluded",
+   "tasks": "Variant effect (benign vs. pathogenic), regulatory region identification, organism-group classification, sequence continuation with explanations",
+   "params": "14.8B",
+   "baseModel": "Qwen3-14B",
+   "corpus": "~300B tokens of DNA, biology text, English and instruction data, then SFT and RL",
+   "weights": "Yes (Hugging Face HuggingFaceBio/Carbon-X; GGUF in HuggingFaceBio/Carbon-X-GGUF)",
+   "gpu": "Single 80 GB GPU (bfloat16); GGUF Q8_0 about 16 GB",
+   "interface": "Chat model via Transformers, vLLM, llama.cpp (GGUF)"
+  }
+ }
+}

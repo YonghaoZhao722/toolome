@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "protein2pam",
+  "slug": "protein2pam",
+  "name": "Protein2PAM",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Profluent's protein language model that predicts a Cas enzyme's PAM specificity from its sequence and guides PAM-engineering of Cas9 variants.",
+  "tags": [
+   "pam",
+   "cas-engineering",
+   "protein-language-model"
+  ],
+  "license": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "PolyForm Noncommercial",
+  "licenseWeights": "CC BY-NC 4.0 (weights)",
+  "licenseNote": "PolyForm Noncommercial (code); CC BY-NC 4.0 (weights)",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/protein2pam/",
+   "markdown": "https://toolome.bio/tools/protein2pam.md",
+   "json": "https://toolome.bio/api/tools/protein2pam.json",
+   "website": "https://protein2pam.profluent.bio",
+   "code": "https://github.com/Profluent-AI/protein2pam",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-025-02995-0",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-025-02995-0",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-02-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 15,
+  "specs": {
+   "system": "Type I, II and V CRISPR-Cas",
+   "task": "PAM specificity prediction and Cas variant design",
+   "organism": "Any (sequence-based)",
+   "stars": 15,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

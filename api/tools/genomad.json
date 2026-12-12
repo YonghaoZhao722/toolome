@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "genomad",
+  "slug": "genomad",
+  "name": "geNomad",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Neural-network and marker-based identification of viruses and plasmids in sequencing data.",
+  "tags": [
+   "virus",
+   "plasmid",
+   "deep-learning"
+  ],
+  "license": "LBNL academic non-commercial",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "LBNL academic non-commercial",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/genomad/",
+   "markdown": "https://toolome.bio/tools/genomad.md",
+   "json": "https://toolome.bio/api/tools/genomad.json",
+   "website": "https://github.com/apcamargo/genomad",
+   "code": "https://github.com/apcamargo/genomad",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-023-01953-y",
+   "paperDoi": "https://doi.org/10.1038/s41587-023-01953-y"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-023-01953-y",
+   "doi": "10.1038/s41587-023-01953-y",
+   "venue": "Nature Biotechnology",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-08-20",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 337,
+  "specs": {
+   "stars": 337,
+   "interface": "Docker",
+   "input": "Isolates, metagenomes, metatranscriptomes",
+   "task": "Virus + plasmid identification, provirus detection",
+   "database": "200,000+ marker protein profiles",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

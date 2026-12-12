@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "dia-nn",
+  "slug": "dia-nn",
+  "name": "DIA-NN",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Neural-network-powered data-independent acquisition (DIA) proteomics processing software.",
+  "tags": [
+   "dia",
+   "mass-spec",
+   "quantification"
+  ],
+  "license": "Proprietary (no cost for academic use)",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no cost for academic use",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/dia-nn/",
+   "markdown": "https://toolome.bio/tools/dia-nn.md",
+   "json": "https://toolome.bio/api/tools/dia-nn.json",
+   "website": "https://github.com/vdemichev/DiaNN",
+   "code": "https://github.com/vdemichev/DiaNN",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-019-0638-x",
+   "paperDoi": "https://doi.org/10.1038/s41592-019-0638-x"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-019-0638-x",
+   "doi": "10.1038/s41592-019-0638-x",
+   "venue": "Nature Methods",
+   "year": 2020
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-03-15",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 488,
+  "specs": {
+   "stars": 488,
+   "interface": "Docker",
+   "acquisition": "DIA",
+   "task": "Identification + quantification",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

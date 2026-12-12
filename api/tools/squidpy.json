@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "squidpy",
+  "slug": "squidpy",
+  "name": "Squidpy",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Spatial single-cell analysis toolkit in the scverse ecosystem.",
+  "tags": [
+   "python",
+   "neighborhood",
+   "image"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/squidpy/",
+   "markdown": "https://toolome.bio/tools/squidpy.md",
+   "json": "https://toolome.bio/api/tools/squidpy.json",
+   "website": "https://squidpy.readthedocs.io",
+   "code": "https://github.com/scverse/squidpy",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-021-01358-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-021-01358-2",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-01-31",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 608,
+  "specs": {
+   "platforms": "Visium, Slide-seq, Xenium, others",
+   "tasks": "Neighbor graphs, image features",
+   "stars": 608,
+   "interface": "Package",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

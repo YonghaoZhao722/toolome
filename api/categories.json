@@ -1,0 +1,190 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "count": 16,
+ "categories": [
+  {
+   "id": "single-cell",
+   "name": "Single-cell & foundation models",
+   "description": "Foundation models and toolkits for single-cell RNA-seq and multi-omics: cell annotation, integration, embeddings and perturbation prediction.",
+   "count": 47,
+   "links": {
+    "toolome": "https://toolome.bio/category/single-cell/",
+    "markdown": "https://toolome.bio/category/single-cell.md",
+    "json": "https://toolome.bio/api/categories/single-cell.json"
+   }
+  },
+  {
+   "id": "spatial",
+   "name": "Spatial omics",
+   "description": "Tools for spatial transcriptomics and proteomics: deconvolution, domain detection, alignment, histology-to-expression prediction and spatial data frameworks.",
+   "count": 29,
+   "links": {
+    "toolome": "https://toolome.bio/category/spatial/",
+    "markdown": "https://toolome.bio/category/spatial.md",
+    "json": "https://toolome.bio/api/categories/spatial.json"
+   }
+  },
+  {
+   "id": "protein",
+   "name": "Protein structure & design",
+   "description": "Structure prediction, protein language models and generative protein/binder design.",
+   "count": 83,
+   "links": {
+    "toolome": "https://toolome.bio/category/protein/",
+    "markdown": "https://toolome.bio/category/protein.md",
+    "json": "https://toolome.bio/api/categories/protein.json"
+   }
+  },
+  {
+   "id": "genomics",
+   "name": "Genomics & DNA models",
+   "description": "DNA language models, sequence-to-function models, variant calling and splicing prediction.",
+   "count": 39,
+   "links": {
+    "toolome": "https://toolome.bio/category/genomics/",
+    "markdown": "https://toolome.bio/category/genomics.md",
+    "json": "https://toolome.bio/api/categories/genomics.json"
+   }
+  },
+  {
+   "id": "drug-discovery",
+   "name": "Drug discovery & molecules",
+   "description": "Molecular property prediction, docking, generative chemistry and cheminformatics libraries.",
+   "count": 36,
+   "links": {
+    "toolome": "https://toolome.bio/category/drug-discovery/",
+    "markdown": "https://toolome.bio/category/drug-discovery.md",
+    "json": "https://toolome.bio/api/categories/drug-discovery.json"
+   }
+  },
+  {
+   "id": "agents",
+   "name": "Bio LLM agents & copilots",
+   "description": "LLM agents and research copilots for biology and literature work.",
+   "count": 36,
+   "links": {
+    "toolome": "https://toolome.bio/category/agents/",
+    "markdown": "https://toolome.bio/category/agents.md",
+    "json": "https://toolome.bio/api/categories/agents.json"
+   }
+  },
+  {
+   "id": "cloud-labs",
+   "name": "Cloud labs & wet-lab services",
+   "description": "Cloud labs, protein testing and wet-lab services you can order programmatically.",
+   "count": 10,
+   "links": {
+    "toolome": "https://toolome.bio/category/cloud-labs/",
+    "markdown": "https://toolome.bio/category/cloud-labs.md",
+    "json": "https://toolome.bio/api/categories/cloud-labs.json"
+   }
+  },
+  {
+   "id": "imaging",
+   "name": "Imaging & pathology",
+   "description": "Cell segmentation, microscopy analysis and computational pathology models.",
+   "count": 25,
+   "links": {
+    "toolome": "https://toolome.bio/category/imaging/",
+    "markdown": "https://toolome.bio/category/imaging.md",
+    "json": "https://toolome.bio/api/categories/imaging.json"
+   }
+  },
+  {
+   "id": "datasets",
+   "name": "Datasets & benchmarks",
+   "description": "Reference datasets, atlases and benchmarks for AI in biology.",
+   "count": 34,
+   "links": {
+    "toolome": "https://toolome.bio/category/datasets/",
+    "markdown": "https://toolome.bio/category/datasets.md",
+    "json": "https://toolome.bio/api/categories/datasets.json"
+   }
+  },
+  {
+   "id": "sequencing",
+   "name": "Sequencing & variant calling",
+   "description": "Basecallers, long-read and short-read variant callers, polishing and modified-base detection.",
+   "count": 16,
+   "links": {
+    "toolome": "https://toolome.bio/category/sequencing/",
+    "markdown": "https://toolome.bio/category/sequencing.md",
+    "json": "https://toolome.bio/api/categories/sequencing.json"
+   }
+  },
+  {
+   "id": "proteomics",
+   "name": "Proteomics & metabolomics",
+   "description": "Mass-spec proteomics and metabolomics: DIA search, spectrum and retention-time prediction, de novo peptide sequencing and metabolite annotation.",
+   "count": 16,
+   "links": {
+    "toolome": "https://toolome.bio/category/proteomics/",
+    "markdown": "https://toolome.bio/category/proteomics.md",
+    "json": "https://toolome.bio/api/categories/proteomics.json"
+   }
+  },
+  {
+   "id": "crispr",
+   "name": "CRISPR & gene editing",
+   "description": "CRISPR guide and pegRNA design, editing-outcome analysis and AI-designed gene editors.",
+   "count": 10,
+   "links": {
+    "toolome": "https://toolome.bio/category/crispr/",
+    "markdown": "https://toolome.bio/category/crispr.md",
+    "json": "https://toolome.bio/api/categories/crispr.json"
+   }
+  },
+  {
+   "id": "rna",
+   "name": "RNA structure & design",
+   "description": "RNA secondary and 3D structure prediction, RNA foundation models and RNA design.",
+   "count": 17,
+   "links": {
+    "toolome": "https://toolome.bio/category/rna/",
+    "markdown": "https://toolome.bio/category/rna.md",
+    "json": "https://toolome.bio/api/categories/rna.json"
+   }
+  },
+  {
+   "id": "microbiome",
+   "name": "Microbiome & metagenomics",
+   "description": "Metagenomic profiling, binning, MAG quality, taxonomy and virus/plasmid detection.",
+   "count": 15,
+   "links": {
+    "toolome": "https://toolome.bio/category/microbiome/",
+    "markdown": "https://toolome.bio/category/microbiome.md",
+    "json": "https://toolome.bio/api/categories/microbiome.json"
+   }
+  },
+  {
+   "id": "clinical",
+   "name": "Clinical & biomedical LLMs",
+   "description": "Medical and biomedical language and vision-language models.",
+   "count": 25,
+   "links": {
+    "toolome": "https://toolome.bio/category/clinical/",
+    "markdown": "https://toolome.bio/category/clinical.md",
+    "json": "https://toolome.bio/api/categories/clinical.json"
+   }
+  },
+  {
+   "id": "platforms",
+   "name": "R&D & bioinformatics platforms",
+   "description": "Hosted R&D, computational-chemistry and bioinformatics workflow platforms that bundle many tools behind one interface.",
+   "count": 9,
+   "links": {
+    "toolome": "https://toolome.bio/category/platforms/",
+    "markdown": "https://toolome.bio/category/platforms.md",
+    "json": "https://toolome.bio/api/categories/platforms.json"
+   }
+  }
+ ]
+}

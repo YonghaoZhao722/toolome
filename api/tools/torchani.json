@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "torchani",
+  "slug": "torchani",
+  "name": "TorchANI",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "PyTorch library for training and running ANI neural-network interatomic potentials, maintained by the Roitberg group.",
+  "tags": [
+   "deep-learning",
+   "neural-network",
+   "quantum-mechanics"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/torchani/",
+   "markdown": "https://toolome.bio/tools/torchani.md",
+   "json": "https://toolome.bio/api/tools/torchani.json",
+   "website": "https://aiqm.github.io/torchani/",
+   "code": "https://github.com/aiqm/torchani",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1021/acs.jpcb.5c05725",
+   "paperDoi": "https://doi.org/10.1021/acs.jpcb.5c05725"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1021/acs.jpcb.5c05725",
+   "doi": "10.1021/acs.jpcb.5c05725",
+   "venue": "The Journal of Physical Chemistry B",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-04-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 565,
+  "specs": {
+   "task": "Neural network potentials (energies, forces)",
+   "representation": "3D atomic coordinates",
+   "weights": "Yes (ANI-1x, ANI-2x)",
+   "stars": 565,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

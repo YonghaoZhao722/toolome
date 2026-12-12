@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "spliceai2",
+  "slug": "spliceai2",
+  "name": "SpliceAI2",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Illumina's successor to SpliceAI: predicts splice-site usage and full transcript isoforms from sequence.",
+  "tags": [
+   "splicing",
+   "variant-effect"
+  ],
+  "license": "See Illumina",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "See Illumina",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/spliceai2/",
+   "markdown": "https://toolome.bio/tools/spliceai2.md",
+   "json": "https://toolome.bio/api/tools/spliceai2.json",
+   "website": "https://www.illumina.com/science/genomics-research/articles/introducing-spliceai2--the-next-generation-of-splicing-and-trans.html",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": "2026-10-08",
+   "firstReleased": "2026-10-08",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "tasks": "Splice sites, junction usage, full transcript isoforms",
+   "species": "Trained on RNA-seq from ten species"
+  }
+ }
+}

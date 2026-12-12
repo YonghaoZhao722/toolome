@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sirius",
+  "slug": "sirius",
+  "name": "SIRIUS",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Metabolomics software for molecular formula and structure annotation from MS/MS with CSI:FingerID and CANOPUS.",
+  "tags": [
+   "metabolomics",
+   "annotation",
+   "mass-spec"
+  ],
+  "license": "AGPL-3.0 (web services: no cost for academic use)",
+  "licenseSpdx": "AGPL-3.0",
+  "licenseClass": "mixed",
+  "commercialUse": "Mixed (code vs weights differ)",
+  "licenseCode": "AGPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": "web services: no cost for academic use",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sirius/",
+   "markdown": "https://toolome.bio/tools/sirius.md",
+   "json": "https://toolome.bio/api/tools/sirius.json",
+   "website": "https://bio.informatik.uni-jena.de/software/sirius/",
+   "code": "https://github.com/sirius-ms/sirius",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-019-0344-8",
+   "paperDoi": "https://doi.org/10.1038/s41592-019-0344-8"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-019-0344-8",
+   "doi": "10.1038/s41592-019-0344-8",
+   "venue": "Nature Methods",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2019-03-18",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 170,
+  "specs": {
+   "stars": 170,
+   "interface": "Web",
+   "task": "Metabolite formula / structure annotation (CSI:FingerID)",
+   "input": "LC-MS/MS",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

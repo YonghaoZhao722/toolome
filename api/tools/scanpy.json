@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scanpy",
+  "slug": "scanpy",
+  "name": "Scanpy",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Scalable Python toolkit for single-cell gene expression analysis.",
+  "tags": [
+   "python",
+   "scverse",
+   "clustering"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scanpy/",
+   "markdown": "https://toolome.bio/tools/scanpy.md",
+   "json": "https://toolome.bio/api/tools/scanpy.json",
+   "website": "https://scanpy.readthedocs.io",
+   "code": "https://github.com/scverse/scanpy",
+   "licenseSource": null,
+   "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1382-0",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1382-0",
+   "doi": null,
+   "venue": "Genome Biology",
+   "year": 2018
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2017-08-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 2590,
+  "specs": {
+   "tasks": "General analysis (>1M cells)",
+   "stars": 2590,
+   "starsChecked": "2026-10-16",
+   "corpus": "N/A (analysis toolkit, no pretraining)",
+   "architecture": "Python toolkit built on AnnData"
+  }
+ }
+}

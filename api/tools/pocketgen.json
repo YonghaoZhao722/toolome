@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pocketgen",
+  "slug": "pocketgen",
+  "name": "PocketGen",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Generates full-atom ligand-binding protein pockets, co-designing residue sequence and structure.",
+  "tags": [
+   "generative",
+   "geometric-deep-learning",
+   "protein-language-model"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pocketgen/",
+   "markdown": "https://toolome.bio/tools/pocketgen.md",
+   "json": "https://toolome.bio/api/tools/pocketgen.json",
+   "website": "https://zitniklab.hms.harvard.edu/projects/PocketGen/",
+   "code": "https://github.com/zaixizhang/PocketGen",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s42256-024-00920-9",
+   "paperDoi": "https://doi.org/10.1038/s42256-024-00920-9"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s42256-024-00920-9",
+   "doi": "10.1038/s42256-024-00920-9",
+   "venue": "Nature Machine Intelligence",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-11-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 234,
+  "specs": {
+   "task": "Pocket design",
+   "representation": "Protein-ligand 3D complex",
+   "weights": "Yes",
+   "stars": 234,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deva",
+  "slug": "deva",
+  "name": "dEVA",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Design by EVolutionary Algorithm: multi-objective genetic-algorithm protein design that scores sequence proposals on several objectives (e.g. LigandMPNN sequence likelihood plus Metal3D-Cat catalytic-metal probability) and returns the Pareto front; used for zero-shot design of a de novo dizinc metalloenzyme without a natural template.",
+  "tags": [
+   "protein-design",
+   "enzyme-design",
+   "metalloprotein",
+   "genetic-algorithm",
+   "ligandmpnn"
+  ],
+  "license": "MIT (code MIT (GitHub gelnesr/dEVA and ProteinDesignLab/dEVA); Metal3D-Cat checkpoint licensing not stated in fetched sources)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "code MIT (GitHub gelnesr/dEVA and ProteinDesignLab/dEVA); Metal3D-Cat checkpoint licensing not stated in fetched sources",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deva/",
+   "markdown": "https://toolome.bio/tools/deva.md",
+   "json": "https://toolome.bio/api/tools/deva.json",
+   "website": "https://github.com/gelnesr/dEVA",
+   "code": "https://github.com/gelnesr/dEVA",
+   "licenseSource": "https://api.github.com/repos/gelnesr/dEVA",
+   "paper": "https://www.science.org/doi/10.1126/science.aej3009",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.science.org/doi/10.1126/science.aej3009",
+   "doi": null,
+   "venue": "Science",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-20",
+   "lastChecked": "2026-11-20",
+   "released": "2026-11-19",
+   "firstReleased": null,
+   "lastModified": "2026-11-20"
+  },
+  "archived": false,
+  "githubStars": 28,
+  "specs": {
+   "task": "Multi-objective sequence design on a fixed or flexible backbone; any sequence/structure score can be an objective",
+   "interface": "Python CLI (python run.py -c config.yml --models seq_model …)",
+   "stars": 28,
+   "starsChecked": "2026-11-20"
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "amazon-bio-discovery",
+  "slug": "amazon-bio-discovery",
+  "name": "Amazon Bio Discovery",
+  "category": "platforms",
+  "categoryName": "R&D & bioinformatics platforms",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "AWS antibody-design platform: 40+ hosted biological AI models, agents and no-code pipelines, with wet-lab ordering through partner CROs and results fed back for model refinement.",
+  "tags": [
+   "antibody",
+   "lab-in-the-loop",
+   "aws"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/amazon-bio-discovery/",
+   "markdown": "https://toolome.bio/tools/amazon-bio-discovery.md",
+   "json": "https://toolome.bio/api/tools/amazon-bio-discovery.json",
+   "website": "https://aws.amazon.com/biodiscovery/",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-04-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "focus": "AI antibody design with lab-in-the-loop testing",
+   "access": "Web app (AWS)",
+   "compute": "Managed AWS; outcome-based pricing"
+  }
+ }
+}

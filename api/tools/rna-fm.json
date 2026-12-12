@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "rna-fm",
+  "slug": "rna-fm",
+  "name": "RNA-FM",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [],
+  "description": "RNA foundation model pretrained on 23M non-coding RNAs for structure and function tasks.",
+  "tags": [
+   "foundation-model",
+   "ncrna",
+   "embeddings"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/rna-fm/",
+   "markdown": "https://toolome.bio/tools/rna-fm.md",
+   "json": "https://toolome.bio/api/tools/rna-fm.json",
+   "website": "https://github.com/ml4bio/RNA-FM",
+   "code": "https://github.com/ml4bio/RNA-FM",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2204.00300",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2204.00300",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-04-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 393,
+  "specs": {
+   "stars": 393,
+   "interface": "Package, Colab",
+   "task": "Foundation model (23M+ ncRNAs); mRNA-FM on 45M CDS",
+   "input": "RNA sequence",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

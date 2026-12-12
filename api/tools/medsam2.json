@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "medsam2",
+  "slug": "medsam2",
+  "name": "MedSAM2",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [
+   "imaging"
+  ],
+  "description": "Promptable segmentation for 3D medical images and videos, built on SAM 2.",
+  "tags": [
+   "segmentation",
+   "3d",
+   "video"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/medsam2/",
+   "markdown": "https://toolome.bio/tools/medsam2.md",
+   "json": "https://toolome.bio/api/tools/medsam2.json",
+   "website": "https://github.com/bowang-lab/MedSAM2",
+   "code": "https://github.com/bowang-lab/MedSAM2",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2504.03600",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2504.03600",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-04-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 729,
+  "specs": {
+   "stars": 729,
+   "modality": "3D medical images + video",
+   "baseModel": "SAM 2",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

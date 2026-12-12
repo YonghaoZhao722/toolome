@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ms2deepscore",
+  "slug": "ms2deepscore",
+  "name": "MS2DeepScore",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Siamese neural network predicting structural similarity between MS/MS spectra for metabolomics.",
+  "tags": [
+   "metabolomics",
+   "similarity",
+   "mass-spec"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ms2deepscore/",
+   "markdown": "https://toolome.bio/tools/ms2deepscore.md",
+   "json": "https://toolome.bio/api/tools/ms2deepscore.json",
+   "website": "https://github.com/matchms/ms2deepscore",
+   "code": "https://github.com/matchms/ms2deepscore",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1186/s13321-021-00558-4",
+   "paperDoi": "https://doi.org/10.1186/s13321-021-00558-4"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1186/s13321-021-00558-4",
+   "doi": "10.1186/s13321-021-00558-4",
+   "venue": "Journal of Cheminformatics",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-02-08",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 89,
+  "specs": {
+   "stars": 89,
+   "interface": "Package",
+   "task": "Structural similarity between spectra",
+   "input": "MS/MS spectrum pairs",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

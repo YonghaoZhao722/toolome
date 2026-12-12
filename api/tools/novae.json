@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "novae",
+  "slug": "novae",
+  "name": "Novae",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Graph-based foundation model for spatial transcriptomics: zero-shot spatial domains and cross-slide/cross-technology integration.",
+  "tags": [
+   "foundation-model",
+   "graph",
+   "spatial-domains"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/novae/",
+   "markdown": "https://toolome.bio/tools/novae.md",
+   "json": "https://toolome.bio/api/tools/novae.json",
+   "website": "https://github.com/prism-oncology/novae",
+   "code": "https://github.com/prism-oncology/novae",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-025-02899-6",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02899-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02899-6",
+   "doi": "10.1038/s41592-025-02899-6",
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2024-09-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 162,
+  "specs": {
+   "tasks": "Spatial domains, batch integration",
+   "stars": 162,
+   "resolution": "Single cell",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "gigatime",
+  "slug": "gigatime",
+  "name": "GigaTIME",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [
+   "spatial"
+  ],
+  "description": "Microsoft and Providence model that turns routine H&E slides into virtual multiplex immunofluorescence maps of 21 proteins.",
+  "tags": [
+   "pathology",
+   "virtual-staining",
+   "tumor-microenvironment"
+  ],
+  "license": "Apache-2.0 (weights Apache-2.0; model card: any deployed use out of scope)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "weights Apache-2.0",
+  "licenseNote": "weights Apache-2.0; model card: any deployed use out of scope",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/gigatime/",
+   "markdown": "https://toolome.bio/tools/gigatime.md",
+   "json": "https://toolome.bio/api/tools/gigatime.json",
+   "website": "https://github.com/prov-gigatime/GigaTIME",
+   "code": "https://github.com/prov-gigatime/GigaTIME",
+   "licenseSource": "https://github.com/prov-gigatime/GigaTIME#readme",
+   "paper": "https://doi.org/10.1016/j.cell.2025.11.016",
+   "paperDoi": "https://doi.org/10.1016/j.cell.2025.11.016"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1016/j.cell.2025.11.016",
+   "doi": "10.1016/j.cell.2025.11.016",
+   "venue": "Cell",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-12-09",
+   "lastModified": "2026-10-17"
+  },
+  "archived": false,
+  "githubStars": 413,
+  "specs": {
+   "dims": "2D tiles (256×256)",
+   "modality": "H&E → virtual mIF",
+   "segType": "Pixel-level protein maps (21 channels)",
+   "stars": 413,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

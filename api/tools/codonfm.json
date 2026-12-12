@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "codonfm",
+  "slug": "codonfm",
+  "name": "CodonFM",
+  "category": "rna",
+  "categoryName": "RNA structure & design",
+  "alsoIn": [
+   "genomics"
+  ],
+  "description": "NVIDIA BioNeMo and Arc Institute family of codon-resolution RNA foundation models (EnCodon, 80M to 5B parameters) trained on 130 million protein-coding sequences from over 20,000 species; scores synonymous and missense variant effects and gives embeddings for mRNA design, translation efficiency and expression prediction.",
+  "tags": [
+   "rna",
+   "codon",
+   "foundation-model",
+   "variant-effect",
+   "mrna-design"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+  "licenseNote": "Code Apache-2.0 (GitHub LICENSE); model weights under NVIDIA Open Model License Agreement per Hugging Face model card",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/codonfm/",
+   "markdown": "https://toolome.bio/tools/codonfm.md",
+   "json": "https://toolome.bio/api/tools/codonfm.json",
+   "website": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+   "code": "https://github.com/NVIDIA-BioNeMo/CodonFM",
+   "licenseSource": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+   "paper": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://research.nvidia.com/labs/dbr/assets/data/manuscripts/nv-codonfm-preprint.pdf",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-12-01",
+   "lastChecked": "2026-12-01",
+   "released": "2026-12-01",
+   "firstReleased": "2025-10-28",
+   "lastModified": "2026-12-01"
+  },
+  "archived": false,
+  "githubStars": 105,
+  "specs": {
+   "params": "EnCodon 80M, 600M, 1B, 1B-CDWT, 5B (4.85e9), 5B-CDWT",
+   "architecture": "Bidirectional masked codon language model (EnCodon); CDWT variants use codon-frequency-weighted masking",
+   "training": "130 million protein-coding sequences from over 20,000 species; human-affecting pathogen sequences excluded",
+   "input": "Protein-coding DNA/mRNA sequence tokenised by codon; context 2,048 tokens (2,046 codons)",
+   "output": "Codon likelihoods (variant likelihood-ratio scores) and embeddings",
+   "tasks": "Synonymous/missense variant effect scoring (ClinVar, COSMIC), de novo variant prioritization, translation efficiency and protein expression prediction from frozen embeddings, codon optimization",
+   "weights": "Yes (nvidia/CodonFM collection on Hugging Face; NGC)",
+   "stars": 105,
+   "starsChecked": "2026-12-01"
+  }
+ }
+}

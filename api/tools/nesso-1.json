@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nesso-1",
+  "slug": "nesso-1",
+  "name": "Nesso-1",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Recursion's Apache-2.0 co-folding model for fast protein–ligand binding-affinity prediction.",
+  "tags": [
+   "binding-affinity",
+   "co-folding"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nesso-1/",
+   "markdown": "https://toolome.bio/tools/nesso-1.md",
+   "json": "https://toolome.bio/api/tools/nesso-1.json",
+   "website": "https://github.com/recursionpharma/nesso",
+   "code": "https://github.com/recursionpharma/nesso",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.64898/2026.08.01.742196",
+   "paperDoi": "https://doi.org/10.64898/2026.08.01.742196"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.08.01.742196",
+   "doi": "10.64898/2026.08.01.742196",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2026-08-03",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 197,
+  "specs": {
+   "task": "Binding affinity prediction (coarse-grained co-folding)",
+   "representation": "Protein sequence + ligand SMILES",
+   "weights": "Yes (Hugging Face)",
+   "stars": 197,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

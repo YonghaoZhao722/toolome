@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ms2pip",
+  "slug": "ms2pip",
+  "name": "MS2PIP",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Predicts peptide fragmentation spectra (and with DeepLC/IM2Deep) for spectral libraries and rescoring.",
+  "tags": [
+   "mass-spec",
+   "spectrum-prediction",
+   "rescoring"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ms2pip/",
+   "markdown": "https://toolome.bio/tools/ms2pip.md",
+   "json": "https://toolome.bio/api/tools/ms2pip.json",
+   "website": "https://github.com/CompOmics/ms2pip",
+   "code": "https://github.com/CompOmics/ms2pip",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/nar/gkad335",
+   "paperDoi": "https://doi.org/10.1093/nar/gkad335"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/nar/gkad335",
+   "doi": "10.1093/nar/gkad335",
+   "venue": "Nucleic Acids Research",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2019-01-20",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 50,
+  "specs": {
+   "stars": 50,
+   "interface": "Web",
+   "task": "MS2 fragmentation spectrum prediction",
+   "input": "Peptide sequence (tryptic, non-tryptic, immunopeptides)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

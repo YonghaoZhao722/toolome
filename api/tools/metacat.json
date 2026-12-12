@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "metacat",
+  "slug": "metacat",
+  "name": "MetaCAT",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Metagenome binning plus microbial SNP calling and metagenome-wide association with host traits in one framework.",
+  "tags": [
+   "binning",
+   "mags",
+   "association"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/metacat/",
+   "markdown": "https://toolome.bio/tools/metacat.md",
+   "json": "https://toolome.bio/api/tools/metacat.json",
+   "website": "https://github.com/liu-congcong/MetaCAT",
+   "code": "https://github.com/liu-congcong/MetaCAT",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41564-026-02472-7",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41564-026-02472-7",
+   "doi": null,
+   "venue": "Nature Microbiology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-09-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 26,
+  "specs": {
+   "input": "Assembled contigs + read coverage",
+   "task": "Binning, microbial SNPs, host-trait association",
+   "stars": 26,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

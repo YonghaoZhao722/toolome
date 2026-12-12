@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "posebusters",
+  "slug": "posebusters",
+  "name": "PoseBusters",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Plausibility checks and benchmark for docking/structure poses.",
+  "tags": [
+   "benchmark",
+   "docking"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/posebusters/",
+   "markdown": "https://toolome.bio/tools/posebusters.md",
+   "json": "https://toolome.bio/api/tools/posebusters.json",
+   "website": "https://github.com/maabuu/posebusters",
+   "code": "https://github.com/maabuu/posebusters",
+   "licenseSource": null,
+   "paper": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d3sc04185a",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d3sc04185a",
+   "doi": null,
+   "venue": "Chemical Science",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2023-08-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 414,
+  "specs": {
+   "stars": 414,
+   "interface": "Package",
+   "starsChecked": "2026-10-16",
+   "modality": "Generated molecule poses (SDF), protein–ligand complexes",
+   "access": "pip install posebusters"
+  }
+ }
+}

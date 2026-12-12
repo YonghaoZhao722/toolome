@@ -1,0 +1,71 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "massnet",
+  "slug": "massnet",
+  "name": "MassNet (XuanjiNovo)",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [
+   "datasets"
+  ],
+  "description": "AI-ready DDA mass-spectrometry corpus (1.54B MS/MS spectra, 548M PSMs, 35 species) in a Parquet tensor format (MSDT), plus XuanjiNovo, a non-autoregressive transformer for de novo peptide sequencing trained on 100M PSMs.",
+  "tags": [
+   "mass-spec",
+   "de-novo",
+   "dataset",
+   "transformer"
+  ],
+  "license": "Apache-2.0 (code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE))",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE)",
+  "licenseNote": "code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/massnet/",
+   "markdown": "https://toolome.bio/tools/massnet.md",
+   "json": "https://toolome.bio/api/tools/massnet.json",
+   "website": "https://guomics.com/software/massnet",
+   "code": "https://github.com/guomics-lab/MassNet-DDA",
+   "licenseSource": "https://github.com/guomics-lab/MassNet-DDA/blob/main/LICENSE",
+   "paper": "https://doi.org/10.1038/s41592-026-03247-y",
+   "paperDoi": "https://doi.org/10.1038/s41592-026-03247-y"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-026-03247-y",
+   "doi": "10.1038/s41592-026-03247-y",
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-19",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-06-04",
+   "lastModified": "2026-10-19"
+  },
+  "archived": false,
+  "githubStars": 11,
+  "specs": {
+   "acquisition": "DDA LC-MS/MS from 10+ high-resolution platforms",
+   "task": "De novo peptide sequencing (XuanjiNovo); also supports RT prediction and PSM rescoring",
+   "input": "MS/MS spectra in MSDT (MSDT-Converter reads mzML, MGF, Bruker .d)",
+   "size": "1.54B MS/MS spectra from 27,643 runs; 548M target PSMs; 35 species; 4.45 TB",
+   "model": "XuanjiNovo: non-autoregressive transformer with curriculum learning, trained on 100M PSMs",
+   "access": "PRIDE PXD071590; code, weights and Docker images on GitHub/Docker Hub",
+   "stars": 11,
+   "starsChecked": "2026-10-19"
+  }
+ }
+}

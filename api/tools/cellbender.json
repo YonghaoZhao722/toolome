@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellbender",
+  "slug": "cellbender",
+  "name": "CellBender",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Deep generative model that removes ambient RNA and other technical background from droplet scRNA-seq count matrices.",
+  "tags": [
+   "single-cell"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellbender/",
+   "markdown": "https://toolome.bio/tools/cellbender.md",
+   "json": "https://toolome.bio/api/tools/cellbender.json",
+   "website": "https://cellbender.rtfd.io",
+   "code": "https://github.com/broadinstitute/CellBender",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-023-01943-7",
+   "paperDoi": "https://doi.org/10.1038/s41592-023-01943-7"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-023-01943-7",
+   "doi": "10.1038/s41592-023-01943-7",
+   "venue": "Nature Methods",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2019-02-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 426,
+  "specs": {
+   "corpus": "Per-dataset training",
+   "architecture": "Deep generative model (VAE, Pyro)",
+   "tasks": "Ambient RNA removal, cell calling",
+   "species": "Any",
+   "stars": 426,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

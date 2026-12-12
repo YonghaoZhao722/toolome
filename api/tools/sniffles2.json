@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sniffles2",
+  "slug": "sniffles2",
+  "name": "Sniffles2",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Fast structural-variant caller for long reads with population-scale and mosaic SV detection.",
+  "tags": [
+   "structural-variants",
+   "long-read",
+   "population"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sniffles2/",
+   "markdown": "https://toolome.bio/tools/sniffles2.md",
+   "json": "https://toolome.bio/api/tools/sniffles2.json",
+   "website": "https://github.com/fritzsedlazeck/Sniffles",
+   "code": "https://github.com/fritzsedlazeck/Sniffles",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-023-02024-y",
+   "paperDoi": "https://doi.org/10.1038/s41587-023-02024-y"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-023-02024-y",
+   "doi": "10.1038/s41587-023-02024-y",
+   "venue": "Nature Biotechnology",
+   "year": 2024
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2022-04-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 684,
+  "specs": {
+   "stars": 684,
+   "interface": "Package",
+   "platform": "PacBio HiFi, ONT",
+   "task": "SV calling (germline, somatic, population, mosaic)",
+   "variants": "Structural variants",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

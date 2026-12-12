@@ -1,0 +1,1379 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "imaging",
+  "name": "Imaging & pathology",
+  "description": "Cell segmentation, microscopy analysis and computational pathology models.",
+  "count": 25,
+  "links": {
+   "toolome": "https://toolome.bio/category/imaging/",
+   "markdown": "https://toolome.bio/category/imaging.md",
+   "json": "https://toolome.bio/api/categories/imaging.json"
+  }
+ },
+ "count": 25,
+ "tools": [
+  {
+   "id": "lingsante-3-1-air-vl",
+   "slug": "lingsante-3-1-air-vl",
+   "name": "LingSante-3.1-air-VL",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Ant Group's open-weight multimodal medical MoE model (124B total, 5.5B active) for imaging reports, skin/meal/lab-report assessment, medical search and healthcare GUI agents; research use only.",
+   "tags": [
+    "vlm",
+    "medical",
+    "radiology",
+    "moe",
+    "agents"
+   ],
+   "license": "MIT (MIT (weights, Hugging Face model card); no separate code repository)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "MIT (weights, Hugging Face model card)",
+   "licenseNote": "MIT (weights, Hugging Face model card); no separate code repository",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/lingsante-3-1-air-vl/",
+    "markdown": "https://toolome.bio/tools/lingsante-3-1-air-vl.md",
+    "json": "https://toolome.bio/api/tools/lingsante-3-1-air-vl.json",
+    "website": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+    "code": null,
+    "licenseSource": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-25",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-22",
+    "firstReleased": "2026-11-22",
+    "lastModified": "2026-11-25"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "124B total, 5.5B active per token (MoE)",
+    "baseModel": "Ling-3.0-flash-VL",
+    "context": "256K tokens",
+    "modality": "Text + images (chest X-ray, skin photos, meals, medical reports)",
+    "weights": "Yes (Hugging Face and ModelScope; MXFP4 variant)",
+    "interface": "Self-hosted weights; hosted API on Computrix"
+   }
+  },
+  {
+   "id": "threads",
+   "slug": "threads",
+   "name": "THREADS",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [
+    "clinical"
+   ],
+   "description": "Mahmood lab slide encoder that turns CONCH v1.5 patch embeddings of H&E whole-slide images into 1,024-d slide embeddings, pretrained by aligning morphology with RNA-seq or DNA panel profiles.",
+   "tags": [
+    "pathology",
+    "foundation-model",
+    "whole-slide-image",
+    "oncology",
+    "multimodal"
+   ],
+   "license": "CC-BY-NC-ND-4.0 (Code CC-BY-NC-ND-4.0 (repository LICENSE); weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required); RNA and DNA encoders used in pretraining are not released)",
+   "licenseSpdx": "CC-BY-NC-ND-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "CC-BY-NC-ND-4.0",
+   "licenseWeights": "weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required)",
+   "licenseNote": "Code CC-BY-NC-ND-4.0 (repository LICENSE); weights CC-BY-NC-ND-4.0, gated on Hugging Face (registration and terms required); RNA and DNA encoders used in pretraining are not released",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/threads/",
+    "markdown": "https://toolome.bio/tools/threads.md",
+    "json": "https://toolome.bio/api/tools/threads.json",
+    "website": "https://huggingface.co/MahmoodLab/threads",
+    "code": "https://github.com/mahmoodlab/threadsmodel",
+    "licenseSource": "https://github.com/mahmoodlab/threadsmodel#license-and-terms-of-use",
+    "paper": "https://doi.org/10.1038/s43018-026-01252-w",
+    "paperDoi": "https://doi.org/10.1038/s43018-026-01252-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s43018-026-01252-w",
+    "doi": "10.1038/s43018-026-01252-w",
+    "venue": "Nature Cancer",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-25",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-20",
+    "firstReleased": "2025-01-28",
+    "lastModified": "2026-11-25"
+   },
+   "archived": false,
+   "githubStars": 1,
+   "specs": {
+    "modality": "H&E whole-slide images (CONCH v1.5 patch embeddings, 512 px patches at 20x)",
+    "training": "MBTG-47K: 47,171 H&E WSIs from 39 organs (MGH, DFCI/BWH, GTEx, TCGA) paired with bulk RNA-seq (26,615) or targeted DNA panel (20,556)",
+    "output": "1,024-dimensional slide (or patient) embedding; attention scores",
+    "evaluation": "107 oncology tasks from 35 cohorts (subtyping, mutation, IHC, prognosis, treatment response); 95 public task splits via Patho-Bench",
+    "dims": "2D (whole-slide images)",
+    "segType": "N/A (slide-level embedding model)",
+    "interface": "Python package threadsmodel (pip install from GitHub); weights via hf_hub:MahmoodLab/threads",
+    "stars": 1,
+    "starsChecked": "2026-11-25"
+   }
+  },
+  {
+   "id": "nv-reason-ct",
+   "slug": "nv-reason-ct",
+   "name": "NV-Reason-CT",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "NVIDIA's 3D vision-language model for chest and abdominal CT: structured reports, visual QA and step-by-step reasoning.",
+   "tags": [
+    "ct",
+    "vision-language",
+    "radiology"
+   ],
+   "license": "OpenMDW-1.1 (weights)",
+   "licenseSpdx": null,
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": null,
+   "licenseWeights": "OpenMDW-1.1 (weights)",
+   "licenseNote": "OpenMDW-1.1 (weights)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nv-reason-ct/",
+    "markdown": "https://toolome.bio/tools/nv-reason-ct.md",
+    "json": "https://toolome.bio/api/tools/nv-reason-ct.json",
+    "website": "https://huggingface.co/nvidia/NV-Reason-CT",
+    "code": "https://github.com/NVIDIA-Medtech/NV-Reason-CT",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2609.27511",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.27511",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-09-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 122,
+   "specs": {
+    "modality": "3D CT + text",
+    "baseModel": "Qwen3.5-4B",
+    "params": "~5B",
+    "stars": 122,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "genbio-pathfm",
+   "slug": "genbio-pathfm",
+   "name": "GenBio-PathFM",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "1.1B-parameter open-weight histopathology foundation model trained only on public data.",
+   "tags": [
+    "pathology",
+    "foundation-model",
+    "open-weights"
+   ],
+   "license": "GenBio AI Community License",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "GenBio AI Community License",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/genbio-pathfm/",
+    "markdown": "https://toolome.bio/tools/genbio-pathfm.md",
+    "json": "https://toolome.bio/api/tools/genbio-pathfm.json",
+    "website": "https://huggingface.co/genbio-ai/genbio-pathfm",
+    "code": "https://github.com/genbio-ai/genbio-pathfm",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-03-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 41,
+   "specs": {
+    "modality": "H&E histopathology",
+    "stars": 41,
+    "starsChecked": "2026-10-16",
+    "dims": "2D (whole-slide image tiles)",
+    "segType": "N/A (feature-extraction foundation model)"
+   }
+  },
+  {
+   "id": "atlas-2",
+   "slug": "atlas-2",
+   "name": "Atlas 2",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Pathology foundation model family built for clinical deployment (Aignostics and collaborators).",
+   "tags": [
+    "pathology",
+    "foundation-model",
+    "clinical"
+   ],
+   "license": "Proprietary (weights not released; arXiv report only)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "weights not released; arXiv report only",
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/atlas-2/",
+    "markdown": "https://toolome.bio/tools/atlas-2.md",
+    "json": "https://toolome.bio/api/tools/atlas-2.json",
+    "website": "https://arxiv.org/abs/2601.05148",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2601.05148",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2601.05148",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-01-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "dims": "2D (H&E tiles at 5x–40x)",
+    "modality": "H&E histopathology (5.5M WSIs)",
+    "segType": "N/A (tile-level foundation model)"
+   }
+  },
+  {
+   "id": "gigatime",
+   "slug": "gigatime",
+   "name": "GigaTIME",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [
+    "spatial"
+   ],
+   "description": "Microsoft and Providence model that turns routine H&E slides into virtual multiplex immunofluorescence maps of 21 proteins.",
+   "tags": [
+    "pathology",
+    "virtual-staining",
+    "tumor-microenvironment"
+   ],
+   "license": "Apache-2.0 (weights Apache-2.0; model card: any deployed use out of scope)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "weights Apache-2.0",
+   "licenseNote": "weights Apache-2.0; model card: any deployed use out of scope",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gigatime/",
+    "markdown": "https://toolome.bio/tools/gigatime.md",
+    "json": "https://toolome.bio/api/tools/gigatime.json",
+    "website": "https://github.com/prov-gigatime/GigaTIME",
+    "code": "https://github.com/prov-gigatime/GigaTIME",
+    "licenseSource": "https://github.com/prov-gigatime/GigaTIME#readme",
+    "paper": "https://doi.org/10.1016/j.cell.2025.11.016",
+    "paperDoi": "https://doi.org/10.1016/j.cell.2025.11.016"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1016/j.cell.2025.11.016",
+    "doi": "10.1016/j.cell.2025.11.016",
+    "venue": "Cell",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-12-09",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 413,
+   "specs": {
+    "dims": "2D tiles (256×256)",
+    "modality": "H&E → virtual mIF",
+    "segType": "Pixel-level protein maps (21 channels)",
+    "stars": 413,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "yeastsam",
+   "slug": "yeastsam",
+   "name": "YeastSAM",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "SAM-based budding-yeast segmentation that keeps mother-bud pairs together; Molecular Biology of the Cell reports more than three-fold higher accuracy on dividing cells, with a GUI and custom µSAM weights.",
+   "tags": [
+    "cell-segmentation",
+    "yeast",
+    "sam",
+    "microscopy"
+   ],
+   "license": "MIT (Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.",
+   "licenseNote": "Release 1.0.1 weights have no separate license statement and are treated as covered by the repository MIT license. src/COPYRIGHT is unchanged.",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/yeastsam/",
+    "markdown": "https://toolome.bio/tools/yeastsam.md",
+    "json": "https://toolome.bio/api/tools/yeastsam.json",
+    "website": "https://github.com/YonghaoZhao722/YeastSAM",
+    "code": "https://github.com/YonghaoZhao722/YeastSAM",
+    "licenseSource": "https://raw.githubusercontent.com/YonghaoZhao722/YeastSAM/main/LICENSE",
+    "paper": "https://doi.org/10.1091/mbc.E25-09-0454",
+    "paperDoi": "https://doi.org/10.1091/mbc.E25-09-0454"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1091/mbc.E25-09-0454",
+    "doi": "10.1091/mbc.E25-09-0454",
+    "venue": "Molecular Biology of the Cell",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-21",
+    "lastChecked": "2026-11-21",
+    "released": null,
+    "firstReleased": "2025-09-10",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 12,
+   "specs": {
+    "dims": "2D (napari Annotator 2D and Image Series Annotator)",
+    "modality": "DIC microscopy of budding yeast, with optional smFISH image alignment",
+    "segType": "Instance segmentation of mother-bud pairs, plus CNN/U-Net mother-bud separation",
+    "interface": "Python >=3.9 conda package and yeastsam GUI (napari, Mask2Outline, Mask Editor). Custom weights: vit_b_yeast.pt is inside GitHub Release 1.0.1 fixed_cell.zip (livecell.pt in fixed_live_cell.pt.zip; Separation.pth and classification.pth in Mother-bud.Separation.zip), and can be loaded in napari, BAND, CLI, and QuPath",
+    "weights": "GitHub Release 1.0.1 (2026-03-12): vit_b_yeast.pt in fixed_cell.zip; livecell.pt in fixed_live_cell.pt.zip; Separation.pth and classification.pth in Mother-bud.Separation.zip. Docs tell users to set Custom Weights Path to vit_b_yeast.pt",
+    "performance": "More than three-fold higher accuracy on dividing cells than existing methods (MBoC abstract)",
+    "access": "Code on GitHub; documentation at https://yeastsamdoc.readthedocs.io/en/latest/; training images and masks cited at Zenodo 10.5281/zenodo.17204942",
+    "stars": 12,
+    "starsChecked": "2026-11-21"
+   }
+  },
+  {
+   "id": "medsam2",
+   "slug": "medsam2",
+   "name": "MedSAM2",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Promptable segmentation for 3D medical images and videos, built on SAM 2.",
+   "tags": [
+    "segmentation",
+    "3d",
+    "video"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/medsam2/",
+    "markdown": "https://toolome.bio/tools/medsam2.md",
+    "json": "https://toolome.bio/api/tools/medsam2.json",
+    "website": "https://github.com/bowang-lab/MedSAM2",
+    "code": "https://github.com/bowang-lab/MedSAM2",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2504.03600",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2504.03600",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-04-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 729,
+   "specs": {
+    "stars": 729,
+    "modality": "3D medical images + video",
+    "baseModel": "SAM 2",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "virtues",
+   "slug": "virtues",
+   "name": "VirTues",
+   "category": "spatial",
+   "categoryName": "Spatial omics",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Bunne lab's spatial proteomics foundation model for multiplexed tissue imaging, from molecules to cells to tissue, for diagnostics and case retrieval.",
+   "tags": [
+    "spatial-proteomics",
+    "foundation-model",
+    "multiplexed-imaging"
+   ],
+   "license": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+   "licenseSpdx": null,
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": null,
+   "licenseWeights": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights)",
+   "licenseNote": "MIT (virtues-sp31 weights); CC BY-NC 4.0 (virtues-sp32 weights); no repo license file",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/virtues/",
+    "markdown": "https://toolome.bio/tools/virtues.md",
+    "json": "https://toolome.bio/api/tools/virtues.json",
+    "website": "https://github.com/bunnelab/virtues",
+    "code": "https://github.com/bunnelab/virtues",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-026-10884-y",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-026-10884-y",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-01-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 160,
+   "specs": {
+    "platforms": "Multiplexed imaging (IMC, CODEX and others)",
+    "resolution": "Subcellular to tissue",
+    "tasks": "Cell/niche embedding, diagnosis, case retrieval",
+    "stars": 160,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "titan",
+   "slug": "titan",
+   "name": "TITAN",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [
+    "clinical"
+   ],
+   "description": "Multimodal whole-slide pathology foundation model pretrained on 335,645 WSIs with vision–language alignment.",
+   "tags": [
+    "pathology",
+    "foundation-model",
+    "vision-language"
+   ],
+   "license": "CC-BY-NC-ND-4.0 (weights)",
+   "licenseSpdx": "CC-BY-NC-ND-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": "CC-BY-NC-ND-4.0 (weights)",
+   "licenseNote": "weights",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/titan/",
+    "markdown": "https://toolome.bio/tools/titan.md",
+    "json": "https://toolome.bio/api/tools/titan.json",
+    "website": "https://huggingface.co/MahmoodLab/TITAN",
+    "code": "https://github.com/mahmoodlab/TITAN",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41591-025-03982-3",
+    "paperDoi": "https://doi.org/10.1038/s41591-025-03982-3"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41591-025-03982-3",
+    "doi": "10.1038/s41591-025-03982-3",
+    "venue": "Nature Medicine",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-11-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 373,
+   "specs": {
+    "stars": 373,
+    "modality": "H&E whole-slide images + text",
+    "starsChecked": "2026-10-16",
+    "dims": "2D (whole-slide images)",
+    "segType": "N/A (slide-level embedding model)"
+   }
+  },
+  {
+   "id": "biomedparse",
+   "slug": "biomedparse",
+   "name": "BiomedParse",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Foundation model for joint segmentation, detection and recognition across nine biomedical imaging modalities.",
+   "tags": [
+    "segmentation",
+    "foundation-model",
+    "multimodal"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biomedparse/",
+    "markdown": "https://toolome.bio/tools/biomedparse.md",
+    "json": "https://toolome.bio/api/tools/biomedparse.json",
+    "website": "https://github.com/microsoft/BiomedParse",
+    "code": "https://github.com/microsoft/BiomedParse",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-024-02499-w",
+    "paperDoi": "https://doi.org/10.1038/s41592-024-02499-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-024-02499-w",
+    "doi": "10.1038/s41592-024-02499-w",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-11-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 709,
+   "specs": {
+    "dims": "2D, 3D",
+    "modality": "Nine biomedical imaging modalities",
+    "segType": "Segmentation, detection, recognition",
+    "stars": 709,
+    "interface": "Package, Docker, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "merlin",
+   "slug": "merlin",
+   "name": "Merlin",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Stanford's 3D vision-language model for abdominal CT, pretrained on scans, EHR codes and radiology reports for classification, retrieval and report generation.",
+   "tags": [
+    "ct",
+    "vision-language",
+    "radiology"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/merlin/",
+    "markdown": "https://toolome.bio/tools/merlin.md",
+    "json": "https://toolome.bio/api/tools/merlin.json",
+    "website": "https://github.com/StanfordMIMI/Merlin",
+    "code": "https://github.com/StanfordMIMI/Merlin",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41586-026-10181-8",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-026-10181-8",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-06-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 490,
+   "specs": {
+    "modality": "3D CT + EHR + reports",
+    "stars": 490,
+    "starsChecked": "2026-10-16",
+    "baseModel": "I3D ResNet image encoder + Clinical-Longformer text encoder"
+   }
+  },
+  {
+   "id": "prov-gigapath",
+   "slug": "prov-gigapath",
+   "name": "Prov-GigaPath",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Whole-slide digital pathology foundation model.",
+   "tags": [
+    "pathology",
+    "foundation-model"
+   ],
+   "license": "Apache-2.0 (weights Apache-2.0; model card: any deployed use out of scope)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "weights Apache-2.0",
+   "licenseNote": "weights Apache-2.0; model card: any deployed use out of scope",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/prov-gigapath/",
+    "markdown": "https://toolome.bio/tools/prov-gigapath.md",
+    "json": "https://toolome.bio/api/tools/prov-gigapath.json",
+    "website": "https://github.com/prov-gigapath/prov-gigapath",
+    "code": "https://github.com/prov-gigapath/prov-gigapath",
+    "licenseSource": "https://github.com/prov-gigapath/prov-gigapath#readme",
+    "paper": "https://www.nature.com/articles/s41586-024-07441-w",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41586-024-07441-w",
+    "doi": null,
+    "venue": "Nature",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-05-22",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 641,
+   "specs": {
+    "modality": "Whole-slide pathology",
+    "stars": 641,
+    "interface": "Package",
+    "dims": "2D whole-slide (1.3B 256×256 tiles, 171k slides)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "chief",
+   "slug": "chief",
+   "name": "CHIEF",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Pathology foundation model for cancer detection, tumor-origin and molecular-profile prediction and prognosis from whole slides.",
+   "tags": [
+    "pathology",
+    "foundation-model",
+    "cancer"
+   ],
+   "license": "AGPL-3.0 (README: available for non-commercial academic purposes)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": "README: available for non-commercial academic purposes",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chief/",
+    "markdown": "https://toolome.bio/tools/chief.md",
+    "json": "https://toolome.bio/api/tools/chief.json",
+    "website": "https://github.com/hms-dbmi/CHIEF",
+    "code": "https://github.com/hms-dbmi/CHIEF",
+    "licenseSource": "https://github.com/hms-dbmi/CHIEF#readme",
+    "paper": "https://doi.org/10.1038/s41586-024-07894-z",
+    "paperDoi": "https://doi.org/10.1038/s41586-024-07894-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41586-024-07894-z",
+    "doi": "10.1038/s41586-024-07894-z",
+    "venue": "Nature",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2024-05-16",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 719,
+   "specs": {
+    "stars": 719,
+    "modality": "H&E whole-slide images",
+    "starsChecked": "2026-10-16",
+    "dims": "2D (whole-slide images)",
+    "segType": "N/A (diagnosis/prognosis foundation model)"
+   }
+  },
+  {
+   "id": "conch",
+   "slug": "conch",
+   "name": "CONCH",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [
+    "clinical"
+   ],
+   "description": "Vision-language foundation model for histopathology.",
+   "tags": [
+    "pathology",
+    "vlm"
+   ],
+   "license": "CC-BY-NC-ND-4.0",
+   "licenseSpdx": "CC-BY-NC-ND-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-ND-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/conch/",
+    "markdown": "https://toolome.bio/tools/conch.md",
+    "json": "https://toolome.bio/api/tools/conch.json",
+    "website": "https://github.com/mahmoodlab/CONCH",
+    "code": "https://github.com/mahmoodlab/CONCH",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41591-024-02856-4",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41591-024-02856-4",
+    "doi": null,
+    "venue": "Nature Medicine",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 537,
+   "specs": {
+    "modality": "Histopathology images + text (1.17M image-caption pairs)",
+    "stars": 537,
+    "interface": "Package",
+    "dims": "2D",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "uni",
+   "slug": "uni",
+   "name": "UNI",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "General-purpose self-supervised foundation model for computational pathology.",
+   "tags": [
+    "pathology",
+    "foundation-model"
+   ],
+   "license": "CC-BY-NC-ND-4.0",
+   "licenseSpdx": "CC-BY-NC-ND-4.0",
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": "CC-BY-NC-ND-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/uni/",
+    "markdown": "https://toolome.bio/tools/uni.md",
+    "json": "https://toolome.bio/api/tools/uni.json",
+    "website": "https://github.com/mahmoodlab/UNI",
+    "code": "https://github.com/mahmoodlab/UNI",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41591-024-02857-3",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41591-024-02857-3",
+    "doi": null,
+    "venue": "Nature Medicine",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-03-19",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 789,
+   "specs": {
+    "modality": "H&E (UNI: 100M+ images, 100k+ WSIs, 20 tissues); UNI 2 adds IHC",
+    "stars": 789,
+    "interface": "Package",
+    "dims": "2D tiles from WSIs",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellsam",
+   "slug": "cellsam",
+   "name": "CellSAM",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Foundation model for cell segmentation across imaging modalities, pairing a cell-detection prompter with SAM.",
+   "tags": [
+    "segmentation",
+    "foundation-model",
+    "sam"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellsam/",
+    "markdown": "https://toolome.bio/tools/cellsam.md",
+    "json": "https://toolome.bio/api/tools/cellsam.json",
+    "website": "https://cellsam.deepcell.org/",
+    "code": "https://github.com/vanvalenlab/cellSAM",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-025-02879-w",
+    "paperDoi": "https://doi.org/10.1038/s41592-025-02879-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-025-02879-w",
+    "doi": "10.1038/s41592-025-02879-w",
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-11-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 220,
+   "specs": {
+    "stars": 220,
+    "segType": "Cell segmentation",
+    "modality": "Multiple microscopy modalities",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "micro-sam",
+   "slug": "micro-sam",
+   "name": "micro-sam",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Segment Anything fine-tuned for light and electron microscopy, with interactive napari annotation tools.",
+   "tags": [
+    "segmentation",
+    "sam"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/micro-sam/",
+    "markdown": "https://toolome.bio/tools/micro-sam.md",
+    "json": "https://toolome.bio/api/tools/micro-sam.json",
+    "website": "https://github.com/computational-cell-analytics/micro-sam",
+    "code": "https://github.com/computational-cell-analytics/micro-sam",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41592-024-02580-4",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-024-02580-4",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-05-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 738,
+   "specs": {
+    "dims": "2D, 3D",
+    "modality": "Microscopy",
+    "segType": "Interactive + automatic, tracking",
+    "stars": 738,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "medsam",
+   "slug": "medsam",
+   "name": "MedSAM",
+   "category": "clinical",
+   "categoryName": "Clinical & biomedical LLMs",
+   "alsoIn": [
+    "imaging"
+   ],
+   "description": "Segment Anything adapted to medical images: promptable segmentation across CT, MRI, ultrasound, endoscopy and more.",
+   "tags": [
+    "segmentation",
+    "foundation-model",
+    "medical-imaging"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/medsam/",
+    "markdown": "https://toolome.bio/tools/medsam.md",
+    "json": "https://toolome.bio/api/tools/medsam.json",
+    "website": "https://github.com/bowang-lab/MedSAM",
+    "code": "https://github.com/bowang-lab/MedSAM",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-024-44824-z",
+    "paperDoi": "https://doi.org/10.1038/s41467-024-44824-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-44824-z",
+    "doi": "10.1038/s41467-024-44824-z",
+    "venue": "Nature Communications",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-04-24",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 4416,
+   "specs": {
+    "stars": 4416,
+    "modality": "Medical images (multi-modality)",
+    "baseModel": "Segment Anything (SAM)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellpose",
+   "slug": "cellpose",
+   "name": "Cellpose",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Generalist deep learning model for cellular segmentation.",
+   "tags": [
+    "segmentation"
+   ],
+   "license": "BSD-3-Clause (code; pretrained-model weights terms unclear)",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": "pretrained-model weights terms unclear",
+   "licenseNote": "code; pretrained-model weights terms unclear",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellpose/",
+    "markdown": "https://toolome.bio/tools/cellpose.md",
+    "json": "https://toolome.bio/api/tools/cellpose.json",
+    "website": "https://cellpose.org",
+    "code": "https://github.com/MouseLand/cellpose",
+    "licenseSource": "https://github.com/MouseLand/cellpose#readme",
+    "paper": "https://www.nature.com/articles/s41592-020-01018-x",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41592-020-01018-x",
+    "doi": null,
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-02-03",
+    "lastModified": "2026-10-22"
+   },
+   "archived": false,
+   "githubStars": 2402,
+   "specs": {
+    "dims": "2D, 3D",
+    "modality": "Microscopy",
+    "segType": "Cell / nucleus instance",
+    "stars": 2402,
+    "interface": "Package, Colab",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "napari",
+   "slug": "napari",
+   "name": "napari",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Fast, interactive multi-dimensional image viewer for Python.",
+   "tags": [
+    "viewer",
+    "python"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/napari/",
+    "markdown": "https://toolome.bio/tools/napari.md",
+    "json": "https://toolome.bio/api/tools/napari.json",
+    "website": "https://napari.org",
+    "code": "https://github.com/napari/napari",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-11-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2781,
+   "specs": {
+    "dims": "n-D (2D/3D)",
+    "modality": "Microscopy viewer",
+    "stars": 2781,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "stardist",
+   "slug": "stardist",
+   "name": "StarDist",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Star-convex object detection for nuclei segmentation.",
+   "tags": [
+    "segmentation",
+    "nuclei"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/stardist/",
+    "markdown": "https://toolome.bio/tools/stardist.md",
+    "json": "https://toolome.bio/api/tools/stardist.json",
+    "website": "https://github.com/stardist/stardist",
+    "code": "https://github.com/stardist/stardist",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/1806.03535",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/1806.03535",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2018
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-06-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1284,
+   "specs": {
+    "dims": "2D, 3D",
+    "modality": "Microscopy, histopathology",
+    "segType": "Nucleus instance (star-convex)",
+    "stars": 1284,
+    "interface": "Package",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepcell-tf",
+   "slug": "deepcell-tf",
+   "name": "DeepCell",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Van Valen lab deep learning library for cell segmentation (Mesmer) and tracking in 2D/3D biological images.",
+   "tags": [
+    "deep-learning",
+    "tensorflow",
+    "instance-segmentation"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepcell-tf/",
+    "markdown": "https://toolome.bio/tools/deepcell-tf.md",
+    "json": "https://toolome.bio/api/tools/deepcell-tf.json",
+    "website": "https://deepcell.readthedocs.io",
+    "code": "https://github.com/vanvalenlab/deepcell-tf",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-021-01094-0",
+    "paperDoi": "https://doi.org/10.1038/s41587-021-01094-0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-021-01094-0",
+    "doi": "10.1038/s41587-021-01094-0",
+    "venue": "Nature Biotechnology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-05-16",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 481,
+   "specs": {
+    "dims": "2D, 3D, 2D time-lapse",
+    "modality": "Multiplexed tissue, live-cell fluorescence",
+    "segType": "Whole-cell and nuclear instance segmentation, tracking",
+    "stars": 481,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "qupath",
+   "slug": "qupath",
+   "name": "QuPath",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Open-source software for digital pathology and whole slide image analysis.",
+   "tags": [
+    "pathology",
+    "wsi"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/qupath/",
+    "markdown": "https://toolome.bio/tools/qupath.md",
+    "json": "https://toolome.bio/api/tools/qupath.json",
+    "website": "https://qupath.github.io",
+    "code": "https://github.com/qupath/qupath",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41598-017-17204-5",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41598-017-17204-5",
+    "doi": null,
+    "venue": "Scientific Reports",
+    "year": 2017
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2016-10-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1464,
+   "specs": {
+    "modality": "Whole-slide, brightfield, fluorescence",
+    "segType": "Cell",
+    "stars": 1464,
+    "dims": "2D (whole-slide images)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "cellprofiler",
+   "slug": "cellprofiler",
+   "name": "CellProfiler",
+   "category": "imaging",
+   "categoryName": "Imaging & pathology",
+   "alsoIn": [],
+   "description": "Image analysis software for high-throughput cell phenotyping.",
+   "tags": [
+    "high-content"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellprofiler/",
+    "markdown": "https://toolome.bio/tools/cellprofiler.md",
+    "json": "https://toolome.bio/api/tools/cellprofiler.json",
+    "website": "https://cellprofiler.org",
+    "code": "https://github.com/CellProfiler/CellProfiler",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1186/gb-2006-7-10-r100",
+    "paperDoi": "https://doi.org/10.1186/gb-2006-7-10-r100"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1186/gb-2006-7-10-r100",
+    "doi": "10.1186/gb-2006-7-10-r100",
+    "venue": "Genome Biology",
+    "year": 2006
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2006-10-31",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1137,
+   "specs": {
+    "stars": 1137,
+    "segType": "Pipeline modules (object identification + measurement)",
+    "modality": "Microscopy (high-throughput)",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

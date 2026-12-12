@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "stack",
+  "slug": "stack",
+  "name": "Stack",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Arc Institute model trained on 149M human cells using tabular attention for in-context learning; used to generate the Perturb Sapiens atlas (28 tissues, 201 perturbations).",
+  "tags": [
+   "foundation-model",
+   "in-context-learning",
+   "perturbation"
+  ],
+  "license": "CC-BY-NC-SA-4.0 (code); Arc non-commercial (model)",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-SA-4.0",
+  "licenseWeights": "Arc non-commercial (model)",
+  "licenseNote": "CC-BY-NC-SA-4.0 (code); Arc non-commercial (model)",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/stack/",
+   "markdown": "https://toolome.bio/tools/stack.md",
+   "json": "https://toolome.bio/api/tools/stack.json",
+   "website": "https://arcinstitute.org/news/foundation-model-stack",
+   "code": "https://github.com/ArcInstitute/stack",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.64898/2026.01.09.698608",
+   "paperDoi": "https://doi.org/10.64898/2026.01.09.698608"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.01.09.698608",
+   "doi": "10.64898/2026.01.09.698608",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2026-01-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 167,
+  "specs": {
+   "corpus": "149M human cells",
+   "architecture": "Tabular-attention transformer",
+   "tasks": "Zero-shot embedding, in-context perturbation prediction",
+   "stars": 167,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

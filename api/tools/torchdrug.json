@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "torchdrug",
+  "slug": "torchdrug",
+  "name": "TorchDrug",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "PyTorch platform for drug discovery machine learning: property prediction, generation and retrosynthesis.",
+  "tags": [
+   "pytorch",
+   "graph"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/torchdrug/",
+   "markdown": "https://toolome.bio/tools/torchdrug.md",
+   "json": "https://toolome.bio/api/tools/torchdrug.json",
+   "website": "https://torchdrug.ai",
+   "code": "https://github.com/DeepGraphLearning/torchdrug",
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2202.08320",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2202.08320",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-10-23",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1589,
+  "specs": {
+   "stars": 1589,
+   "interface": "Package, Colab",
+   "task": "Property prediction, molecule design, retrosynthesis, KG reasoning",
+   "representation": "Molecular graphs",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

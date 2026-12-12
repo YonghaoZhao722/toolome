@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "crispor",
+  "slug": "crispor",
+  "name": "CRISPOR",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "Web tool for CRISPR guide selection with on-target efficiency and off-target scoring for 500+ genomes.",
+  "tags": [
+   "guide-design",
+   "off-target",
+   "web"
+  ],
+  "license": "code non-commercial; website at no cost",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "code non-commercial; website at no cost",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/crispor/",
+   "markdown": "https://toolome.bio/tools/crispor.md",
+   "json": "https://toolome.bio/api/tools/crispor.json",
+   "website": "https://crispor.gi.ucsc.edu",
+   "code": "https://github.com/maximilianh/crisporWebsite",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1093/nar/gky354",
+   "paperDoi": "https://doi.org/10.1093/nar/gky354"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1093/nar/gky354",
+   "doi": "10.1093/nar/gky354",
+   "venue": "Nucleic Acids Research",
+   "year": 2018
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2016-06-02",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 91,
+  "specs": {
+   "stars": 91,
+   "interface": "Docker, Web",
+   "system": "CRISPR-Cas9",
+   "task": "Guide design: off-target + on-target scoring, primers, cloning",
+   "organism": "Many genomes (No-genome mode available)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

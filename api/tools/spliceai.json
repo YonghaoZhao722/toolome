@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "spliceai",
+  "slug": "spliceai",
+  "name": "SpliceAI",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Deep learning prediction of splicing effects from pre-mRNA sequence (repo archived).",
+  "tags": [
+   "splicing",
+   "variant"
+  ],
+  "license": "PolyForm-Strict-1.0",
+  "licenseSpdx": "PolyForm-Strict-1.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "PolyForm-Strict-1.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/spliceai/",
+   "markdown": "https://toolome.bio/tools/spliceai.md",
+   "json": "https://toolome.bio/api/tools/spliceai.json",
+   "website": "https://github.com/Illumina/SpliceAI",
+   "code": "https://github.com/Illumina/SpliceAI",
+   "licenseSource": null,
+   "paper": "https://www.cell.com/cell/fulltext/S0092-8674(18)31629-5",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.cell.com/cell/fulltext/S0092-8674(18)31629-5",
+   "doi": null,
+   "venue": "Cell",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2019-01-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": true,
+  "githubStars": 506,
+  "specs": {
+   "tasks": "Splice variant effects (VCF annotation)",
+   "stars": 506,
+   "interface": "Package",
+   "context": "10,000 nt flanking context",
+   "resolution": "Per nucleotide",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

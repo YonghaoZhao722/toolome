@@ -1,0 +1,55 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "casp",
+  "slug": "casp",
+  "name": "CASP",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Critical Assessment of protein Structure Prediction community experiment.",
+  "tags": [
+   "benchmark",
+   "structure"
+  ],
+  "license": "Open",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Open",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/casp/",
+   "markdown": "https://toolome.bio/tools/casp.md",
+   "json": "https://toolome.bio/api/tools/casp.json",
+   "website": "https://predictioncenter.org",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {}
+ }
+}

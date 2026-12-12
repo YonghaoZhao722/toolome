@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "glue",
+  "slug": "glue",
+  "name": "GLUE",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Graph-linked variational autoencoders that integrate unpaired single-cell multi-omics data and infer regulatory interactions.",
+  "tags": [
+   "bioinformatics",
+   "deep-learning",
+   "single-cell"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/glue/",
+   "markdown": "https://toolome.bio/tools/glue.md",
+   "json": "https://toolome.bio/api/tools/glue.json",
+   "website": "https://github.com/gao-lab/GLUE",
+   "code": "https://github.com/gao-lab/GLUE",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-022-01284-4",
+   "paperDoi": "https://doi.org/10.1038/s41587-022-01284-4"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-022-01284-4",
+   "doi": "10.1038/s41587-022-01284-4",
+   "venue": "Nature Biotechnology",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2021-08-22",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 482,
+  "specs": {
+   "corpus": "Per-dataset training",
+   "architecture": "Graph-guided VAEs with adversarial alignment",
+   "tasks": "Multi-omics integration, regulatory inference",
+   "species": "Human, mouse",
+   "stars": 482,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

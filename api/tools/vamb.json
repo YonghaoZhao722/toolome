@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "vamb",
+  "slug": "vamb",
+  "name": "VAMB",
+  "category": "microbiome",
+  "categoryName": "Microbiome & metagenomics",
+  "alsoIn": [],
+  "description": "Variational autoencoder for metagenomic binning.",
+  "tags": [
+   "binning",
+   "vae",
+   "mags"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/vamb/",
+   "markdown": "https://toolome.bio/tools/vamb.md",
+   "json": "https://toolome.bio/api/tools/vamb.json",
+   "website": "https://github.com/RasmussenLab/vamb",
+   "code": "https://github.com/RasmussenLab/vamb",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41587-020-00777-4",
+   "paperDoi": "https://doi.org/10.1038/s41587-020-00777-4"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41587-020-00777-4",
+   "doi": "10.1038/s41587-020-00777-4",
+   "venue": "Nature Biotechnology",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-12-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 334,
+  "specs": {
+   "stars": 334,
+   "input": "Contigs (k-mer + abundance)",
+   "task": "Metagenomic binning (VAE)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

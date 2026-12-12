@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "biomni-lab",
+  "slug": "biomni-lab",
+  "name": "Biomni Lab",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Phylo's 'integrated biology environment': a workspace where biologists orchestrate AI agents across 300+ databases, tools and software (preview).",
+  "tags": [
+   "agent-workspace",
+   "biomedical-research"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/biomni-lab/",
+   "markdown": "https://toolome.bio/tools/biomni-lab.md",
+   "json": "https://toolome.bio/api/tools/biomni-lab.json",
+   "website": "https://phylo.bio/announcement",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-02-03",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "actions": "Drug candidate optimization, lab robotics control, experiment design",
+   "wetlab": "Yes (commands lab robotics)"
+  }
+ }
+}

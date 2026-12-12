@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "qupath",
+  "slug": "qupath",
+  "name": "QuPath",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Open-source software for digital pathology and whole slide image analysis.",
+  "tags": [
+   "pathology",
+   "wsi"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/qupath/",
+   "markdown": "https://toolome.bio/tools/qupath.md",
+   "json": "https://toolome.bio/api/tools/qupath.json",
+   "website": "https://qupath.github.io",
+   "code": "https://github.com/qupath/qupath",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41598-017-17204-5",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41598-017-17204-5",
+   "doi": null,
+   "venue": "Scientific Reports",
+   "year": 2017
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2016-10-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1464,
+  "specs": {
+   "modality": "Whole-slide, brightfield, fluorescence",
+   "segType": "Cell",
+   "stars": 1464,
+   "dims": "2D (whole-slide images)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

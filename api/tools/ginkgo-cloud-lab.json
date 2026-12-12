@@ -1,0 +1,56 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ginkgo-cloud-lab",
+  "slug": "ginkgo-cloud-lab",
+  "name": "Ginkgo Cloud Lab",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Browser-accessible autonomous biology lab on Ginkgo's automation infrastructure, with an AI agent that checks protocol feasibility and pricing.",
+  "tags": [
+   "autonomous-lab",
+   "cloud-lab"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ginkgo-cloud-lab/",
+   "markdown": "https://toolome.bio/tools/ginkgo-cloud-lab.md",
+   "json": "https://toolome.bio/api/tools/ginkgo-cloud-lab.json",
+   "website": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-launches-ginkgo-cloud-lab-powered-by-autonomous-lab-infrastructure-302700458.html",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-03-02",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "services": "Remote access to 70+ instruments: sample prep, liquid handling, analytical readouts, storage, incubation",
+   "ordering": "Web protocol submission (feasibility report + quote) via cloud.ginkgo.bio"
+  }
+ }
+}

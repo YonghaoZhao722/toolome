@@ -1,0 +1,57 @@
+# Toolome
+
+> Curated, hand-verified directory of AI tools for biology: 370 tools in 16 categories (single-cell, spatial omics, protein design, genomics, drug discovery, imaging, CRISPR and more). Each entry records the website, GitHub repository, paper (DOI where available), license with a commercial-use classification, pricing and last-checked date.
+
+How to use this site:
+
+- Every tool page, category page and the full list are available as plain HTML, Markdown and JSON; no JavaScript is needed.
+- The search box on the home page filters client-side only. To search, fetch /api/tools.json (or /llms-full.txt) and filter locally.
+- Tool pages: https://toolome.bio/tools/<slug>/ (Markdown: https://toolome.bio/tools/<slug>.md, JSON: https://toolome.bio/api/tools/<slug>.json). Slugs are stable.
+- License fields: `license` is the code license as published; `commercialUse` and `licenseClass` are Toolome's reading of whether commercial use is allowed. Check the linked license source for anything that matters legally.
+- Data version (latest data change): 2026-12-12.
+
+## Data endpoints
+
+- [All tools, JSON](https://toolome.bio/api/tools.json): full list with a stable schema (id, name, category, description, license, links, paper DOI, dates, specs)
+- [Categories, JSON](https://toolome.bio/api/categories.json): category ids, names and counts, with per-category JSON at https://toolome.bio/api/categories/<category>.json
+- [OpenAPI 3.1 description](https://toolome.bio/api/openapi.json): machine-readable description of the static JSON endpoints
+- [API and schema documentation](https://toolome.bio/api/): field reference and examples
+- [Full tool list, Markdown](https://toolome.bio/llms-full.txt): one line per tool with license, links, DOI and Toolome URL
+- [Sitemap](https://toolome.bio/sitemap.xml)
+
+## Categories
+
+Each category has an HTML page, a Markdown list and a JSON list.
+
+- [Single-cell & foundation models](https://toolome.bio/category/single-cell.md): 47 tools. Foundation models and toolkits for single-cell RNA-seq and multi-omics: cell annotation, integration, embeddings and perturbation prediction. (HTML: https://toolome.bio/category/single-cell/, JSON: https://toolome.bio/api/categories/single-cell.json)
+- [Spatial omics](https://toolome.bio/category/spatial.md): 29 tools. Tools for spatial transcriptomics and proteomics: deconvolution, domain detection, alignment, histology-to-expression prediction and spatial data frameworks. (HTML: https://toolome.bio/category/spatial/, JSON: https://toolome.bio/api/categories/spatial.json)
+- [Protein structure & design](https://toolome.bio/category/protein.md): 83 tools. Structure prediction, protein language models and generative protein/binder design. (HTML: https://toolome.bio/category/protein/, JSON: https://toolome.bio/api/categories/protein.json)
+- [Genomics & DNA models](https://toolome.bio/category/genomics.md): 39 tools. DNA language models, sequence-to-function models, variant calling and splicing prediction. (HTML: https://toolome.bio/category/genomics/, JSON: https://toolome.bio/api/categories/genomics.json)
+- [Drug discovery & molecules](https://toolome.bio/category/drug-discovery.md): 36 tools. Molecular property prediction, docking, generative chemistry and cheminformatics libraries. (HTML: https://toolome.bio/category/drug-discovery/, JSON: https://toolome.bio/api/categories/drug-discovery.json)
+- [Bio LLM agents & copilots](https://toolome.bio/category/agents.md): 36 tools. LLM agents and research copilots for biology and literature work. (HTML: https://toolome.bio/category/agents/, JSON: https://toolome.bio/api/categories/agents.json)
+- [Cloud labs & wet-lab services](https://toolome.bio/category/cloud-labs.md): 10 tools. Cloud labs, protein testing and wet-lab services you can order programmatically. (HTML: https://toolome.bio/category/cloud-labs/, JSON: https://toolome.bio/api/categories/cloud-labs.json)
+- [Imaging & pathology](https://toolome.bio/category/imaging.md): 25 tools. Cell segmentation, microscopy analysis and computational pathology models. (HTML: https://toolome.bio/category/imaging/, JSON: https://toolome.bio/api/categories/imaging.json)
+- [Datasets & benchmarks](https://toolome.bio/category/datasets.md): 34 tools. Reference datasets, atlases and benchmarks for AI in biology. (HTML: https://toolome.bio/category/datasets/, JSON: https://toolome.bio/api/categories/datasets.json)
+- [Sequencing & variant calling](https://toolome.bio/category/sequencing.md): 16 tools. Basecallers, long-read and short-read variant callers, polishing and modified-base detection. (HTML: https://toolome.bio/category/sequencing/, JSON: https://toolome.bio/api/categories/sequencing.json)
+- [Proteomics & metabolomics](https://toolome.bio/category/proteomics.md): 16 tools. Mass-spec proteomics and metabolomics: DIA search, spectrum and retention-time prediction, de novo peptide sequencing and metabolite annotation. (HTML: https://toolome.bio/category/proteomics/, JSON: https://toolome.bio/api/categories/proteomics.json)
+- [CRISPR & gene editing](https://toolome.bio/category/crispr.md): 10 tools. CRISPR guide and pegRNA design, editing-outcome analysis and AI-designed gene editors. (HTML: https://toolome.bio/category/crispr/, JSON: https://toolome.bio/api/categories/crispr.json)
+- [RNA structure & design](https://toolome.bio/category/rna.md): 17 tools. RNA secondary and 3D structure prediction, RNA foundation models and RNA design. (HTML: https://toolome.bio/category/rna/, JSON: https://toolome.bio/api/categories/rna.json)
+- [Microbiome & metagenomics](https://toolome.bio/category/microbiome.md): 15 tools. Metagenomic profiling, binning, MAG quality, taxonomy and virus/plasmid detection. (HTML: https://toolome.bio/category/microbiome/, JSON: https://toolome.bio/api/categories/microbiome.json)
+- [Clinical & biomedical LLMs](https://toolome.bio/category/clinical.md): 25 tools. Medical and biomedical language and vision-language models. (HTML: https://toolome.bio/category/clinical/, JSON: https://toolome.bio/api/categories/clinical.json)
+- [R&D & bioinformatics platforms](https://toolome.bio/category/platforms.md): 9 tools. Hosted R&D, computational-chemistry and bioinformatics workflow platforms that bundle many tools behind one interface. (HTML: https://toolome.bio/category/platforms/, JSON: https://toolome.bio/api/categories/platforms.json)
+
+## Agent tools
+
+- Browser agents: every page registers read-only WebMCP tools (search_tools, get_tool, list_categories, recent_tools) through document.modelContext when the browser supports it. Script: https://toolome.bio/webmcp.js
+- MCP clients (stdio): the toolome-mcp package on npm (https://www.npmjs.com/package/toolome-mcp) exposes the same four tools. Start it with `npx -y toolome-mcp`; client config: {"mcpServers":{"toolome":{"command":"npx","args":["-y","toolome-mcp"]}}}. Source: https://github.com/YonghaoZhao722/toolome/tree/main/mcp. Data source for both: https://toolome.bio/api/tools.json
+
+## Other pages
+
+- [Compare tools](https://toolome.bio/compare/): side-by-side spec comparison of tools in one category
+- [License guide](https://toolome.bio/licenses/): what the license classes mean
+- [About](https://toolome.bio/about/): scope and verification method
+- [Submit a tool](https://toolome.bio/submit/)
+
+## Optional
+
+- [Source repository](https://github.com/YonghaoZhao722/toolome): site code and data (src/data/tools.json)

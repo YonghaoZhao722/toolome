@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "deepprime",
+  "slug": "deepprime",
+  "name": "DeepPrime",
+  "category": "crispr",
+  "categoryName": "CRISPR & gene editing",
+  "alsoIn": [],
+  "description": "Deep-learning prediction of prime-editing efficiency across PE systems and cell types (Hyongbum Kim lab).",
+  "tags": [
+   "prime-editing",
+   "efficiency-prediction"
+  ],
+  "license": "NOASSERTION",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/deepprime/",
+   "markdown": "https://toolome.bio/tools/deepprime.md",
+   "json": "https://toolome.bio/api/tools/deepprime.json",
+   "website": "https://github.com/hkimlab/DeepPrime",
+   "code": "https://github.com/hkimlab/DeepPrime",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1016/j.cell.2023.03.034",
+   "paperDoi": "https://doi.org/10.1016/j.cell.2023.03.034"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1016/j.cell.2023.03.034",
+   "doi": "10.1016/j.cell.2023.03.034",
+   "venue": "Cell",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-04-28",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 15,
+  "specs": {
+   "stars": 15,
+   "system": "Prime editing (multiple PE systems)",
+   "task": "pegRNA efficiency prediction",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,1954 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "drug-discovery",
+  "name": "Drug discovery & molecules",
+  "description": "Molecular property prediction, docking, generative chemistry and cheminformatics libraries.",
+  "count": 36,
+  "links": {
+   "toolome": "https://toolome.bio/category/drug-discovery/",
+   "markdown": "https://toolome.bio/category/drug-discovery.md",
+   "json": "https://toolome.bio/api/categories/drug-discovery.json"
+  }
+ },
+ "count": 36,
+ "tools": [
+  {
+   "id": "latent-x3",
+   "slug": "latent-x3",
+   "name": "Latent-X3",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Latent Labs zero-shot antibody design model for membrane targets, specificity against close homologs, and bispecifics; 100% target-level hit rate on 24 antigens. Hosted platform, directed by the Latent-Y agent.",
+   "tags": [
+    "antibody-design",
+    "protein-design",
+    "zero-shot",
+    "bispecific",
+    "gpcr",
+    "generative-model"
+   ],
+   "license": "Proprietary (Hosted proprietary model on the Latent Labs Platform; access by application, non-commercial use subject to approval; commercial partnerships via Latent Labs; code and weights not released)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Hosted proprietary model on the Latent Labs Platform; access by application, non-commercial use subject to approval; commercial partnerships via Latent Labs; code and weights not released",
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/latent-x3/",
+    "markdown": "https://toolome.bio/tools/latent-x3.md",
+    "json": "https://toolome.bio/api/tools/latent-x3.json",
+    "website": "https://www.latentlabs.com/latent-x3/",
+    "code": null,
+    "licenseSource": "https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges",
+    "paper": "https://www.latentlabs.com/wp-content/uploads/2026/12/Latent-X3-Technical-Report.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.latentlabs.com/wp-content/uploads/2026/12/Latent-X3-Technical-Report.pdf",
+    "doi": null,
+    "venue": "Latent Labs technical report",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-11"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Zero-shot design of antibodies (VHH, Fab, IgG, bispecific constructs) against specified targets and functions",
+    "results": "100% target-level hit rate on 24 therapeutic antigens (median top affinity 5.21 nM); GPCR agonists/antagonists and Kv1.3 inhibitors; KRAS G12V pMHC-selective T-cell engagers; 40 bispecifics with dual-target engagement; 3 crystal/cryo-EM structures matching designs",
+    "access": "Latent Labs Platform (platform.latentlabs.com), by application; can be directed in natural language through the Latent-Y agent",
+    "weights": "No (proprietary, hosted)",
+    "modalities": "Antibody sequences and structures: VHH, Fab, IgG and bispecific formats; targets include membrane proteins (GPCRs, ion channels) and peptide-MHC"
+   }
+  },
+  {
+   "id": "simplefold2",
+   "slug": "simplefold2",
+   "name": "SimpleFold2",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Apple ML Research flow-matching co-folding model for proteins, DNA/RNA and ligands built only from standard transformer blocks: no pair representation, triangle updates, template stack or recycling, with protein language model (ESMC/E1) sequence embeddings. Runs with PyTorch on GPUs and natively with MLX on Apple silicon.",
+   "tags": [
+    "structure-prediction",
+    "co-folding",
+    "flow-matching",
+    "protein-ligand",
+    "mlx"
+   ],
+   "license": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "licenseSpdx": null,
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": null,
+   "licenseWeights": "released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "licenseNote": "code MIT (LICENSE); released model weights under the Apple Machine Learning Research Model license (LICENSE_MODEL): non-commercial research purposes only",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/simplefold2/",
+    "markdown": "https://toolome.bio/tools/simplefold2.md",
+    "json": "https://toolome.bio/api/tools/simplefold2.json",
+    "website": "https://github.com/apple-aiml-research/ml-simplefold",
+    "code": "https://github.com/apple-aiml-research/ml-simplefold",
+    "licenseSource": "https://github.com/apple-aiml-research/ml-simplefold#license",
+    "paper": "https://arxiv.org/abs/2612.08478",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.08478",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "released": "2026-12-05",
+    "firstReleased": "2026-12-05",
+    "lastModified": "2026-12-09"
+   },
+   "archived": false,
+   "githubStars": 1044,
+   "specs": {
+    "params": "155M, 411M, 856M and 3.3B structure models; 3.5B confidence model",
+    "architecture": "Flow-matching generator of standard transformer blocks (attention + MLP) on single-token representations; pretrained pLM embeddings (ESMC-6B, E1); AF3-style 200-step sampler; separate confidence head (pAE, pDE, pLDDT) with a pair representation",
+    "training": "PDB + OpenFold3 monomer distillation (also a PDB-only 3B model)",
+    "modalities": "Proteins (incl. modified residues), DNA, RNA, ligands (CCD or SMILES), covalent bonds",
+    "weights": "Yes (downloaded on first use from Apple CDN; Hugging Face listed as coming soon)",
+    "gpu": "NVIDIA GPU (PyTorch) or Apple silicon (MLX); 4,960-token complex in 42 s/sample on one H100 using 46 GB",
+    "interface": "Package, CLI (simplefold2 predict), OpenFold3 JSON or FASTA input, optional ColabFold MSA server",
+    "stars": 1044,
+    "starsChecked": "2026-12-09"
+   }
+  },
+  {
+   "id": "zo-1",
+   "slug": "zo-1",
+   "name": "Zo-1",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Zo Labs single-cell perturbation-response model with no pretraining: a 0.52M-parameter retrieval-and-rescaling operator fitted in closed form in seconds on a CPU. Predicts unseen genetic and chemical perturbations, cross-context transfer and zero-shot cell lines, with a reliability head that can decline queries.",
+   "tags": [
+    "perturbation",
+    "virtual-cell",
+    "retrieval",
+    "closed-form"
+   ],
+   "license": "Apache-2.0 (Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo)",
+   "licenseNote": "Apache-2.0 per the Hugging Face model card (code and weights in the same repo); access is gated with manual review; LICENSE file not readable without approved access",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/zo-1/",
+    "markdown": "https://toolome.bio/tools/zo-1.md",
+    "json": "https://toolome.bio/api/tools/zo-1.json",
+    "website": "https://huggingface.co/zolabs/zo1",
+    "code": null,
+    "licenseSource": "https://huggingface.co/zolabs/zo1",
+    "paper": "https://arxiv.org/abs/2612.04139",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2612.04139",
+    "doi": null,
+    "venue": "arXiv",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "released": "2026-12-02",
+    "firstReleased": "2026-12-02",
+    "lastModified": "2026-12-07"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "0.52M",
+    "architecture": "Kernel-weighted retrieval of measured responses to related perturbations plus a reduced-rank operator mapping them into the query context; recentred flow head for cell-level shape; count decoder; reliability head",
+    "training": "No pretraining corpus; operator fitted in closed form (about six seconds on a CPU) on each benchmark's measured perturbations (Replogle/Nadig, Systema: Adamson, Norman, K562, RPE1; Tahoe-100M)",
+    "tasks": "Unseen single-gene perturbations, cross-context genetic transfer, held-out drug-dose conditions, zero-shot cell lines",
+    "weights": "Yes (Hugging Face zolabs/zo1, safetensors per dataset and cell line; gated, manual review)",
+    "interface": "Python code in the Hugging Face repo (code/infer.py, code/train.py)",
+    "validation": "Systema benchmark (leads 14 of 16 columns), 86 of 92 paired cross-context comparisons vs a released foundation model, Tahoe-100M zero-shot split vs Arc State (0.756 vs 0.597 Pearson delta); computational benchmarks only"
+   }
+  },
+  {
+   "id": "cellgemma",
+   "slug": "cellgemma",
+   "name": "CellGemma",
+   "category": "single-cell",
+   "categoryName": "Single-cell & foundation models",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Google DeepMind open language model on the Gemma 4 E4B architecture (4.5B effective parameters) that predicts how human cells respond to small-molecule, CRISPR, cytokine and clinical perturbations; genes are single dedicated tokens and pretrained expression decoders turn the ranked gene output into expression changes. Used to prioritise drugs that raise surface GPNMB on thyroid cancer cells for GPNMB CAR T killing in cell-line experiments.",
+   "tags": [
+    "foundation-model",
+    "perturbation",
+    "virtual-cell",
+    "language-model",
+    "car-t"
+   ],
+   "license": "Apache-2.0 (Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog",
+   "licenseNote": "Apache 2.0 for the weights per the Hugging Face model card and the Google blog; research use only, not for clinical use per model card",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/cellgemma/",
+    "markdown": "https://toolome.bio/tools/cellgemma.md",
+    "json": "https://toolome.bio/api/tools/cellgemma.json",
+    "website": "https://huggingface.co/google/cellgemma-e4b",
+    "code": null,
+    "licenseSource": "https://huggingface.co/google/cellgemma-e4b",
+    "paper": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+    "doi": null,
+    "venue": "Preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2026-12-01",
+    "lastModified": "2026-12-01"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "params": "8B total with per-layer embeddings, 4.5B effective (7.73B BF16 tensors in the Hugging Face checkpoint)",
+    "architecture": "Gemma 4 E4B decoder-only LM, 42 layers, 16K context, 282K vocabulary extended with 19,881 human protein-coding gene tokens; two-stage with dataset-specific MLP ExpressionDecoders",
+    "training": "Pretrained on more than 564 million single-cell profiles (about 500B tokens), fine-tuned on 10 public perturbation datasets (15,905 perturbations, 235 cell lines, 20 tissue lineages)",
+    "input": "Text prompt: perturbation (drug name, SMILES and concentration, gene knockdown, cytokine or clinical treatment) plus the baseline cell as its top 1,000 expressed genes and a mean-shift prediction",
+    "output": "Ranked residual differentially expressed genes (+GENE / -GENE), converted to expression and log-fold-change by an ExpressionDecoder",
+    "weights": "Yes (google/cellgemma-e4b on Hugging Face, with pretrained decoders for Tahoe, L1000, EmeraldBay, SciPlex, Nadig/Replogle, VCC, Norman, Parse, Dong and TISCH)",
+    "interface": "Hugging Face Transformers (AutoModelForCausalLM, bfloat16), Google Colab, Hugging Face Space demo, Google AI Studio app",
+    "validation": "32 held-out settings across 10 datasets; only broad-coverage method to beat the population-mean baseline; prospective lab test in GPNMB-low/negative thyroid carcinoma lines (B-CPAP, IHH-4, TPC-1) with two donors' GPNMB CAR T cells; limitations: research only, predictions need lab validation"
+   }
+  },
+  {
+   "id": "opendde",
+   "slug": "opendde",
+   "name": "OpenDDE",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "All-atom biomolecular co-folding foundation model for structure prediction, constraint-conditioned co-folding and de novo binder design in drug discovery; OpenDDE 2.0.0 (Dec 2026) adds 1B-parameter v2 checkpoints (general-purpose and design-optimized), native distance-constraint conditioning, masked backbone design, single-GPU fine-tuning and optional OpenDDE-Kernel GPU kernels.",
+   "tags": [
+    "co-folding",
+    "all-atom",
+    "antibody"
+   ],
+   "license": "Apache-2.0 (Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+   "licenseNote": "Code, tooling, docs and v1 weights (opendde.pt, opendde_abag.pt) Apache-2.0; v2 weights (opendde_v2.pt, opendde_v2_co.pt) and derivatives under the OpenDDE-v2 Community License: no fee for research and internal drug discovery/commercialization, but external model services (hosted APIs, public inference sites, commissioned modeling) need a written agreement with Aureka, plus attribution obligations",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/opendde/",
+    "markdown": "https://toolome.bio/tools/opendde.md",
+    "json": "https://toolome.bio/api/tools/opendde.json",
+    "website": "https://github.com/aurekaresearch/OpenDDE",
+    "code": "https://github.com/aurekaresearch/OpenDDE",
+    "licenseSource": "https://github.com/aurekaresearch/OpenDDE/blob/main/LICENSE-OpenDDE-v2.md",
+    "paper": "https://arxiv.org/abs/2607.03787",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2607.03787",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-01",
+    "released": "2026-12-01",
+    "firstReleased": "2026-07-03",
+    "lastModified": "2026-12-02"
+   },
+   "archived": false,
+   "githubStars": 570,
+   "specs": {
+    "task": "All-atom co-folding: structure prediction, constraint-conditioned co-folding, de novo binder and backbone design",
+    "params": "1,021M (opendde_v2; c_s = c_z = 512)",
+    "checkpoints": "opendde_v2.pt (general-purpose), opendde_v2_co.pt (design-optimized); v1 opendde.pt and opendde_abag.pt still supported",
+    "modalities": "Proteins, nucleic acids, small molecules",
+    "features": "Native trunk distance constraints (site/pair bounds), TFG epitope guidance, masked polymer backbone design (X/N tokens), single-GPU fine-tuning (runner/finetune.py)",
+    "weights": "Yes (Hugging Face aurekaresearch/OpenDDE)",
+    "interface": "Python package/CLI (opendde pred), Docker aurekaresearch/opendde:v2; Python 3.12-3.14, PyTorch 2.12/CUDA 13.0; optional opendde-kernel",
+    "stars": 570,
+    "starsChecked": "2026-12-02"
+   }
+  },
+  {
+   "id": "oridtp",
+   "slug": "oridtp",
+   "name": "ORIDTP",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "AI pipeline for de novo design of high-potency dual-target therapeutic peptides: a conditional diffusion generator (PepDif), dual-target reinforcement-learning optimization (PepDRL) and a protein-peptide affinity predictor (PepDAF), demonstrated on GLP-1R/GCGR co-agonists and PD-1/CTLA-4 co-inhibitors.",
+   "tags": [
+    "peptide-design",
+    "de-novo-design",
+    "diffusion",
+    "reinforcement-learning",
+    "dual-target"
+   ],
+   "license": "MIT (Code MIT (GitHub TencentAI4S/ori, LICENSE files updated to MIT 2026-09-07); model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0; bundles ESM-2/ESM-Pep backbones with their own upstream terms)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0",
+   "licenseNote": "Code MIT (GitHub TencentAI4S/ori, LICENSE files updated to MIT 2026-09-07); model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0; bundles ESM-2/ESM-Pep backbones with their own upstream terms",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/oridtp/",
+    "markdown": "https://toolome.bio/tools/oridtp.md",
+    "json": "https://toolome.bio/api/tools/oridtp.json",
+    "website": "https://github.com/TencentAI4S/ori/tree/master/projects/oridtp",
+    "code": "https://github.com/TencentAI4S/ori",
+    "licenseSource": "https://api.github.com/repos/TencentAI4S/ori",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-26",
+    "lastChecked": "2026-11-26",
+    "released": "2026-11-25",
+    "firstReleased": "2026-11-25",
+    "lastModified": "2026-11-26"
+   },
+   "archived": false,
+   "githubStars": 18,
+   "specs": {
+    "task": "De novo generation and optimization of dual-target therapeutic peptides, plus protein-peptide binding-affinity prediction",
+    "architecture": "PepDif conditional diffusion generator (~87M params) with self-distillation, including a GLP-1R/GCGR virtual-feedback-enhanced model; PepDRL dual-target reinforcement-learning mutation optimizer; PepDAF affinity predictor",
+    "input": "Target protein receptor(s) (by PDB id) and optional starting peptide sequence",
+    "output": "Generated/optimized peptide sequences and predicted binding affinities for two targets",
+    "weights": "Yes (model_weights.zip on Zenodo doi.org/10.5281/zenodo.15597537: ESM-2, ESM-Pep, PepAF, PepDif)",
+    "gpu": "NVIDIA GPU (tested on Tesla P40/V100/A100, CUDA 11.0)",
+    "stars": 18,
+    "starsChecked": "2026-11-26"
+   }
+  },
+  {
+   "id": "genesispotency-2026",
+   "slug": "genesispotency-2026",
+   "name": "GenesisPotency-2026",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Genesis Molecular AI's audited protein–ligand potency training set: 5.41M rows (pIC50/pKi/pKd or active/inactive) from ChEMBL, BindingDB and PubChem with row-level provenance, plus potency-ranking and hit-ID benchmarks.",
+   "tags": [
+    "binding-affinity",
+    "potency-prediction",
+    "protein-ligand",
+    "benchmark",
+    "chembl"
+   ],
+   "license": "CC-BY-SA-4.0 (Dataset CC BY-SA 4.0 (GitHub API and HF card); adapts ChEMBL (CC BY-SA 3.0), BindingDB (CC BY 4.0 / CC BY-SA 3.0 for ChEMBL-derived), PubChem and UniProt (CC BY 4.0); benchmark configuration adapts OpenFE/FEP+ (MIT), CACHE (CC BY 4.0), OpenBind (CC0) and CASP16 (no licence stated). Keep NOTICE.md attributions. Ruby model weights/code are not released)",
+   "licenseSpdx": "CC-BY-SA-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Dataset CC BY-SA 4.0 (GitHub API and HF card); adapts ChEMBL (CC BY-SA 3.0), BindingDB (CC BY 4.0 / CC BY-SA 3.0 for ChEMBL-derived), PubChem and UniProt (CC BY 4.0); benchmark configuration adapts OpenFE/FEP+ (MIT), CACHE (CC BY 4.0), OpenBind (CC0) and CASP16 (no licence stated). Keep NOTICE.md attributions. Ruby model weights/code are not released",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/genesispotency-2026/",
+    "markdown": "https://toolome.bio/tools/genesispotency-2026.md",
+    "json": "https://toolome.bio/api/tools/genesispotency-2026.json",
+    "website": "https://huggingface.co/datasets/genesisml/GenesisPotency",
+    "code": "https://github.com/Genesis-Molecular-AI/genesis-potency-dataset",
+    "licenseSource": "https://api.github.com/repos/Genesis-Molecular-AI/genesis-potency-dataset",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-21",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-20",
+    "firstReleased": "2026-11-20",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": 11,
+   "specs": {
+    "size": "5,410,616 rows (1,773,271 potency measurements; 3,637,345 binary calls incl. 200,662 synthetic decoys); 1,038,258 compounds, 3,640 protein sequences, 69,939 assay contexts; 49 columns",
+    "split": "Measurements dated before 2023-01-01; targets with ≥90% identity to OpenFE, FEP+4 or hit-ID benchmark targets removed",
+    "benchmarks": "GenesisPotency-2026-benchmarks config: ranking (1,594 potency observations) and hitid (9,364 compounds)",
+    "access": "Single Parquet file on Hugging Face (genesisml/GenesisPotency, revision v2026; ~11 GB RAM to load fully); docs/examples on GitHub",
+    "stars": 11,
+    "starsChecked": "2026-11-21"
+   }
+  },
+  {
+   "id": "novaatom-lite",
+   "slug": "novaatom-lite",
+   "name": "NovaAtom-Lite",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Geodesic Intelligence all-atom structure predictor for proteins, DNA, RNA and small-molecule ligands, with pLDDT, PAE and ipTM confidence; strongest on antibody–antigen and protein–ligand interfaces, available through the Geodesic API and the NovaDDE web platform.",
+   "tags": [
+    "co-folding",
+    "all-atom",
+    "antibody",
+    "proprietary"
+   ],
+   "license": "Proprietary (Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Proprietary; weights and code not released; no-cost plan (100 credits/week) on NovaDDE, paid Plus/Pro tiers and API",
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/novaatom-lite/",
+    "markdown": "https://toolome.bio/tools/novaatom-lite.md",
+    "json": "https://toolome.bio/api/tools/novaatom-lite.json",
+    "website": "https://www.geodesiclab.com/models/novaatom",
+    "code": null,
+    "licenseSource": "https://www.geodesiclab.com/pricing",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-11",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-10",
+    "firstReleased": "2026-11-10",
+    "lastModified": "2026-11-21"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "All-atom biomolecular structure prediction (protein, DNA, RNA, ligands, metals/ions), with cyclic/covalent bonds and contact/pocket hints",
+    "representation": "Pairformer trunk with recycling plus atom-level diffusion; reads sequence, MSAs and optional templates",
+    "weights": "Not released (API and NovaDDE web platform only)",
+    "trainingCutoff": "2021-09-30 (same as AlphaFold 3)"
+   }
+  },
+  {
+   "id": "pyrite",
+   "slug": "pyrite",
+   "name": "Pyrite",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "agents"
+   ],
+   "description": "Genesis Therapeutics benchmark for protein-ligand pose ranking: 1,500 pairs of docked poses of the same complex (curated and random sets of 750), where the task is to pick the pose closer to the crystal binding mode. Each pose carries 3D ligand coordinates, an interaction fingerprint and physics/geometry descriptors (MM-GBSA, Mogul torsions, strain, PoseBusters), with a post-AlphaFold3-cutoff temporal split. The paper also reports LLM ranking agents (PyriteReasoner, PyriteFeaturizer).",
+   "tags": [
+    "benchmark",
+    "docking",
+    "pose-ranking",
+    "protein-ligand",
+    "agents"
+   ],
+   "license": "CC-BY-4.0 (Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released)",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": "Dataset released under CC BY 4.0 (LICENSE file, Copyright 2026 Genesis Therapeutics; GitHub API reports NOASSERTION); underlying structures from RCSB PDB. The repo ships data and an offline viewer only; agent code and model weights are not released",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pyrite/",
+    "markdown": "https://toolome.bio/tools/pyrite.md",
+    "json": "https://toolome.bio/api/tools/pyrite.json",
+    "website": "https://github.com/genesistherapeutics/pyrite",
+    "code": "https://github.com/genesistherapeutics/pyrite",
+    "licenseSource": "https://raw.githubusercontent.com/genesistherapeutics/pyrite/main/LICENSE",
+    "paper": "https://arxiv.org/abs/2611.14511",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2611.14511",
+    "doi": null,
+    "venue": "NeurIPS 2026 Workshop (Agentic AI for Biological Discovery)",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-15",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-10",
+    "firstReleased": "2026-11-10",
+    "lastModified": "2026-11-15"
+   },
+   "archived": false,
+   "githubStars": 10,
+   "specs": {
+    "size": "1,500 pose pairs: curated 750 (177 structures, 120 proteins) + random 750 (197 structures, 138 proteins); 113 columns",
+    "split": "released_after_af3_cutoff temporal split (pre/post AlphaFold3 training cutoff)",
+    "scoring": "Mean per-structure accuracy, overall and by temporal split",
+    "results": "PyriteReasoner up to 67% and PyriteFeaturizer up to 74% accuracy; expert chemists near chance",
+    "access": "CSV/Parquet on GitHub and Hugging Face (genesisml/pyrite)",
+    "stars": 10,
+    "starsChecked": "2026-11-15"
+   }
+  },
+  {
+   "id": "biosimbench",
+   "slug": "biosimbench",
+   "name": "BioSimBench",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "single-cell"
+   ],
+   "description": "CellType benchmark that scores language models on predicting held-out cellular responses to drugs, gene knockdowns and immune signals against real lab measurements; paired with BioSimGym RL training environments.",
+   "tags": [
+    "benchmark",
+    "perturbation",
+    "virtual-cell",
+    "drug"
+   ],
+   "license": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/biosimbench/",
+    "markdown": "https://toolome.bio/tools/biosimbench.md",
+    "json": "https://toolome.bio/api/tools/biosimbench.json",
+    "website": "https://www.celltype.com/biosimbench",
+    "code": null,
+    "licenseSource": "https://www.celltype.com/biosimbench",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-11-05",
+    "lastChecked": "2026-12-12",
+    "released": "2026-11-04",
+    "firstReleased": "2026-11-04",
+    "lastModified": "2026-11-05"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "tracks": "Five: new drugs/cell contexts, gene knockdown, drug-response, immune-signal response, research agent with tools",
+    "scoring": "Perturbation-specific F1 vs held-out lab measurements; research-agent episode reward separate",
+    "size": "About 60 cases per prediction track (immune 27; drug-response extended panel 820); 296 research-agent episodes",
+    "training": "BioSimGym RL environments (NVIDIA NeMo RL interfaces)",
+    "access": "Web leaderboard at celltype.com/biosimbench"
+   }
+  },
+  {
+   "id": "mol-1",
+   "slug": "mol-1",
+   "name": "Mol-1",
+   "category": "protein",
+   "categoryName": "Protein structure & design",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Molence Bio's open all-atom structure prediction model, derived from Protenix, for protein, nucleic acid, ligand and ion complexes, tuned for antibody–antigen, protein–ligand and peptide accuracy, with fine-tuning code.",
+   "tags": [
+    "structure",
+    "co-folding",
+    "antibody"
+   ],
+   "license": "Apache-2.0 (Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+   "licenseNote": "Code Apache-2.0 (LICENSE, pyproject.toml); the 2.2 GB mol-1-base checkpoint is a public download, with no separate weights license stated",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mol-1/",
+    "markdown": "https://toolome.bio/tools/mol-1.md",
+    "json": "https://toolome.bio/api/tools/mol-1.json",
+    "website": "https://github.com/molence/Mol-1",
+    "code": "https://github.com/molence/Mol-1",
+    "licenseSource": "https://github.com/molence/Mol-1#license",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-28",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-27",
+    "firstReleased": "2026-10-27",
+    "lastModified": "2026-10-28"
+   },
+   "archived": false,
+   "githubStars": 136,
+   "specs": {
+    "task": "All-atom biomolecular complex structure prediction (AlphaFold 3-style co-folding)",
+    "modalities": "Protein, DNA, RNA, ligand, ion, covalent bonds and modifications",
+    "msa": "Yes (ColabFold MMseqs2 protein MSA; optional HMMER templates and RNA MSA)",
+    "interface": "CLI (mol pred), Python package, Web (Molence Lab)",
+    "weights": "Yes (mol-1-base checkpoint, 2.2 GB)",
+    "code": "Derived from ByteDance Protenix; fine-tuning scripts included",
+    "stars": 136,
+    "starsChecked": "2026-10-28"
+   }
+  },
+  {
+   "id": "vcpi",
+   "slug": "vcpi",
+   "name": "VCPI (Virtual Cell Pharmacology Initiative)",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery",
+    "single-cell"
+   ],
+   "description": "Ginkgo Datapoints' open arrayed DRUG-seq resource for virtual cell models: 26,000+ compounds profiled in THP-1 cells, including the 12,949-compound ReFRAME library.",
+   "tags": [
+    "perturbation",
+    "dataset",
+    "drug-seq",
+    "virtual-cell"
+   ],
+   "license": "CC-BY-4.0",
+   "licenseSpdx": "CC-BY-4.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "CC-BY-4.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/vcpi/",
+    "markdown": "https://toolome.bio/tools/vcpi.md",
+    "json": "https://toolome.bio/api/tools/vcpi.json",
+    "website": "https://thevirtualcell.com/",
+    "code": null,
+    "licenseSource": "https://datapoints.ginkgo.bio/updates/vcpi-releases-drug-seq-profiles-for-the-reframe-library",
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-30",
+    "lastChecked": "2026-12-12",
+    "released": "2026-10-27",
+    "firstReleased": "2026-03-18",
+    "lastModified": "2026-11-08"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "size": "26,000+ compounds total; ReFRAME release 12,949 compounds at 10 µM, 2 replicates, 24 h",
+    "modality": "Arrayed bulk DRUG-seq transcriptomics (one compound per barcoded well), ~10,000 genes per well",
+    "cellLine": "THP-1 human monocytic cells",
+    "access": "Browser download or VCPI Python client after registration"
+   }
+  },
+  {
+   "id": "openbind-model",
+   "slug": "openbind-model",
+   "name": "OpenBind model",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "First predictive model from the UK OpenBind consortium, trained on its experimental protein–ligand dataset.",
+   "tags": [
+    "binding",
+    "protein-ligand"
+   ],
+   "license": "Open access (downloadable at no cost; license not stated)",
+   "licenseSpdx": null,
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Open access (downloadable at no cost; license not stated)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/openbind-model/",
+    "markdown": "https://toolome.bio/tools/openbind-model.md",
+    "json": "https://toolome.bio/api/tools/openbind-model.json",
+    "website": "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-08-21",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Protein-ligand binding affinity prediction",
+    "weights": "Yes (downloadable)"
+   }
+  },
+  {
+   "id": "chemeleon",
+   "slug": "chemeleon",
+   "name": "CheMeleon",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Low-data molecular property foundation model: a Chemprop D-MPNN pretrained on ~1M PubChem molecules to predict Mordred descriptors, then fine-tuned for potency, ADMET, solubility and other properties.",
+   "tags": [
+    "molecular-property-prediction",
+    "foundation-model",
+    "admet",
+    "low-data",
+    "chemprop"
+   ],
+   "license": "MIT (code MIT; weights MIT on Zenodo)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "weights MIT on Zenodo",
+   "licenseNote": "code MIT; weights MIT on Zenodo",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chemeleon/",
+    "markdown": "https://toolome.bio/tools/chemeleon.md",
+    "json": "https://toolome.bio/api/tools/chemeleon.json",
+    "website": "https://github.com/JacksonBurns/chemeleon",
+    "code": "https://github.com/JacksonBurns/chemeleon",
+    "licenseSource": "https://zenodo.org/api/records/15460715",
+    "paper": "https://doi.org/10.1021/acs.jcim.6c01546",
+    "paperDoi": "https://doi.org/10.1021/acs.jcim.6c01546"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1021/acs.jcim.6c01546",
+    "doi": "10.1021/acs.jcim.6c01546",
+    "venue": "Journal of Chemical Information and Modeling",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-07",
+    "lastChecked": "2026-11-07",
+    "released": "2026-08-07",
+    "firstReleased": "2025-05-18",
+    "lastModified": "2026-11-07"
+   },
+   "archived": false,
+   "githubStars": 167,
+   "specs": {
+    "architecture": "Directed message-passing neural network (Chemprop) pretrained on molecular descriptors",
+    "pretraining": "~1M PubChem molecules, ~1,600 Mordred descriptors (supervised)",
+    "benchmarks": "58 Polaris datasets plus MoleculeACE",
+    "interface": "Chemprop >=2.2.0 CLI/Python; fingerprint script",
+    "stars": 167,
+    "starsChecked": "2026-11-07"
+   }
+  },
+  {
+   "id": "nesso-1",
+   "slug": "nesso-1",
+   "name": "Nesso-1",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Recursion's Apache-2.0 co-folding model for fast protein–ligand binding-affinity prediction.",
+   "tags": [
+    "binding-affinity",
+    "co-folding"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nesso-1/",
+    "markdown": "https://toolome.bio/tools/nesso-1.md",
+    "json": "https://toolome.bio/api/tools/nesso-1.json",
+    "website": "https://github.com/recursionpharma/nesso",
+    "code": "https://github.com/recursionpharma/nesso",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.64898/2026.08.01.742196",
+    "paperDoi": "https://doi.org/10.64898/2026.08.01.742196"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.08.01.742196",
+    "doi": "10.64898/2026.08.01.742196",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2026-08-03",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 197,
+   "specs": {
+    "task": "Binding affinity prediction (coarse-grained co-folding)",
+    "representation": "Protein sequence + ligand SMILES",
+    "weights": "Yes (Hugging Face)",
+    "stars": 197,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "amazon-bio-discovery",
+   "slug": "amazon-bio-discovery",
+   "name": "Amazon Bio Discovery",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "AWS antibody-design platform: 40+ hosted biological AI models, agents and no-code pipelines, with wet-lab ordering through partner CROs and results fed back for model refinement.",
+   "tags": [
+    "antibody",
+    "lab-in-the-loop",
+    "aws"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Paid",
+   "links": {
+    "toolome": "https://toolome.bio/tools/amazon-bio-discovery/",
+    "markdown": "https://toolome.bio/tools/amazon-bio-discovery.md",
+    "json": "https://toolome.bio/api/tools/amazon-bio-discovery.json",
+    "website": "https://aws.amazon.com/biodiscovery/",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-04-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "AI antibody design with lab-in-the-loop testing",
+    "access": "Web app (AWS)",
+    "compute": "Managed AWS; outcome-based pricing"
+   }
+  },
+  {
+   "id": "isodde",
+   "slug": "isodde",
+   "name": "IsoDDE",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "protein"
+   ],
+   "description": "Isomorphic Labs Drug Design Engine: proprietary system predicting protein–ligand and antibody–antigen structures, binding affinity and cryptic pockets beyond AlphaFold 3.",
+   "tags": [
+    "co-folding",
+    "binding-affinity",
+    "proprietary"
+   ],
+   "license": "Proprietary",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Contact",
+   "links": {
+    "toolome": "https://toolome.bio/tools/isodde/",
+    "markdown": "https://toolome.bio/tools/isodde.md",
+    "json": "https://toolome.bio/api/tools/isodde.json",
+    "website": "https://www.isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-02-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Protein-ligand structure prediction, binding affinity prediction, pocket identification",
+    "representation": "Sequence input; protein–ligand and antibody–antigen complexes",
+    "weights": "Not released (used in Isomorphic Labs programs)"
+   }
+  },
+  {
+   "id": "scientific-agent-skills",
+   "slug": "scientific-agent-skills",
+   "name": "Scientific Agent Skills (K-Dense)",
+   "category": "agents",
+   "categoryName": "Bio LLM agents & copilots",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Open library of 177 Agent Skills and 100+ scientific database connectors that give coding agents validated procedures for biology, chemistry, medicine and drug discovery.",
+   "tags": [
+    "agent",
+    "agent-skills",
+    "bioinformatics",
+    "drug-discovery"
+   ],
+   "license": "MIT (code MIT)",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": "code MIT",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/scientific-agent-skills/",
+    "markdown": "https://toolome.bio/tools/scientific-agent-skills.md",
+    "json": "https://toolome.bio/api/tools/scientific-agent-skills.json",
+    "website": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "code": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "licenseSource": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "paper": "https://arxiv.org/abs/2609.00065",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2609.00065",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-11-01",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-10-22",
+    "lastModified": "2026-11-01"
+   },
+   "archived": false,
+   "githubStars": 55625,
+   "specs": {
+    "interface": "Agent Skills standard (SKILL.md) and agent plugins",
+    "backbone": "Any coding agent (Cursor, Claude Code, Codex, Antigravity)",
+    "actions": "177 skills; 100+ scientific databases",
+    "stars": 55625,
+    "starsChecked": "2026-11-01"
+   }
+  },
+  {
+   "id": "pocketgen",
+   "slug": "pocketgen",
+   "name": "PocketGen",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Generates full-atom ligand-binding protein pockets, co-designing residue sequence and structure.",
+   "tags": [
+    "generative",
+    "geometric-deep-learning",
+    "protein-language-model"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pocketgen/",
+    "markdown": "https://toolome.bio/tools/pocketgen.md",
+    "json": "https://toolome.bio/api/tools/pocketgen.json",
+    "website": "https://zitniklab.hms.harvard.edu/projects/PocketGen/",
+    "code": "https://github.com/zaixizhang/PocketGen",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s42256-024-00920-9",
+    "paperDoi": "https://doi.org/10.1038/s42256-024-00920-9"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s42256-024-00920-9",
+    "doi": "10.1038/s42256-024-00920-9",
+    "venue": "Nature Machine Intelligence",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-11-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 234,
+   "specs": {
+    "task": "Pocket design",
+    "representation": "Protein-ligand 3D complex",
+    "weights": "Yes",
+    "stars": 234,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "reinvent-4",
+   "slug": "reinvent-4",
+   "name": "REINVENT 4",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "AstraZeneca's generative molecular design framework.",
+   "tags": [
+    "generative",
+    "de-novo"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/reinvent-4/",
+    "markdown": "https://toolome.bio/tools/reinvent-4.md",
+    "json": "https://toolome.bio/api/tools/reinvent-4.json",
+    "website": "https://github.com/MolecularAI/REINVENT4",
+    "code": "https://github.com/MolecularAI/REINVENT4",
+    "licenseSource": null,
+    "paper": "https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00812-5",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00812-5",
+    "doi": null,
+    "venue": "Journal of Cheminformatics",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-11-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 878,
+   "specs": {
+    "stars": 878,
+    "interface": "Package",
+    "task": "Generative molecule design (RL, transfer, curriculum learning)",
+    "representation": "SMILES (RNN, transformer generators)",
+    "weights": "Yes (open source)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "posebusters",
+   "slug": "posebusters",
+   "name": "PoseBusters",
+   "category": "datasets",
+   "categoryName": "Datasets & benchmarks",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Plausibility checks and benchmark for docking/structure poses.",
+   "tags": [
+    "benchmark",
+    "docking"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/posebusters/",
+    "markdown": "https://toolome.bio/tools/posebusters.md",
+    "json": "https://toolome.bio/api/tools/posebusters.json",
+    "website": "https://github.com/maabuu/posebusters",
+    "code": "https://github.com/maabuu/posebusters",
+    "licenseSource": null,
+    "paper": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d3sc04185a",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2024/sc/d3sc04185a",
+    "doi": null,
+    "venue": "Chemical Science",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-08-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 414,
+   "specs": {
+    "stars": 414,
+    "interface": "Package",
+    "starsChecked": "2026-10-16",
+    "modality": "Generated molecule poses (SDF), protein–ligand complexes",
+    "access": "pip install posebusters"
+   }
+  },
+  {
+   "id": "diffdock",
+   "slug": "diffdock",
+   "name": "DiffDock",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Diffusion generative model for molecular docking.",
+   "tags": [
+    "docking",
+    "diffusion"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/diffdock/",
+    "markdown": "https://toolome.bio/tools/diffdock.md",
+    "json": "https://toolome.bio/api/tools/diffdock.json",
+    "website": "https://github.com/gcorso/DiffDock",
+    "code": "https://github.com/gcorso/DiffDock",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2210.01776",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2210.01776",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-10-04",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1584,
+   "specs": {
+    "stars": 1584,
+    "interface": "Docker",
+    "task": "Molecular docking (diffusion)",
+    "representation": "Protein structure (PDB or ESMFold-folded sequence) + ligand SMILES/SDF/MOL2",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "diffsbdd",
+   "slug": "diffsbdd",
+   "name": "DiffSBDD",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Equivariant diffusion model that designs small molecules directly inside a protein pocket.",
+   "tags": [
+    "ddpm",
+    "drug-design",
+    "equivariance"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/diffsbdd/",
+    "markdown": "https://toolome.bio/tools/diffsbdd.md",
+    "json": "https://toolome.bio/api/tools/diffsbdd.json",
+    "website": "https://github.com/arneschneuing/DiffSBDD",
+    "code": "https://github.com/arneschneuing/DiffSBDD",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s43588-024-00737-x",
+    "paperDoi": "https://doi.org/10.1038/s43588-024-00737-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s43588-024-00737-x",
+    "doi": "10.1038/s43588-024-00737-x",
+    "venue": "Nature Computational Science",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-09-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 534,
+   "specs": {
+    "task": "Structure-based de novo design, optimization",
+    "representation": "3D atoms (pocket-conditioned)",
+    "weights": "Yes (pretrained checkpoints)",
+    "stars": 534,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "pocket2mol",
+   "slug": "pocket2mol",
+   "name": "Pocket2Mol",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "E(3)-equivariant graph neural network that samples drug-like molecules atom by atom inside 3D protein pockets.",
+   "tags": [
+    "drug-discovery"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/pocket2mol/",
+    "markdown": "https://toolome.bio/tools/pocket2mol.md",
+    "json": "https://toolome.bio/api/tools/pocket2mol.json",
+    "website": "https://github.com/pengxingang/Pocket2Mol",
+    "code": "https://github.com/pengxingang/Pocket2Mol",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2205.07249",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2205.07249",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-05-15",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 413,
+   "specs": {
+    "task": "Pocket-conditioned molecule generation",
+    "representation": "3D atoms (pocket-conditioned)",
+    "weights": "Yes",
+    "stars": 413,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "geodiff",
+   "slug": "geodiff",
+   "name": "GeoDiff",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Geometric diffusion model that generates 3D molecular conformations from molecular graphs (ICLR 2022).",
+   "tags": [
+    "molecule",
+    "graph-neural-networks",
+    "generative-models"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/geodiff/",
+    "markdown": "https://toolome.bio/tools/geodiff.md",
+    "json": "https://toolome.bio/api/tools/geodiff.json",
+    "website": "https://github.com/MinkaiXu/GeoDiff",
+    "code": "https://github.com/MinkaiXu/GeoDiff",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2203.02923",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2203.02923",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-02-12",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 420,
+   "specs": {
+    "task": "Conformer generation",
+    "representation": "Molecular graph to 3D coordinates",
+    "weights": "Yes (checkpoints provided)",
+    "stars": 420,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "torchdrug",
+   "slug": "torchdrug",
+   "name": "TorchDrug",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "PyTorch platform for drug discovery machine learning: property prediction, generation and retrosynthesis.",
+   "tags": [
+    "pytorch",
+    "graph"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/torchdrug/",
+    "markdown": "https://toolome.bio/tools/torchdrug.md",
+    "json": "https://toolome.bio/api/tools/torchdrug.json",
+    "website": "https://torchdrug.ai",
+    "code": "https://github.com/DeepGraphLearning/torchdrug",
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2202.08320",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2202.08320",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-10-23",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1589,
+   "specs": {
+    "stars": 1589,
+    "interface": "Package, Colab",
+    "task": "Property prediction, molecule design, retrosynthesis, KG reasoning",
+    "representation": "Molecular graphs",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "autodock-vina",
+   "slug": "autodock-vina",
+   "name": "AutoDock Vina",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Fast, widely used open-source molecular docking engine.",
+   "tags": [
+    "docking"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/autodock-vina/",
+    "markdown": "https://toolome.bio/tools/autodock-vina.md",
+    "json": "https://toolome.bio/api/tools/autodock-vina.json",
+    "website": "https://vina.scripps.edu",
+    "code": "https://github.com/ccsb-scripps/AutoDock-Vina",
+    "licenseSource": null,
+    "paper": "https://pubs.acs.org/doi/10.1021/acs.jcim.1c00203",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.1c00203",
+    "doi": null,
+    "venue": "Journal of Chemical Information and Modeling",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2021-03-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 1087,
+   "specs": {
+    "stars": 1087,
+    "task": "Docking, virtual screening (multi-ligand, batch)",
+    "representation": "3D structures (scoring function)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "torchmd",
+   "slug": "torchmd",
+   "name": "TorchMD",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "PyTorch molecular dynamics engine that mixes classical force fields with neural network potentials.",
+   "tags": [
+    "molecular-dynamics",
+    "coarse-grained-molecular-dynamics",
+    "machine-learning"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/torchmd/",
+    "markdown": "https://toolome.bio/tools/torchmd.md",
+    "json": "https://toolome.bio/api/tools/torchmd.json",
+    "website": "https://github.com/torchmd/torchmd",
+    "code": "https://github.com/torchmd/torchmd",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1021/acs.jctc.0c01343",
+    "paperDoi": "https://doi.org/10.1021/acs.jctc.0c01343"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1021/acs.jctc.0c01343",
+    "doi": "10.1021/acs.jctc.0c01343",
+    "venue": "Journal of Chemical Theory and Computation",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-02-12",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 721,
+   "specs": {
+    "task": "MD with neural network potentials",
+    "representation": "3D atomic coordinates",
+    "weights": "Via TorchMD-Net",
+    "stars": 721,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "chemprop",
+   "slug": "chemprop",
+   "name": "Chemprop",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Message passing neural networks for molecular property prediction.",
+   "tags": [
+    "property-prediction",
+    "gnn"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/chemprop/",
+    "markdown": "https://toolome.bio/tools/chemprop.md",
+    "json": "https://toolome.bio/api/tools/chemprop.json",
+    "website": "https://github.com/chemprop/chemprop",
+    "code": "https://github.com/chemprop/chemprop",
+    "licenseSource": null,
+    "paper": "https://pubs.acs.org/doi/10.1021/acs.jcim.9b00237",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.9b00237",
+    "doi": null,
+    "venue": "Journal of Chemical Information and Modeling",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2019-02-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2505,
+   "specs": {
+    "stars": 2505,
+    "interface": "Colab, Web",
+    "task": "Property prediction",
+    "representation": "Molecular graph (message passing NN)",
+    "weights": "Yes (Halicin model checkpoints on Zenodo)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "torchani",
+   "slug": "torchani",
+   "name": "TorchANI",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "PyTorch library for training and running ANI neural-network interatomic potentials, maintained by the Roitberg group.",
+   "tags": [
+    "deep-learning",
+    "neural-network",
+    "quantum-mechanics"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/torchani/",
+    "markdown": "https://toolome.bio/tools/torchani.md",
+    "json": "https://toolome.bio/api/tools/torchani.json",
+    "website": "https://aiqm.github.io/torchani/",
+    "code": "https://github.com/aiqm/torchani",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1021/acs.jpcb.5c05725",
+    "paperDoi": "https://doi.org/10.1021/acs.jpcb.5c05725"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1021/acs.jpcb.5c05725",
+    "doi": "10.1021/acs.jpcb.5c05725",
+    "venue": "The Journal of Physical Chemistry B",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-04-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 565,
+   "specs": {
+    "task": "Neural network potentials (energies, forces)",
+    "representation": "3D atomic coordinates",
+    "weights": "Yes (ANI-1x, ANI-2x)",
+    "stars": 565,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deeptime",
+   "slug": "deeptime",
+   "name": "deeptime",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Python library for learning dynamical models from time series, from Markov state models to VAMPnets and deep MSMs.",
+   "tags": [
+    "time-series-analysis",
+    "markov-state-model",
+    "covariance-estimation"
+   ],
+   "license": "LGPL-3.0",
+   "licenseSpdx": "LGPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Weak copyleft (commercial OK, share-alike)",
+   "licenseCode": "LGPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deeptime/",
+    "markdown": "https://toolome.bio/tools/deeptime.md",
+    "json": "https://toolome.bio/api/tools/deeptime.json",
+    "website": "https://deeptime-ml.github.io/",
+    "code": "https://github.com/deeptime-ml/deeptime",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1088/2632-2153/ac3de0",
+    "paperDoi": "https://doi.org/10.1088/2632-2153/ac3de0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1088/2632-2153/ac3de0",
+    "doi": "10.1088/2632-2153/ac3de0",
+    "venue": "Machine Learning: Science and Technology",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-03-27",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 893,
+   "specs": {
+    "task": "Kinetic models of MD trajectories",
+    "representation": "Time-series features",
+    "weights": "No (train your own)",
+    "stars": 893,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deepchem",
+   "slug": "deepchem",
+   "name": "DeepChem",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Deep learning toolkit for drug discovery, materials and biology.",
+   "tags": [
+    "ml",
+    "molecules"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deepchem/",
+    "markdown": "https://toolome.bio/tools/deepchem.md",
+    "json": "https://toolome.bio/api/tools/deepchem.json",
+    "website": "https://deepchem.io",
+    "code": "https://github.com/deepchem/deepchem",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2016-01-29",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 7060,
+   "specs": {
+    "stars": 7060,
+    "interface": "Package, Docker",
+    "starsChecked": "2026-10-16",
+    "task": "ML toolkit: molecular property prediction, generative chemistry, materials and bio models",
+    "representation": "SMILES, molecular graphs, fingerprints (built-in featurizers)"
+   }
+  },
+  {
+   "id": "openmm",
+   "slug": "openmm",
+   "name": "OpenMM",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "High-performance molecular dynamics toolkit with GPU support.",
+   "tags": [
+    "molecular-dynamics"
+   ],
+   "license": "MIT/LGPL",
+   "licenseSpdx": null,
+   "licenseClass": "copyleft",
+   "commercialUse": "Weak copyleft (commercial OK, share-alike)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "MIT/LGPL",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/openmm/",
+    "markdown": "https://toolome.bio/tools/openmm.md",
+    "json": "https://toolome.bio/api/tools/openmm.json",
+    "website": "https://openmm.org",
+    "code": "https://github.com/openmm/openmm",
+    "licenseSource": null,
+    "paper": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005659",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005659",
+    "doi": null,
+    "venue": "PLOS Computational Biology",
+    "year": 2017
+   },
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2013-10-02",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 2001,
+   "specs": {
+    "stars": 2001,
+    "starsChecked": "2026-10-16",
+    "task": "Molecular dynamics simulation (library or standalone)",
+    "weights": "N/A (physics simulation engine)"
+   }
+  },
+  {
+   "id": "nvidia-bionemo",
+   "slug": "nvidia-bionemo",
+   "name": "NVIDIA BioNeMo",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [
+    "platforms"
+   ],
+   "description": "NVIDIA platform and NIMs for training and deploying biology foundation models.",
+   "tags": [
+    "platform",
+    "gpu"
+   ],
+   "license": "Apache-2.0 (framework)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": "framework",
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/nvidia-bionemo/",
+    "markdown": "https://toolome.bio/tools/nvidia-bionemo.md",
+    "json": "https://toolome.bio/api/tools/nvidia-bionemo.json",
+    "website": "https://www.nvidia.com/en-us/clara/bionemo/",
+    "code": "https://github.com/NVIDIA-BioNeMo/bionemo-recipes",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 870,
+   "specs": {
+    "stars": 870,
+    "interface": "Docker",
+    "starsChecked": "2026-10-16",
+    "task": "Training recipes for biological foundation models (single GPU to multi-node)",
+    "weights": "Model checkpoints with TransformerEngine layers"
+   }
+  },
+  {
+   "id": "rdkit",
+   "slug": "rdkit",
+   "name": "RDKit",
+   "category": "drug-discovery",
+   "categoryName": "Drug discovery & molecules",
+   "alsoIn": [],
+   "description": "Open-source cheminformatics and machine learning toolkit.",
+   "tags": [
+    "cheminformatics"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rdkit/",
+    "markdown": "https://toolome.bio/tools/rdkit.md",
+    "json": "https://toolome.bio/api/tools/rdkit.json",
+    "website": "https://www.rdkit.org",
+    "code": "https://github.com/rdkit/rdkit",
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 3625,
+   "specs": {
+    "stars": 3625,
+    "interface": "Package",
+    "task": "Cheminformatics toolkit",
+    "representation": "2D/3D molecules; descriptors and fingerprints",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "rowan",
+   "slug": "rowan",
+   "name": "Rowan",
+   "category": "platforms",
+   "categoryName": "R&D & bioinformatics platforms",
+   "alsoIn": [
+    "drug-discovery"
+   ],
+   "description": "Cloud computational chemistry platform with ML-accelerated simulations.",
+   "tags": [
+    "quantum-chemistry",
+    "cloud"
+   ],
+   "license": "Commercial",
+   "licenseSpdx": null,
+   "licenseClass": "proprietary",
+   "commercialUse": "Proprietary (paid or negotiated license)",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "No-cost tier + paid plans",
+   "links": {
+    "toolome": "https://toolome.bio/tools/rowan/",
+    "markdown": "https://toolome.bio/tools/rowan.md",
+    "json": "https://toolome.bio/api/tools/rowan.json",
+    "website": "https://rowansci.com",
+    "code": null,
+    "licenseSource": null,
+    "paper": null,
+    "paperDoi": null
+   },
+   "paper": null,
+   "dates": {
+    "added": "2026-10-15",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": null,
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "focus": "Cloud comp-chem incl. RBFE binding affinity",
+    "access": "Web app, Python API"
+   }
+  }
+ ]
+}

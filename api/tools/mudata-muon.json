@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "mudata-muon",
+  "slug": "mudata-muon",
+  "name": "MuData / muon",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Multimodal omics framework for single-cell multi-omics in Python.",
+  "tags": [
+   "multimodal",
+   "scverse"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/mudata-muon/",
+   "markdown": "https://toolome.bio/tools/mudata-muon.md",
+   "json": "https://toolome.bio/api/tools/mudata-muon.json",
+   "website": "https://muon.scverse.org",
+   "code": "https://github.com/scverse/muon",
+   "licenseSource": null,
+   "paper": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02577-8",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02577-8",
+   "doi": null,
+   "venue": "Genome Biology",
+   "year": 2022
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-06-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 280,
+  "specs": {
+   "stars": 280,
+   "starsChecked": "2026-10-16",
+   "corpus": "N/A (analysis framework)",
+   "architecture": "Python framework on MuData/AnnData",
+   "tasks": "Multimodal omics analysis (e.g. RNA + ATAC)"
+  }
+ }
+}

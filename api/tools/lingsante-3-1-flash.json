@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "lingsante-3-1-flash",
+  "slug": "lingsante-3-1-flash",
+  "name": "LingSante-3.1-flash",
+  "category": "clinical",
+  "categoryName": "Clinical & biomedical LLMs",
+  "alsoIn": [],
+  "description": "Ant Group inclusionAI's open-weight healthcare MoE model (560B total, 25B active, 1M context) for medical reasoning, evidence-based deep research and long-horizon medical workflows; research use, not a medical device.",
+  "tags": [
+   "llm",
+   "medical",
+   "reasoning",
+   "moe",
+   "agents"
+  ],
+  "license": "MIT (MIT (weights, Hugging Face model card); no separate code repository)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MIT (weights, Hugging Face model card)",
+  "licenseNote": "MIT (weights, Hugging Face model card); no separate code repository",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/lingsante-3-1-flash/",
+   "markdown": "https://toolome.bio/tools/lingsante-3-1-flash.md",
+   "json": "https://toolome.bio/api/tools/lingsante-3-1-flash.json",
+   "website": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+   "code": null,
+   "licenseSource": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-25",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-22",
+   "firstReleased": "2026-11-22",
+   "lastModified": "2026-11-25"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "params": "560B total, 25B active per token (MoE)",
+   "baseModel": "Ling-3.1-flash",
+   "architecture": "Hybrid-linear MoE: 63 KDA + 9 gated MLA layers, 512 routed experts (8 active) + 1 shared",
+   "context": "1M tokens",
+   "modality": "Text",
+   "weights": "Yes (FP8 and MXFP4 on Hugging Face and ModelScope)",
+   "interface": "Self-hosted weights; hosted API on Computrix"
+  }
+ }
+}

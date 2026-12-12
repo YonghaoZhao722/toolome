@@ -1,0 +1,830 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "microbiome",
+  "name": "Microbiome & metagenomics",
+  "description": "Metagenomic profiling, binning, MAG quality, taxonomy and virus/plasmid detection.",
+  "count": 15,
+  "links": {
+   "toolome": "https://toolome.bio/category/microbiome/",
+   "markdown": "https://toolome.bio/category/microbiome.md",
+   "json": "https://toolome.bio/api/categories/microbiome.json"
+  }
+ },
+ "count": 15,
+ "tools": [
+  {
+   "id": "metacat",
+   "slug": "metacat",
+   "name": "MetaCAT",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Metagenome binning plus microbial SNP calling and metagenome-wide association with host traits in one framework.",
+   "tags": [
+    "binning",
+    "mags",
+    "association"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/metacat/",
+    "markdown": "https://toolome.bio/tools/metacat.md",
+    "json": "https://toolome.bio/api/tools/metacat.json",
+    "website": "https://github.com/liu-congcong/MetaCAT",
+    "code": "https://github.com/liu-congcong/MetaCAT",
+    "licenseSource": null,
+    "paper": "https://www.nature.com/articles/s41564-026-02472-7",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://www.nature.com/articles/s41564-026-02472-7",
+    "doi": null,
+    "venue": "Nature Microbiology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2026-09-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 26,
+   "specs": {
+    "input": "Assembled contigs + read coverage",
+    "task": "Binning, microbial SNPs, host-trait association",
+    "stars": 26,
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "metagene-1",
+   "slug": "metagene-1",
+   "name": "METAGENE-1",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "7B-parameter metagenomic foundation model pretrained on 1.5T+ base pairs of human-wastewater DNA/RNA for pathogen detection and biosurveillance.",
+   "tags": [
+    "foundation-model",
+    "metagenomics",
+    "biosurveillance"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/metagene-1/",
+    "markdown": "https://toolome.bio/tools/metagene-1.md",
+    "json": "https://toolome.bio/api/tools/metagene-1.json",
+    "website": "https://metagene.ai/",
+    "code": null,
+    "licenseSource": null,
+    "paper": "https://arxiv.org/abs/2501.02045",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://arxiv.org/abs/2501.02045",
+    "doi": null,
+    "venue": "arXiv preprint",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-01-03",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "input": "Short metagenomic reads",
+    "task": "Pathogen detection, sequence embedding"
+   }
+  },
+  {
+   "id": "glm2",
+   "slug": "glm2",
+   "name": "gLM2 / OMG",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [
+    "genomics"
+   ],
+   "description": "Tatta Bio's mixed-modality (protein + DNA) genomic language model trained on the OMG open metagenomic corpus.",
+   "tags": [
+    "language-model",
+    "metagenomics",
+    "dataset"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/glm2/",
+    "markdown": "https://toolome.bio/tools/glm2.md",
+    "json": "https://toolome.bio/api/tools/glm2.json",
+    "website": "https://huggingface.co/tattabio/gLM2_650M",
+    "code": "https://github.com/TattaBio/gLM2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.08.14.607850",
+    "paperDoi": "https://doi.org/10.1101/2024.08.14.607850"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.08.14.607850",
+    "doi": "10.1101/2024.08.14.607850",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2024-08-14",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 97,
+   "specs": {
+    "stars": 97,
+    "input": "Metagenomic contigs (protein + DNA)",
+    "task": "Genomic language modelling",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "comebin",
+   "slug": "comebin",
+   "name": "COMEBin",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Contrastive multi-view representation learning for binning metagenomic contigs into genomes.",
+   "tags": [
+    "binning",
+    "contrastive-learning",
+    "mags"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/comebin/",
+    "markdown": "https://toolome.bio/tools/comebin.md",
+    "json": "https://toolome.bio/api/tools/comebin.json",
+    "website": "https://github.com/ziyewang/COMEBin",
+    "code": "https://github.com/ziyewang/COMEBin",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-023-44290-z",
+    "paperDoi": "https://doi.org/10.1038/s41467-023-44290-z"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-023-44290-z",
+    "doi": "10.1038/s41467-023-44290-z",
+    "venue": "Nature Communications",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2024-01-17",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 85,
+   "specs": {
+    "stars": 85,
+    "input": "Assembled contigs + reads",
+    "task": "Metagenomic binning",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "sylph",
+   "slug": "sylph",
+   "name": "sylph",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Ultrafast species-level metagenome profiler using abundance-corrected k-mer sketching (ANI-based containment).",
+   "tags": [
+    "profiling",
+    "k-mer",
+    "taxonomy"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/sylph/",
+    "markdown": "https://toolome.bio/tools/sylph.md",
+    "json": "https://toolome.bio/api/tools/sylph.json",
+    "website": "https://github.com/bluenote-1577/sylph",
+    "code": "https://github.com/bluenote-1577/sylph",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-024-02412-y",
+    "paperDoi": "https://doi.org/10.1038/s41587-024-02412-y"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-024-02412-y",
+    "doi": "10.1038/s41587-024-02412-y",
+    "venue": "Nature Biotechnology",
+    "year": 2025
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-11-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 329,
+   "specs": {
+    "stars": 329,
+    "input": "Metagenomic short or long reads",
+    "task": "Species-level profiling + containment ANI",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "glm",
+   "slug": "glm",
+   "name": "gLM",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Genomic language model trained on metagenomic contigs that learns gene context to predict protein co-regulation and function.",
+   "tags": [
+    "language-model",
+    "metagenomics",
+    "gene-function"
+   ],
+   "license": "Harvard academic non-commercial",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "Harvard academic non-commercial",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/glm/",
+    "markdown": "https://toolome.bio/tools/glm.md",
+    "json": "https://toolome.bio/api/tools/glm.json",
+    "website": "https://github.com/y-hwang/gLM",
+    "code": "https://github.com/y-hwang/gLM",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-024-46947-9",
+    "paperDoi": "https://doi.org/10.1038/s41467-024-46947-9"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-46947-9",
+    "doi": "10.1038/s41467-024-46947-9",
+    "venue": "Nature Communications",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-04-07",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 93,
+   "specs": {
+    "stars": 93,
+    "input": "Metagenomic contigs (protein embeddings)",
+    "task": "Gene-context modelling, function prediction",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "metaphlan",
+   "slug": "metaphlan",
+   "name": "MetaPhlAn 4",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Marker-gene-based taxonomic profiling of metagenomes, including uncharacterized species.",
+   "tags": [
+    "metagenomics",
+    "profiling",
+    "taxonomy"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/metaphlan/",
+    "markdown": "https://toolome.bio/tools/metaphlan.md",
+    "json": "https://toolome.bio/api/tools/metaphlan.json",
+    "website": "https://github.com/biobakery/MetaPhlAn",
+    "code": "https://github.com/biobakery/MetaPhlAn",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-023-01688-w",
+    "paperDoi": "https://doi.org/10.1038/s41587-023-01688-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-023-01688-w",
+    "doi": "10.1038/s41587-023-01688-w",
+    "venue": "Nature Biotechnology",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-02-23",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 427,
+   "specs": {
+    "stars": 427,
+    "interface": "Package, Docker",
+    "input": "Metagenomic shotgun reads",
+    "task": "Species-level taxonomic profiling (bacteria, archaea, eukaryotes, viruses)",
+    "database": "Marker genes from 1.01M reference genomes + MAGs (26,970 SGBs)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "semibin",
+   "slug": "semibin",
+   "name": "SemiBin2",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Self-supervised deep learning metagenomic binning for short and long reads.",
+   "tags": [
+    "binning",
+    "self-supervised",
+    "mags"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/semibin/",
+    "markdown": "https://toolome.bio/tools/semibin.md",
+    "json": "https://toolome.bio/api/tools/semibin.json",
+    "website": "https://github.com/BigDataBiology/SemiBin",
+    "code": "https://github.com/BigDataBiology/SemiBin",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/bioinformatics/btad209",
+    "paperDoi": "https://doi.org/10.1093/bioinformatics/btad209"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/bioinformatics/btad209",
+    "doi": "10.1093/bioinformatics/btad209",
+    "venue": "Bioinformatics",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-01-09",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 175,
+   "specs": {
+    "stars": 175,
+    "interface": "Package",
+    "input": "Contigs (short and long reads)",
+    "task": "Metagenomic binning (self-supervised)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "genomad",
+   "slug": "genomad",
+   "name": "geNomad",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Neural-network and marker-based identification of viruses and plasmids in sequencing data.",
+   "tags": [
+    "virus",
+    "plasmid",
+    "deep-learning"
+   ],
+   "license": "LBNL academic non-commercial",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "LBNL academic non-commercial",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/genomad/",
+    "markdown": "https://toolome.bio/tools/genomad.md",
+    "json": "https://toolome.bio/api/tools/genomad.json",
+    "website": "https://github.com/apcamargo/genomad",
+    "code": "https://github.com/apcamargo/genomad",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-023-01953-y",
+    "paperDoi": "https://doi.org/10.1038/s41587-023-01953-y"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-023-01953-y",
+    "doi": "10.1038/s41587-023-01953-y",
+    "venue": "Nature Biotechnology",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-08-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 337,
+   "specs": {
+    "stars": 337,
+    "interface": "Docker",
+    "input": "Isolates, metagenomes, metatranscriptomes",
+    "task": "Virus + plasmid identification, provirus detection",
+    "database": "200,000+ marker protein profiles",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "checkm2",
+   "slug": "checkm2",
+   "name": "CheckM2",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Machine-learning estimation of completeness and contamination of metagenome-assembled genomes.",
+   "tags": [
+    "mags",
+    "quality",
+    "machine-learning"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/checkm2/",
+    "markdown": "https://toolome.bio/tools/checkm2.md",
+    "json": "https://toolome.bio/api/tools/checkm2.json",
+    "website": "https://github.com/chklovski/CheckM2",
+    "code": "https://github.com/chklovski/CheckM2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-023-01940-w",
+    "paperDoi": "https://doi.org/10.1038/s41592-023-01940-w"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-023-01940-w",
+    "doi": "10.1038/s41592-023-01940-w",
+    "venue": "Nature Methods",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2022-07-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 280,
+   "specs": {
+    "stars": 280,
+    "interface": "Package",
+    "input": "Genome bins / MAGs",
+    "task": "Completeness + contamination estimation",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "humann",
+   "slug": "humann",
+   "name": "HUMAnN 3",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Functional profiling of metagenomes and metatranscriptomes (gene families and pathways).",
+   "tags": [
+    "metagenomics",
+    "functional",
+    "pathways"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/humann/",
+    "markdown": "https://toolome.bio/tools/humann.md",
+    "json": "https://toolome.bio/api/tools/humann.json",
+    "website": "https://github.com/biobakery/humann",
+    "code": "https://github.com/biobakery/humann",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.7554/eLife.65088",
+    "paperDoi": "https://doi.org/10.7554/eLife.65088"
+   },
+   "paper": {
+    "url": "https://doi.org/10.7554/eLife.65088",
+    "doi": "10.7554/eLife.65088",
+    "venue": "eLife",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2020-11-21",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 253,
+   "specs": {
+    "stars": 253,
+    "interface": "Package",
+    "input": "Metagenomic / metatranscriptomic reads",
+    "task": "Functional profiling (gene families, pathways)",
+    "database": "ChocoPhlAn",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "qiime2",
+   "slug": "qiime2",
+   "name": "QIIME 2",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Extensible platform for microbiome (amplicon and shotgun) data science.",
+   "tags": [
+    "amplicon",
+    "16s",
+    "platform"
+   ],
+   "license": "BSD-3-Clause",
+   "licenseSpdx": "BSD-3-Clause",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "BSD-3-Clause",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/qiime2/",
+    "markdown": "https://toolome.bio/tools/qiime2.md",
+    "json": "https://toolome.bio/api/tools/qiime2.json",
+    "website": "https://qiime2.org",
+    "code": "https://github.com/rachis-org/rachis",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-019-0209-9",
+    "paperDoi": "https://doi.org/10.1038/s41587-019-0209-9"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-019-0209-9",
+    "doi": "10.1038/s41587-019-0209-9",
+    "venue": "Nature Biotechnology",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-07-24",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 532,
+   "specs": {
+    "stars": 532,
+    "input": "Amplicon (marker gene) and shotgun data",
+    "task": "Microbiome analysis, visualization, statistics",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "vamb",
+   "slug": "vamb",
+   "name": "VAMB",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Variational autoencoder for metagenomic binning.",
+   "tags": [
+    "binning",
+    "vae",
+    "mags"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/vamb/",
+    "markdown": "https://toolome.bio/tools/vamb.md",
+    "json": "https://toolome.bio/api/tools/vamb.json",
+    "website": "https://github.com/RasmussenLab/vamb",
+    "code": "https://github.com/RasmussenLab/vamb",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-020-00777-4",
+    "paperDoi": "https://doi.org/10.1038/s41587-020-00777-4"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-020-00777-4",
+    "doi": "10.1038/s41587-020-00777-4",
+    "venue": "Nature Biotechnology",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-12-10",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 334,
+   "specs": {
+    "stars": 334,
+    "input": "Contigs (k-mer + abundance)",
+    "task": "Metagenomic binning (VAE)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "kraken2",
+   "slug": "kraken2",
+   "name": "Kraken 2",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Fast k-mer based taxonomic classification of metagenomic reads.",
+   "tags": [
+    "metagenomics",
+    "classification",
+    "k-mer"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/kraken2/",
+    "markdown": "https://toolome.bio/tools/kraken2.md",
+    "json": "https://toolome.bio/api/tools/kraken2.json",
+    "website": "https://github.com/DerrickWood/kraken2",
+    "code": "https://github.com/DerrickWood/kraken2",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1186/s13059-019-1891-0",
+    "paperDoi": "https://doi.org/10.1186/s13059-019-1891-0"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1186/s13059-019-1891-0",
+    "doi": "10.1186/s13059-019-1891-0",
+    "venue": "Genome Biology",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2018-06-26",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 943,
+   "specs": {
+    "stars": 943,
+    "input": "Metagenomic sequence reads",
+    "task": "k-mer taxonomic classification (+ translated search)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "gtdb-tk",
+   "slug": "gtdb-tk",
+   "name": "GTDB-Tk",
+   "category": "microbiome",
+   "categoryName": "Microbiome & metagenomics",
+   "alsoIn": [],
+   "description": "Assigns GTDB taxonomy to bacterial and archaeal genomes and MAGs.",
+   "tags": [
+    "taxonomy",
+    "mags",
+    "phylogeny"
+   ],
+   "license": "GPL-3.0",
+   "licenseSpdx": "GPL-3.0",
+   "licenseClass": "copyleft",
+   "commercialUse": "Copyleft (commercial OK, share-alike)",
+   "licenseCode": "GPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/gtdb-tk/",
+    "markdown": "https://toolome.bio/tools/gtdb-tk.md",
+    "json": "https://toolome.bio/api/tools/gtdb-tk.json",
+    "website": "https://github.com/Ecogenomics/GTDBTk",
+    "code": "https://github.com/Ecogenomics/GTDBTk",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/bioinformatics/btac672",
+    "paperDoi": "https://doi.org/10.1093/bioinformatics/btac672"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/bioinformatics/btac672",
+    "doi": "10.1093/bioinformatics/btac672",
+    "venue": "Bioinformatics",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-02-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 623,
+   "specs": {
+    "stars": 623,
+    "interface": "Docker",
+    "input": "Bacterial / archaeal genomes, MAGs",
+    "task": "GTDB taxonomy assignment",
+    "database": "GTDB reference tree",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}

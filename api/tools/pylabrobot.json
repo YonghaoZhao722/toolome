@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pylabrobot",
+  "slug": "pylabrobot",
+  "name": "PyLabRobot",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Hardware-agnostic Python interface for liquid-handling robots and lab automation.",
+  "tags": [
+   "lab-automation",
+   "liquid-handling",
+   "python"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pylabrobot/",
+   "markdown": "https://toolome.bio/tools/pylabrobot.md",
+   "json": "https://toolome.bio/api/tools/pylabrobot.json",
+   "website": "https://docs.pylabrobot.org",
+   "code": "https://github.com/PyLabRobot/pylabrobot",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1016/j.device.2023.100111",
+   "paperDoi": "https://doi.org/10.1016/j.device.2023.100111"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1016/j.device.2023.100111",
+   "doi": "10.1016/j.device.2023.100111",
+   "venue": "Device",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-07-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 575,
+  "specs": {
+   "stars": 575,
+   "actions": "Liquid handlers, plate readers, pumps, scales, heater shakers",
+   "wetlab": "Yes (hardware-agnostic robot control)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

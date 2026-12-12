@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "anfinsenbench",
+  "slug": "anfinsenbench",
+  "name": "AnfinsenBench",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "agents",
+   "protein"
+  ],
+  "description": "Ligo Biosciences benchmark that tests general-purpose LLM coding agents on protein structure prediction without pretrained structure models or internet: 730 tasks on 340 systems split into MSA to contacts, contacts to all-atom structure, and MSA to structure, across monomers, low-homology monomers, protein-protein, antibody-antigen, protein-ligand, protein-DNA and protein-RNA complexes; public leaderboard with every attempt.",
+  "tags": [
+   "benchmark",
+   "agents",
+   "structure-prediction",
+   "llm-evaluation",
+   "protein-folding"
+  ],
+  "license": "Proprietary (No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only))",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "No license stated; benchmark task files and harness not released as of 2026-12-02 (blog, paper and leaderboard only)",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/anfinsenbench/",
+   "markdown": "https://toolome.bio/tools/anfinsenbench.md",
+   "json": "https://toolome.bio/api/tools/anfinsenbench.json",
+   "website": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+   "code": null,
+   "licenseSource": "https://leaderboards.ligo.bio/",
+   "paper": "https://papers.ligo.bio/protein-folding",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://papers.ligo.bio/protein-folding",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-02",
+   "lastChecked": "2026-12-02",
+   "released": "2026-12-01",
+   "firstReleased": "2026-12-01",
+   "lastModified": "2026-12-02"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "730 tasks on 340 systems: 50 post-cutoff 2026 monomers, 50 low-homology 2026 monomers, 50 protein-protein, 50 antibody-antigen, 50 PoseBusters protein-ligand, 50 protein-DNA, 40 protein-RNA",
+   "tasks": "MSA to within-chain contacts; contacts to all-atom structure; MSA to structure end to end",
+   "metric": "Reward 0-1: top-L long-range contact precision; for structures half mean of TM-score and all-atom lDDT, half unit-specific score (DockQ, interface lDDT, ligand pose)",
+   "results": "Overall reward GPT-6.2 Astra 0.44, Claude Fable 5.2 0.34, Gemini 4 Neon 0.33; with true contacts Astra reaches mean TM 0.98 on 2026 monomers vs 0.62 from MSA alone",
+   "access": "Leaderboard with all 730 tasks and 2,190 attempts at leaderboards.ligo.bio; task data/harness not released"
+  }
+ }
+}

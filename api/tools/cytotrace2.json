@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cytotrace2",
+  "slug": "cytotrace2",
+  "name": "CytoTRACE 2",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Interpretable deep learning model that predicts cellular potency and absolute developmental potential from scRNA-seq.",
+  "tags": [
+   "single-cell"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cytotrace2/",
+   "markdown": "https://toolome.bio/tools/cytotrace2.md",
+   "json": "https://toolome.bio/api/tools/cytotrace2.json",
+   "website": "https://github.com/digitalcytometry/cytotrace2",
+   "code": "https://github.com/digitalcytometry/cytotrace2",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-025-02857-2",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02857-2"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02857-2",
+   "doi": "10.1038/s41592-025-02857-2",
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-03-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 269,
+  "specs": {
+   "corpus": "34 human and mouse scRNA-seq datasets, 24 tissues",
+   "architecture": "Ensemble of gene-set binary networks (interpretable DL)",
+   "tasks": "Potency / developmental potential prediction",
+   "species": "Human, mouse",
+   "stars": 269,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

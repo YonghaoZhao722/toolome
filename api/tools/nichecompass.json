@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "nichecompass",
+  "slug": "nichecompass",
+  "name": "NicheCompass",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Graph deep learning model that learns cell embeddings from communication programs to identify niches across spatial samples.",
+  "tags": [
+   "deep-learning",
+   "graph-neural-networks",
+   "spatial-omics"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/nichecompass/",
+   "markdown": "https://toolome.bio/tools/nichecompass.md",
+   "json": "https://toolome.bio/api/tools/nichecompass.json",
+   "website": "https://nichecompass.readthedocs.io/",
+   "code": "https://github.com/Lotfollahi-lab/nichecompass",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41588-025-02120-6",
+   "paperDoi": "https://doi.org/10.1038/s41588-025-02120-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41588-025-02120-6",
+   "doi": "10.1038/s41588-025-02120-6",
+   "venue": "Nature Genetics",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2022-07-15",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 131,
+  "specs": {
+   "platforms": "Xenium, MERFISH, Slide-seq, Visium, spatial ATAC",
+   "resolution": "Single-cell / spot",
+   "tasks": "Niche identification, cell-cell communication, reference mapping",
+   "stars": 131,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

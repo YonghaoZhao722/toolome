@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "autodock-vina",
+  "slug": "autodock-vina",
+  "name": "AutoDock Vina",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "Fast, widely used open-source molecular docking engine.",
+  "tags": [
+   "docking"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/autodock-vina/",
+   "markdown": "https://toolome.bio/tools/autodock-vina.md",
+   "json": "https://toolome.bio/api/tools/autodock-vina.json",
+   "website": "https://vina.scripps.edu",
+   "code": "https://github.com/ccsb-scripps/AutoDock-Vina",
+   "licenseSource": null,
+   "paper": "https://pubs.acs.org/doi/10.1021/acs.jcim.1c00203",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.1c00203",
+   "doi": null,
+   "venue": "Journal of Chemical Information and Modeling",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2021-03-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1087,
+  "specs": {
+   "stars": 1087,
+   "task": "Docking, virtual screening (multi-ligand, batch)",
+   "representation": "3D structures (scoring function)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

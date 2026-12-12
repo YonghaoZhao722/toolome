@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scvelo",
+  "slug": "scvelo",
+  "name": "scVelo",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "RNA velocity estimation with dynamical modeling.",
+  "tags": [
+   "velocity",
+   "trajectory"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scvelo/",
+   "markdown": "https://toolome.bio/tools/scvelo.md",
+   "json": "https://toolome.bio/api/tools/scvelo.json",
+   "website": "https://scvelo.org",
+   "code": "https://github.com/theislab/scvelo",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41587-020-0591-3",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41587-020-0591-3",
+   "doi": null,
+   "venue": "Nature Biotechnology",
+   "year": 2020
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2019-10-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 513,
+  "specs": {
+   "tasks": "RNA velocity",
+   "stars": 513,
+   "architecture": "Dynamical model of transcription kinetics",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

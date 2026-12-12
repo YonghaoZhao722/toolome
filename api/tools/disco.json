@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "disco",
+  "slug": "disco",
+  "name": "DISCO",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Diffusion model that co-designs protein sequence and structure conditioned on ligands, DNA or RNA.",
+  "tags": [
+   "diffusion-models",
+   "enzyme-design",
+   "protein-design"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/disco/",
+   "markdown": "https://toolome.bio/tools/disco.md",
+   "json": "https://toolome.bio/api/tools/disco.json",
+   "website": "https://disco-design.github.io/",
+   "code": "https://github.com/DISCO-design/DISCO",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-04-07",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 221,
+  "specs": {
+   "task": "Sequence-structure co-design, binder design",
+   "modalities": "Protein with ligand/DNA/RNA",
+   "msa": "No",
+   "gpu": "GPU required",
+   "stars": 221,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

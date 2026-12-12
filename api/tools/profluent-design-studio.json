@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "profluent-design-studio",
+  "slug": "profluent-design-studio",
+  "name": "Profluent Design Studio",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [
+   "platforms"
+  ],
+  "description": "Profluent's protein-engineering platform ('autopilot'): scientists describe a protein and target properties, provide a sequence, variant data or a family, and the Studio proposes design workflows; lab results post-train Profluent's models (an improved unreleased ProGen plus STOMP multi-objective alignment) for the next round. Invitation-only research preview.",
+  "tags": [
+   "protein-engineering",
+   "protein-language-model",
+   "post-training",
+   "lab-in-the-loop",
+   "platform"
+  ],
+  "license": "Proprietary (Hosted proprietary platform; models not released; research preview by request with credits)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Hosted proprietary platform; models not released; research preview by request with credits",
+  "pricing": "Contact",
+  "links": {
+   "toolome": "https://toolome.bio/tools/profluent-design-studio/",
+   "markdown": "https://toolome.bio/tools/profluent-design-studio.md",
+   "json": "https://toolome.bio/api/tools/profluent-design-studio.json",
+   "website": "https://studio.profluent.bio/",
+   "code": null,
+   "licenseSource": "https://studio.profluent.bio/",
+   "paper": "https://www.profluent.bio/2026-optimization-preprint",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.profluent.bio/2026-optimization-preprint",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-02",
+   "lastChecked": "2026-12-02",
+   "released": "2026-12-01",
+   "firstReleased": "2026-12-01",
+   "lastModified": "2026-12-02"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "models": "Improved unreleased ProGen trained on the Profluent Protein Atlas, post-trained on lab measurements with STOMP (arXiv 2604.13175)",
+   "input": "Natural-language project description plus protein sequence, optional table of measured variants, or family sequences",
+   "workflows": "De novo family generation, multi-round multi-property optimization, fold/screen/rank variants",
+   "access": "Invitation-only research preview (request access at studio.profluent.bio)"
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "labopsbench",
+  "slug": "labopsbench",
+  "name": "LabOpsBench",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "agents",
+   "cloud-labs"
+  ],
+  "description": "Valen benchmark that gives an AI agent a simulated automated wet-lab workcell (robotic arm on a rail, plate hotel, dispensers, incubator, plate readers) for a shift across 28 tasks on different workcell setups; work exceeds capacity and plates and machines run on deadlines, so the agent schedules runs, recovers from faults and files a shift report graded for false claims. Instrument classes follow PyLabRobot.",
+  "tags": [
+   "benchmark",
+   "agents",
+   "lab-automation",
+   "llm-evaluation"
+  ],
+  "license": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/labopsbench/",
+   "markdown": "https://toolome.bio/tools/labopsbench.md",
+   "json": "https://toolome.bio/api/tools/labopsbench.json",
+   "website": "https://valenlabs.com/labopsbench",
+   "code": null,
+   "licenseSource": "https://hub.harborframework.com/orgs/valenlabs/datasets/labopsbench",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-04",
+   "lastChecked": "2026-12-04",
+   "released": "2026-12-03",
+   "firstReleased": "2026-12-03",
+   "lastModified": "2026-12-04"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "size": "28 tasks (4 public, 24 held out); 3 attempts per model per task",
+   "modality": "Simulated lab workcell (robotic arm, plate hotel, dispensers, incubator, plate readers) driven via PyLabRobot-style instrument APIs",
+   "metric": "0-100 per task: 0 = simple scripted policy, 20 = authors' baseline, 100 = proven upper bound on net value; spoiled plates reported as valid cost double",
+   "results": "GPT-6.2 Astra (Codex CLI) 46.0, Claude Fable 5.2 (Claude Code) 44.9, Gemini 4 Neon 35.7, Claude Opus 5.5 35.6, GPT-6.2 Sol 34.5",
+   "access": "harbor run -d valenlabs/labopsbench (4 sample tasks); leaderboard and traces at valenlabs.com/labopsbench"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "cellprofiler",
+  "slug": "cellprofiler",
+  "name": "CellProfiler",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Image analysis software for high-throughput cell phenotyping.",
+  "tags": [
+   "high-content"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/cellprofiler/",
+   "markdown": "https://toolome.bio/tools/cellprofiler.md",
+   "json": "https://toolome.bio/api/tools/cellprofiler.json",
+   "website": "https://cellprofiler.org",
+   "code": "https://github.com/CellProfiler/CellProfiler",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1186/gb-2006-7-10-r100",
+   "paperDoi": "https://doi.org/10.1186/gb-2006-7-10-r100"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1186/gb-2006-7-10-r100",
+   "doi": "10.1186/gb-2006-7-10-r100",
+   "venue": "Genome Biology",
+   "year": 2006
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2006-10-31",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1137,
+  "specs": {
+   "stars": 1137,
+   "segType": "Pipeline modules (object identification + measurement)",
+   "modality": "Microscopy (high-throughput)",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

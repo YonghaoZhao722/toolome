@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tabbiomed",
+  "slug": "tabbiomed",
+  "name": "TabBioMed",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "clinical"
+  ],
+  "description": "Benchmark of 94 curated public biomedical tabular datasets (EHR, drug discovery, omics, single-cell, systems biology) with fixed splits, preprocessing code, results for 23 models and a live leaderboard.",
+  "tags": [
+   "benchmark",
+   "tabular",
+   "tabular-foundation-models",
+   "omics",
+   "ehr"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (GitHub API). The HF dataset is tagged license 'other': each dataset keeps its original license and attribution (per-dataset NOTICE.md). No model weights of its own; benchmarks third-party models (e.g. TabPFN, TabICL) under their own licenses)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Code Apache-2.0 (GitHub API). The HF dataset is tagged license 'other': each dataset keeps its original license and attribution (per-dataset NOTICE.md). No model weights of its own",
+  "licenseNote": "Code Apache-2.0 (GitHub API). The HF dataset is tagged license 'other': each dataset keeps its original license and attribution (per-dataset NOTICE.md). No model weights of its own; benchmarks third-party models (e.g. TabPFN, TabICL) under their own licenses",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tabbiomed/",
+   "markdown": "https://toolome.bio/tools/tabbiomed.md",
+   "json": "https://toolome.bio/api/tools/tabbiomed.json",
+   "website": "https://huggingface.co/spaces/TabBioMed/leaderboard",
+   "code": "https://github.com/AI-sandbox/TabBioMed",
+   "licenseSource": "https://api.github.com/repos/AI-sandbox/TabBioMed",
+   "paper": "https://arxiv.org/abs/2611.23779",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2611.23779",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-22",
+   "lastChecked": "2026-12-12",
+   "released": "2026-11-18",
+   "firstReleased": "2026-11-18",
+   "lastModified": "2026-11-22"
+  },
+  "archived": false,
+  "githubStars": 24,
+  "specs": {
+   "size": "94 datasets across eight biomedical domains; 23 model implementations",
+   "modality": "Biomedical tabular data (EHR, drug discovery, genomics, transcriptomics, proteomics, metabolomics, single-cell omics, systems biology)",
+   "task": "Classification, regression and multi-target prediction; model selection under compute budgets",
+   "baselines": "Linear/kernel/KNN/trees, XGBoost, LightGBM, CatBoost, MLP, RealMLP, TabM, TabPFNv2.5, RealTabPFNv2.5, TabPFN-Wide, TabICL, TabDPT, HyperFast, iLTM, xRFM",
+   "interface": "Python package with tabbiomed CLI (data download/verify, run, Slurm jobs, results consolidation)",
+   "access": "Code on GitHub; datasets with stored splits on Hugging Face (TabBioMed/TabBioMed); leaderboard on HF Spaces",
+   "stars": 24,
+   "starsChecked": "2026-11-22"
+  }
+ }
+}

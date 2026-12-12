@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "svpg",
+  "slug": "svpg",
+  "name": "SVPG",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Pangenome-guided structural variant caller for long reads that can also add new samples to an existing pangenome graph.",
+  "tags": [
+   "structural-variants",
+   "pangenome",
+   "long-read"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/svpg/",
+   "markdown": "https://toolome.bio/tools/svpg.md",
+   "json": "https://toolome.bio/api/tools/svpg.json",
+   "website": "https://github.com/coopsor/SVPG",
+   "code": "https://github.com/coopsor/SVPG",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-026-03219-2",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-026-03219-2",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-07-17",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 43,
+  "specs": {
+   "platform": "ONT, PacBio HiFi",
+   "task": "Pangenome-based SV calling and graph augmentation",
+   "variants": "SVs",
+   "stars": 43,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

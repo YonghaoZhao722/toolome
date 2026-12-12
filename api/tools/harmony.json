@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "harmony",
+  "slug": "harmony",
+  "name": "Harmony",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Fast, sensitive batch integration of single-cell data.",
+  "tags": [
+   "integration",
+   "batch"
+  ],
+  "license": "GPL-3.0",
+  "licenseSpdx": "GPL-3.0",
+  "licenseClass": "copyleft",
+  "commercialUse": "Copyleft (commercial OK, share-alike)",
+  "licenseCode": "GPL-3.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/harmony/",
+   "markdown": "https://toolome.bio/tools/harmony.md",
+   "json": "https://toolome.bio/api/tools/harmony.json",
+   "website": "https://github.com/immunogenomics/harmony",
+   "code": "https://github.com/immunogenomics/harmony",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41592-019-0619-0",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41592-019-0619-0",
+   "doi": null,
+   "venue": "Nature Methods",
+   "year": 2019
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2018-11-04",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 677,
+  "specs": {
+   "tasks": "Batch integration (~10^6 cells on a PC); scRNA + spatial",
+   "stars": 677,
+   "interface": "Package",
+   "architecture": "Iterative embedding correction",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "opentrons",
+  "slug": "opentrons",
+  "name": "Opentrons",
+  "category": "cloud-labs",
+  "categoryName": "Cloud labs & wet-lab services",
+  "alsoIn": [],
+  "description": "Open-source liquid-handling robots with a Python Protocol API and AI protocol generation.",
+  "tags": [
+   "lab-automation",
+   "liquid-handling",
+   "hardware"
+  ],
+  "license": "Apache-2.0 (software)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "software",
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/opentrons/",
+   "markdown": "https://toolome.bio/tools/opentrons.md",
+   "json": "https://toolome.bio/api/tools/opentrons.json",
+   "website": "https://opentrons.com",
+   "code": "https://github.com/Opentrons/opentrons",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": null,
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 525,
+  "specs": {
+   "stars": 525,
+   "services": "Liquid-handling robots",
+   "ordering": "Python Protocol API",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "borzoi",
+  "slug": "borzoi",
+  "name": "Borzoi",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Predicts RNA-seq coverage from DNA sequence.",
+  "tags": [
+   "expression",
+   "rna-seq"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/borzoi/",
+   "markdown": "https://toolome.bio/tools/borzoi.md",
+   "json": "https://toolome.bio/api/tools/borzoi.json",
+   "website": "https://github.com/calico/borzoi",
+   "code": "https://github.com/calico/borzoi",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41588-024-02053-6",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41588-024-02053-6",
+   "doi": null,
+   "venue": "Nature Genetics",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2023-09-01",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 268,
+  "specs": {
+   "context": "524 kb",
+   "resolution": "32 bp",
+   "tasks": "RNA-seq coverage, variant effects",
+   "stars": 268,
+   "interface": "Package",
+   "species": "Human, mouse",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

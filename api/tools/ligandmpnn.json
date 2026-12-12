@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ligandmpnn",
+  "slug": "ligandmpnn",
+  "name": "LigandMPNN",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Protein sequence design that explicitly models small molecules, nucleotides and metals, and also outputs side-chain conformations.",
+  "tags": [
+   "inverse-folding",
+   "design",
+   "binder-design"
+  ],
+  "license": "MIT (code and model parameters MIT per README)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "code and model parameters MIT per README",
+  "licenseNote": "code and model parameters MIT per README",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ligandmpnn/",
+   "markdown": "https://toolome.bio/tools/ligandmpnn.md",
+   "json": "https://toolome.bio/api/tools/ligandmpnn.json",
+   "website": "https://github.com/dauparas/LigandMPNN",
+   "code": "https://github.com/dauparas/LigandMPNN",
+   "licenseSource": "https://github.com/dauparas/LigandMPNN#readme",
+   "paper": "https://doi.org/10.1038/s41592-025-02626-1",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02626-1"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02626-1",
+   "doi": "10.1038/s41592-025-02626-1",
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-18",
+   "lastChecked": "2026-10-18",
+   "released": null,
+   "firstReleased": "2023-12-23",
+   "lastModified": "2026-10-18"
+  },
+  "archived": false,
+  "githubStars": 645,
+  "specs": {
+   "task": "Sequence design (inverse folding) with ligand, nucleotide and metal context; side-chain packing",
+   "weights": "Yes (MIT)",
+   "stars": 645,
+   "interface": "Package",
+   "modalities": "Protein with small molecules, nucleotides, metals",
+   "starsChecked": "2026-10-18"
+  }
+ }
+}

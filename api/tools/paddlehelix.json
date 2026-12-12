@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "paddlehelix",
+  "slug": "paddlehelix",
+  "name": "PaddleHelix",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Baidu's bio-computing platform built on PaddlePaddle, including HelixFold structure prediction and molecular representation models.",
+  "tags": [
+   "biocomputing",
+   "machine-learning",
+   "deeplearning"
+  ],
+  "license": "no license detected by GitHub",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "no license detected by GitHub",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/paddlehelix/",
+   "markdown": "https://toolome.bio/tools/paddlehelix.md",
+   "json": "https://toolome.bio/api/tools/paddlehelix.json",
+   "website": "https://github.com/PaddlePaddle/PaddleHelix",
+   "code": "https://github.com/PaddlePaddle/PaddleHelix",
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-11-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1122,
+  "specs": {
+   "task": "Structure prediction (HelixFold), molecular property models",
+   "modalities": "Protein, nucleic acids, small molecules",
+   "msa": "Yes (HelixFold)",
+   "weights": "Yes",
+   "gpu": "GPU required",
+   "stars": 1122,
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

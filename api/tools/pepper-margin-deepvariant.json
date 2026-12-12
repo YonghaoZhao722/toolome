@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "pepper-margin-deepvariant",
+  "slug": "pepper-margin-deepvariant",
+  "name": "PEPPER-Margin-DeepVariant",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Haplotype-aware variant calling pipeline for nanopore reads combining PEPPER, Margin and DeepVariant.",
+  "tags": [
+   "variant-calling",
+   "nanopore",
+   "phasing"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/pepper-margin-deepvariant/",
+   "markdown": "https://toolome.bio/tools/pepper-margin-deepvariant.md",
+   "json": "https://toolome.bio/api/tools/pepper-margin-deepvariant.json",
+   "website": "https://github.com/kishwarshafin/pepper",
+   "code": "https://github.com/kishwarshafin/pepper",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-021-01299-w",
+   "paperDoi": "https://doi.org/10.1038/s41592-021-01299-w"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-021-01299-w",
+   "doi": "10.1038/s41592-021-01299-w",
+   "venue": "Nature Methods",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2020-10-09",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 261,
+  "specs": {
+   "stars": 261,
+   "interface": "Docker",
+   "platform": "Oxford Nanopore",
+   "task": "Haplotype-aware variant calling, polishing",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

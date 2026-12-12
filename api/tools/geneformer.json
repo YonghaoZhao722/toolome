@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "geneformer",
+  "slug": "geneformer",
+  "name": "Geneformer",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [],
+  "description": "Transformer pretrained on ~30M single-cell transcriptomes for network biology predictions.",
+  "tags": [
+   "foundation-model",
+   "transfer-learning"
+  ],
+  "license": "Apache-2.0",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/geneformer/",
+   "markdown": "https://toolome.bio/tools/geneformer.md",
+   "json": "https://toolome.bio/api/tools/geneformer.json",
+   "website": "https://huggingface.co/ctheodoris/Geneformer",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-023-06139-9",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-023-06139-9",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2023
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2023-05-31",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "corpus": "~30M (original) / ~104M transcriptomes",
+   "architecture": "Transformer",
+   "species": "Human",
+   "tasks": "In silico perturbation, cell + gene classification (fine-tuning)"
+  }
+ }
+}

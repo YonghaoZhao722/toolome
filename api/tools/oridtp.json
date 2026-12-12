@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "oridtp",
+  "slug": "oridtp",
+  "name": "ORIDTP",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [],
+  "description": "AI pipeline for de novo design of high-potency dual-target therapeutic peptides: a conditional diffusion generator (PepDif), dual-target reinforcement-learning optimization (PepDRL) and a protein-peptide affinity predictor (PepDAF), demonstrated on GLP-1R/GCGR co-agonists and PD-1/CTLA-4 co-inhibitors.",
+  "tags": [
+   "peptide-design",
+   "de-novo-design",
+   "diffusion",
+   "reinforcement-learning",
+   "dual-target"
+  ],
+  "license": "MIT (Code MIT (GitHub TencentAI4S/ori, LICENSE files updated to MIT 2026-09-07); model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0; bundles ESM-2/ESM-Pep backbones with their own upstream terms)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0",
+  "licenseNote": "Code MIT (GitHub TencentAI4S/ori, LICENSE files updated to MIT 2026-09-07); model_weights.zip and receptor_data.zip on Zenodo (doi.org/10.5281/zenodo.15597537) under CC-BY-4.0; bundles ESM-2/ESM-Pep backbones with their own upstream terms",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/oridtp/",
+   "markdown": "https://toolome.bio/tools/oridtp.md",
+   "json": "https://toolome.bio/api/tools/oridtp.json",
+   "website": "https://github.com/TencentAI4S/ori/tree/master/projects/oridtp",
+   "code": "https://github.com/TencentAI4S/ori",
+   "licenseSource": "https://api.github.com/repos/TencentAI4S/ori",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-11-26",
+   "lastChecked": "2026-11-26",
+   "released": "2026-11-25",
+   "firstReleased": "2026-11-25",
+   "lastModified": "2026-11-26"
+  },
+  "archived": false,
+  "githubStars": 18,
+  "specs": {
+   "task": "De novo generation and optimization of dual-target therapeutic peptides, plus protein-peptide binding-affinity prediction",
+   "architecture": "PepDif conditional diffusion generator (~87M params) with self-distillation, including a GLP-1R/GCGR virtual-feedback-enhanced model; PepDRL dual-target reinforcement-learning mutation optimizer; PepDAF affinity predictor",
+   "input": "Target protein receptor(s) (by PDB id) and optional starting peptide sequence",
+   "output": "Generated/optimized peptide sequences and predicted binding affinities for two targets",
+   "weights": "Yes (model_weights.zip on Zenodo doi.org/10.5281/zenodo.15597537: ESM-2, ESM-Pep, PepAF, PepDif)",
+   "gpu": "NVIDIA GPU (tested on Tesla P40/V100/A100, CUDA 11.0)",
+   "stars": 18,
+   "starsChecked": "2026-11-26"
+  }
+ }
+}

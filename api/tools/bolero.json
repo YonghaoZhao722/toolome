@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bolero",
+  "slug": "bolero",
+  "name": "Bolero",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Arc Institute cell-state-conditioned sequence-to-function model that predicts cell-state-specific chromatin accessibility and transcript abundance from DNA, using a frozen Borzoi/Flashzoi backbone with LoRA adapters generated from a cell-state embedding.",
+  "tags": [
+   "sequence-to-function",
+   "chromatin-accessibility",
+   "borzoi",
+   "cell-state",
+   "enhancer-design"
+  ],
+  "license": "MIT (code MIT (GitHub LICENSE); model weights MIT (Hugging Face model card metadata))",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "model weights MIT (Hugging Face model card metadata)",
+  "licenseNote": "code MIT (GitHub LICENSE); model weights MIT (Hugging Face model card metadata)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bolero/",
+   "markdown": "https://toolome.bio/tools/bolero.md",
+   "json": "https://toolome.bio/api/tools/bolero.json",
+   "website": "https://liuhlab.github.io/bolero/",
+   "code": "https://github.com/liuhlab/bolero",
+   "licenseSource": "https://github.com/liuhlab/bolero/blob/main/LICENSE",
+   "paper": "https://doi.org/10.64898/2026.10.19.760026",
+   "paperDoi": "https://doi.org/10.64898/2026.10.19.760026"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.10.19.760026",
+   "doi": "10.64898/2026.10.19.760026",
+   "venue": "bioRxiv",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-09",
+   "lastChecked": "2026-11-09",
+   "released": "2026-10-20",
+   "firstReleased": "2026-10-20",
+   "lastModified": "2026-11-09"
+  },
+  "archived": false,
+  "githubStars": 17,
+  "specs": {
+   "context": "524 kb",
+   "resolution": "32 bp",
+   "tasks": "Cell-state-specific chromatin accessibility and transcript abundance, variant scoring, enhancer design",
+   "species": "6 mammals incl. human, mouse",
+   "interface": "Package (pixi), Hugging Face weights",
+   "stars": 17,
+   "starsChecked": "2026-11-09"
+  }
+ }
+}

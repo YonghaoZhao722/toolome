@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "clairs-to",
+  "slug": "clairs-to",
+  "name": "ClairS-TO",
+  "category": "sequencing",
+  "categoryName": "Sequencing & variant calling",
+  "alsoIn": [],
+  "description": "Deep-learning tumor-only somatic small-variant caller for long reads, from the Clair3 team.",
+  "tags": [
+   "variant-calling",
+   "somatic",
+   "long-read"
+  ],
+  "license": "BSD-3-Clause",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/clairs-to/",
+   "markdown": "https://toolome.bio/tools/clairs-to.md",
+   "json": "https://toolome.bio/api/tools/clairs-to.json",
+   "website": "https://github.com/HKU-BAL/ClairS-TO",
+   "code": "https://github.com/HKU-BAL/ClairS-TO",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41467-025-64547-z",
+   "paperDoi": "https://doi.org/10.1038/s41467-025-64547-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41467-025-64547-z",
+   "doi": "10.1038/s41467-025-64547-z",
+   "venue": "Nature Communications",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-10-16",
+   "released": null,
+   "firstReleased": "2025-03-10",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 98,
+  "specs": {
+   "stars": 98,
+   "platform": "Oxford Nanopore, PacBio",
+   "task": "Tumor-only somatic calling",
+   "variants": "SNVs, indels",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

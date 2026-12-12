@@ -1,0 +1,62 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "kosmos",
+  "slug": "kosmos",
+  "name": "Kosmos",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Edison Scientific's AI scientist: long autonomous runs that read ~1,500 papers and write tens of thousands of lines of analysis code per run.",
+  "tags": [
+   "ai-scientist",
+   "literature",
+   "data-analysis"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/kosmos/",
+   "markdown": "https://toolome.bio/tools/kosmos.md",
+   "json": "https://toolome.bio/api/tools/kosmos.json",
+   "website": "https://edisonscientific.com/news/announcing-kosmos",
+   "code": null,
+   "licenseSource": null,
+   "paper": "https://arxiv.org/abs/2511.02824",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2511.02824",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-11-05",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "actions": "Structured world model over ~1,500 papers and ~42,000 lines of analysis code per run",
+   "wetlab": "No (computational; findings validated separately)"
+  }
+ }
+}

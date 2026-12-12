@@ -1,0 +1,58 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "illumina-bioinsight",
+  "slug": "illumina-bioinsight",
+  "name": "Illumina BioInsight Platform",
+  "category": "platforms",
+  "categoryName": "R&D & bioinformatics platforms",
+  "alsoIn": [],
+  "description": "Illumina's unified cloud environment for genomic and multiomic analysis, bundling DRAGEN, BaseSpace, Emedgene, Connected Multiomics and curated data under one usage-based credit system.",
+  "tags": [
+   "genomics",
+   "cloud",
+   "dragen"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/illumina-bioinsight/",
+   "markdown": "https://toolome.bio/tools/illumina-bioinsight.md",
+   "json": "https://toolome.bio/api/tools/illumina-bioinsight.json",
+   "website": "https://www.illumina.com/products/by-type/informatics-products.html",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-10-14",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "focus": "Genomic and multiomic secondary/tertiary analysis and data management",
+   "access": "Web app, CLI/API",
+   "compute": "Managed cloud or local DRAGEN; pay-per-use credits (30-day trial)"
+  }
+ }
+}

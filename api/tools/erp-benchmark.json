@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "erp-benchmark",
+  "slug": "erp-benchmark",
+  "name": "ERP-Benchmark",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [],
+  "description": "Unified benchmark of 15 methods (manual ERP features, deep learning trained from scratch, and pretrained EEG foundation models) on stimulus classification and brain-disease detection across 12 public datasets.",
+  "tags": [
+   "benchmark",
+   "eeg",
+   "erp",
+   "foundation-models",
+   "brain-disease"
+  ],
+  "license": "MIT (This repository does not ship trained weights; BIOT, LaBraM, and CBraMod checkpoints must be obtained from those projects under their own terms. A license for the authors' processed-dataset Google Drive folder is not stated in fetched sources.)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "This repository does not ship trained weights; BIOT, LaBraM, and CBraMod checkpoints must be obtained from those projects under their own terms. A license for the authors' processed-dataset Google Drive folder is not stated in fetched sources.",
+  "licenseNote": "This repository does not ship trained weights; BIOT, LaBraM, and CBraMod checkpoints must be obtained from those projects under their own terms. A license for the authors' processed-dataset Google Drive folder is not stated in fetched sources.",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/erp-benchmark/",
+   "markdown": "https://toolome.bio/tools/erp-benchmark.md",
+   "json": "https://toolome.bio/api/tools/erp-benchmark.json",
+   "website": "https://github.com/DL4mHealth/ERP-Benchmark",
+   "code": "https://github.com/DL4mHealth/ERP-Benchmark",
+   "licenseSource": "https://api.github.com/repos/DL4mHealth/ERP-Benchmark",
+   "paper": "https://doi.org/10.1109/TBME.2026.3686229",
+   "paperDoi": "https://doi.org/10.1109/TBME.2026.3686229"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1109/TBME.2026.3686229",
+   "doi": "10.1109/TBME.2026.3686229",
+   "venue": "IEEE Transactions on Biomedical Engineering",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-21",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-01-02",
+   "lastModified": "2026-11-21"
+  },
+  "archived": false,
+  "githubStars": 17,
+  "specs": {
+   "size": "12 public datasets (40+ subjects each) and 15 methods (2 manual-feature, 10 deep learning trained from scratch, 3 foundation models)",
+   "modality": "Event-related potential (ERP) EEG trials, resampled to 200 Hz, stored as [N, T, C] arrays",
+   "access": "Code on GitHub; processed datasets on the authors' Google Drive; foundation-model weights downloaded from the original BIOT, LaBraM, and CBraMod repositories",
+   "task": "ERP stimulus classification and ERP-based brain disease detection under a unified preprocessing and training pipeline",
+   "interface": "Python 3.10, PyTorch 2.5.1, run.py CLI and Jupyter preprocessing notebooks",
+   "stars": 17,
+   "starsChecked": "2026-11-21"
+  }
+ }
+}

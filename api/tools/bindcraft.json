@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bindcraft",
+  "slug": "bindcraft",
+  "name": "BindCraft",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "One-shot de novo binder design pipeline with AF2 hallucination.",
+  "tags": [
+   "binder",
+   "design"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bindcraft/",
+   "markdown": "https://toolome.bio/tools/bindcraft.md",
+   "json": "https://toolome.bio/api/tools/bindcraft.json",
+   "website": "https://github.com/martinpacesa/BindCraft",
+   "code": "https://github.com/martinpacesa/BindCraft",
+   "licenseSource": null,
+   "paper": "https://www.nature.com/articles/s41586-025-09429-6",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.nature.com/articles/s41586-025-09429-6",
+   "doi": null,
+   "venue": "Nature",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-15",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2024-09-29",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 1249,
+  "specs": {
+   "task": "Binder design",
+   "gpu": "Large GPU memory needed",
+   "stars": 1249,
+   "interface": "Colab",
+   "modalities": "Protein binders",
+   "weights": "Uses AlphaFold2 weights",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

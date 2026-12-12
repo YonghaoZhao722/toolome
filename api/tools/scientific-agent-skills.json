@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "scientific-agent-skills",
+  "slug": "scientific-agent-skills",
+  "name": "Scientific Agent Skills (K-Dense)",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "Open library of 177 Agent Skills and 100+ scientific database connectors that give coding agents validated procedures for biology, chemistry, medicine and drug discovery.",
+  "tags": [
+   "agent",
+   "agent-skills",
+   "bioinformatics",
+   "drug-discovery"
+  ],
+  "license": "MIT (code MIT)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "code MIT",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/scientific-agent-skills/",
+   "markdown": "https://toolome.bio/tools/scientific-agent-skills.md",
+   "json": "https://toolome.bio/api/tools/scientific-agent-skills.json",
+   "website": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "code": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "licenseSource": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "paper": "https://arxiv.org/abs/2609.00065",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2609.00065",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-11-01",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-10-22",
+   "lastModified": "2026-11-01"
+  },
+  "archived": false,
+  "githubStars": 55625,
+  "specs": {
+   "interface": "Agent Skills standard (SKILL.md) and agent plugins",
+   "backbone": "Any coding agent (Cursor, Claude Code, Codex, Antigravity)",
+   "actions": "177 skills; 100+ scientific databases",
+   "stars": 55625,
+   "starsChecked": "2026-11-01"
+  }
+ }
+}

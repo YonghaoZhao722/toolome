@@ -1,0 +1,57 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "claude-science",
+  "slug": "claude-science",
+  "name": "Claude Science",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Anthropic's AI workbench for scientists: coordinating agent with 60+ skills and connectors for genomics, single-cell, proteomics and more, plus a reviewer agent (beta).",
+  "tags": [
+   "workbench",
+   "multi-agent",
+   "skills"
+  ],
+  "license": "Commercial",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/claude-science/",
+   "markdown": "https://toolome.bio/tools/claude-science.md",
+   "json": "https://toolome.bio/api/tools/claude-science.json",
+   "website": "https://www.anthropic.com/news/claude-science-ai-workbench",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2026-06-30",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "backbone": "Claude",
+   "actions": "Integrated research tools (PubMed, Jupyter, R, cluster terminal), MCPs and skills"
+  }
+ }
+}

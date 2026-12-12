@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bpnet",
+  "slug": "bpnet",
+  "name": "BPNet",
+  "category": "genomics",
+  "categoryName": "Genomics & DNA models",
+  "alsoIn": [],
+  "description": "Base-resolution neural network for TF binding profiles (ChIP-nexus/ChIP-seq) and motif syntax discovery.",
+  "tags": [
+   "epigenomics",
+   "tf-binding",
+   "interpretability"
+  ],
+  "license": "MIT",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bpnet/",
+   "markdown": "https://toolome.bio/tools/bpnet.md",
+   "json": "https://toolome.bio/api/tools/bpnet.json",
+   "website": "https://github.com/kundajelab/bpnet",
+   "code": "https://github.com/kundajelab/bpnet",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41588-021-00782-6",
+   "paperDoi": "https://doi.org/10.1038/s41588-021-00782-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41588-021-00782-6",
+   "doi": "10.1038/s41588-021-00782-6",
+   "venue": "Nature Genetics",
+   "year": 2021
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-11-05",
+   "released": null,
+   "firstReleased": "2019-08-21",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 187,
+  "specs": {
+   "resolution": "Base resolution",
+   "tasks": "Base-resolution ChIP-nexus TF binding profiles",
+   "stars": 187,
+   "interface": "Package, Docker",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

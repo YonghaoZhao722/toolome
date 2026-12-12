@@ -1,0 +1,64 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "loki",
+  "slug": "loki",
+  "name": "Loki (OmiCLIP)",
+  "category": "spatial",
+  "categoryName": "Spatial omics",
+  "alsoIn": [],
+  "description": "Visual–omics foundation model aligning H&E histology with spatial transcriptomics for tissue alignment, cell-type decomposition and expression prediction.",
+  "tags": [
+   "foundation-model",
+   "histology",
+   "multimodal"
+  ],
+  "license": "BSD-3-Clause (non-commercial, academic use)",
+  "licenseSpdx": "BSD-3-Clause",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "BSD-3-Clause",
+  "licenseWeights": null,
+  "licenseNote": "non-commercial, academic use",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/loki/",
+   "markdown": "https://toolome.bio/tools/loki.md",
+   "json": "https://toolome.bio/api/tools/loki.json",
+   "website": "https://github.com/GuangyuWangLab2021/Loki",
+   "code": "https://github.com/GuangyuWangLab2021/Loki",
+   "licenseSource": null,
+   "paper": "https://doi.org/10.1038/s41592-025-02707-1",
+   "paperDoi": "https://doi.org/10.1038/s41592-025-02707-1"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-025-02707-1",
+   "doi": "10.1038/s41592-025-02707-1",
+   "venue": "Nature Methods",
+   "year": 2025
+  },
+  "dates": {
+   "added": "2026-10-16",
+   "lastChecked": "2026-12-12",
+   "released": null,
+   "firstReleased": "2025-04-16",
+   "lastModified": "2026-10-16"
+  },
+  "archived": false,
+  "githubStars": 151,
+  "specs": {
+   "tasks": "Histology–ST alignment, decomposition, expression prediction",
+   "stars": 151,
+   "platforms": "H&E + spatial transcriptomics",
+   "starsChecked": "2026-10-16"
+  }
+ }
+}

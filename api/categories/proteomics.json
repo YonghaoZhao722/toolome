@@ -1,0 +1,906 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-12",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "category": {
+  "id": "proteomics",
+  "name": "Proteomics & metabolomics",
+  "description": "Mass-spec proteomics and metabolomics: DIA search, spectrum and retention-time prediction, de novo peptide sequencing and metabolite annotation.",
+  "count": 16,
+  "links": {
+   "toolome": "https://toolome.bio/category/proteomics/",
+   "markdown": "https://toolome.bio/category/proteomics.md",
+   "json": "https://toolome.bio/api/categories/proteomics.json"
+  }
+ },
+ "count": 16,
+ "tools": [
+  {
+   "id": "alphafold-kinome",
+   "slug": "alphafold-kinome",
+   "name": "AlphaFold Kinome",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [
+    "protein",
+    "datasets"
+   ],
+   "description": "Google DeepMind model built on AlphaFold 3 that predicts which kinase phosphorylates a given serine/threonine site, ranking all candidate kinases with calibrated interaction probabilities and a site-level trust score. Kinome-wide predictions for human, mouse, fruit fly, worm, budding and fission yeast are in the AlphaFold Database.",
+   "tags": [
+    "kinase-substrate",
+    "phosphorylation",
+    "cell-signaling",
+    "alphafold",
+    "database"
+   ],
+   "license": "CC-BY-NC-4.0 (AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication))",
+   "licenseSpdx": "CC-BY-NC-4.0",
+   "licenseClass": "unknown",
+   "commercialUse": "Unknown",
+   "licenseCode": "CC-BY-NC-4.0",
+   "licenseWeights": null,
+   "licenseNote": "AlphaFold DB kinome predictions under CC BY-NC 4.0 (non-commercial); model code and weights not released yet (tech report: to be released upon peer-reviewed publication)",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphafold-kinome/",
+    "markdown": "https://toolome.bio/tools/alphafold-kinome.md",
+    "json": "https://toolome.bio/api/tools/alphafold-kinome.json",
+    "website": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "code": null,
+    "licenseSource": "https://alphafold.ebi.ac.uk/",
+    "paper": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "paperDoi": null
+   },
+   "paper": {
+    "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+    "doi": null,
+    "venue": "Google DeepMind technical report (preprint)",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "released": "2026-12-10",
+    "firstReleased": "2026-12-10",
+    "lastModified": "2026-12-10"
+   },
+   "archived": false,
+   "githubStars": null,
+   "specs": {
+    "task": "Kinase-substrate interaction prediction: ranks candidate Ser/Thr kinases for each phosphosite",
+    "input": "Amino acid sequences of kinase and full-length substrate plus target site (Mg2+ and ADP cofactors added automatically)",
+    "architecture": "Frozen AlphaFold 3 trunk with LoRA adapters in every layer; ensemble of 16 kinase-substrate heads (router activates 4) predicting interaction strength and uncertainty; structural heads used only in training, so inference is sequence-only",
+    "training": "Curated human and mouse kinase-substrate interactions from GPS 6.0 (PhosphoSitePlus, Phospho.ELM, BioGRID, UniProtKB, literature) plus cell-extract screens",
+    "modalities": "Kinase-substrate pairs across 6 species (human, mouse, D. melanogaster, C. elegans, S. cerevisiae, S. pombe)",
+    "weights": "No (precomputed predictions only; code and weights promised upon final publication)",
+    "gpu": "None (browse/download predictions in AlphaFold DB)",
+    "interface": "AlphaFold DB web pages and downloads; AlphaFold Kinome Science Skill for Google Antigravity"
+   }
+  },
+  {
+   "id": "iceberg-2",
+   "slug": "iceberg-2",
+   "name": "ICEBERG 2.0",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "MIT Coley lab geometric deep-learning MS/MS simulator that predicts fragmentation graphs and peak intensities for candidate small molecules, conditioned on collision energy and ionization polarity, and ranks candidate structures for unknown metabolites, biomarkers and environmental compounds.",
+   "tags": [
+    "metabolomics",
+    "mass-spec",
+    "structure-elucidation",
+    "spectrum-prediction"
+   ],
+   "license": "MIT (code MIT (GitHub); NIST-trained weights only on request with proof of a NIST'20/23 license; MassSpecGym-trained weights openly downloadable (README))",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": "NIST-trained weights only on request with proof of a NIST'20/23 license; MassSpecGym-trained weights openly downloadable (README)",
+   "licenseNote": "code MIT (GitHub); NIST-trained weights only on request with proof of a NIST'20/23 license; MassSpecGym-trained weights openly downloadable (README)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/iceberg-2/",
+    "markdown": "https://toolome.bio/tools/iceberg-2.md",
+    "json": "https://toolome.bio/api/tools/iceberg-2.json",
+    "website": "https://github.com/coleygroup/ms-pred",
+    "code": "https://github.com/coleygroup/ms-pred",
+    "licenseSource": "https://github.com/coleygroup/ms-pred#readme",
+    "paper": "https://doi.org/10.1038/s41592-026-03376-4",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03376-4"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03376-4",
+    "doi": "10.1038/s41592-026-03376-4",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "released": "2026-12-09",
+    "firstReleased": "2025-06-01",
+    "lastModified": "2026-12-09"
+   },
+   "archived": false,
+   "githubStars": 175,
+   "specs": {
+    "task": "MS/MS spectrum simulation and candidate structure ranking (retrieval) for small molecules",
+    "input": "Molecular structures + collision energy, adduct/polarity; LC-MS/MS spectra for retrieval",
+    "architecture": "Two stages: ICEBERG-Generate (fragmentation DAG by atom/bond removal) and ICEBERG-Score (fragment intensities and hydrogen shifts); contrastive fine-tuning with similar decoys",
+    "training": "NIST'20/NIST'23 (commercial) or MassSpecGym",
+    "weights": "Partly (MassSpecGym weights open; NIST weights for NIST licensees)",
+    "interface": "Python repo with training/inference scripts; current main branch is ICEBERG 2.1, 2.0 on iceberg_2.0 branch",
+    "stars": 175,
+    "starsChecked": "2026-12-09"
+   }
+  },
+  {
+   "id": "instanovo-fm",
+   "slug": "instanovo-fm",
+   "name": "InstaNovo-FM",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Self-supervised encoder foundation model trained on 1.63B MS/MS spectra; transferable embeddings for de novo and database-independent identification.",
+   "tags": [
+    "mass-spectrometry",
+    "foundation-model",
+    "de-novo"
+   ],
+   "license": "Apache-2.0 (code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+   "licenseNote": "code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/instanovo-fm/",
+    "markdown": "https://toolome.bio/tools/instanovo-fm.md",
+    "json": "https://toolome.bio/api/tools/instanovo-fm.json",
+    "website": "https://github.com/instadeepai/InstaNovo-FM",
+    "code": "https://github.com/instadeepai/InstaNovo-FM",
+    "licenseSource": "https://github.com/instadeepai/InstaNovo-FM#readme",
+    "paper": "https://doi.org/10.64898/2026.09.03.747733",
+    "paperDoi": "https://doi.org/10.64898/2026.09.03.747733"
+   },
+   "paper": {
+    "url": "https://doi.org/10.64898/2026.09.03.747733",
+    "doi": "10.64898/2026.09.03.747733",
+    "venue": "bioRxiv preprint",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2026-09-07",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 13,
+   "specs": {
+    "stars": 13,
+    "starsChecked": "2026-10-16",
+    "task": "Self-supervised spectrum embeddings for de novo and database-independent ID",
+    "input": "Tandem MS/MS spectra"
+   }
+  },
+  {
+   "id": "massnet",
+   "slug": "massnet",
+   "name": "MassNet (XuanjiNovo)",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [
+    "datasets"
+   ],
+   "description": "AI-ready DDA mass-spectrometry corpus (1.54B MS/MS spectra, 548M PSMs, 35 species) in a Parquet tensor format (MSDT), plus XuanjiNovo, a non-autoregressive transformer for de novo peptide sequencing trained on 100M PSMs.",
+   "tags": [
+    "mass-spec",
+    "de-novo",
+    "dataset",
+    "transformer"
+   ],
+   "license": "Apache-2.0 (code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE))",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE)",
+   "licenseNote": "code and XuanjiNovo weights Apache-2.0 (per paper and repo LICENSE)",
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/massnet/",
+    "markdown": "https://toolome.bio/tools/massnet.md",
+    "json": "https://toolome.bio/api/tools/massnet.json",
+    "website": "https://guomics.com/software/massnet",
+    "code": "https://github.com/guomics-lab/MassNet-DDA",
+    "licenseSource": "https://github.com/guomics-lab/MassNet-DDA/blob/main/LICENSE",
+    "paper": "https://doi.org/10.1038/s41592-026-03247-y",
+    "paperDoi": "https://doi.org/10.1038/s41592-026-03247-y"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-026-03247-y",
+    "doi": "10.1038/s41592-026-03247-y",
+    "venue": "Nature Methods",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-19",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2025-06-04",
+    "lastModified": "2026-10-19"
+   },
+   "archived": false,
+   "githubStars": 11,
+   "specs": {
+    "acquisition": "DDA LC-MS/MS from 10+ high-resolution platforms",
+    "task": "De novo peptide sequencing (XuanjiNovo); also supports RT prediction and PSM rescoring",
+    "input": "MS/MS spectra in MSDT (MSDT-Converter reads mzML, MGF, Bruker .d)",
+    "size": "1.54B MS/MS spectra from 27,643 runs; 548M target PSMs; 35 species; 4.45 TB",
+    "model": "XuanjiNovo: non-autoregressive transformer with curriculum learning, trained on 100M PSMs",
+    "access": "PRIDE PXD071590; code, weights and Docker images on GitHub/Docker Hub",
+    "stars": 11,
+    "starsChecked": "2026-10-19"
+   }
+  },
+  {
+   "id": "dreams",
+   "slug": "dreams",
+   "name": "DreaMS",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Self-supervised transformer foundation model for tandem mass spectra of small molecules.",
+   "tags": [
+    "metabolomics",
+    "foundation-model",
+    "mass-spec"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/dreams/",
+    "markdown": "https://toolome.bio/tools/dreams.md",
+    "json": "https://toolome.bio/api/tools/dreams.json",
+    "website": "https://github.com/pluskal-lab/DreaMS",
+    "code": "https://github.com/pluskal-lab/DreaMS",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-025-02663-3",
+    "paperDoi": "https://doi.org/10.1038/s41587-025-02663-3"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-025-02663-3",
+    "doi": "10.1038/s41587-025-02663-3",
+    "venue": "Nature Biotechnology",
+    "year": 2026
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2023-12-01",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 217,
+   "specs": {
+    "stars": 217,
+    "interface": "Package, Colab",
+    "task": "Self-supervised spectrum representations, annotation",
+    "input": "MS/MS spectra",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "instanovo",
+   "slug": "instanovo",
+   "name": "InstaNovo",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Transformer and diffusion models for de novo peptide sequencing from tandem mass spectra.",
+   "tags": [
+    "de-novo",
+    "diffusion",
+    "mass-spec"
+   ],
+   "license": "Apache-2.0 (code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights)",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": "model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+   "licenseNote": "code; model checkpoints CC BY-NC-SA 4.0, non-commercial weights",
+   "pricing": "Open source (non-commercial)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/instanovo/",
+    "markdown": "https://toolome.bio/tools/instanovo.md",
+    "json": "https://toolome.bio/api/tools/instanovo.json",
+    "website": "https://github.com/instadeepai/InstaNovo",
+    "code": "https://github.com/instadeepai/InstaNovo",
+    "licenseSource": "https://github.com/instadeepai/InstaNovo#readme",
+    "paper": "https://doi.org/10.21203/rs.3.rs-3376248/v1",
+    "paperDoi": "https://doi.org/10.21203/rs.3.rs-3376248/v1"
+   },
+   "paper": {
+    "url": "https://doi.org/10.21203/rs.3.rs-3376248/v1",
+    "doi": "10.21203/rs.3.rs-3376248/v1",
+    "venue": "Research Square preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2023-09-01",
+    "lastModified": "2026-10-17"
+   },
+   "archived": false,
+   "githubStars": 135,
+   "specs": {
+    "stars": 135,
+    "interface": "Colab",
+    "task": "De novo peptide sequencing (transformer + diffusion)",
+    "input": "MS/MS spectra",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphadia",
+   "slug": "alphadia",
+   "name": "AlphaDIA",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "DIA proteomics search engine without feature detection, with transfer learning from AlphaPeptDeep.",
+   "tags": [
+    "dia",
+    "mass-spec",
+    "search-engine"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphadia/",
+    "markdown": "https://toolome.bio/tools/alphadia.md",
+    "json": "https://toolome.bio/api/tools/alphadia.json",
+    "website": "https://github.com/MannLabs/alphadia",
+    "code": "https://github.com/MannLabs/alphadia",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1101/2024.05.28.596182",
+    "paperDoi": "https://doi.org/10.1101/2024.05.28.596182"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1101/2024.05.28.596182",
+    "doi": "10.1101/2024.05.28.596182",
+    "venue": "bioRxiv preprint",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-11-05",
+    "released": null,
+    "firstReleased": "2023-02-24",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 118,
+   "specs": {
+    "stars": 118,
+    "interface": "Package, Docker",
+    "acquisition": "DIA",
+    "task": "Search engine (empirical or predicted libraries)",
+    "input": "Thermo .raw, Bruker .d, others",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "casanovo",
+   "slug": "casanovo",
+   "name": "Casanovo",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Transformer for de novo peptide sequencing directly from MS/MS spectra.",
+   "tags": [
+    "de-novo",
+    "transformer",
+    "mass-spec"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/casanovo/",
+    "markdown": "https://toolome.bio/tools/casanovo.md",
+    "json": "https://toolome.bio/api/tools/casanovo.json",
+    "website": "https://github.com/Noble-Lab/casanovo",
+    "code": "https://github.com/Noble-Lab/casanovo",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-024-49731-x",
+    "paperDoi": "https://doi.org/10.1038/s41467-024-49731-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-024-49731-x",
+    "doi": "10.1038/s41467-024-49731-x",
+    "venue": "Nature Communications",
+    "year": 2024
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-08-23",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 204,
+   "specs": {
+    "stars": 204,
+    "task": "De novo peptide sequencing",
+    "input": "MS/MS spectra",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "alphapeptdeep",
+   "slug": "alphapeptdeep",
+   "name": "AlphaPeptDeep",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Deep learning framework predicting peptide MS2 spectra, retention time and CCS for proteomics.",
+   "tags": [
+    "mass-spec",
+    "spectrum-prediction",
+    "peptides"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/alphapeptdeep/",
+    "markdown": "https://toolome.bio/tools/alphapeptdeep.md",
+    "json": "https://toolome.bio/api/tools/alphapeptdeep.json",
+    "website": "https://github.com/MannLabs/alphapeptdeep",
+    "code": "https://github.com/MannLabs/alphapeptdeep",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41467-022-34904-3",
+    "paperDoi": "https://doi.org/10.1038/s41467-022-34904-3"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41467-022-34904-3",
+    "doi": "10.1038/s41467-022-34904-3",
+    "venue": "Nature Communications",
+    "year": 2022
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2022-06-28",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 160,
+   "specs": {
+    "stars": 160,
+    "interface": "Package, Docker, Web",
+    "task": "Predict RT, CCS, MS2 spectra (+ HLA presentation)",
+    "input": "Peptide sequence",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ms2deepscore",
+   "slug": "ms2deepscore",
+   "name": "MS2DeepScore",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Siamese neural network predicting structural similarity between MS/MS spectra for metabolomics.",
+   "tags": [
+    "metabolomics",
+    "similarity",
+    "mass-spec"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ms2deepscore/",
+    "markdown": "https://toolome.bio/tools/ms2deepscore.md",
+    "json": "https://toolome.bio/api/tools/ms2deepscore.json",
+    "website": "https://github.com/matchms/ms2deepscore",
+    "code": "https://github.com/matchms/ms2deepscore",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1186/s13321-021-00558-4",
+    "paperDoi": "https://doi.org/10.1186/s13321-021-00558-4"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1186/s13321-021-00558-4",
+    "doi": "10.1186/s13321-021-00558-4",
+    "venue": "Journal of Cheminformatics",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2021-02-08",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 89,
+   "specs": {
+    "stars": 89,
+    "interface": "Package",
+    "task": "Structural similarity between spectra",
+    "input": "MS/MS spectrum pairs",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "matchms",
+   "slug": "matchms",
+   "name": "matchms",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Python library for importing, cleaning and comparing mass spectra for metabolomics.",
+   "tags": [
+    "metabolomics",
+    "library",
+    "spectra"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/matchms/",
+    "markdown": "https://toolome.bio/tools/matchms.md",
+    "json": "https://toolome.bio/api/tools/matchms.json",
+    "website": "https://github.com/matchms/matchms",
+    "code": "https://github.com/matchms/matchms",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.21105/joss.02411",
+    "paperDoi": "https://doi.org/10.21105/joss.02411"
+   },
+   "paper": {
+    "url": "https://doi.org/10.21105/joss.02411",
+    "doi": "10.21105/joss.02411",
+    "venue": "Journal of Open Source Software",
+    "year": 2020
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2020-05-26",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 275,
+   "specs": {
+    "stars": 275,
+    "interface": "Package",
+    "task": "Import, clean, compare spectra",
+    "input": "mzML, mzXML, msp, MGF, JSON, USI",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "deeplc",
+   "slug": "deeplc",
+   "name": "DeepLC",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Deep learning retention-time predictor that generalizes to unseen peptide modifications.",
+   "tags": [
+    "retention-time",
+    "mass-spec",
+    "ptm"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/deeplc/",
+    "markdown": "https://toolome.bio/tools/deeplc.md",
+    "json": "https://toolome.bio/api/tools/deeplc.json",
+    "website": "https://github.com/CompOmics/DeepLC",
+    "code": "https://github.com/CompOmics/DeepLC",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-021-01301-5",
+    "paperDoi": "https://doi.org/10.1038/s41592-021-01301-5"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-021-01301-5",
+    "doi": "10.1038/s41592-021-01301-5",
+    "venue": "Nature Methods",
+    "year": 2021
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-12-18",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 80,
+   "specs": {
+    "stars": 80,
+    "interface": "Package, Web",
+    "task": "Retention-time prediction (any modification)",
+    "input": "Peptide sequence + modifications",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "sirius",
+   "slug": "sirius",
+   "name": "SIRIUS",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Metabolomics software for molecular formula and structure annotation from MS/MS with CSI:FingerID and CANOPUS.",
+   "tags": [
+    "metabolomics",
+    "annotation",
+    "mass-spec"
+   ],
+   "license": "AGPL-3.0 (web services: no cost for academic use)",
+   "licenseSpdx": "AGPL-3.0",
+   "licenseClass": "mixed",
+   "commercialUse": "Mixed (code vs weights differ)",
+   "licenseCode": "AGPL-3.0",
+   "licenseWeights": null,
+   "licenseNote": "web services: no cost for academic use",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/sirius/",
+    "markdown": "https://toolome.bio/tools/sirius.md",
+    "json": "https://toolome.bio/api/tools/sirius.json",
+    "website": "https://bio.informatik.uni-jena.de/software/sirius/",
+    "code": "https://github.com/sirius-ms/sirius",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-019-0344-8",
+    "paperDoi": "https://doi.org/10.1038/s41592-019-0344-8"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-019-0344-8",
+    "doi": "10.1038/s41592-019-0344-8",
+    "venue": "Nature Methods",
+    "year": 2019
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-12-12",
+    "released": null,
+    "firstReleased": "2019-03-18",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 170,
+   "specs": {
+    "stars": 170,
+    "interface": "Web",
+    "task": "Metabolite formula / structure annotation (CSI:FingerID)",
+    "input": "LC-MS/MS",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "ms2pip",
+   "slug": "ms2pip",
+   "name": "MS2PIP",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Predicts peptide fragmentation spectra (and with DeepLC/IM2Deep) for spectral libraries and rescoring.",
+   "tags": [
+    "mass-spec",
+    "spectrum-prediction",
+    "rescoring"
+   ],
+   "license": "Apache-2.0",
+   "licenseSpdx": "Apache-2.0",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "Apache-2.0",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/ms2pip/",
+    "markdown": "https://toolome.bio/tools/ms2pip.md",
+    "json": "https://toolome.bio/api/tools/ms2pip.json",
+    "website": "https://github.com/CompOmics/ms2pip",
+    "code": "https://github.com/CompOmics/ms2pip",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1093/nar/gkad335",
+    "paperDoi": "https://doi.org/10.1093/nar/gkad335"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1093/nar/gkad335",
+    "doi": "10.1093/nar/gkad335",
+    "venue": "Nucleic Acids Research",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2019-01-20",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 50,
+   "specs": {
+    "stars": 50,
+    "interface": "Web",
+    "task": "MS2 fragmentation spectrum prediction",
+    "input": "Peptide sequence (tryptic, non-tryptic, immunopeptides)",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "dia-nn",
+   "slug": "dia-nn",
+   "name": "DIA-NN",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Neural-network-powered data-independent acquisition (DIA) proteomics processing software.",
+   "tags": [
+    "dia",
+    "mass-spec",
+    "quantification"
+   ],
+   "license": "Proprietary (no cost for academic use)",
+   "licenseSpdx": null,
+   "licenseClass": "non-commercial",
+   "commercialUse": "Non-commercial",
+   "licenseCode": null,
+   "licenseWeights": null,
+   "licenseNote": "no cost for academic use",
+   "pricing": "No cost (research use)",
+   "links": {
+    "toolome": "https://toolome.bio/tools/dia-nn/",
+    "markdown": "https://toolome.bio/tools/dia-nn.md",
+    "json": "https://toolome.bio/api/tools/dia-nn.json",
+    "website": "https://github.com/vdemichev/DiaNN",
+    "code": "https://github.com/vdemichev/DiaNN",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41592-019-0638-x",
+    "paperDoi": "https://doi.org/10.1038/s41592-019-0638-x"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41592-019-0638-x",
+    "doi": "10.1038/s41592-019-0638-x",
+    "venue": "Nature Methods",
+    "year": 2020
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2018-03-15",
+    "lastModified": "2026-10-18"
+   },
+   "archived": false,
+   "githubStars": 488,
+   "specs": {
+    "stars": 488,
+    "interface": "Docker",
+    "acquisition": "DIA",
+    "task": "Identification + quantification",
+    "starsChecked": "2026-10-16"
+   }
+  },
+  {
+   "id": "mzmine",
+   "slug": "mzmine",
+   "name": "MZmine",
+   "category": "proteomics",
+   "categoryName": "Proteomics & metabolomics",
+   "alsoIn": [],
+   "description": "Open-source platform for LC-MS and imaging-MS data processing in metabolomics.",
+   "tags": [
+    "metabolomics",
+    "lc-ms",
+    "processing"
+   ],
+   "license": "MIT",
+   "licenseSpdx": "MIT",
+   "licenseClass": "permissive",
+   "commercialUse": "Permissive (commercial OK)",
+   "licenseCode": "MIT",
+   "licenseWeights": null,
+   "licenseNote": null,
+   "pricing": "Open source",
+   "links": {
+    "toolome": "https://toolome.bio/tools/mzmine/",
+    "markdown": "https://toolome.bio/tools/mzmine.md",
+    "json": "https://toolome.bio/api/tools/mzmine.json",
+    "website": "https://mzmine.org",
+    "code": "https://github.com/mzmine/mzmine",
+    "licenseSource": null,
+    "paper": "https://doi.org/10.1038/s41587-023-01690-2",
+    "paperDoi": "https://doi.org/10.1038/s41587-023-01690-2"
+   },
+   "paper": {
+    "url": "https://doi.org/10.1038/s41587-023-01690-2",
+    "doi": "10.1038/s41587-023-01690-2",
+    "venue": "Nature Biotechnology",
+    "year": 2023
+   },
+   "dates": {
+    "added": "2026-10-16",
+    "lastChecked": "2026-10-16",
+    "released": null,
+    "firstReleased": "2006-01-11",
+    "lastModified": "2026-10-16"
+   },
+   "archived": false,
+   "githubStars": 306,
+   "specs": {
+    "stars": 306,
+    "acquisition": "DDA and DIA",
+    "task": "Feature detection, alignment, annotation",
+    "input": "Vendor raw files: LC-MS, GC-MS, ion mobility, MS imaging",
+    "starsChecked": "2026-10-16"
+   }
+  }
+ ]
+}
