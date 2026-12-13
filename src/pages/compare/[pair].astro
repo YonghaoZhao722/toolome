@@ -26,7 +26,7 @@ const jsonld={"@context":"https://schema.org","@type":"WebPage",name:`${a.name} 
 </tbody></table></div>
 <p><a href={u('/compare/?c='+a.category+'&t='+a.slug+','+b.slug)}>Add more {CATS[a.category][0]} tools to this comparison →</a></p>
 <h2>More {CATS[a.category][0]} comparisons</h2><ul>{PAIRS.filter(p=>bySlug[p[0]].category===a.category&&pairSlug(p)!==pairSlug([a.slug,b.slug])).map(p=><li><a href={u('/compare/'+pairSlug(p)+'/')}>{bySlug[p[0]].name} vs {bySlug[p[1]].name}</a></li>)}<li><a href={u('/compare/')}>All comparisons</a></li></ul>
-{(pairTask(a.slug,b.slug)||hasAlts(a.slug)||hasAlts(b.slug))&&<p>{pairTask(a.slug,b.slug)&&<><a href={u('/best/'+pairTask(a.slug,b.slug).slug+'/')}>Best {pairTask(a.slug,b.slug).name.toLowerCase()} tools</a> · </>}{[a,b].filter(t=>hasAlts(t.slug)).map((t,i)=><>{i>0&&' · '}<a href={u('/alternatives/'+t.slug+'/')}>{t.name} alternatives</a></>)}</p>}
+{(pairTask(a.slug,b.slug)||hasAlts(a.slug)||hasAlts(b.slug))&&<p>{pairTask(a.slug,b.slug)&&<><a href={u('/best/'+pairTask(a.slug,b.slug).slug+'/')}>{pairTask(a.slug,b.slug).label}</a> · </>}{[a,b].filter(t=>hasAlts(t.slug)).map((t,i)=><>{i>0&&' · '}<a href={u('/alternatives/'+t.slug+'/')}>{t.name} alternatives</a></>)}</p>}
 <p><a href={u('/category/'+a.category+'/')}>← All {CATS[a.category][0]} tools</a></p>
 </Base>
 <style>.lic2{table-layout:fixed;width:100%}.lic2 th,.lic2 td{white-space:normal!important;overflow-wrap:anywhere;vertical-align:top}.lic2 th:first-child{width:26%}</style>

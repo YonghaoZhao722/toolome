@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro'; import Sort from '../../components/Sort.astro'; import { byNewest } from '../../lib/site.js'; import Card from '../../components/Card.astro'; import Lic from '../../components/Lic.astro';
 import { tools, CATS, INTRO, u, inCat } from '../../lib/site.js';
 import { BEST } from '../../lib/seo.js';
+import TaskChips from '../../components/TaskChips.astro';
 export function getStaticPaths(){ return Object.keys(CATS).map(c=>({params:{cat:c}})); }
 const { cat } = Astro.params; const list = tools.filter(t=>inCat(t,cat)); const n=CATS[cat][0];
 const oss=list.filter(t=>t.pricing==='Open source').length;
@@ -11,7 +12,7 @@ const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList
 <Base alternates={[{type:'text/markdown',title:n+' (Markdown)',href:'/category/'+cat+'.md'},{type:'application/json',title:n+' (JSON)',href:'/api/categories/'+cat+'.json'}]} title={`AI tools for ${n} | Toolome`} description={`${list.length} hand-verified AI tools for ${n.toLowerCase()} in 2026, with license, paper and pricing. ${INTRO[cat]}`} jsonld={jsonld}>
 <h1>AI tools for {n}</h1>
 <p>{INTRO[cat]}</p><p class="mut">{list.length} tools · {oss} open source · each entry links to its website, code and paper.</p>
-{BEST.filter(k=>k.cat===cat).length>0&&<p>Task guides: {BEST.filter(k=>k.cat===cat).map((k,i)=><>{i>0&&' · '}<a href={u('/best/'+k.slug+'/')}>Best {k.name.charAt(0).toLowerCase()+k.name.slice(1)} tools</a></>)}</p>}
+<TaskChips list={BEST.filter(k=>k.cat===cat)}/>
 <div class="seg" role="navigation" aria-label="Categories">{Object.entries(CATS).map(([k,[nn]])=><a class={'pill'+(k===cat?' on':'')} href={u('/category/'+k+'/')}>{nn}</a>)}</div>
 <div class="lrow"><Lic/><span id="licn" class="mut num" aria-live="polite"></span><Sort/></div><div class="grid" data-sortable data-licempty>{byNewest(list).map(t=><Card t={t}/>)}<div class="empty">No tools with this license type here yet.</div></div>
 <script is:inline>document.querySelector(".seg .pill.on")?.scrollIntoView({inline:"center",block:"nearest"})</script>
