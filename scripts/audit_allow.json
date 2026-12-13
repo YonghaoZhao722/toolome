@@ -60,7 +60,9 @@
   "hyinv": "Separate models released together in Tencent's Hyra-results monorepo",
   "hyplm-flash": "Separate models released together in Tencent's Hyra-results monorepo",
   "medgemma": "Same upstream repo hosts several distinct model generations; kept as separate entries on purpose",
-  "medgemma-2": "Same upstream repo hosts several distinct model generations; kept as separate entries on purpose"
+  "medgemma-2": "Same upstream repo hosts several distinct model generations; kept as separate entries on purpose",
+  "iceberg-2": "Coley ms-pred repo hosts several distinct MS/MS models (ICEBERG, GLACIER); kept as separate entries on purpose",
+  "glacier": "Coley ms-pred repo hosts several distinct MS/MS models (ICEBERG, GLACIER); kept as separate entries on purpose"
  },
  "C1": {
   "opentrons": "Open-source Apache-2.0 software; robots are sold commercially"
