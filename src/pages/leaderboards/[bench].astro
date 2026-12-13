@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u, bySlug } from '../../lib/site.js';
+import { LB } from '../../lib/seo.js';
+export function getStaticPaths(){ return LB.benchmarks.map(b=>({params:{bench:b.slug},props:{b}})); }
+const { b } = Astro.props;
+const abs=p=>new URL(u(p),Astro.site).href;
+const linked=[...new Set(b.tables.flatMap(t=>t.rows.filter(r=>r.slug&&bySlug[r.slug]).map(r=>r.slug)))];
+const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:"Leaderboards",item:abs('/leaderboards/')},{"@type":"ListItem",position:3,name:b.name,item:abs('/leaderboards/'+b.slug+'/')}]},...b.tables.map(t=>({"@type":"ItemList",name:b.name+': '+t.title,numberOfItems:t.rows.length,itemListElement:t.rows.map((r,i)=>({"@type":"ListItem",position:i+1,name:r.name,...(r.slug&&bySlug[r.slug]?{url:abs('/tools/'+r.slug+'/')}:{})}))}))]};
+---
+<Base title={b.name+' leaderboard (2026): '+b.tables[0].metric.split(' (')[0]+' | Toolome'} description={b.name+' leaderboard: '+b.short+'. '+b.tables.length+' table(s), each with metric, setting, source link and review status.'} jsonld={jsonld}>
+<p><a href={u('/leaderboards/')}>← All leaderboards</a></p>
+<h1>{b.name} leaderboard</h1>
+<p>{b.intro}</p>
+<p class="mut">Last updated <time datetime={LB.updated}>{LB.updated}</time>.{b.tool&&bySlug[b.tool]&&<> Benchmark details: <a href={u('/tools/'+b.tool+'/')}>{bySlug[b.tool].name} on Toolome</a>.</>}</p>
+{b.tables.map(t=><section><h2>{t.title}</h2>
+<p class="mut" style="font-size:14px"><b>Metric:</b> {t.metric}. <b>Setting:</b> {t.setting}. <b>Status:</b> {t.status} <b>Source:</b> <a href={t.source} rel="noopener">{t.sourceLabel}</a>.</p>
+<div class="spec-wrap"><table class="spec"><thead><tr><th scope="col">#</th><th scope="col">Method</th>{t.cols.map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>
+{t.rows.map((r,i)=><tr><td>{i+1}</td><th scope="row">{r.slug&&bySlug[r.slug]?<a href={u('/tools/'+r.slug+'/')}>{r.name}</a>:r.name}</th>{r.values.map(v=><td>{v===''||v==null?'—':v}</td>)}</tr>)}
+</tbody></table></div></section>)}
+{linked.length>0&&<p>Tools on Toolome in this leaderboard: {linked.map((s,i)=><>{i>0&&' · '}<a href={u('/tools/'+s+'/')}>{bySlug[s].name}</a></>)}</p>}
+<p class="mut" style="font-size:13px">Numbers are copied from the source named above each table; we do not rerun models. Report an error by <a href={u('/submit/')}>opening an issue</a>.</p>
+</Base>

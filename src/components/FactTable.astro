@@ -1,0 +1,8 @@
+---
+import { u, licText, licBadge } from '../lib/site.js';
+import { dateOf, orgOf, weightsOf, ioOf } from '../lib/seo.js';
+const { list } = Astro.props;
+---
+<div class="spec-wrap"><table class="spec facts"><thead><tr><th scope="col">Tool</th><th scope="col">Developer</th><th scope="col">Released</th><th scope="col">License</th><th scope="col">Commercial use</th><th scope="col">Code / weights</th><th scope="col">Input</th><th scope="col">Task / output</th></tr></thead>
+<tbody>{list.map(t=>{const [i,o]=ioOf(t);return <tr><th scope="row"><a href={u('/tools/'+t.slug+'/')}>{t.name}</a></th><td>{orgOf(t)||<span class="mut">—</span>}</td><td>{dateOf(t)||'—'}</td><td>{licText(t)}</td><td>{licBadge(t)}</td><td>{weightsOf(t)}</td><td>{i||<span class="mut">—</span>}</td><td>{o||<span class="mut">—</span>}</td></tr>})}</tbody></table></div>
+<style>.facts td,.facts th{font-size:14px;vertical-align:top}.facts td{min-width:110px}</style>

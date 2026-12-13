@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u, CATS } from '../../lib/site.js';
+import { BEST, hasData } from '../../lib/seo.js';
+---
+<Base title="Best AI tools for biology by task (2026) | Toolome" description="Task-by-task guides to AI tools for biology: structure prediction, binder design, single-cell foundation models, cell segmentation, variant calling and more, with license and benchmark facts.">
+<h1>Best AI tools for biology, by task</h1>
+<p class="mut">Each guide compares tools that solve the same task, with license, commercial use, open weights, release date and reported benchmarks.</p>
+{Object.keys(CATS).filter(c=>BEST.some(k=>k.cat===c)).map(c=><><h2>{CATS[c][0]}</h2><ul>{BEST.filter(k=>k.cat===c).map(k=><li><a href={u('/best/'+k.slug+'/')}>{k.name}</a> <span class="mut">({k.list.filter(hasData).length} tools)</span></li>)}</ul></>)}
+</Base>

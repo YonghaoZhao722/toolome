@@ -62,6 +62,11 @@ for f in files:
 # H4: sitemap + llms
 sm = set(re.findall(r'<loc>https?://[^/]+(/[^<]*)</loc>', rd('sitemap.xml')))
 want = {'/', '/submit/', '/compare/', '/licenses/', '/about/', '/api/', '/api/tools.json', '/llms.txt', '/llms-full.txt'} | {f'/category/{c}/' for c in CATS} | {f"/tools/{t['slug']}/" for t in tools} | {f'/compare/{a}-vs-{b}/' for a, b in PAIRS}
+# Generated SEO pages (best/alternatives/leaderboards and generated compare pairs): every built page must be in the sitemap.
+for sub in ('best', 'alternatives', 'leaderboards', 'compare'):
+    for dp, _, fs in os.walk(os.path.join(D, sub)):
+        if 'index.html' in fs: want.add('/' + os.path.relpath(dp, D).replace(os.sep, '/') + '/')
+want.add('/badge/')
 for x in want - sm: err('H4', 'sitemap', f'missing {x}')
 for x in sm - want: err('H4', 'sitemap', f'extra {x}')
 for f in ('llms-full.txt',):

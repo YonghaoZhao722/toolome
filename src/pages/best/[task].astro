@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro'; import FactTable from '../../components/FactTable.astro'; import BenchRows from '../../components/BenchRows.astro';
+import { u, CATS, pairSlug, bySlug, PAIRS } from '../../lib/site.js';
+import { BEST, hasData, stars, dateOf, hasAlts } from '../../lib/seo.js';
+import { contrast } from '../../lib/contrast.js';
+export function getStaticPaths(){ return BEST.map(k=>({params:{task:k.slug},props:{k}})); }
+const { k } = Astro.props;
+const list=k.list.filter(hasData).sort((a,b)=>stars(b)-stars(a)||dateOf(b).localeCompare(dateOf(a)));
+const abs=p=>new URL(u(p),Astro.site).href;
+const lname=k.name.charAt(0).toLowerCase()+k.name.slice(1);
+const pairs=PAIRS.filter(p=>k.members.includes(p[0])&&k.members.includes(p[1]));
+const title='Best '+lname+' tools (2026): '+list.length+' compared | Toolome';
+const desc=list.length+' '+lname+' tools compared: '+list.slice(0,4).map(t=>t.name).join(', ')+(list.length>4?' and more':'')+'. License, commercial use, open weights, release date, developer and reported benchmarks.';
+const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:CATS[k.cat][0],item:abs('/category/'+k.cat+'/')},{"@type":"ListItem",position:3,name:k.name,item:abs('/best/'+k.slug+'/')}]},{"@type":"ItemList",name:'Best '+lname+' tools 2026',numberOfItems:list.length,itemListElement:list.map((t,i)=>({"@type":"ListItem",position:i+1,name:t.name,url:abs('/tools/'+t.slug+'/')}))}]};
+---
+<Base title={title} description={desc} jsonld={jsonld}>
+<p><a href={u('/category/'+k.cat+'/')}>← {CATS[k.cat][0]}</a> · <a href={u('/best/')}>All task guides</a></p>
+<h1>Best {lname} tools in 2026</h1>
+<p>{list.length} {lname} tools listed on Toolome, ordered by GitHub stars (tools without a public repository by release date). {contrast(list)}</p>
+<FactTable list={list}/>
+<BenchRows list={list}/>
+<h2>The tools</h2>
+<ol class="bl">{list.map(t=><li><a href={u('/tools/'+t.slug+'/')}><b>{t.name}</b></a>: {t.description}{t.paperVenue&&<span class="mut"> Paper: {t.paperVenue}{t.paperYear?' '+t.paperYear:''}.</span>}{hasAlts(t.slug)&&<> <a class="mut" href={u('/alternatives/'+t.slug+'/')}>{t.name} alternatives</a></>}</li>)}</ol>
+{pairs.length>0&&<><h2>Head-to-head comparisons</h2><ul>{pairs.map(p=><li><a href={u('/compare/'+pairSlug(p)+'/')}>{bySlug[p[0]].name} vs {bySlug[p[1]].name}</a></li>)}</ul></>}
+<p class="mut" style="font-size:13px">Facts come from each project's repository, paper and license file (see each tool page for sources and the date checked). Inclusion follows the Toolome <a href={u('/about/')}>criteria</a>.</p>
+</Base>
+<style>.bl li{margin:0 0 10px}</style>

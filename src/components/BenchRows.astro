@@ -1,0 +1,8 @@
+---
+import { u } from '../lib/site.js';
+import { BENCH } from '../lib/seo.js';
+const { list } = Astro.props; const rows=list.flatMap(t=>(BENCH[t.slug]||[]).map(b=>({t,...b})));
+---
+{rows.length>0&&<><h2>Reported benchmark results</h2><div class="spec-wrap"><table class="spec"><thead><tr><th scope="col">Tool</th><th scope="col">Benchmark / setting</th><th scope="col">Result</th><th scope="col">Source</th></tr></thead><tbody>
+{rows.map(r=><tr><th scope="row"><a href={u('/tools/'+r.t.slug+'/')}>{r.t.name}</a>{r.name!==r.t.name&&<span class="mut"> ({r.name})</span>}</th><td><a href={u('/leaderboards/'+r.lb+'/')}>{r.bench}</a>: {r.table}</td><td>{r.value}</td><td><a href={r.source} rel="noopener">source</a></td></tr>)}
+</tbody></table></div><p class="mut" style="font-size:13px">Numbers come from the linked papers or official leaderboards; see each leaderboard for metric, split and review status. Rows from different settings are not comparable.</p></>}

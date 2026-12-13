@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro'; import FactTable from '../../components/FactTable.astro'; import BenchRows from '../../components/BenchRows.astro';
+import { u, licText, licBadge, pairsFor, pairSlug } from '../../lib/site.js';
+import { ALTS, altsOf, tasksFor, dateOf, orgOf, weightsOf } from '../../lib/seo.js';
+import { contrast } from '../../lib/contrast.js';
+export function getStaticPaths(){ return ALTS.map(t=>({params:{slug:t.slug},props:{t}})); }
+const { t } = Astro.props; const alts=altsOf(t); const ks=tasksFor(t.slug);
+const abs=p=>new URL(u(p),Astro.site).href;
+const closed=x=>/^(No|Not)/i.test(weightsOf(x));
+const diff=x=>{const d=[]; if (licBadge(x)!==licBadge(t)) d.push('commercial use '+licBadge(x)+' vs '+licBadge(t)); if (dateOf(x)&&dateOf(t)) d.push((dateOf(x)>dateOf(t)?'newer':'older')+' ('+dateOf(x).slice(0,7)+')'); if (closed(x)!==closed(t)) d.push(closed(x)?'no released weights':'weights released'); if (orgOf(x)) d.push('by '+orgOf(x)); return d.join('; ');};
+const pairWith=x=>pairsFor(t.slug).find(p=>p.includes(x.slug));
+const title=t.name+' alternatives (2026): '+alts.slice(0,3).map(x=>x.name).join(', ')+' | Toolome';
+const desc=alts.length+' alternatives to '+t.name+' for '+ks.map(k=>k.name.toLowerCase()).join(' and ')+': '+alts.slice(0,4).map(x=>x.name).join(', ')+'. License, commercial use, weights, release date and benchmarks side by side.';
+const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:t.name,item:abs('/tools/'+t.slug+'/')},{"@type":"ListItem",position:3,name:t.name+' alternatives',item:abs('/alternatives/'+t.slug+'/')}]},{"@type":"ItemList",name:t.name+' alternatives',numberOfItems:alts.length,itemListElement:alts.map((x,i)=>({"@type":"ListItem",position:i+1,name:x.name,url:abs('/tools/'+x.slug+'/')}))}]};
+---
+<Base title={title} description={desc} jsonld={jsonld}>
+<p><a href={u('/tools/'+t.slug+'/')}>← {t.name}</a></p>
+<h1>{t.name} alternatives</h1>
+<p><b>{t.name}</b> ({orgOf(t)||'developer on tool page'}, {dateOf(t).slice(0,4)}; {licText(t)}) is listed under {ks.map((k,i)=><>{i>0&&' and '}<a href={u('/best/'+k.slug+'/')}>{k.name.toLowerCase()}</a></>)}. {t.description}</p>
+<p>{alts.length} other tools solve the same task. {contrast([t,...alts])}</p>
+<FactTable list={[t,...alts]}/>
+<h2>How each alternative differs from {t.name}</h2>
+<ul>{alts.map(x=><li><a href={u('/tools/'+x.slug+'/')}><b>{x.name}</b></a>: {x.description} <span class="mut">{diff(x)}.</span>{pairWith(x)&&<> <a href={u('/compare/'+pairSlug(pairWith(x))+'/')}>{t.name} vs {x.name}</a></>}</li>)}</ul>
+<BenchRows list={[t,...alts]}/>
+<p class="mut" style="font-size:13px">Alternatives are tools in the same task group on Toolome, ordered by GitHub stars. Facts come from each project's repository, paper and license file.</p>
+</Base>

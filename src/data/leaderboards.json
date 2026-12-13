@@ -1,0 +1,1561 @@
+{
+ "updated": "2026-12-13",
+ "benchmarks": [
+  {
+   "slug": "proteingym",
+   "name": "ProteinGym",
+   "tool": "proteingym",
+   "short": "zero-shot protein mutation-effect prediction on deep mutational scanning (DMS) substitution assays",
+   "intro": "ProteinGym (Marks lab, Harvard / Oxford) scores how well models rank the fitness effects of amino-acid substitutions without task-specific training. The table reproduces the maintainers' published summary file, where every model is scored by the benchmark team on the same assays.",
+   "tables": [
+    {
+     "title": "DMS substitutions, zero-shot",
+     "metric": "Average Spearman correlation across DMS assays (higher is better)",
+     "setting": "Zero-shot; all substitution assays, averaged over functional categories as in the official summary",
+     "status": "Benchmark paper peer-reviewed (NeurIPS 2023 Datasets and Benchmarks). Scores computed by the ProteinGym maintainers; individual model papers vary (many are preprints).",
+     "source": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+     "sourceLabel": "ProteinGym official summary CSV (GitHub)",
+     "cols": [
+      "Model type",
+      "Avg. Spearman",
+      "Bootstrap SE"
+     ],
+     "rows": [
+      {
+       "name": "AIDO Protein-RAG (16B)",
+       "values": [
+        "Structure & MSA",
+        "0.518",
+        "0.0"
+       ]
+      },
+      {
+       "name": "VenusREM",
+       "values": [
+        "Structure & MSA",
+        "0.518",
+        "0.005"
+       ]
+      },
+      {
+       "name": "ProSST (K=2048)",
+       "values": [
+        "Single sequence & Structure",
+        "0.507",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ProSST (K=4096)",
+       "values": [
+        "Single sequence & Structure",
+        "0.498",
+        "0.009"
+       ]
+      },
+      {
+       "name": "S3F-MSA",
+       "values": [
+        "Structure & MSA",
+        "0.496",
+        "0.007"
+       ]
+      },
+      {
+       "name": "S2F-MSA",
+       "values": [
+        "Structure & MSA",
+        "0.488",
+        "0.007"
+       ]
+      },
+      {
+       "name": "ProSST (K=1024)",
+       "values": [
+        "Single sequence & Structure",
+        "0.485",
+        "0.009"
+       ]
+      },
+      {
+       "name": "Protriever",
+       "values": [
+        "MSA",
+        "0.479",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ESCOTT",
+       "values": [
+        "Structure & MSA",
+        "0.476",
+        "0.005"
+       ]
+      },
+      {
+       "name": "ProSST (K=512)",
+       "values": [
+        "Single sequence & Structure",
+        "0.471",
+        "0.009"
+       ]
+      },
+      {
+       "name": "S3F",
+       "values": [
+        "Single sequence & Structure",
+        "0.47",
+        "0.006"
+       ]
+      },
+      {
+       "name": "PoET (200M)",
+       "values": [
+        "MSA",
+        "0.47",
+        "0.007"
+       ]
+      },
+      {
+       "name": "ProSST (K=128)",
+       "values": [
+        "Single sequence & Structure",
+        "0.469",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ESM3 open (1.4B)",
+       "slug": "esm3",
+       "values": [
+        "Single sequence, Structure & Function annotations",
+        "0.466",
+        "0.006"
+       ]
+      },
+      {
+       "name": "RSALOR",
+       "values": [
+        "Structure & MSA",
+        "0.465",
+        "0.007"
+       ]
+      },
+      {
+       "name": "VespaG",
+       "values": [
+        "Single sequence",
+        "0.458",
+        "0.006"
+       ]
+      },
+      {
+       "name": "SaProt (650M)",
+       "slug": "saprot",
+       "values": [
+        "Single sequence & Structure",
+        "0.457",
+        "0.007"
+       ]
+      },
+      {
+       "name": "TranceptEVE L",
+       "values": [
+        "MSA",
+        "0.456",
+        "0.007"
+       ]
+      },
+      {
+       "name": "S2F",
+       "values": [
+        "Single sequence & Structure",
+        "0.456",
+        "0.006"
+       ]
+      },
+      {
+       "name": "GEMME",
+       "values": [
+        "MSA",
+        "0.455",
+        "0.009"
+       ]
+      },
+      {
+       "name": "TranceptEVE M",
+       "values": [
+        "MSA",
+        "0.455",
+        "0.008"
+       ]
+      },
+      {
+       "name": "TranceptEVE S",
+       "values": [
+        "MSA",
+        "0.452",
+        "0.007"
+       ]
+      },
+      {
+       "name": "ProtSSN (ensemble)",
+       "values": [
+        "Single sequence & Structure",
+        "0.449",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=20, h=1280)",
+       "values": [
+        "Single sequence & Structure",
+        "0.442",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=20, h=512)",
+       "values": [
+        "Single sequence & Structure",
+        "0.44",
+        "0.005"
+       ]
+      },
+      {
+       "name": "EVE (ensemble)",
+       "slug": "eve",
+       "values": [
+        "MSA",
+        "0.439",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=20, h=768)",
+       "values": [
+        "Single sequence & Structure",
+        "0.439",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ProSST (K=20)",
+       "values": [
+        "Single sequence & Structure",
+        "0.438",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=30, h=512)",
+       "values": [
+        "Single sequence & Structure",
+        "0.438",
+        "0.006"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=30, h=768)",
+       "values": [
+        "Single sequence & Structure",
+        "0.438",
+        "0.005"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=30, h=1280)",
+       "values": [
+        "Single sequence & Structure",
+        "0.437",
+        "0.006"
+       ]
+      },
+      {
+       "name": "VESPA",
+       "values": [
+        "Single sequence",
+        "0.435",
+        "0.005"
+       ]
+      },
+      {
+       "name": "Tranception L",
+       "values": [
+        "MSA",
+        "0.434",
+        "0.007"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=10, h=1280)",
+       "values": [
+        "Single sequence & Structure",
+        "0.433",
+        "0.006"
+       ]
+      },
+      {
+       "name": "EVE (single)",
+       "slug": "eve",
+       "values": [
+        "MSA",
+        "0.432",
+        "0.008"
+       ]
+      },
+      {
+       "name": "MSA Transformer (ensemble)",
+       "values": [
+        "MSA",
+        "0.432",
+        "0.01"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=10, h=512)",
+       "values": [
+        "Single sequence & Structure",
+        "0.43",
+        "0.006"
+       ]
+      },
+      {
+       "name": "Tranception M",
+       "values": [
+        "MSA",
+        "0.428",
+        "0.008"
+       ]
+      },
+      {
+       "name": "SiteRM",
+       "values": [
+        "MSA",
+        "0.424",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ESM-IF1",
+       "values": [
+        "Structure",
+        "0.422",
+        "0.011"
+       ]
+      },
+      {
+       "name": "ProtSSN (k=10, h=768)",
+       "values": [
+        "Single sequence & Structure",
+        "0.422",
+        "0.006"
+       ]
+      },
+      {
+       "name": "DeepSequence (ensemble)",
+       "values": [
+        "MSA",
+        "0.419",
+        "0.011"
+       ]
+      },
+      {
+       "name": "Tranception S",
+       "values": [
+        "MSA",
+        "0.418",
+        "0.007"
+       ]
+      },
+      {
+       "name": "MSA Transformer (single)",
+       "values": [
+        "MSA",
+        "0.417",
+        "0.01"
+       ]
+      },
+      {
+       "name": "ESM2 (650M)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.414",
+        "0.012"
+       ]
+      },
+      {
+       "name": "DeepSequence (single)",
+       "values": [
+        "MSA",
+        "0.407",
+        "0.012"
+       ]
+      },
+      {
+       "name": "ESM-1v (ensemble)",
+       "values": [
+        "Single sequence",
+        "0.407",
+        "0.013"
+       ]
+      },
+      {
+       "name": "SaProt (35M)",
+       "slug": "saprot",
+       "values": [
+        "Single sequence & Structure",
+        "0.407",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ESM-C (300M)",
+       "values": [
+        "Single sequence",
+        "0.406",
+        "0.013"
+       ]
+      },
+      {
+       "name": "ESM2 (3B)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.406",
+        "0.011"
+       ]
+      },
+      {
+       "name": "ESM-C (600M)",
+       "values": [
+        "Single sequence",
+        "0.405",
+        "0.014"
+       ]
+      },
+      {
+       "name": "ESM2 (15B)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.4",
+        "0.01"
+       ]
+      },
+      {
+       "name": "MIF-ST",
+       "values": [
+        "Single sequence & Structure",
+        "0.4",
+        "0.009"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-3B-MLM",
+       "values": [
+        "Single sequence",
+        "0.399",
+        "0.012"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-10B-MLM",
+       "values": [
+        "Single sequence",
+        "0.396",
+        "0.011"
+       ]
+      },
+      {
+       "name": "EVmutation",
+       "values": [
+        "MSA",
+        "0.395",
+        "0.008"
+       ]
+      },
+      {
+       "name": "ESM-1b",
+       "values": [
+        "Single sequence",
+        "0.394",
+        "0.011"
+       ]
+      },
+      {
+       "name": "VESPAl",
+       "values": [
+        "Single sequence",
+        "0.393",
+        "0.007"
+       ]
+      },
+      {
+       "name": "Progen3 3B",
+       "values": [
+        "Single sequence",
+        "0.392",
+        "0.008"
+       ]
+      },
+      {
+       "name": "Progen2 XL",
+       "slug": "progen2",
+       "values": [
+        "Single sequence",
+        "0.391",
+        "0.008"
+       ]
+      },
+      {
+       "name": "Progen3 1B",
+       "values": [
+        "Single sequence",
+        "0.389",
+        "0.008"
+       ]
+      },
+      {
+       "name": "ESM2 (150M)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.387",
+        "0.013"
+       ]
+      },
+      {
+       "name": "MIF",
+       "values": [
+        "Structure",
+        "0.383",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Progen2 L",
+       "slug": "progen2",
+       "values": [
+        "Single sequence",
+        "0.38",
+        "0.009"
+       ]
+      },
+      {
+       "name": "Progen2 M",
+       "slug": "progen2",
+       "values": [
+        "Single sequence",
+        "0.38",
+        "0.009"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-1B-MLM",
+       "values": [
+        "Single sequence",
+        "0.379",
+        "0.012"
+       ]
+      },
+      {
+       "name": "Progen2 Base",
+       "slug": "progen2",
+       "values": [
+        "Single sequence",
+        "0.378",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Tranception L no retrieval",
+       "values": [
+        "Single sequence",
+        "0.374",
+        "0.009"
+       ]
+      },
+      {
+       "name": "ESM-1v (single)",
+       "values": [
+        "Single sequence",
+        "0.374",
+        "0.014"
+       ]
+      },
+      {
+       "name": "Wavenet",
+       "values": [
+        "MSA",
+        "0.373",
+        "0.012"
+       ]
+      },
+      {
+       "name": "RITA XL",
+       "values": [
+        "Single sequence",
+        "0.373",
+        "0.01"
+       ]
+      },
+      {
+       "name": "CARP (640M)",
+       "values": [
+        "Single sequence",
+        "0.369",
+        "0.012"
+       ]
+      },
+      {
+       "name": "RITA L",
+       "values": [
+        "Single sequence",
+        "0.366",
+        "0.009"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-100B-int4",
+       "values": [
+        "Single sequence",
+        "0.364",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Progen3 762m",
+       "values": [
+        "Single sequence",
+        "0.364",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Site-Independent",
+       "values": [
+        "MSA",
+        "0.359",
+        "0.012"
+       ]
+      },
+      {
+       "name": "RITA M",
+       "values": [
+        "Single sequence",
+        "0.35",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Tranception M no retrieval",
+       "values": [
+        "Single sequence",
+        "0.349",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Unirep evotuned",
+       "values": [
+        "MSA",
+        "0.347",
+        "0.01"
+       ]
+      },
+      {
+       "name": "Progen3 339m",
+       "values": [
+        "Single sequence",
+        "0.347",
+        "0.011"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-1B-CLM",
+       "values": [
+        "Single sequence",
+        "0.343",
+        "0.009"
+       ]
+      },
+      {
+       "name": "Progen2 S",
+       "slug": "progen2",
+       "values": [
+        "Single sequence",
+        "0.336",
+        "0.011"
+       ]
+      },
+      {
+       "name": "CARP (76M)",
+       "values": [
+        "Single sequence",
+        "0.328",
+        "0.014"
+       ]
+      },
+      {
+       "name": "ESM2 (35M)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.321",
+        "0.015"
+       ]
+      },
+      {
+       "name": "Progen3 219m",
+       "values": [
+        "Single sequence",
+        "0.318",
+        "0.011"
+       ]
+      },
+      {
+       "name": "MULAN",
+       "values": [
+        "Single sequence & Structure",
+        "0.317",
+        "0.01"
+       ]
+      },
+      {
+       "name": "RITA S",
+       "values": [
+        "Single sequence",
+        "0.305",
+        "0.011"
+       ]
+      },
+      {
+       "name": "Tranception S no retrieval",
+       "values": [
+        "Single sequence",
+        "0.303",
+        "0.011"
+       ]
+      },
+      {
+       "name": "Progen3 112m",
+       "values": [
+        "Single sequence",
+        "0.282",
+        "0.013"
+       ]
+      },
+      {
+       "name": "CARP (38M)",
+       "values": [
+        "Single sequence",
+        "0.28",
+        "0.015"
+       ]
+      },
+      {
+       "name": "ProteinMPNN",
+       "slug": "proteinmpnn",
+       "values": [
+        "Structure",
+        "0.257",
+        "0.01"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-3B-CLM",
+       "values": [
+        "Single sequence",
+        "0.233",
+        "0.012"
+       ]
+      },
+      {
+       "name": "ESM2 (8M)",
+       "slug": "esm-2-esmfold",
+       "values": [
+        "Single sequence",
+        "0.226",
+        "0.015"
+       ]
+      },
+      {
+       "name": "Unirep",
+       "values": [
+        "Single sequence",
+        "0.19",
+        "0.016"
+       ]
+      },
+      {
+       "name": "ProtGPT2",
+       "values": [
+        "Single sequence",
+        "0.188",
+        "0.011"
+       ]
+      },
+      {
+       "name": "CARP (600K)",
+       "values": [
+        "Single sequence",
+        "0.106",
+        "0.016"
+       ]
+      },
+      {
+       "name": "xTrimoPGLM-7B-CLM",
+       "values": [
+        "Single sequence",
+        "0.102",
+        "0.014"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "massspecgym",
+   "name": "MassSpecGym",
+   "tool": null,
+   "short": "MS/MS molecule retrieval and spectrum simulation",
+   "intro": "MassSpecGym (Pluskal lab, NeurIPS 2024 Datasets and Benchmarks spotlight) uses an MCES-based split, so test molecules are structurally distant from training molecules. Its retrieval tasks are different problems and have separate tables: in molecule retrieval a model maps a spectrum to a ranked list of candidates; in spectrum simulation a model predicts spectra for candidates and ranks them by similarity to the query.",
+   "tables": [
+    {
+     "title": "Molecule retrieval (spectrum → candidates, mass challenge)",
+     "metric": "Hit rate @1 / @5 / @20, % (higher is better)",
+     "setting": "Official MassSpecGym retrieval challenge, candidates by mass",
+     "status": "Official leaderboard results file; entries reported by the method authors (MassSpecGym paper peer-reviewed; JESTR is an arXiv preprint).",
+     "source": "https://github.com/pluskal-lab/MassSpecGym/blob/main/results/retrieval.csv",
+     "sourceLabel": "MassSpecGym results/retrieval.csv",
+     "cols": [
+      "Hit @1",
+      "Hit @5",
+      "Hit @20"
+     ],
+     "rows": [
+      {
+       "name": "JESTR",
+       "values": [
+        "15.13",
+        "36.75",
+        "60.32"
+       ]
+      },
+      {
+       "name": "MIST",
+       "values": [
+        "14.64",
+        "34.87",
+        "59.15"
+       ]
+      },
+      {
+       "name": "ESP",
+       "values": [
+        "10.71",
+        "24.84",
+        "42.66"
+       ]
+      },
+      {
+       "name": "DeepSets + Fourier features",
+       "values": [
+        "5.24",
+        "12.58",
+        "28.21"
+       ]
+      },
+      {
+       "name": "Fingerprint FFN",
+       "values": [
+        "2.54",
+        "7.59",
+        "20.80"
+       ]
+      },
+      {
+       "name": "DeepSets",
+       "values": [
+        "1.47",
+        "6.21",
+        "19.23"
+       ]
+      },
+      {
+       "name": "Random",
+       "values": [
+        "0.37",
+        "2.01",
+        "8.22"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Spectrum simulation retrieval, mass challenge",
+     "metric": "Recall @1 / @5 / @20, % (higher is better)",
+     "setting": "Up to 256 candidates with the same mass; 0.01 Da bins. MolSpecFlow is left out because it used 0.1 Da bins.",
+     "status": "Self-reported in the GLACIER paper (NeurIPS 2026), Table 1; baselines as reported by the GLACIER authors.",
+     "source": "https://arxiv.org/abs/2606.29161",
+     "sourceLabel": "GLACIER paper, Table 1 (arXiv 2606.29161)",
+     "cols": [
+      "Recall @1",
+      "Recall @5",
+      "Recall @20"
+     ],
+     "rows": [
+      {
+       "name": "GLACIER (with contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        69.95,
+        86.47,
+        93.52
+       ]
+      },
+      {
+       "name": "GLACIER (without contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        69.69,
+        86.58,
+        93.34
+       ]
+      },
+      {
+       "name": "ICEBERG 2.0",
+       "slug": "iceberg-2",
+       "values": [
+        63.95,
+        83.83,
+        92.56
+       ]
+      },
+      {
+       "name": "FraGNNet",
+       "values": [
+        46.64,
+        72.56,
+        83.58
+       ]
+      },
+      {
+       "name": "NEIMS (GNN)",
+       "values": [
+        3.95,
+        11.92,
+        26.27
+       ]
+      },
+      {
+       "name": "NEIMS (FFN)",
+       "values": [
+        8.44,
+        21.43,
+        38.57
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Spectrum simulation retrieval, formula challenge",
+     "metric": "Recall @1 / @5 / @20, % (higher is better)",
+     "setting": "Up to 256 candidates with the same chemical formula; 0.01 Da bins",
+     "status": "Self-reported in the GLACIER paper (NeurIPS 2026), Table 1. The official MassSpecGym file lists ICEBERG at 45.95% hit @1 for this challenge.",
+     "source": "https://arxiv.org/abs/2606.29161",
+     "sourceLabel": "GLACIER paper, Table 1 (arXiv 2606.29161)",
+     "cols": [
+      "Recall @1",
+      "Recall @5",
+      "Recall @20"
+     ],
+     "rows": [
+      {
+       "name": "GLACIER (with contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        49.88,
+        78.13,
+        90.75
+       ]
+      },
+      {
+       "name": "GLACIER (without contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        48.49,
+        76.56,
+        90.6
+       ]
+      },
+      {
+       "name": "ICEBERG 2.0",
+       "slug": "iceberg-2",
+       "values": [
+        44.35,
+        73.57,
+        89.45
+       ]
+      },
+      {
+       "name": "MARASON",
+       "values": [
+        34.03,
+        64.04,
+        85.39
+       ]
+      },
+      {
+       "name": "FraGNNet",
+       "values": [
+        31.93,
+        63.2,
+        82.7
+       ]
+      },
+      {
+       "name": "NEIMS (GNN)",
+       "values": [
+        3.63,
+        13.55,
+        33.77
+       ]
+      },
+      {
+       "name": "NEIMS (FFN)",
+       "values": [
+        7.62,
+        22.7,
+        44.12
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "nist20-msms-retrieval",
+   "name": "NIST'20 MS/MS retrieval",
+   "tool": null,
+   "short": "small-molecule structure retrieval from simulated spectra on the NIST'20 library",
+   "intro": "NIST'20 is a commercial tandem mass spectral library (530,640 HCD spectra, 25,541 structures). Spectrum simulators are ranked by how often the true structure is retrieved first among candidates. Random and scaffold splits test different generalization and are kept apart.",
+   "tables": [
+    {
+     "title": "Random (InChIKey) split, all adducts",
+     "metric": "Top-1 / top-5 / top-10 retrieval accuracy (higher is better)",
+     "setting": "Mean over 3 random restarts",
+     "status": "Self-reported in the GLACIER paper (NeurIPS 2026), Table 2; baselines taken from the ICEBERG 2.0 paper (Nature Methods 2026).",
+     "source": "https://arxiv.org/abs/2606.29161",
+     "sourceLabel": "GLACIER paper, Table 2",
+     "cols": [
+      "Top-1",
+      "Top-5",
+      "Top-10"
+     ],
+     "rows": [
+      {
+       "name": "GLACIER (with contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        "0.525",
+        "0.857",
+        "0.925"
+       ]
+      },
+      {
+       "name": "GLACIER (without contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        "0.390",
+        "0.785",
+        "0.892"
+       ]
+      },
+      {
+       "name": "ICEBERG 2.0",
+       "slug": "iceberg-2",
+       "values": [
+        "0.335",
+        "0.777",
+        "0.889"
+       ]
+      },
+      {
+       "name": "MassFormer",
+       "values": [
+        "0.212",
+        "0.595",
+        "0.765"
+       ]
+      },
+      {
+       "name": "GrAFF-MS",
+       "values": [
+        "0.165",
+        "0.535",
+        "0.708"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Murcko scaffold split, all adducts",
+     "metric": "Top-1 / top-5 / top-10 retrieval accuracy (higher is better)",
+     "setting": "Mean over 3 random restarts",
+     "status": "Self-reported in the GLACIER paper (NeurIPS 2026), Table 2.",
+     "source": "https://arxiv.org/abs/2606.29161",
+     "sourceLabel": "GLACIER paper, Table 2",
+     "cols": [
+      "Top-1",
+      "Top-5",
+      "Top-10"
+     ],
+     "rows": [
+      {
+       "name": "GLACIER (with contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        "0.460",
+        "0.826",
+        "0.907"
+       ]
+      },
+      {
+       "name": "GLACIER (without contrastive finetuning)",
+       "slug": "glacier",
+       "values": [
+        "0.384",
+        "0.809",
+        "0.912"
+       ]
+      },
+      {
+       "name": "ICEBERG 2.0",
+       "slug": "iceberg-2",
+       "values": [
+        "0.316",
+        "0.775",
+        "0.899"
+       ]
+      },
+      {
+       "name": "MassFormer",
+       "values": [
+        "0.179",
+        "0.559",
+        "0.757"
+       ]
+      },
+      {
+       "name": "GrAFF-MS",
+       "values": [
+        "0.140",
+        "0.506",
+        "0.698"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "benchbench-nanobodydesign",
+   "name": "BenchBench nanobody design (wet lab)",
+   "tool": "benchbench-nanobodydesign",
+   "short": "de novo nanobody (VHH) design tested by SPR against 16 therapeutic targets",
+   "intro": "Seven open nanobody design methods each designed against the same 16 human targets with the same 15 VHH frameworks, no epitope and 192 H100 GPU-hours per target. Each method picked 24 designs per target, and a CRO measured every design by SPR at 1,000 nM. Rows are ordered by targets with at least one binder.",
+   "tables": [
+    {
+     "title": "All tested designs, 16 targets",
+     "metric": "Binders / tested designs, per-design success rate, targets with ≥1 binder",
+     "setting": "\"All tested\" columns of Table A1; binder = endpoint response ≥10% of saturation and apparent KD ≤100 µM",
+     "status": "Preprint (Divergence Labs with Benchling), not peer-reviewed; measurements by an independent CRO.",
+     "source": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+     "sourceLabel": "BenchBench-NanobodyDesign preprint, Table A1",
+     "cols": [
+      "Binders / tested",
+      "Success rate",
+      "Targets hit"
+     ],
+     "rows": [
+      {
+       "name": "Promera-2",
+       "values": [
+        "51/384",
+        "13.3%",
+        "14/16"
+       ]
+      },
+      {
+       "name": "BindCraft2",
+       "values": [
+        "55/381",
+        "14.4%",
+        "11/16"
+       ]
+      },
+      {
+       "name": "ESMFold2",
+       "slug": "esmfold2-esmc-biohub",
+       "values": [
+        "28/384",
+        "7.3%",
+        "8/16"
+       ]
+      },
+      {
+       "name": "mBER",
+       "values": [
+        "24/384",
+        "6.2%",
+        "4/16"
+       ]
+      },
+      {
+       "name": "Germinal",
+       "values": [
+        "5/384",
+        "1.3%",
+        "3/16"
+       ]
+      },
+      {
+       "name": "RFD4-Proteina",
+       "slug": "rfd4-proteina",
+       "values": [
+        "4/384",
+        "1.0%",
+        "3/16"
+       ]
+      },
+      {
+       "name": "BoltzGen",
+       "slug": "boltzgen",
+       "values": [
+        "9/384",
+        "2.3%",
+        "1/16"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dream-folding-bench-casp16",
+   "name": "Dream-Folding-Bench (CASP16)",
+   "tool": "dream-folding-bench",
+   "short": "coding agents predicting CASP16 protein structures without any neural structure predictor",
+   "intro": "Coding agents get one sequence, 3 hours and 1 CPU core per target and may not use a structure predictor or protein language model. Closed-book agents have no databases; open-book agents may use the pre-target PDB and HH-suite, MMseqs2 and HMMER. The settings are different tasks, so they are ranked separately. AlphaFold 3 scores 85.4 GDT_TS on these units (CASP16 organisers, 73 of 75 units) for reference.",
+   "tables": [
+    {
+     "title": "Open-book",
+     "metric": "GDT_TS, mean ± SD over 3 runs (higher is better)",
+     "setting": "CASP16, 53 single-chain targets, 75 evaluation units",
+     "status": "Preprint (arXiv 2612.05675, presented at NeurIPS 2026); results published by the authors (Google, Google DeepMind, UMD).",
+     "source": "https://github.com/google-research/dream-folding-bench#readme",
+     "sourceLabel": "Dream-Folding-Bench README results table",
+     "cols": [
+      "Agent harness",
+      "GDT_TS"
+     ],
+     "rows": [
+      {
+       "name": "Claude Fable 5.2",
+       "values": [
+        "Claude Code",
+        "56.9 ± 0.2"
+       ]
+      },
+      {
+       "name": "Gemini 4 Neon",
+       "values": [
+        "Gemini CLI",
+        "55.3 ± 0.3"
+       ]
+      },
+      {
+       "name": "GPT-6.2 Sol",
+       "values": [
+        "Codex CLI",
+        "53.3 ± 1.3"
+       ]
+      },
+      {
+       "name": "Claude Sonnet 5.5",
+       "values": [
+        "Claude Code",
+        "52.7 ± 1.7"
+       ]
+      },
+      {
+       "name": "Claude Opus 5.5",
+       "values": [
+        "Claude Code",
+        "52.5 ± 0.9"
+       ]
+      },
+      {
+       "name": "Claude Opus 5",
+       "values": [
+        "Claude Code",
+        "51.8 ± 0.3"
+       ]
+      },
+      {
+       "name": "Claude Fable 5.1",
+       "values": [
+        "Claude Code",
+        "49.7 ± 1.8"
+       ]
+      },
+      {
+       "name": "Gemini 4 Argon",
+       "values": [
+        "Gemini CLI",
+        "46.9 ± 3.1"
+       ]
+      },
+      {
+       "name": "Gemini 4 Carbon",
+       "values": [
+        "Gemini CLI",
+        "46.6 ± 1.1"
+       ]
+      },
+      {
+       "name": "Gemini 3.8 Flash",
+       "values": [
+        "Gemini CLI",
+        "40.0 ± 1.7"
+       ]
+      },
+      {
+       "name": "Gemini 4 Hydrogen",
+       "values": [
+        "Gemini CLI",
+        "36.0 ± 2.3"
+       ]
+      },
+      {
+       "name": "Gemini 3.1 Pro",
+       "values": [
+        "Gemini CLI",
+        "32.1 ± 4.5"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Closed-book",
+     "metric": "GDT_TS, mean ± SD over 3 runs (higher is better)",
+     "setting": "CASP16, same targets, no databases or search tools",
+     "status": "Preprint (arXiv 2612.05675).",
+     "source": "https://github.com/google-research/dream-folding-bench#readme",
+     "sourceLabel": "Dream-Folding-Bench README results table",
+     "cols": [
+      "Agent harness",
+      "GDT_TS"
+     ],
+     "rows": [
+      {
+       "name": "Claude Fable 5.2",
+       "values": [
+        "Claude Code",
+        "24.1 ± 0.3"
+       ]
+      },
+      {
+       "name": "Claude Opus 5.5",
+       "values": [
+        "Claude Code",
+        "20.3 ± 0.7"
+       ]
+      },
+      {
+       "name": "Gemini 4 Neon",
+       "values": [
+        "Gemini CLI",
+        "19.5 ± 0.9"
+       ]
+      },
+      {
+       "name": "Claude Sonnet 5.5",
+       "values": [
+        "Claude Code",
+        "18.4 ± 0.2"
+       ]
+      },
+      {
+       "name": "Claude Opus 5",
+       "values": [
+        "Claude Code",
+        "18.4 ± 0.2"
+       ]
+      },
+      {
+       "name": "Claude Fable 5.1",
+       "values": [
+        "Claude Code",
+        "18.0 ± 0.7"
+       ]
+      },
+      {
+       "name": "GPT-6.2 Sol",
+       "values": [
+        "Codex CLI",
+        "17.7 ± 0.2"
+       ]
+      },
+      {
+       "name": "Gemini 4 Carbon",
+       "values": [
+        "Gemini CLI",
+        "15.4 ± 1.8"
+       ]
+      },
+      {
+       "name": "Gemini 4 Argon",
+       "values": [
+        "Gemini CLI",
+        "14.7 ± 1.3"
+       ]
+      },
+      {
+       "name": "Gemini 3.8 Flash",
+       "values": [
+        "Gemini CLI",
+        "13.6 ± 0.3"
+       ]
+      },
+      {
+       "name": "Gemini 3.1 Pro",
+       "values": [
+        "Gemini CLI",
+        "9.1 ± 1.6"
+       ]
+      },
+      {
+       "name": "Gemini 4 Hydrogen",
+       "values": [
+        "Gemini CLI",
+        "5.3 ± 1.1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "anfinsenbench",
+   "name": "AnfinsenBench",
+   "tool": "anfinsenbench",
+   "short": "coding agents folding proteins and complexes from MSAs or contacts, with no pretrained structure weights",
+   "intro": "Ligo Biosciences evaluated three frontier coding agents at xhigh reasoning effort on 730 tasks over 340 systems (monomers, protein–protein, antibody–antigen, protein–ligand, protein–DNA and protein–RNA), in a sandbox with no internet and no pretrained structure-prediction weights. Overall reward and the monomer results are separate settings.",
+   "tables": [
+    {
+     "title": "Overall reward, all 730 tasks",
+     "metric": "Mean reward 0–1 (higher is better)",
+     "setting": "All three input levels (MSA → contacts, contacts → all-atom, MSA → all-atom)",
+     "status": "Company blog post and opinion paper (Ligo Biosciences), not peer-reviewed.",
+     "source": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+     "sourceLabel": "Ligo Biosciences results post",
+     "cols": [
+      "Mean reward"
+     ],
+     "rows": [
+      {
+       "name": "GPT 6.2 Astra",
+       "values": [
+        "0.44"
+       ]
+      },
+      {
+       "name": "Claude Fable 5.2",
+       "values": [
+        "0.34"
+       ]
+      },
+      {
+       "name": "Gemini 4 Neon",
+       "values": [
+        "0.33"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "2026 monomers, MSA → all-atom",
+     "metric": "Mean TM-score; folds recovered (TM ≥ 0.50) of 50",
+     "setting": "50 monomers released in 2026, from sequence alignments only",
+     "status": "Company blog post, not peer-reviewed.",
+     "source": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+     "sourceLabel": "Ligo Biosciences results post",
+     "cols": [
+      "Mean TM-score",
+      "Folds recovered"
+     ],
+     "rows": [
+      {
+       "name": "GPT 6.2 Astra",
+       "values": [
+        "0.62",
+        "36/50"
+       ]
+      },
+      {
+       "name": "Gemini 4 Neon",
+       "values": [
+        "0.47",
+        "18/50"
+       ]
+      },
+      {
+       "name": "Claude Fable 5.2",
+       "values": [
+        "0.41",
+        "15/50"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "2026 monomers, true contacts → all-atom",
+     "metric": "Mean TM-score (higher is better)",
+     "setting": "Same 50 monomers, true within-chain contacts given",
+     "status": "Company blog post, not peer-reviewed.",
+     "source": "https://ligo.bio/posts/agents-closer-to-protein-folding/",
+     "sourceLabel": "Ligo Biosciences results post",
+     "cols": [
+      "Mean TM-score"
+     ],
+     "rows": [
+      {
+       "name": "GPT 6.2 Astra",
+       "values": [
+        "0.98"
+       ]
+      },
+      {
+       "name": "Gemini 4 Neon",
+       "values": [
+        "0.96"
+       ]
+      },
+      {
+       "name": "Claude Fable 5.2",
+       "values": [
+        "0.93"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/site.js';
+import { LB } from '../../lib/seo.js';
+const abs=p=>new URL(u(p),Astro.site).href;
+const jsonld={"@context":"https://schema.org","@type":"ItemList",name:"AI-for-biology benchmark leaderboards",numberOfItems:LB.benchmarks.length,itemListElement:LB.benchmarks.map((b,i)=>({"@type":"ListItem",position:i+1,name:b.name,url:abs('/leaderboards/'+b.slug+'/')}))};
+---
+<Base title="AI for biology benchmark leaderboards (2026) | Toolome" description="Leaderboards for ProteinGym, MassSpecGym, NIST'20 MS/MS retrieval, BenchBench nanobody design, Dream-Folding-Bench CASP16 and AnfinsenBench, with every number linked to its source." jsonld={jsonld}>
+<h1>Benchmark leaderboards</h1>
+<p>Results for AI-for-biology benchmarks, copied from the official leaderboard or the primary paper. Every table states its metric, split or setting, source and review status, and settings that are not comparable are in separate tables. Entries listed on Toolome link to their tool pages.</p>
+<p class="mut">Last updated <time datetime={LB.updated}>{LB.updated}</time>. Included only where at least 3 entries could be checked against the primary source.</p>
+<ul class="cmp">{LB.benchmarks.map(b=><li><a href={u('/leaderboards/'+b.slug+'/')}>{b.name}</a><br/><span class="mut">{b.short} · {b.tables.length} table{b.tables.length>1?'s':''}, {b.tables.reduce((n,t)=>n+t.rows.length,0)} entries</span></li>)}</ul>
+</Base>
+<style>.cmp{list-style:none;padding:0}.cmp li{padding:12px 0;border-bottom:1px solid var(--line)}.cmp a{font-weight:600}</style>
