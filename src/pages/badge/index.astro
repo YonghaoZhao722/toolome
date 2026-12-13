@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/site.js';
+const abs=p=>new URL(u(p),Astro.site).href;
+const img=abs('/badge/featured.svg'); const ex=abs('/tools/cellpose/')+'?ref=badge';
+const md='[![Featured on Toolome]('+img+')]('+ex+')';
+const html='<a href="'+ex+'"><img src="'+img+'" alt="Featured on Toolome" height="20"></a>';
+---
+<Base title="Featured on Toolome badge for your README | Toolome" description="Add a Featured on Toolome badge to your project's README or website. Copy-paste Markdown and HTML that link to your tool's Toolome page.">
+<h1>“Featured on Toolome” badge</h1>
+<p>Every tool listed on Toolome passed the <a href={u('/about/')}>inclusion criteria</a>: a working link, a real biology use, and verified license, code and paper facts. If your tool is listed, you can show it in your README or on your website.</p>
+<p><img src={u('/badge/featured.svg')} alt="Featured on Toolome" width="138" height="20"/></p>
+<p>Each tool page has the snippet with its own link prefilled, under “Add this badge to your README”. The generic form, shown here for Cellpose, is:</p>
+<h2>Markdown</h2><pre class="snip"><code>{md}</code></pre>
+<h2>HTML</h2><pre class="snip"><code>{html}</code></pre>
+<p class="mut">Replace <code>cellpose</code> with your tool's slug (the last part of its Toolome URL). The <code>?ref=badge</code> parameter lets us count visits that come from badges; it does not track anyone. The badge is a static SVG (138 × 20 px) served from toolome.bio.</p>
+<p>Tool not listed yet? <a href={u('/submit/')}>Submit it</a>.</p>
+</Base>
+<style>.snip{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:10px 12px;font-size:13px}</style>
