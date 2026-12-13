@@ -12,8 +12,8 @@ const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList
 <Base alternates={[{type:'text/markdown',title:n+' (Markdown)',href:'/category/'+cat+'.md'},{type:'application/json',title:n+' (JSON)',href:'/api/categories/'+cat+'.json'}]} title={`AI tools for ${n} | Toolome`} description={`${list.length} hand-verified AI tools for ${n.toLowerCase()} in 2026, with license, paper and pricing. ${INTRO[cat]}`} jsonld={jsonld}>
 <h1>AI tools for {n}</h1>
 <p>{INTRO[cat]}</p><p class="mut">{list.length} tools · {oss} open source · each entry links to its website, code and paper.</p>
-<TaskChips list={BEST.filter(k=>k.cat===cat)}/>
 <div class="seg" role="navigation" aria-label="Categories">{Object.entries(CATS).map(([k,[nn]])=><a class={'pill'+(k===cat?' on':'')} href={u('/category/'+k+'/')}>{nn}</a>)}</div>
+<TaskChips list={BEST.filter(k=>k.cat===cat)}/>
 <div class="lrow"><Lic/><span id="licn" class="mut num" aria-live="polite"></span><Sort/></div><div class="grid" data-sortable data-licempty>{byNewest(list).map(t=><Card t={t}/>)}<div class="empty">No tools with this license type here yet.</div></div>
 <script is:inline>document.querySelector(".seg .pill.on")?.scrollIntoView({inline:"center",block:"nearest"})</script>
 </Base>

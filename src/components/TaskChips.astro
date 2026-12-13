@@ -1,25 +1,23 @@
 ---
 import { u } from '../lib/site.js';
 import { hasData } from '../lib/seo.js';
-const { list, heading = 'Compare by task' } = Astro.props;
+const { list, heading = 'Ranked guides' } = Astro.props;
 ---
-{list.length>0&&<nav class="tchips" aria-label={heading}>
-<span class="tchips-h">{heading}</span>
-<ul>{list.map(k=><li><a href={u('/best/'+k.slug+'/')}><span>{k.short}</span><span class="n num">{k.list.filter(hasData).length}</span></a></li>)}</ul>
+{list.length>0&&<nav class="guides" aria-label={heading}>
+<p class="guides-h">{heading} <span class="mut">· side-by-side comparisons for this category</span></p>
+<ul>{list.map(k=><li><a href={u('/best/'+k.slug+'/')}><span class="g-t">{k.label}</span><span class="g-s">{k.list.filter(hasData).length} tools compared · licenses, benchmarks, release dates</span><span class="g-a" aria-hidden="true">→</span></a></li>)}</ul>
 </nav>}
 <style>
-.tchips{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:var(--s3,12px) 0 0}
-.tchips-h{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:.02em;text-transform:uppercase}
-.tchips ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.tchips a{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:5px 6px 5px 13px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--txt);text-decoration:none;font-size:14px;line-height:1.2;box-shadow:var(--shadow);transition:border-color .15s,background-color .15s}
-.tchips a:hover{border-color:var(--acc);background:var(--acc-soft)}
-.tchips a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.tchips .n{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 7px;border-radius:999px;background:var(--acc-soft);color:var(--acc);font-size:12px;font-weight:600}
-.tchips a:hover .n{background:var(--card)}
-@media (max-width:560px){
-.tchips{display:block}
-.tchips-h{display:block;margin-bottom:6px}
-.tchips ul{gap:6px}
-.tchips a{font-size:13.5px}
-}
+.guides{display:block;margin:4px 0 20px;margin-left:0;font-size:inherit;padding:14px 16px 16px;background:color-mix(in srgb,var(--acc-soft) 55%,var(--bg));border-left:3px solid var(--acc);border-radius:4px 10px 10px 4px}
+.guides-h{margin:0 0 10px;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--acc)}
+.guides-h .mut{text-transform:none;letter-spacing:0;font-weight:400;color:var(--mut)}
+.guides ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.guides a{position:relative;display:flex;flex-direction:column;gap:4px;height:100%;padding:12px 38px 12px 14px;background:var(--card);border:1px solid var(--line);border-radius:8px;color:var(--txt);text-decoration:none;box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
+.guides a:hover{border-color:var(--acc);transform:translateY(-1px)}
+.guides a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.g-t{font-family:var(--serif);font-size:17px;line-height:1.25}
+.g-s{font-size:13px;color:var(--mut);line-height:1.4}
+.g-a{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--acc);font-size:18px}
+@media (max-width:900px){.guides ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.guides{padding:12px 12px 14px}.guides ul{grid-template-columns:1fr;gap:8px}.g-t{font-size:16px}}
 </style>
