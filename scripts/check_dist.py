@@ -66,7 +66,6 @@ want = {'/', '/submit/', '/compare/', '/licenses/', '/about/', '/api/', '/api/to
 for sub in ('best', 'alternatives', 'leaderboards', 'compare'):
     for dp, _, fs in os.walk(os.path.join(D, sub)):
         if 'index.html' in fs: want.add('/' + os.path.relpath(dp, D).replace(os.sep, '/') + '/')
-want.add('/badge/')
 for x in want - sm: err('H4', 'sitemap', f'missing {x}')
 for x in sm - want: err('H4', 'sitemap', f'extra {x}')
 for f in ('llms-full.txt',):
