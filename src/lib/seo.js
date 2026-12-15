@@ -13,7 +13,7 @@ export const TASKS = [
  ['protein-conformational-ensembles','Protein dynamics and conformational ensembles','protein',['bioemu','bioemu2','oridynamics','starling']],
  ['protein-ligand-cofolding','Protein–ligand co-folding and binding affinity','drug-discovery',['boltz','chai-1','isodde','opendde','nesso-1','novaatom-lite','simplefold2','protenix','rosettafold-all-atom']],
  ['single-cell-foundation-models','Single-cell foundation models','single-cell',['scgpt','geneformer','scfoundation','uce-universal-cell-embeddings','transcriptformer','tahoe-x1','stack','bloom-allen','cellgemma','cell2sentence']],
- ['perturbation-response-prediction','Perturbation response prediction (virtual cell)','single-cell',['gears','state','pie','celloracle','cellularai','cellgemma','zo-1','tahoe-x1','stack']],
+ ['perturbation-response-prediction','Perturbation response prediction (virtual cell)','single-cell',['gears','state','pie','celloracle','cellularai','cellgemma','zo-1','tahoe-x1','stack','devo']],
  ['single-cell-integration','Single-cell data integration and batch correction','single-cell',['scvi-tools','harmony','seurat','glue','scanpy']],
  ['spatial-deconvolution','Spatial transcriptomics deconvolution and mapping','spatial',['tangram','cell2location','rctd-spacexr','coral']],
  ['spatial-domain-detection','Spatial domain detection','spatial',['stagate','graphst','bayesspace','spagcn','banksy','novae','cellcharter']],
