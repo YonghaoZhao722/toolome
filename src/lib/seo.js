@@ -4,11 +4,11 @@ import LB from '../data/leaderboards.json';
 // Membership is hand-picked (same task, real competitors), never inferred from tags alone.
 export const TASKS = [
  ['protein-structure-prediction','Protein structure prediction','protein',['alphafold2','alphafold-server-alphafold-3','boltz','chai-1','protenix','openfold','openfold3','colabfold','rosettafold','rosettafold-all-atom','esm-2-esmfold','simplefold2','mol-1']],
- ['protein-binder-design','Protein binder design','protein',['rfdiffusion','bindcraft','boltzgen','rfdiffusion3','rfd4-proteina','prompteina','la-proteina','proteina']],
+ ['protein-binder-design','Protein binder design','protein',['rfdiffusion','bindcraft','boltzgen','rfdiffusion3','rfd4-proteina','prompteina','la-proteina','proteina','proteina-complexa']],
  ['antibody-language-models','Antibody language models','protein',['ablang','ablang2','antiberty']],
  ['antibody-structure-prediction','Antibody structure prediction','protein',['igfold','immunebuilder','torchx']],
  ['protein-inverse-folding','Protein inverse folding (sequence design)','protein',['proteinmpnn','ligandmpnn','hyinv']],
- ['protein-language-models','Protein language models','protein',['esm-2-esmfold','esm3','prottrans','saprot','progen2','hyplm-flash','recamplify','tape']],
+ ['protein-language-models','Protein language models','protein',['esm-2-esmfold','esm3','prottrans','saprot','progen2','hyplm-flash','recamplify','tape','proteinmoe']],
  ['enzyme-design','Enzyme design','protein',['rfdiffusion2','alphaprotein-novo','disco','rexzyme','deva','artios']],
  ['protein-conformational-ensembles','Protein dynamics and conformational ensembles','protein',['bioemu','bioemu2','oridynamics','starling']],
  ['protein-ligand-cofolding','Protein–ligand co-folding and binding affinity','drug-discovery',['boltz','chai-1','isodde','opendde','nesso-1','novaatom-lite','simplefold2','protenix','rosettafold-all-atom','ocdde']],
