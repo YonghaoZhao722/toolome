@@ -37,7 +37,7 @@ export const TASKS = [
  ['medical-llms','Medical and biomedical LLMs','clinical',['meditron','medgemma','medgemma-2','biomistral','huatuogpt-o1','baichuan-m2','meditronfo','ling-3-0-flash-sante','lingsante-3-1-flash']],
  ['medical-image-segmentation','Medical image segmentation','clinical',['medsam','medsam2','biomedparse']],
  ['literature-research-agents','Literature research assistants','agents',['paperqa2','elicit','consensus','futurehouse-platform']],
- ['ai-scientist-agents','AI scientist agents for biology','agents',['biomni','kosmos','bios','robin','biomni-lab','claude-science','biodiscoveryagent','openscientist']],
+ ['ai-scientist-agents','AI scientist agents for biology','agents',['biomni','kosmos','bios','robin','biomni-lab','claude-science','biodiscoveryagent','openscientist','tooluniverse']],
 ].map(([slug,name,cat,members])=>({slug,name,cat,members}));
 const low=x=>/^[A-Z][a-z]/.test(x)?x.charAt(0).toLowerCase()+x.slice(1):x;
 export const lowFirst=low;
