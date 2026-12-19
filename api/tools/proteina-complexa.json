@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-19",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "proteina-complexa",
+  "slug": "proteina-complexa",
+  "name": "Proteina-Complexa",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "NVIDIA 160M-parameter full-atom generative model (built on La-Proteina) that co-designs protein binder structures and sequences for protein and small-molecule targets with test-time search.",
+  "tags": [
+   "protein-design",
+   "binder-design",
+   "flow-matching",
+   "all-atom",
+   "enzyme-design"
+  ],
+  "license": "Apache-2.0 / NVIDIA Open Model License (Code Apache-2.0 (licenses/license_code.txt); model weights under NVIDIA Open Model License Agreement (licenses/license_weights.txt, commercial use and derivatives permitted))",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": "model weights under NVIDIA Open Model License Agreement (licenses/license_weights.txt, commercial use and derivatives permitted)",
+  "licenseNote": "Code Apache-2.0 (licenses/license_code.txt); model weights under NVIDIA Open Model License Agreement (licenses/license_weights.txt, commercial use and derivatives permitted)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/proteina-complexa/",
+   "markdown": "https://toolome.bio/tools/proteina-complexa.md",
+   "json": "https://toolome.bio/api/tools/proteina-complexa.json",
+   "website": "https://research.nvidia.com/labs/genair/proteina-complexa/",
+   "code": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
+   "licenseSource": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa/tree/main/licenses; https://huggingface.co/nvidia/NV-Proteina-Complexa-Ligand-Target-160M-v1",
+   "paper": "https://arxiv.org/abs/2603.27950",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2603.27950",
+   "doi": null,
+   "venue": "ICLR",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-18",
+   "lastChecked": "2026-12-18",
+   "released": "2026-09-18",
+   "firstReleased": "2026-03-09",
+   "lastModified": "2026-12-18"
+  },
+  "archived": false,
+  "githubStars": 474,
+  "specs": {
+   "task": "Full-atom de novo protein binder design for protein targets and small-molecule ligands, plus simultaneous motif scaffolding for enzyme design",
+   "architecture": "160M-parameter partially latent flow-matching transformer (built on La-Proteina) modeling explicit 3D C-alpha backbone coordinates and 8D per-residue latent variables for side-chain atoms and sequence, decoded to all-atom PDB structures, paired with inference-time search optimization",
+   "input": "3D target structure (protein or small-molecule ligand) and optional motif specification",
+   "output": "Co-designed amino acid sequences and full-atom 3D binder coordinates (PDB)",
+   "results": "Outperformed RFdiffusionAA on 4 small-molecule targets without search (10/6/17/19 successes on SAM/OQO/FAD/IAI) and reached 86.26 average unique binding successes with test-time beam search (Corollary Labs / paper)",
+   "weights": "Yes (Hugging Face nvidia/NV-Proteina-Complexa-Ligand-Target-160M-v1 and NVIDIA NGC, NVIDIA Open Model License)",
+   "interface": "Python / PyTorch via NVIDIA-BioNeMo/Proteina-Complexa repository",
+   "stars": 474,
+   "starsChecked": "2026-12-18"
+  }
+ }
+}

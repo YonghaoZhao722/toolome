@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-19",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "dream-folding-bench",
+  "slug": "dream-folding-bench",
+  "name": "Dream-Folding-Bench",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "protein",
+   "agents"
+  ],
+  "description": "Google and UMD benchmark asking general-purpose coding agents to fold CASP16 and CASP12 proteins without any neural network, in open-book and closed-book settings, scored by GDT_TS, TM-score and lDDT.",
+  "tags": [
+   "benchmark",
+   "protein-structure",
+   "coding-agents",
+   "casp",
+   "llm-evaluation"
+  ],
+  "license": "Apache-2.0 (Code, harness and published per-unit results Apache-2.0 (LICENSE); vendored 3Dmol.js and TMscore.cpp keep their own licenses; CASP reference structures fetched from the public CASP archive)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "Code, harness and published per-unit results Apache-2.0 (LICENSE); vendored 3Dmol.js and TMscore.cpp keep their own licenses; CASP reference structures fetched from the public CASP archive",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/dream-folding-bench/",
+   "markdown": "https://toolome.bio/tools/dream-folding-bench.md",
+   "json": "https://toolome.bio/api/tools/dream-folding-bench.json",
+   "website": "https://zhengkid.github.io/dream-folding-bench/",
+   "code": "https://github.com/google-research/dream-folding-bench",
+   "licenseSource": "https://raw.githubusercontent.com/google-research/dream-folding-bench/main/README.md",
+   "paper": "https://arxiv.org/abs/2612.05675",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.05675",
+   "doi": null,
+   "venue": "Preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-13",
+   "lastChecked": "2026-12-13",
+   "released": "2026-12-01",
+   "firstReleased": "2026-11-27",
+   "lastModified": "2026-12-13"
+  },
+  "archived": false,
+  "githubStars": 8,
+  "specs": {
+   "task": "Agentic protein structure prediction from sequence with no auxiliary neural network (no structure predictor or protein language model)",
+   "size": "casp16: 53 single-chain targets, 75 evaluation units; casp12: 41 targets, 56 units",
+   "scoring": "GDT_TS primary; TM-score and lDDT also reported; missing/invalid submission scores 0; mean and SD over 3 runs",
+   "budget": "3 hours and 1 CPU core per target, no internet, sandboxed (Landlock/seccomp or container)",
+   "results": "CASP16 open-book: Claude Fable 5.2 56.9, Gemini 4 Neon 55.3, GPT-6.2 Sol 53.3; closed-book best 24.1; AlphaFold 3 reference 85.4",
+   "access": "GitHub harness (./dfb run with Claude Code, Codex, Gemini CLI or custom agents), Docker images, published results, project page with session replays",
+   "stars": 8,
+   "starsChecked": "2026-12-13"
+  }
+ }
+}

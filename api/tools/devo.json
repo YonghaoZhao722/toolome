@@ -1,0 +1,74 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-19",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "devo",
+  "slug": "devo",
+  "name": "Devo",
+  "category": "single-cell",
+  "categoryName": "Single-cell & foundation models",
+  "alsoIn": [
+   "spatial"
+  ],
+  "description": "Arc Institute and Stanford flow-matching world model of cell state that rolls single-cell expression forward through development, knockouts, morphogens and disease, with optional spatial context.",
+  "tags": [
+   "virtual-cell",
+   "perturbation",
+   "development",
+   "flow-matching",
+   "spatial"
+  ],
+  "license": "MIT (Code MIT (siyuh/Devo LICENSE); analysis repo zhoujt1994/devo_paper has no license file; no pretrained checkpoints found in either repository (training and sampling scripts provided))",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "no pretrained checkpoints found in either repository (training and sampling scripts provided)",
+  "licenseNote": "Code MIT (siyuh/Devo LICENSE); analysis repo zhoujt1994/devo_paper has no license file; no pretrained checkpoints found in either repository (training and sampling scripts provided)",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/devo/",
+   "markdown": "https://toolome.bio/tools/devo.md",
+   "json": "https://toolome.bio/api/tools/devo.json",
+   "website": "https://github.com/siyuh/Devo",
+   "code": "https://github.com/siyuh/Devo",
+   "licenseSource": "https://api.github.com/repos/siyuh/Devo; https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.13.773672",
+   "paper": "https://doi.org/10.64898/2026.12.13.773672",
+   "paperDoi": "https://doi.org/10.64898/2026.12.13.773672"
+  },
+  "paper": {
+   "url": "https://doi.org/10.64898/2026.12.13.773672",
+   "doi": "10.64898/2026.12.13.773672",
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-15",
+   "lastChecked": "2026-12-15",
+   "released": "2026-12-14",
+   "firstReleased": "2026-12-13",
+   "lastModified": "2026-12-15"
+  },
+  "archived": false,
+  "githubStars": 5,
+  "specs": {
+   "task": "Multi-step prediction of single-cell state transitions under stage, knockout, morphogen, drug or disease conditions (autoregressive rollout)",
+   "architecture": "Conditional flow-matching Transformer with separate source-cell, source-context and target-condition inputs; optional latent codec (autoencoder or PCA) and spatial-neighbourhood conditioning",
+   "input": "Source single-cell expression profiles plus text or numeric target condition; optional spatial neighbourhood vector",
+   "output": "Generated single-cell expression profiles for the target condition",
+   "training": "1.76M cells from zebrafish, mouse and human embryos; system-specific models for organoids, morphogen screens, zebrafish knockout atlases, MERFISH mouse brain aging and lung cancer progression",
+   "results": "Keeps most single-step accuracy over up to 18 rollout steps on held-out developmental stages, where STATE loses about a third and CellFlow nearly all (authors' report)",
+   "weights": "No pretrained checkpoints released (repositories provide training and sampling code)",
+   "interface": "Python package (PyTorch; sampling needs a CUDA GPU)",
+   "stars": 5,
+   "starsChecked": "2026-12-15"
+  }
+ }
+}

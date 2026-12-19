@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-19",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "tooluniverse",
+  "slug": "tooluniverse",
+  "name": "ToolUniverse",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Harvard Medical School (Zitnik lab) open platform and MCP server standardizing 454+ scientific APIs and services, 167 software packages, and 130+ skills for building biological AI scientists.",
+  "tags": [
+   "ai-scientist",
+   "mcp-server",
+   "tool-use",
+   "scientific-agents",
+   "biomedical-apis"
+  ],
+  "license": "Apache-2.0 (Source code is Apache-2.0 (mims-harvard/ToolUniverse LICENSE); upstream scientific databases, APIs, and third-party packages integrated by tools carry their own licenses)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "Source code is Apache-2.0 (mims-harvard/ToolUniverse LICENSE); upstream scientific databases, APIs, and third-party packages integrated by tools carry their own licenses",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/tooluniverse/",
+   "markdown": "https://toolome.bio/tools/tooluniverse.md",
+   "json": "https://toolome.bio/api/tools/tooluniverse.json",
+   "website": "https://aiscientist.tools",
+   "code": "https://github.com/mims-harvard/ToolUniverse",
+   "licenseSource": "https://api.github.com/repos/mims-harvard/ToolUniverse; https://doi.org/10.1038/s41592-026-03412-3",
+   "paper": "https://doi.org/10.1038/s41592-026-03412-3",
+   "paperDoi": "https://doi.org/10.1038/s41592-026-03412-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-026-03412-3",
+   "doi": "10.1038/s41592-026-03412-3",
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-19",
+   "lastChecked": "2026-12-19",
+   "released": "2026-12-07",
+   "firstReleased": "2025-03-06",
+   "lastModified": "2026-12-19"
+  },
+  "archived": false,
+  "githubStars": 1913,
+  "specs": {
+   "task": "Standardized tool-calling ecosystem and MCP server enabling LLM agents to discover, compose, and execute biomedical APIs, datasets, ML models, and lab tools",
+   "architecture": "Model-agnostic AI-tool interaction protocol with natural-language tool specs, typed input/output schemas, MCP server, Python SDK, and CLI",
+   "input": "Natural-language research objectives, structured tool parameters, or MCP/SDK calls from any LLM or agent",
+   "output": "Structured tool execution results across sequences, molecular structures, microscopy, biomedical databases, and biological networks",
+   "catalog": "454 upstream API/service entries, 167 distinct software packages, and 130+ scientific skills (July 2026 Nature Methods snapshot)",
+   "interface": "Python SDK (uv pip install tooluniverse), MCP server (uvx tooluniverse), Claude Code plugin, and tu CLI; docs at zitniklab.hms.harvard.edu/ToolUniverse",
+   "stars": 1913
+  }
+ }
+}
