@@ -8,7 +8,7 @@ export const TASKS = [
  ['antibody-language-models','Antibody language models','protein',['ablang','ablang2','antiberty']],
  ['antibody-structure-prediction','Antibody structure prediction','protein',['igfold','immunebuilder','torchx']],
  ['protein-inverse-folding','Protein inverse folding (sequence design)','protein',['proteinmpnn','ligandmpnn','hyinv']],
- ['protein-language-models','Protein language models','protein',['esm-2-esmfold','esm3','prottrans','saprot','progen2','hyplm-flash','recamplify','tape','proteinmoe']],
+ ['protein-language-models','Protein language models','protein',['esm-2-esmfold','esm3','prottrans','saprot','progen2','hyplm-flash','recamplify','tape','proteinmoe','proteinsage']],
  ['enzyme-design','Enzyme design','protein',['rfdiffusion2','alphaprotein-novo','disco','rexzyme','deva','artios']],
  ['protein-conformational-ensembles','Protein dynamics and conformational ensembles','protein',['bioemu','bioemu2','oridynamics','starling']],
  ['protein-ligand-cofolding','Protein–ligand co-folding and binding affinity','drug-discovery',['boltz','chai-1','isodde','opendde','nesso-1','novaatom-lite','simplefold2','protenix','rosettafold-all-atom','ocdde']],
