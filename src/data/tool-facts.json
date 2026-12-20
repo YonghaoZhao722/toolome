@@ -1,5 +1,5 @@
 {
- "_note": "Curated long-tail facts for tool pages. Optional keys: weights, compute, vs {slug, text}. commercial is derived from license data at build time and is not stored here. Every value must come from tools.json, the linked repository README or the paper. checked = date the sources were read.",
+ "_note": "Curated long-tail facts for tool pages. Optional keys: weights, compute, vs {slug, text}, seoTitle (overrides the tool page <title> verbatim; entries may hold only seoTitle). commercial is derived from license data at build time and is not stored here. Every value must come from tools.json, the linked repository README or the paper. checked = date the sources were read.",
  "simplefold2": {
   "weights": "Yes. Four structure models (155M, 411M, 856M, 3.3B) plus a 3.5B confidence model, downloaded on first use; the same checkpoints are on Hugging Face (apple/simplefold2_*). Weights are under the Apple Machine Learning Research Model license (non-commercial research only); code is MIT.",
   "compute": "NVIDIA GPU with PyTorch, or Apple silicon with MLX. Reported: a 4,960-token complex in 42 s per sample on one H100 using 46 GB. --offload-plm lowers peak GPU memory (about 12 GiB for SimpleFold2-3B); --bf16-weights halves the structure model's weight memory.",
@@ -50,7 +50,8 @@
    "https://github.com/morris-lab/CellOracle#readme",
    "https://www.nature.com/articles/s41586-022-05688-9"
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "seoTitle": "CellOracle: gene regulatory network inference, in silico perturbation | Toolome"
  },
  "gears": {
   "compute": "PyTorch model; the README example selects a CUDA device (device='cuda:8').",
@@ -282,5 +283,32 @@
    "https://github.com/aurekaresearch/OpenDDE#readme"
   ],
   "checked": "2026-12-20"
+ },
+ "crispor": {
+  "seoTitle": "CRISPOR: CRISPR guide RNA design tool | Toolome"
+ },
+ "starling": {
+  "seoTitle": "STARLING GitHub: IDR ensemble prediction, code and weights | Toolome"
+ },
+ "rctd-spacexr": {
+  "seoTitle": "RCTD (spacexr): spatial transcriptomics cell-type deconvolution | Toolome"
+ },
+ "colabfold": {
+  "seoTitle": "ColabFold: fast AlphaFold2 protein structure prediction | Toolome"
+ },
+ "biomni": {
+  "seoTitle": "Biomni: biomedical AI agent with 150+ tools and databases | Toolome"
+ },
+ "checkm2": {
+  "seoTitle": "CheckM2: metagenome MAG quality assessment | Toolome"
+ },
+ "semibin": {
+  "seoTitle": "SemiBin2: deep learning metagenomic binning | Toolome"
+ },
+ "pocketgen": {
+  "seoTitle": "PocketGen: ligand-binding protein pocket generation | Toolome"
+ },
+ "reinvent-4": {
+  "seoTitle": "REINVENT 4: de novo molecular design framework | Toolome"
  }
 }

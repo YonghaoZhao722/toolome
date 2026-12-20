@@ -1,4 +1,5 @@
 import tools from '../data/tools.json';
+import FACTS from '../data/tool-facts.json';
 import cfg from '../../site.config.json';
 import { genPairs } from './seo.js';
 // Optional: env GOOGLE_SITE_VERIFICATION overrides site.config.json
@@ -88,6 +89,7 @@ const baseToolTitle = (t) => `${t.name}: ${catName(t)}`;
 const titleGroups = Object.create(null);
 for (const t of tools) (titleGroups[baseToolTitle(t)] ||= []).push(t);
 export const toolPageTitle = (t) => {
+  if (FACTS[t.slug]?.seoTitle) return FACTS[t.slug].seoTitle;
   const base = baseToolTitle(t);
   const core = (titleGroups[base]||[]).length<2 ? base : `${t.name} (${makerOf(t)||t.slug}): ${catName(t)}`;
   return `${core} | Toolome`;
