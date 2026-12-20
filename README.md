@@ -21,3 +21,7 @@ Requires Node 22+. See `OPERATIONS.md` for the daily/weekly routine.
 `scripts/deploy-pages.sh` builds and publishes to the `gh-pages` branch. Optional settings in `site.config.json` (or env vars):
 - `googleSiteVerification` (`GOOGLE_SITE_VERIFICATION`): adds the Search Console `google-site-verification` meta tag.
 - `customDomain` (`CUSTOM_DOMAIN`): writes `CNAME` and builds at the domain root. Also set the domain in repo Settings → Pages and add DNS records.
+
+## License
+
+Code is licensed under the [MIT License](LICENSE). The curated tool index dataset (`src/data/tools.json` and the exports at https://toolome.bio/api/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); please credit Toolome (toolome.bio). See [`DATA-LICENSE.md`](DATA-LICENSE.md).

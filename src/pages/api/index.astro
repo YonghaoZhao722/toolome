@@ -25,7 +25,7 @@ const fields = [
  ['links.licenseSource', 'Page where the license was verified, or null'], ['dates', 'added, lastChecked, released, firstReleased, lastModified (YYYY-MM-DD; null when unknown)'],
  ['archived, githubStars', 'GitHub repository archived flag; star count or null'], ['specs', 'Category-specific object (architecture, species, interface and others); keys vary'],
 ];
-const jsonld = {"@context":"https://schema.org","@type":"TechArticle",headline:"Toolome data API",url:abs('/api/'),about:{"@type":"Dataset",name:"Toolome tools index",url:abs('/api/tools.json')}};
+const jsonld = {"@context":"https://schema.org","@type":"TechArticle",headline:"Toolome data API",url:abs('/api/'),about:{"@type":"Dataset",name:"Toolome tools index",url:abs('/api/tools.json'),license:"https://creativecommons.org/licenses/by/4.0/"}};
 ---
 <Base title="Toolome data API: JSON, Markdown and llms.txt | Toolome" description={`Machine-readable access to ${tools.length} AI tools for biology: JSON endpoints, per-tool Markdown, llms.txt, OpenAPI 3.1 description and field reference.`} jsonld={jsonld}>
 <h1>Toolome data API</h1>
@@ -48,5 +48,5 @@ curl -s ${abs('/tools/scgpt.md')}`}</code></pre>
 <ul><li>Search on the home page runs in the browser. To search programmatically, download <code>/api/tools.json</code> and filter locally.</li>
 <li><code>licenseClass</code> and <code>commercialUse</code> are Toolome's reading of the published license; confirm with the linked license source before relying on it.</li>
 <li>When you use the data, please cite Toolome (toolome.bio) and link the tool page.</li>
-<li>Source code and data: <a href="https://github.com/YonghaoZhao722/toolome">github.com/YonghaoZhao722/toolome</a>.</li></ul>
+<li>License: the data is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (credit Toolome); the source code is MIT-licensed. Source: <a href="https://github.com/YonghaoZhao722/toolome">github.com/YonghaoZhao722/toolome</a>.</li></ul>
 </Base>
