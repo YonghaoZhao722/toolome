@@ -1,0 +1,23 @@
+---
+// "At a glance" block for tool pages: commercial use (derived from license data), open weights,
+// compute / GPU memory, and a one-line comparison with the main alternative.
+// Curated values live in src/data/tool-facts.json; weights and compute fall back to specs.weights / specs.gpu|compute|hardware.
+import { u, bySlug, pairsFor, pairSlug, licClass, licBadge, licAnswer } from '../lib/site.js';
+import { glanceOf } from '../lib/glance.js';
+const { t } = Astro.props;
+const g = glanceOf(t);
+const vsTool = g.vs ? bySlug[g.vs.slug] : null;
+const vsPair = vsTool ? pairsFor(t.slug).find(p => p.includes(vsTool.slug)) : null;
+const show = true;
+---
+{show && <section id="at-a-glance" class="glance" aria-labelledby="glance-h">
+<h2 id="glance-h">{t.name} at a glance</h2>
+<dl>
+<dt>Commercial use</dt><dd><span class={'tag lic lic-' + licClass(t)}>{licBadge(t)}</span> {licAnswer(t)} <a href="#license">Details</a></dd>
+{g.weights && <><dt>Model weights</dt><dd>{g.weights}</dd></>}
+{g.compute && <><dt>Compute / GPU memory</dt><dd>{g.compute}</dd></>}
+{g.vs && <><dt>vs {vsTool.name}</dt><dd>{g.vs.text} {vsPair ? <a href={u('/compare/' + pairSlug(vsPair) + '/')}>{t.name} vs {vsTool.name}</a> : <a href={u('/tools/' + vsTool.slug + '/')}>{vsTool.name}</a>}</dd></>}
+</dl>
+{g.sources.length > 0 && <p class="mut" style="font-size:13px">Sources: {g.sources.map((s, i) => <>{i > 0 && ' · '}<a href={s} rel="noopener">{s.replace(/^https?:\/\//, '').replace(/\/$/, '')}</a></>)}{g.checked && <> · checked {g.checked}</>}</p>}
+</section>}
+<style>.glance{margin:24px 0 8px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r2,12px);background:var(--card)}.glance h2{margin:0 0 10px;font-size:18px}.glance dl{display:grid;grid-template-columns:minmax(120px,170px) 1fr;gap:8px 16px;margin:0}.glance dt{font-weight:600;color:var(--mut);font-size:14px}.glance dd{margin:0}.glance p{margin:10px 0 0}@media (max-width:560px){.glance dl{grid-template-columns:1fr;gap:2px}.glance dd{margin-bottom:6px}}</style>

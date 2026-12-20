@@ -3,10 +3,13 @@ import Base from '../../layouts/Base.astro'; import SpecTable from '../../compon
 import BenchRows from '../../components/BenchRows.astro';
 import { contrast } from '../../lib/contrast.js';
 import { pairTask, hasAlts } from '../../lib/seo.js';
+import CompareDeep from '../../components/CompareDeep.astro';
+import DEEP from '../../data/compare-deep.json';
 import { CATS, PAIRS, bySlug, pairSlug, u, licText, dt, licParts, licBadge, licAnswer } from '../../lib/site.js';
 export function getStaticPaths(){ return PAIRS.map(p=>({params:{pair:pairSlug(p)},props:{a:bySlug[p[0]],b:bySlug[p[1]]}})); }
 const { a, b } = Astro.props;
 const rows=[['Category',t=>CATS[t.category][0]],['Description',t=>t.description],['License',t=>licText(t)],['Pricing',t=>t.pricing],['Tags',t=>t.tags.join(', ')],['Released',t=>dt(t)||'—']];
+const dslug=pairSlug([a.slug,b.slug]); const deep=DEEP[dslug];
 const shared=a.tags.filter(x=>b.tags.includes(x));
 const jsonld={"@context":"https://schema.org","@type":"WebPage",name:`${a.name} vs ${b.name}`,about:[a,b].map(t=>({"@type":"SoftwareApplication",name:t.name,url:t.url,license:licText(t),applicationCategory:"ScientificApplication"}))};
 ---
@@ -15,6 +18,7 @@ const jsonld={"@context":"https://schema.org","@type":"WebPage",name:`${a.name} 
 <p><b>{a.name}</b>: {a.description} <b>{b.name}</b>: {b.description}</p>
 <p class="mut">Facts below come from each project's own website, repository and paper. Benchmark numbers appear only where an official leaderboard or primary paper reports them, with a source link.{shared.length>0&&` Shared tags: ${shared.join(', ')}.`}</p>
 <p>{contrast([a,b])}</p>
+<CompareDeep a={a} b={b} slug={dslug}/>
 <SpecTable list={[a,b]}/>
 <BenchRows list={[a,b]}/>
 <h2>License and commercial use</h2>

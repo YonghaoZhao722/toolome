@@ -1,0 +1,286 @@
+{
+ "_note": "Curated long-tail facts for tool pages. Optional keys: weights, compute, vs {slug, text}. commercial is derived from license data at build time and is not stored here. Every value must come from tools.json, the linked repository README or the paper. checked = date the sources were read.",
+ "simplefold2": {
+  "weights": "Yes. Four structure models (155M, 411M, 856M, 3.3B) plus a 3.5B confidence model, downloaded on first use; the same checkpoints are on Hugging Face (apple/simplefold2_*). Weights are under the Apple Machine Learning Research Model license (non-commercial research only); code is MIT.",
+  "compute": "NVIDIA GPU with PyTorch, or Apple silicon with MLX. Reported: a 4,960-token complex in 42 s per sample on one H100 using 46 GB. --offload-plm lowers peak GPU memory (about 12 GiB for SimpleFold2-3B); --bf16-weights halves the structure model's weight memory.",
+  "vs": {
+   "slug": "boltz",
+   "text": "SimpleFold2 replaces the pair representation, triangle updates and recycling of AlphaFold-style models with standard transformer blocks and runs on Apple silicon via MLX, but its released weights are non-commercial; Boltz code and weights are MIT, so commercial use is allowed."
+  },
+  "sources": [
+   "https://github.com/apple-aiml-research/ml-simplefold#readme",
+   "https://arxiv.org/abs/2612.08478"
+  ],
+  "checked": "2026-12-20"
+ },
+ "glacier": {
+  "weights": "Partly. MassSpecGym-trained weights are openly downloadable; NIST'20-trained weights are released only on request with proof of a NIST license. Code is MIT; the weights license is not stated.",
+  "compute": "Same ms-pred codebase as ICEBERG: GPU recommended; the README notes CPU-only inference is feasible and gives batch-size settings tested on an 8 GB RTX 4070M and a 24 GB RTX A5000.",
+  "vs": {
+   "slug": "iceberg-2",
+   "text": "GLACIER detects fragments in one stage on the molecular graph instead of ICEBERG's two-stage generate-then-score; in the GLACIER paper, MassSpecGym mass-challenge top-1 retrieval is 69.95% (with contrastive finetuning) vs 63.95% for ICEBERG 2.0."
+  },
+  "sources": [
+   "https://arxiv.org/abs/2606.29161",
+   "https://github.com/coleygroup/ms-pred#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "iceberg-2": {
+  "weights": "Partly. MassSpecGym-trained weights are openly downloadable; NIST'20/23-trained weights are released only on request with proof of a NIST license. Code is MIT.",
+  "compute": "GPU recommended; CPU-only inference is feasible (README). Training ICEBERG needs two GPUs with at least 24 GB each (README).",
+  "vs": {
+   "slug": "glacier",
+   "text": "ICEBERG 2.0 is the two-stage (generate fragments, then score intensities) predecessor in the same repository; GLACIER reports higher top-1 retrieval on MassSpecGym (69.95% vs 63.95%, mass challenge) and NIST'20 (0.525 vs 0.335, random split, with contrastive finetuning)."
+  },
+  "sources": [
+   "https://github.com/coleygroup/ms-pred#readme",
+   "https://arxiv.org/abs/2606.29161"
+  ],
+  "checked": "2026-12-20"
+ },
+ "celloracle": {
+  "weights": "N/A. CellOracle is a Python package that fits gene-regulatory-network models to the user's own data; no pretrained model weights are involved.",
+  "compute": "No GPU requirement is stated in the repository; CellOracle is distributed as a Python package and a Docker image.",
+  "vs": {
+   "slug": "gears",
+   "text": "CellOracle simulates transcription-factor perturbations by propagating them through a GRN inferred from unperturbed single-cell multi-omics, while GEARS is a graph neural network trained on perturbation screens that predicts outcomes of unseen single- and multi-gene perturbations."
+  },
+  "sources": [
+   "https://github.com/morris-lab/CellOracle#readme",
+   "https://www.nature.com/articles/s41586-022-05688-9"
+  ],
+  "checked": "2026-12-20"
+ },
+ "gears": {
+  "compute": "PyTorch model; the README example selects a CUDA device (device='cuda:8').",
+  "vs": {
+   "slug": "celloracle",
+   "text": "GEARS learns perturbation responses from Perturb-seq data with a gene-gene knowledge graph and handles multi-gene combinations; CellOracle needs no perturbation training data and instead uses a GRN inferred from wild-type multi-omics."
+  },
+  "sources": [
+   "https://github.com/snap-stanford/GEARS#readme",
+   "https://www.nature.com/articles/s41587-023-01905-6"
+  ],
+  "checked": "2026-12-20"
+ },
+ "state": {
+  "vs": {
+   "slug": "celloracle",
+   "text": "State is a transformer trained on perturbation data to predict transcriptomic responses across cell contexts, and is licensed CC-BY-NC-SA-4.0 (non-commercial); CellOracle is Apache-2.0 and works from unperturbed data through an inferred GRN."
+  },
+  "sources": [
+   "https://github.com/ArcInstitute/state#readme",
+   "https://doi.org/10.1101/2025.06.26.661135"
+  ],
+  "checked": "2026-12-20"
+ },
+ "ocdde": {
+  "weights": "Yes. Uses the OpenComplex2 v2.5 checkpoint from Hugging Face (ocxlabs/OpenComplex2), gated with automatic approval; weights tagged Apache-2.0. Code is Apache-2.0.",
+  "compute": "CPU or CUDA inference; NPU inference through the separate ocx-lab/ocdde_npu repository (FlagOS). Python 3.10+, PyTorch 2.6+.",
+  "vs": {
+   "slug": "boltz",
+   "text": "OCDDE is a task harness that samples conformational ensembles from OpenComplex2 v2.5 and turns them into pocket, docking, affinity-ranking and screening outputs; Boltz-2 is a co-folding model that predicts one complex structure together with binding affinity."
+  },
+  "sources": [
+   "https://github.com/ocx-lab/ocdde#readme",
+   "https://huggingface.co/ocxlabs/OpenComplex2"
+  ],
+  "checked": "2026-12-20"
+ },
+ "isodde": {
+  "weights": "Not released. IsoDDE is used inside Isomorphic Labs drug-discovery programs.",
+  "compute": "Not applicable: no public code, weights or hosted access are published.",
+  "vs": {
+   "slug": "boltz",
+   "text": "IsoDDE is proprietary and not publicly available; Boltz-2 covers similar ground (complex structure plus binding affinity) with MIT-licensed code and weights that anyone can run."
+  },
+  "sources": [
+   "https://www.isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier",
+   "https://github.com/jwohlwend/boltz#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "alphafold-server-alphafold-3": {
+  "weights": "On request, under the AlphaFold 3 Model Parameters Terms of Use (non-commercial). Code is Apache-2.0. The AlphaFold Server is for non-commercial use; commercial use of AlphaFold 3 is offered through Google Cloud.",
+  "compute": "Inference requires a GPU; the genetic and template search data pipeline is CPU-only and can run on a machine without a GPU.",
+  "vs": {
+   "slug": "boltz",
+   "text": "AlphaFold 3 weights and server are limited to non-commercial use, while Boltz code and weights are MIT; Boltz-2 additionally predicts binding affinity."
+  },
+  "sources": [
+   "https://github.com/google-deepmind/alphafold3#readme",
+   "https://www.nature.com/articles/s41586-024-07487-w"
+  ],
+  "checked": "2026-12-20"
+ },
+ "boltz": {
+  "weights": "Yes. Code and weights are MIT, for academic and commercial use.",
+  "compute": "GPU recommended; a CPU-only install works but is much slower. Uses NVIDIA cuEquivariance kernels on recent NVIDIA GPUs; a community fork runs on Tenstorrent hardware.",
+  "vs": {
+   "slug": "alphafold-server-alphafold-3",
+   "text": "Boltz-2 jointly predicts complex structure and binding affinity and is MIT-licensed for code and weights; AlphaFold 3 weights are released only on request for non-commercial use."
+  },
+  "sources": [
+   "https://github.com/jwohlwend/boltz#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "chai-1": {
+  "weights": "Yes. Code and model weights are Apache-2.0, for academic and commercial use including drug discovery; weights download automatically.",
+  "compute": "Linux, Python 3.10+, and a GPU with CUDA and bfloat16 support. Recommended A100 80GB, H100 80GB or L40S 48GB; A10 and A30 work for smaller complexes; users report success on RTX 4090.",
+  "vs": {
+   "slug": "boltz",
+   "text": "Both are open co-folding models that allow commercial use (Chai-1 Apache-2.0, Boltz MIT); Boltz-2 adds binding-affinity prediction, and Chai-1 supports a single-sequence mode without MSAs."
+  },
+  "sources": [
+   "https://github.com/chaidiscovery/chai-lab#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "protenix": {
+  "weights": "Partly. Protenix-v1.0 (368M) is open; Protenix-v2 (464M) weights are proprietary and not released under an open-source license. The project code and v1 parameters are Apache-2.0.",
+  "vs": {
+   "slug": "boltz",
+   "text": "Protenix is a trainable PyTorch reproduction of AlphaFold 3; its v1.0 weights are Apache-2.0, but the newer v2 weights are proprietary, whereas all Boltz weights are MIT."
+  },
+  "sources": [
+   "https://github.com/bytedance/Protenix#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "openfold3": {
+  "weights": "Yes, from Hugging Face (preview releases; older preview2 weights need an older OpenFold3 release).",
+  "compute": "GPU; supports a low-memory mode for memory-constrained GPUs and distributed prediction across multiple GPUs, with cuEquivariance and DeepSpeed4Science kernels.",
+  "vs": {
+   "slug": "boltz",
+   "text": "OpenFold3 is the OpenFold consortium's trainable open AlphaFold 3-style model (Apache-2.0) with multi-GPU and low-memory inference; Boltz-2 (MIT) also predicts binding affinity."
+  },
+  "sources": [
+   "https://github.com/aqlaboratory/openfold-3#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "rfdiffusion": {
+  "weights": "Yes. Checkpoints are downloaded from the IPD file server; different tasks (e.g. secondary-structure conditioning, active-site model) use different checkpoints.",
+  "compute": "CUDA GPU; the provided environment targets CUDA 11.1, and a Docker image is available.",
+  "vs": {
+   "slug": "bindcraft",
+   "text": "RFdiffusion generates binder backbones by diffusion, and sequences are then designed with ProteinMPNN; BindCraft designs binders in one shot by AlphaFold2 backpropagation (hallucination) and filters them with AF2 and PyRosetta."
+  },
+  "sources": [
+   "https://github.com/RosettaCommons/RFdiffusion#readme",
+   "https://www.nature.com/articles/s41586-023-06415-8"
+  ],
+  "checked": "2026-12-20"
+ },
+ "bindcraft": {
+  "weights": "Uses the AlphaFold2 weights (about 5.3 GB download).",
+  "compute": "CUDA-compatible NVIDIA GPU. The README recommends a local installation with at least 32 GB of GPU memory for larger target-binder complexes; trimming the target lowers GPU memory use. Installs PyRosetta, which needs its own license for commercial use.",
+  "vs": {
+   "slug": "rfdiffusion",
+   "text": "BindCraft outputs ready sequences and AF2-scored designs in one pipeline but needs substantial GPU memory (32 GB recommended); RFdiffusion designs backbones only and is paired with ProteinMPNN for sequences."
+  },
+  "sources": [
+   "https://github.com/martinpacesa/BindCraft#readme",
+   "https://www.nature.com/articles/s41586-025-09429-6"
+  ],
+  "checked": "2026-12-20"
+ },
+ "boltzgen": {
+  "weights": "Yes, downloaded automatically (about 6 GB for Boltz models, plus about 33 GB for ESMFold2 weights and runtime).",
+  "compute": "Should run on a GPU; the README reports per-step timings on an A100. ESMFold2 requires a CUDA 13 compatible NVIDIA driver.",
+  "vs": {
+   "slug": "rfdiffusion",
+   "text": "BoltzGen designs protein and peptide binders with an all-atom Boltz-based generative model in one pipeline (MIT); RFdiffusion (BSD-3-Clause) designs backbones that need a separate inverse-folding step."
+  },
+  "sources": [
+   "https://github.com/HannesStark/boltzgen#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "esm3": {
+  "weights": "Partly. ESM3-open (1.4B) weights are released under MIT; larger ESM3 models are available through the API.",
+  "compute": "CUDA GPU or CPU for esm3-sm-open-v1.",
+  "vs": {
+   "slug": "progen2",
+   "text": "ESM3 is a masked generative model over sequence, structure and function tracks; ProGen2 is an autoregressive sequence-only language model (up to 6.4B). On ProteinGym DMS substitutions (zero-shot), ESM3 open (1.4B) scores 0.466 average Spearman vs 0.391 for ProGen2 XL."
+  },
+  "sources": [
+   "https://github.com/Biohub/esm#readme",
+   "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv"
+  ],
+  "checked": "2026-12-20"
+ },
+ "progen2": {
+  "weights": "Yes (BSD-3).",
+  "vs": {
+   "slug": "esm3",
+   "text": "ProGen2 generates protein sequences autoregressively and is fully open (BSD-3, up to 6.4B); ESM3 also conditions on structure and function tracks, but only the 1.4B ESM3-open weights are released."
+  },
+  "sources": [
+   "https://github.com/salesforce/progen#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "scanpy": {
+  "weights": "N/A (analysis toolkit, no pretrained model).",
+  "compute": "CPU. Dask support (experimental) handles datasets too large to fit in memory.",
+  "vs": {
+   "slug": "seurat",
+   "text": "Scanpy is the Python/AnnData toolkit for scalable scRNA-seq analysis; Seurat is the R toolkit with built-in multimodal and cross-modality bridge integration. Both are permissively licensed (BSD-3-Clause and MIT)."
+  },
+  "sources": [
+   "https://github.com/scverse/scanpy#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "seurat": {
+  "weights": "N/A (analysis toolkit, no pretrained model).",
+  "vs": {
+   "slug": "scanpy",
+   "text": "Seurat is R-based and includes multimodal analysis and cross-modality bridge integration; Scanpy is Python-based on AnnData and targets scalable analysis of more than 1M cells."
+  },
+  "sources": [
+   "https://github.com/satijalab/seurat#readme",
+   "https://satijalab.org/seurat/"
+  ],
+  "checked": "2026-12-20"
+ },
+ "cellpose": {
+  "weights": "Pretrained models are downloaded by the package; the terms for the pretrained-model weights are unclear.",
+  "compute": "CPU or NVIDIA GPU (CUDA). At least 8 GB of system RAM; 16-32 GB may be needed for larger images and 3D volumes.",
+  "vs": {
+   "slug": "cellsam",
+   "text": "Cellpose is a generalist CNN-based model for cell and nucleus instance segmentation in 2D and 3D; CellSAM pairs a cell-detection prompter with Segment Anything and targets segmentation across microscopy modalities."
+  },
+  "sources": [
+   "https://github.com/MouseLand/cellpose#readme"
+  ],
+  "checked": "2026-12-20"
+ },
+ "cellsam": {
+  "compute": "README examples run inference on a CUDA GPU (device='cuda').",
+  "vs": {
+   "slug": "cellpose",
+   "text": "CellSAM is a SAM-based foundation model with a learned prompter for cell detection across imaging modalities (Apache-2.0); Cellpose is a lighter generalist model for 2D/3D cell and nucleus segmentation whose pretrained-weights terms are unclear."
+  },
+  "sources": [
+   "https://github.com/vanvalenlab/cellSAM#readme",
+   "https://doi.org/10.1038/s41592-025-02879-w"
+  ],
+  "checked": "2026-12-20"
+ },
+ "opendde": {
+  "weights": "Yes (Hugging Face aurekaresearch/OpenDDE). v1 weights are Apache-2.0; v2 weights are under the OpenDDE-v2 Community License (no fee for research and internal drug discovery, written agreement needed for external model services).",
+  "compute": "Linux x86_64 with an NVIDIA GPU (PyTorch 2.12 / CUDA 13.0), bf16 by default; optional OpenDDE-Kernel acceleration; single-GPU fine-tuning supported.",
+  "vs": {
+   "slug": "boltz",
+   "text": "OpenDDE adds distance-constraint conditioning and masked backbone design for binder design on top of all-atom co-folding; its v2 weights carry community-license conditions, while Boltz weights are MIT."
+  },
+  "sources": [
+   "https://github.com/aurekaresearch/OpenDDE#readme"
+  ],
+  "checked": "2026-12-20"
+ }
+}

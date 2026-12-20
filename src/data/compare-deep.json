@@ -1,0 +1,1272 @@
+{
+ "alphafold-server-alphafold-3-vs-boltz": {
+  "rows": [
+   [
+    "Scope",
+    "Proteins, nucleic acids, ligands, ions, modified residues and complexes",
+    "Biomolecular complexes; Boltz-2 jointly predicts structure and binding affinity"
+   ],
+   [
+    "Binding affinity",
+    "Not a stated output",
+    "Boltz-2 predicts binding affinity"
+   ],
+   [
+    "Weights",
+    "On request, under the AlphaFold 3 Model Parameters Terms of Use (non-commercial)",
+    "Yes (MIT)"
+   ],
+   [
+    "Commercial use",
+    "Weights and AlphaFold Server: non-commercial; commercial use of AlphaFold 3 via Google Cloud. Code Apache-2.0",
+    "Code and weights MIT: commercial use allowed"
+   ],
+   [
+    "Compute",
+    "Inference requires a GPU; MSA/template data pipeline is CPU-only",
+    "GPU recommended; CPU supported but much slower"
+   ]
+  ],
+  "benchmarks": [],
+  "verdict": [
+   [
+    "boltz",
+    "You need local runs, commercial use of the model, or binding-affinity prediction."
+   ],
+   [
+    "alphafold-server-alphafold-3",
+    "You do non-commercial work and want the hosted AlphaFold Server, or you have obtained the AlphaFold 3 parameters under their terms of use."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/google-deepmind/alphafold3#readme",
+    "AlphaFold 3 README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "chai-1-vs-boltz": {
+  "rows": [
+   [
+    "Affinity prediction",
+    "Not a stated output",
+    "Boltz-2 predicts binding affinity"
+   ],
+   [
+    "MSA",
+    "Optional; single-sequence mode supported",
+    "Optional (MSA server flag)"
+   ],
+   [
+    "Weights",
+    "Yes (Apache-2.0)",
+    "Yes (MIT)"
+   ],
+   [
+    "Commercial use",
+    "Code and weights Apache-2.0, including drug discovery",
+    "Code and weights MIT"
+   ],
+   [
+    "Compute",
+    "GPU with CUDA and bfloat16; A100/H100 80GB or L40S 48GB recommended; A10/A30 for smaller complexes; RTX 4090 reported to work",
+    "GPU recommended; CPU supported but much slower"
+   ]
+  ],
+  "verdict": [
+   [
+    "boltz",
+    "You need binding-affinity predictions alongside the structure, or want to run without a CUDA GPU."
+   ],
+   [
+    "chai-1",
+    "You want single-sequence prediction without MSAs, or the Chai web interface."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/chaidiscovery/chai-lab#readme",
+    "Chai-1 README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "alphafold-server-alphafold-3-vs-chai-1": {
+  "rows": [
+   [
+    "Weights",
+    "On request, non-commercial terms",
+    "Yes (Apache-2.0)"
+   ],
+   [
+    "Commercial use",
+    "Weights and server non-commercial; commercial use via Google Cloud",
+    "Code and weights Apache-2.0, including drug discovery"
+   ],
+   [
+    "MSA",
+    "Yes (genetic/template search data pipeline)",
+    "Optional; single-sequence mode supported"
+   ],
+   [
+    "Compute",
+    "Inference requires a GPU; data pipeline CPU-only",
+    "GPU with CUDA and bfloat16; A100/H100 80GB or L40S 48GB recommended"
+   ]
+  ],
+  "verdict": [
+   [
+    "chai-1",
+    "You need downloadable weights, commercial use, or prediction without MSAs."
+   ],
+   [
+    "alphafold-server-alphafold-3",
+    "Non-commercial use through the hosted server is enough."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/google-deepmind/alphafold3#readme",
+    "AlphaFold 3 README"
+   ],
+   [
+    "https://github.com/chaidiscovery/chai-lab#readme",
+    "Chai-1 README"
+   ]
+  ]
+ },
+ "protenix-vs-boltz": {
+  "rows": [
+   [
+    "Weights",
+    "v1.0 open (368M, Apache-2.0); v2 (464M) proprietary and not openly released",
+    "Yes (MIT)"
+   ],
+   [
+    "Training",
+    "Trainable PyTorch reproduction of AlphaFold 3",
+    "Open models (Boltz-1, Boltz-2)"
+   ],
+   [
+    "Affinity prediction",
+    "Not a stated output",
+    "Boltz-2 predicts binding affinity"
+   ]
+  ],
+  "verdict": [
+   [
+    "boltz",
+    "You want the latest weights under a permissive license and affinity prediction."
+   ],
+   [
+    "protenix",
+    "You want to retrain or fine-tune an AlphaFold 3-style model on Protenix-v1.0."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/bytedance/Protenix#readme",
+    "Protenix README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "openfold3-vs-boltz": {
+  "rows": [
+   [
+    "Weights",
+    "Yes (Hugging Face; preview releases)",
+    "Yes (MIT)"
+   ],
+   [
+    "Compute",
+    "GPU; low-memory mode and multi-GPU inference",
+    "GPU recommended; CPU supported but much slower"
+   ],
+   [
+    "Affinity prediction",
+    "Not a stated output",
+    "Boltz-2 predicts binding affinity"
+   ]
+  ],
+  "verdict": [
+   [
+    "boltz",
+    "You need binding-affinity prediction or MIT-licensed weights."
+   ],
+   [
+    "openfold3",
+    "You want an open, trainable AlphaFold 3-style model from the OpenFold consortium, or multi-GPU inference."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/aqlaboratory/openfold-3#readme",
+    "OpenFold3 README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "protenix-vs-chai-1": {
+  "rows": [
+   [
+    "Weights",
+    "v1.0 open (368M); v2 (464M) proprietary",
+    "Yes (Apache-2.0)"
+   ],
+   [
+    "MSA",
+    "Yes (protein + RNA MSA, templates)",
+    "Optional; single-sequence mode supported"
+   ]
+  ],
+  "verdict": [
+   [
+    "chai-1",
+    "You want currently released open weights for commercial use, or single-sequence prediction."
+   ],
+   [
+    "protenix",
+    "You want a trainable AlphaFold 3 codebase with open v1.0 weights."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/bytedance/Protenix#readme",
+    "Protenix README"
+   ],
+   [
+    "https://github.com/chaidiscovery/chai-lab#readme",
+    "Chai-1 README"
+   ]
+  ]
+ },
+ "simplefold2-vs-boltz": {
+  "rows": [
+   [
+    "Architecture",
+    "Flow matching with standard transformer blocks; no pair representation, triangle updates or recycling",
+    "AlphaFold 3-style co-folding (Boltz-1, Boltz-2)"
+   ],
+   [
+    "Weights",
+    "Yes, but under the Apple Machine Learning Research Model license (non-commercial research only); code MIT",
+    "Yes (MIT)"
+   ],
+   [
+    "Commercial use",
+    "Mixed: code MIT, weights non-commercial",
+    "Commercial use allowed"
+   ],
+   [
+    "Compute",
+    "NVIDIA GPU (PyTorch) or Apple silicon (MLX); 4,960-token complex in 42 s/sample on one H100 using 46 GB",
+    "GPU recommended; CPU supported but much slower"
+   ],
+   [
+    "Affinity prediction",
+    "Not a stated output (confidence head: pAE, pDE, pLDDT)",
+    "Boltz-2 predicts binding affinity"
+   ]
+  ],
+  "verdict": [
+   [
+    "simplefold2",
+    "Non-commercial research, especially on Apple silicon, or large complexes where memory is the limit."
+   ],
+   [
+    "boltz",
+    "Commercial use, or you need binding-affinity prediction."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/apple-aiml-research/ml-simplefold#readme",
+    "SimpleFold2 README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "ocdde-vs-boltz": {
+  "rows": [
+   [
+    "Output",
+    "Task-level results from sampled ensembles: cryptic pockets, docking and binding modes, within-series affinity ranking, target and hit screening",
+    "Complex structure; Boltz-2 binding affinity"
+   ],
+   [
+    "Scope",
+    "v0.1 targets soluble monomeric proteins up to 550 residues",
+    "Biomolecular complexes"
+   ],
+   [
+    "Weights",
+    "OpenComplex2 v2.5 checkpoint on Hugging Face, Apache-2.0, auto-approved access form",
+    "Yes (MIT)"
+   ],
+   [
+    "Compute",
+    "CPU or CUDA; NPU via ocx-lab/ocdde_npu",
+    "GPU recommended; CPU supported but much slower"
+   ],
+   [
+    "Reported result",
+    "Pooled pocket average precision 0.615 across 100 receptors (authors' retrospective report)",
+    "—"
+   ]
+  ],
+  "verdict": [
+   [
+    "ocdde",
+    "You want pocket detection, docking or affinity ranking computed from structure ensembles in one harness."
+   ],
+   [
+    "boltz",
+    "You want a general co-folding model for complex structures and affinity, including complexes beyond monomeric targets."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/ocx-lab/ocdde#readme",
+    "OCDDE README"
+   ],
+   [
+    "https://github.com/jwohlwend/boltz#readme",
+    "Boltz README"
+   ]
+  ]
+ },
+ "alphafold2-vs-colabfold": {
+  "rows": [
+   [
+    "MSA",
+    "Local genetic databases",
+    "MMseqs2 server"
+   ],
+   [
+    "Scope",
+    "Monomer, multimer",
+    "Monomer, complex"
+   ],
+   [
+    "Compute",
+    "NVIDIA GPU",
+    "One GPU ≈ 1,000 structures/day"
+   ],
+   [
+    "License",
+    "Apache-2.0",
+    "MIT"
+   ]
+  ],
+  "verdict": [
+   [
+    "colabfold",
+    "You want fast runs without downloading the large AlphaFold databases, including in Colab."
+   ],
+   [
+    "alphafold2",
+    "You need the reference DeepMind implementation with local databases."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/sokrypton/ColabFold#readme",
+    "ColabFold README"
+   ],
+   [
+    "https://github.com/google-deepmind/alphafold#readme",
+    "AlphaFold README"
+   ]
+  ]
+ },
+ "alphafold2-vs-alphafold-server-alphafold-3": {
+  "rows": [
+   [
+    "Scope",
+    "Monomer, multimer (proteins)",
+    "Protein, nucleic acid, small molecule, ion, modified residues, complex"
+   ],
+   [
+    "Weights",
+    "Released with the code (Apache-2.0)",
+    "On request, non-commercial terms"
+   ],
+   [
+    "Commercial use",
+    "Allowed (Apache-2.0)",
+    "Weights and server non-commercial"
+   ]
+  ],
+  "verdict": [
+   [
+    "alphafold-server-alphafold-3",
+    "You model ligands, nucleic acids or modified residues (non-commercial use)."
+   ],
+   [
+    "alphafold2",
+    "Protein-only prediction with openly licensed weights, including commercial use."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/google-deepmind/alphafold3#readme",
+    "AlphaFold 3 README"
+   ],
+   [
+    "https://github.com/google-deepmind/alphafold#readme",
+    "AlphaFold README"
+   ]
+  ]
+ },
+ "rfdiffusion-vs-bindcraft": {
+  "rows": [
+   [
+    "Method",
+    "Diffusion model for backbones; sequences designed afterwards (e.g. ProteinMPNN)",
+    "One-shot binder design by AlphaFold2 hallucination"
+   ],
+   [
+    "Outputs",
+    "Backbone generation, binder design, motif scaffolding",
+    "Binder designs with AF2-based filtering"
+   ],
+   [
+    "Weights",
+    "Yes",
+    "Uses AlphaFold2 weights (about 5.3 GB)"
+   ],
+   [
+    "Compute",
+    "CUDA GPU",
+    "CUDA NVIDIA GPU; at least 32 GB GPU memory recommended for larger complexes"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "MIT; installs PyRosetta, which needs a separate license for commercial use"
+   ]
+  ],
+  "verdict": [
+   [
+    "bindcraft",
+    "You want a single pipeline that returns filtered binder sequences and have a large-memory GPU."
+   ],
+   [
+    "rfdiffusion",
+    "You need motif scaffolding or symmetric assemblies, or want to control backbone generation and sequence design separately."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/RosettaCommons/RFdiffusion#readme",
+    "RFdiffusion README"
+   ],
+   [
+    "https://github.com/martinpacesa/BindCraft#readme",
+    "BindCraft README"
+   ]
+  ]
+ },
+ "rfdiffusion-vs-boltzgen": {
+  "rows": [
+   [
+    "Scope",
+    "Backbone generation, binder design, motif scaffolding",
+    "Binder design (protein, peptide) against diverse targets"
+   ],
+   [
+    "Weights",
+    "Yes",
+    "Yes (auto-download; about 6 GB Boltz plus about 33 GB ESMFold2)"
+   ],
+   [
+    "Compute",
+    "CUDA GPU",
+    "NVIDIA GPU; ESMFold2 requires a CUDA 13 compatible driver"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "MIT"
+   ]
+  ],
+  "benchmarks": [
+   {
+    "title": "BenchBench nanobody design, 16 targets",
+    "metric": "Binders / tested; per-design success; targets with ≥1 binder",
+    "source": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+    "sourceLabel": "BenchBench nanobody design benchmark (preprint)",
+    "rows": [
+     [
+      "BoltzGen",
+      "9/384; 2.3%; 1/16"
+     ]
+    ]
+   }
+  ],
+  "verdict": [
+   [
+    "boltzgen",
+    "You design protein or peptide binders and want one all-atom pipeline."
+   ],
+   [
+    "rfdiffusion",
+    "You need backbone design beyond binders, such as motif scaffolding."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/HannesStark/boltzgen#readme",
+    "BoltzGen README"
+   ],
+   [
+    "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+    "BenchBench nanobody design benchmark (preprint)"
+   ]
+  ]
+ },
+ "bindcraft-vs-boltzgen": {
+  "rows": [
+   [
+    "Method",
+    "AlphaFold2 hallucination, one-shot",
+    "All-atom generative binder design (Boltz-based)"
+   ],
+   [
+    "Compute",
+    "CUDA NVIDIA GPU; at least 32 GB GPU memory recommended for larger complexes",
+    "NVIDIA GPU; ESMFold2 requires a CUDA 13 compatible driver"
+   ],
+   [
+    "License",
+    "MIT; PyRosetta dependency needs a commercial license",
+    "MIT"
+   ]
+  ],
+  "benchmarks": [
+   {
+    "title": "BenchBench nanobody design, 16 targets",
+    "metric": "Binders / tested; per-design success; targets with ≥1 binder",
+    "source": "https://divergencelabs.com/publications/vhh-benchmark.pdf",
+    "sourceLabel": "BenchBench nanobody design benchmark (preprint)",
+    "rows": [
+     [
+      "BoltzGen",
+      "9/384; 2.3%; 1/16"
+     ]
+    ]
+   }
+  ],
+  "verdict": [
+   [
+    "bindcraft",
+    "Protein binders with AF2 hallucination and filtering, on a large-memory GPU."
+   ],
+   [
+    "boltzgen",
+    "Protein and peptide binders, including against non-protein targets."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/martinpacesa/BindCraft#readme",
+    "BindCraft README"
+   ],
+   [
+    "https://github.com/HannesStark/boltzgen#readme",
+    "BoltzGen README"
+   ]
+  ]
+ },
+ "esm3-vs-progen2": {
+  "rows": [
+   [
+    "Model type",
+    "Masked generative model over sequence, structure and function tracks",
+    "Autoregressive sequence-only language model"
+   ],
+   [
+    "Size",
+    "ESM3-open 1.4B; larger models via API",
+    "Up to 6.4B"
+   ],
+   [
+    "Weights",
+    "ESM3-open: yes (MIT); larger models via API",
+    "Yes (BSD-3)"
+   ],
+   [
+    "Compute",
+    "CUDA or CPU (esm3-sm-open-v1)",
+    "Not stated"
+   ]
+  ],
+  "benchmarks": [
+   {
+    "title": "ProteinGym DMS substitutions, zero-shot",
+    "metric": "Average Spearman correlation across DMS assays (higher is better)",
+    "source": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+    "sourceLabel": "ProteinGym official summary CSV",
+    "rows": [
+     [
+      "ESM3 open (1.4B)",
+      "0.466 ± 0.006"
+     ],
+     [
+      "ProGen2 XL",
+      "0.391 ± 0.008"
+     ],
+     [
+      "ProGen2 L",
+      "0.380 ± 0.009"
+     ]
+    ]
+   }
+  ],
+  "verdict": [
+   [
+    "esm3",
+    "You want to condition generation on structure or function, or better zero-shot mutation-effect ranking."
+   ],
+   [
+    "progen2",
+    "You want autoregressive sequence generation with all model sizes released under BSD-3."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+    "ProteinGym official summary CSV"
+   ]
+  ]
+ },
+ "esm3-vs-esm-2-esmfold": {
+  "rows": [
+   [
+    "Model type",
+    "Masked generative model over sequence, structure and function",
+    "ESM-2 language model and ESMFold single-sequence structure prediction"
+   ],
+   [
+    "Weights",
+    "ESM3-open: yes (MIT); larger models via API",
+    "Yes"
+   ],
+   [
+    "MSA",
+    "No",
+    "No (single sequence)"
+   ]
+  ],
+  "benchmarks": [
+   {
+    "title": "ProteinGym DMS substitutions, zero-shot",
+    "metric": "Average Spearman correlation across DMS assays (higher is better)",
+    "source": "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+    "sourceLabel": "ProteinGym official summary CSV",
+    "rows": [
+     [
+      "ESM3 open (1.4B)",
+      "0.466 ± 0.006"
+     ],
+     [
+      "ESM2 (650M)",
+      "0.414 ± 0.012"
+     ],
+     [
+      "ESM2 (3B)",
+      "0.406 ± 0.011"
+     ]
+    ]
+   }
+  ],
+  "verdict": [
+   [
+    "esm3",
+    "Generative design conditioned on structure or function tracks."
+   ],
+   [
+    "esm-2-esmfold",
+    "Embeddings or fast single-sequence structure prediction with ESMFold."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/OATML-Markslab/ProteinGym/blob/main/benchmarks/DMS_zero_shot/substitutions/Spearman/Summary_performance_DMS_substitutions_Spearman.csv",
+    "ProteinGym official summary CSV"
+   ]
+  ]
+ },
+ "scanpy-vs-seurat": {
+  "rows": [
+   [
+    "Language",
+    "Python (AnnData)",
+    "R"
+   ],
+   [
+    "Focus",
+    "General analysis, more than 1M cells",
+    "Integration including cross-modality bridge integration, multimodal analysis"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "MIT"
+   ],
+   [
+    "Weights",
+    "N/A (analysis toolkit)",
+    "N/A (analysis toolkit)"
+   ]
+  ],
+  "verdict": [
+   [
+    "scanpy",
+    "Your pipeline is in Python, or datasets are very large (dask support for out-of-memory data)."
+   ],
+   [
+    "seurat",
+    "Your pipeline is in R, or you need Seurat's multimodal and cross-modality integration."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/scverse/scanpy#readme",
+    "Scanpy README"
+   ],
+   [
+    "https://satijalab.org/seurat/",
+    "Seurat site"
+   ]
+  ]
+ },
+ "scanpy-vs-scvi-tools": {
+  "rows": [
+   [
+    "Type",
+    "Analysis toolkit built on AnnData",
+    "Probabilistic generative models (VAE): scVI, totalVI, scANVI"
+   ],
+   [
+    "Tasks",
+    "General analysis (more than 1M cells)",
+    "Dimensionality reduction, integration, differential expression, annotation"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "BSD-3-Clause"
+   ]
+  ],
+  "verdict": [
+   [
+    "scanpy",
+    "Standard preprocessing, clustering and visualization."
+   ],
+   [
+    "scvi-tools",
+    "Deep generative modeling for integration, annotation or differential expression; it builds on AnnData and is commonly used with Scanpy."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/scverse/scvi-tools#readme",
+    "scvi-tools README"
+   ]
+  ]
+ },
+ "seurat-vs-scvi-tools": {
+  "rows": [
+   [
+    "Language",
+    "R",
+    "Python"
+   ],
+   [
+    "Type",
+    "Toolkit for integration and multimodal analysis",
+    "Probabilistic generative models (VAE)"
+   ],
+   [
+    "License",
+    "MIT",
+    "BSD-3-Clause"
+   ]
+  ],
+  "verdict": [
+   [
+    "seurat",
+    "R workflows, including multimodal and cross-modality bridge integration."
+   ],
+   [
+    "scvi-tools",
+    "Python workflows using VAE models such as scVI or scANVI for integration and annotation."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/scverse/scvi-tools#readme",
+    "scvi-tools README"
+   ]
+  ]
+ },
+ "scvi-tools-vs-harmony": {
+  "rows": [
+   [
+    "Method",
+    "Probabilistic generative models (VAE)",
+    "Iterative embedding correction"
+   ],
+   [
+    "Tasks",
+    "Dimensionality reduction, integration, differential expression, annotation",
+    "Batch integration (about 10^6 cells on a PC); scRNA + spatial"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "GPL-3.0"
+   ]
+  ],
+  "verdict": [
+   [
+    "harmony",
+    "Fast batch correction of an existing embedding."
+   ],
+   [
+    "scvi-tools",
+    "A generative model of the counts, e.g. for integration plus differential expression or annotation."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/immunogenomics/harmony#readme",
+    "Harmony README"
+   ]
+  ]
+ },
+ "cellpose-vs-cellsam": {
+  "rows": [
+   [
+    "Method",
+    "Generalist deep-learning model for cellular segmentation",
+    "Cell-detection prompter plus Segment Anything"
+   ],
+   [
+    "Dimensions",
+    "2D, 3D",
+    "Not stated"
+   ],
+   [
+    "Segmentation",
+    "Cell / nucleus instance",
+    "Cell segmentation across multiple microscopy modalities"
+   ],
+   [
+    "License",
+    "BSD-3-Clause code; pretrained-model weights terms unclear",
+    "Apache-2.0"
+   ],
+   [
+    "Compute",
+    "CPU or NVIDIA GPU; at least 8 GB system RAM, 16-32 GB for large images and 3D",
+    "README examples use a CUDA GPU"
+   ]
+  ],
+  "verdict": [
+   [
+    "cellpose",
+    "General 2D/3D cell and nucleus segmentation with a GUI and modest hardware."
+   ],
+   [
+    "cellsam",
+    "Segmentation across varied microscopy modalities with a SAM-based foundation model under Apache-2.0."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/MouseLand/cellpose#readme",
+    "Cellpose README"
+   ],
+   [
+    "https://github.com/vanvalenlab/cellSAM#readme",
+    "CellSAM README"
+   ]
+  ]
+ },
+ "cellpose-vs-stardist": {
+  "rows": [
+   [
+    "Segmentation",
+    "Cell / nucleus instance",
+    "Nucleus instance (star-convex shapes)"
+   ],
+   [
+    "Dimensions",
+    "2D, 3D",
+    "2D, 3D"
+   ],
+   [
+    "Modality",
+    "Microscopy",
+    "Microscopy, histopathology"
+   ],
+   [
+    "License",
+    "BSD-3-Clause code; pretrained-model weights terms unclear",
+    "BSD-3-Clause"
+   ]
+  ],
+  "verdict": [
+   [
+    "stardist",
+    "Nuclei that are well approximated by star-convex shapes, including histopathology."
+   ],
+   [
+    "cellpose",
+    "Whole cells or irregular shapes, in 2D or 3D."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/stardist/stardist#readme",
+    "StarDist README"
+   ]
+  ]
+ },
+ "celloracle-vs-gears": {
+  "rows": [
+   [
+    "Method",
+    "GRN inference from single-cell multi-omics, then simulated perturbation",
+    "Deep learning with a gene-gene knowledge graph"
+   ],
+   [
+    "Training data",
+    "Unperturbed wild-type multi-omics data",
+    "Perturbation screens (single and multi-gene)"
+   ],
+   [
+    "Perturbations",
+    "In silico transcription-factor perturbation",
+    "Single and multi-gene perturbations"
+   ],
+   [
+    "License",
+    "Apache-2.0",
+    "MIT"
+   ]
+  ],
+  "verdict": [
+   [
+    "celloracle",
+    "No perturbation screen is available; you have wild-type scRNA-seq plus scATAC-seq to infer a GRN."
+   ],
+   [
+    "gears",
+    "You have Perturb-seq data and want to predict unseen single- or multi-gene perturbations."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/morris-lab/CellOracle#readme",
+    "CellOracle README"
+   ],
+   [
+    "https://github.com/snap-stanford/GEARS#readme",
+    "GEARS README"
+   ]
+  ]
+ },
+ "state-vs-celloracle": {
+  "rows": [
+   [
+    "Method",
+    "Transformer trained on perturbation data",
+    "GRN inference from unperturbed multi-omics"
+   ],
+   [
+    "Output",
+    "Transcriptomic responses to perturbations across cell contexts",
+    "Simulated transcription-factor perturbations"
+   ],
+   [
+    "License",
+    "CC-BY-NC-SA-4.0 (non-commercial)",
+    "Apache-2.0"
+   ]
+  ],
+  "verdict": [
+   [
+    "state",
+    "Non-commercial work with perturbation training data across cell contexts."
+   ],
+   [
+    "celloracle",
+    "Commercial use is needed, or only unperturbed data is available."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/ArcInstitute/state#readme",
+    "State README"
+   ]
+  ]
+ },
+ "state-vs-gears": {
+  "rows": [
+   [
+    "Method",
+    "Transformer (virtual-cell model)",
+    "Deep learning + gene-gene knowledge graph"
+   ],
+   [
+    "License",
+    "CC-BY-NC-SA-4.0 (non-commercial)",
+    "MIT"
+   ]
+  ],
+  "verdict": [
+   [
+    "gears",
+    "Commercial use, or prediction of multi-gene perturbation outcomes with a knowledge graph."
+   ],
+   [
+    "state",
+    "Non-commercial prediction of perturbation responses across cell contexts."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/ArcInstitute/state#readme",
+    "State README"
+   ],
+   [
+    "https://github.com/snap-stanford/GEARS#readme",
+    "GEARS README"
+   ]
+  ]
+ },
+ "glacier-vs-iceberg-2": {
+  "rows": [
+   [
+    "Method",
+    "Single-stage transformer fragment detector on molecular graphs",
+    "Two stages: fragmentation DAG generation, then fragment intensity scoring"
+   ],
+   [
+    "Weights",
+    "MassSpecGym weights open; NIST weights for NIST licensees",
+    "MassSpecGym weights open; NIST weights for NIST licensees"
+   ],
+   [
+    "Code license",
+    "MIT",
+    "MIT"
+   ]
+  ],
+  "benchmarks": [
+   {
+    "title": "MassSpecGym spectrum simulation retrieval, mass challenge",
+    "metric": "Recall @1, % (higher is better)",
+    "source": "https://arxiv.org/abs/2606.29161",
+    "sourceLabel": "GLACIER paper (NeurIPS 2026), Table 1",
+    "rows": [
+     [
+      "GLACIER (with contrastive finetuning)",
+      "69.95"
+     ],
+     [
+      "GLACIER (without contrastive finetuning)",
+      "69.69"
+     ],
+     [
+      "ICEBERG 2.0",
+      "63.95"
+     ]
+    ]
+   },
+   {
+    "title": "NIST'20 retrieval, random (InChIKey) split, all adducts",
+    "metric": "Top-1 accuracy (higher is better)",
+    "source": "https://arxiv.org/abs/2606.29161",
+    "sourceLabel": "GLACIER paper (NeurIPS 2026), Table 2",
+    "rows": [
+     [
+      "GLACIER (with contrastive finetuning)",
+      "0.525"
+     ],
+     [
+      "GLACIER (without contrastive finetuning)",
+      "0.390"
+     ],
+     [
+      "ICEBERG 2.0",
+      "0.335"
+     ]
+    ]
+   }
+  ],
+  "verdict": [
+   [
+    "glacier",
+    "Spectrum-simulation retrieval; GLACIER reports higher top-1 retrieval and is described as about 8x faster at inference than two-stage ICEBERG."
+   ],
+   [
+    "iceberg-2",
+    "You need the established ICEBERG pipeline or its NIST-trained models as a NIST licensee."
+   ]
+  ],
+  "sources": [
+   [
+    "https://arxiv.org/abs/2606.29161",
+    "GLACIER paper (NeurIPS 2026), Table 1"
+   ]
+  ]
+ },
+ "tangram-vs-cell2location": {
+  "rows": [
+   [
+    "Method",
+    "Deep-learning mapping of single-cell profiles onto spatial data",
+    "Bayesian model of cell-type abundance"
+   ],
+   [
+    "Task",
+    "Single-cell to spatial mapping",
+    "Cell-type deconvolution"
+   ],
+   [
+    "Platforms",
+    "Visium, Slide-seq, others",
+    "Visium"
+   ],
+   [
+    "License",
+    "BSD-3-Clause",
+    "Apache-2.0"
+   ]
+  ],
+  "verdict": [
+   [
+    "tangram",
+    "You want to map single-cell profiles onto spatial coordinates (Visium, Slide-seq and others)."
+   ],
+   [
+    "cell2location",
+    "You want Bayesian estimates of fine-grained cell-type abundance per Visium spot."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/broadinstitute/Tangram#readme",
+    "Tangram README"
+   ],
+   [
+    "https://github.com/BayraktarLab/cell2location#readme",
+    "cell2location README"
+   ]
+  ]
+ },
+ "enformer-vs-borzoi": {
+  "rows": [
+   [
+    "Input context",
+    "196,608 bp",
+    "524 kb"
+   ],
+   [
+    "Output resolution",
+    "128 bp bins",
+    "32 bp"
+   ],
+   [
+    "Outputs",
+    "Expression / chromatin tracks",
+    "RNA-seq coverage, variant effects"
+   ],
+   [
+    "License",
+    "Apache-2.0",
+    "Apache-2.0"
+   ]
+  ],
+  "verdict": [
+   [
+    "borzoi",
+    "You need longer input context, finer output bins, or RNA-seq coverage prediction."
+   ],
+   [
+    "enformer",
+    "You need the widely used 128 bp track predictions, e.g. to compare with existing Enformer-based analyses."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/google-deepmind/deepmind-research#readme",
+    "Enformer README"
+   ],
+   [
+    "https://github.com/calico/borzoi#readme",
+    "Borzoi README"
+   ]
+  ]
+ },
+ "scgpt-vs-geneformer": {
+  "rows": [
+   [
+    "Pretraining corpus",
+    "33M human cells (whole-human checkpoint)",
+    "~30M (original) / ~104M transcriptomes"
+   ],
+   [
+    "Tasks",
+    "Annotation, integration, reference mapping, perturbation",
+    "In silico perturbation, cell + gene classification (fine-tuning)"
+   ],
+   [
+    "License",
+    "MIT",
+    "Apache-2.0"
+   ]
+  ],
+  "verdict": [
+   [
+    "scgpt",
+    "Annotation, integration or reference mapping with a generative pretrained model."
+   ],
+   [
+    "geneformer",
+    "In silico perturbation and network-biology predictions with rank-based gene encodings."
+   ]
+  ],
+  "sources": [
+   [
+    "https://github.com/bowang-lab/scGPT#readme",
+    "scGPT README"
+   ],
+   [
+    "https://huggingface.co/ctheodoris/Geneformer",
+    "Geneformer model card"
+   ]
+  ]
+ }
+}

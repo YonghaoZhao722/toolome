@@ -5,6 +5,8 @@ import { tools, CATS, u, pairsFor, pairSlug, bySlug, licText, inCat, licClass, l
 import { doiOf } from '../../lib/export.js';
 import BenchRows from '../../components/BenchRows.astro';
 import { tasksFor, hasAlts } from '../../lib/seo.js';
+import Glance from '../../components/Glance.astro';
+import { glanceOf } from '../../lib/glance.js';
 export function getStaticPaths(){ return tools.map(t=>({params:{slug:t.slug},props:{t}})); }
 const { t } = Astro.props;
 const peers = tools.filter(x=>inCat(x,t.category)&&x.slug!==t.slug).sort((a,b)=>a.name.localeCompare(b.name));
@@ -19,7 +21,9 @@ const app={"@context":"https://schema.org","@type":t.github?["SoftwareApplicatio
 const tks=tasksFor(t.slug);
 const lp=licParts(t); const lcd=t.licenseChecked||t.lastChecked;
 const q=`Can I use ${t.name} commercially?`; const ans=licAnswer(t)+(lp.code?` Code license: ${lp.code}.`:'')+(lp.weights?` Weights: ${lp.weights}.`:'');
-const jsonld={"@context":"https://schema.org","@graph":[{...app,"@context":undefined},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:cn,item:abs('/category/'+t.category+'/')},{"@type":"ListItem",position:3,name:t.name,item:page}]},{"@type":"FAQPage",mainEntity:[{"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:ans}}]}]};
+const gl=glanceOf(t);
+const addProps=[['Commercial use',gl.commercial],['Model weights',gl.weights],['Compute / GPU memory',gl.compute],...(gl.vs?[['Compared with '+gl.vs.name,gl.vs.text]]:[])].filter(x=>x[1]).map(([n,v])=>({'@type':'PropertyValue',name:n,value:v}));
+const jsonld={"@context":"https://schema.org","@graph":[{...app,additionalProperty:addProps,"@context":undefined},{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"Toolome",item:abs('/')},{"@type":"ListItem",position:2,name:cn,item:abs('/category/'+t.category+'/')},{"@type":"ListItem",position:3,name:t.name,item:page}]},{"@type":"FAQPage",mainEntity:[{"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:ans}}]}]};
 ---
 <Base alternates={[{type:'text/markdown',title:t.name+' (Markdown)',href:'/tools/'+t.slug+'.md'},{type:'application/json',title:t.name+' (JSON)',href:'/api/tools/'+t.slug+'.json'}]} title={toolPageTitle(t)} description={`${t.name}: ${t.description} Commercial use: ${licBadge(t)}.`} jsonld={jsonld} ogType="article">
 <p><a href={u('/category/'+t.category+'/')}>← {CATS[t.category][0]}</a></p>
@@ -45,6 +49,7 @@ const jsonld={"@context":"https://schema.org","@graph":[{...app,"@context":undef
 <ul class="lic-ul">{lp.code&&<li>Code: {lp.code}</li>}{lp.weights&&<li>Weights: {lp.weights}</li>}{!lp.code&&!lp.weights&&<li>License: {licText(t)}</li>}
 <li>Source: {t.licenseSource?<a href={t.licenseSource} rel="noopener">{t.licenseSource.replace(/^https:\/\//,'')}</a>:t.github?<a href={t.github} rel="noopener">{t.github.replace('https://github.com/','')}</a>:<a href={t.url} rel="noopener">official site</a>} · {t.licenseChecked?'license checked':'last checked'} {lcd}</li></ul>
 <p class="mut" style="font-size:13px"><a href={u('/licenses/')}>What the license types mean</a> · not legal advice.</p></section>
+<Glance t={t}/>
 <h2>Specs</h2><SpecTable list={[t]}/>
 {(hasAlts(t.slug)||pairsFor(t.slug).length>0||tks.length>0)&&<section class="cblock" aria-labelledby="cblock-h"><h2 id="cblock-h">Compare &amp; alternatives</h2>
 <div class="cb-rows">

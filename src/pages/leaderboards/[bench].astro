@@ -18,6 +18,10 @@ const jsonld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList
 <div class="spec-wrap"><table class="spec"><thead><tr><th scope="col">#</th><th scope="col">Method</th>{t.cols.map(c=><th scope="col">{c}</th>)}</tr></thead><tbody>
 {t.rows.map((r,i)=><tr><td>{i+1}</td><th scope="row">{r.slug&&bySlug[r.slug]?<a href={u('/tools/'+r.slug+'/')}>{r.name}</a>:r.name}</th>{r.values.map(v=><td>{v===''||v==null?'—':v}</td>)}</tr>)}
 </tbody></table></div></section>)}
+{(b.howToRead||b.takeaways)&&<section class="take" aria-labelledby="take-h"><h2 id="take-h">How to read this leaderboard</h2>
+{b.howToRead&&<p>{b.howToRead}</p>}
+{b.takeaways&&<><h3>Takeaways</h3><ul>{b.takeaways.map(x=><li>{x}</li>)}</ul></>}</section>}
 {linked.length>0&&<p>Tools on Toolome in this leaderboard: {linked.map((s,i)=><>{i>0&&' · '}<a href={u('/tools/'+s+'/')}>{bySlug[s].name}</a></>)}</p>}
 <p class="mut" style="font-size:13px">Numbers are copied from the source named above each table; we do not rerun models. Report an error by <a href={u('/submit/')}>opening an issue</a>.</p>
 </Base>
+<style>.take{margin:24px 0;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r2,12px);background:var(--card)}.take h2{margin:0 0 8px;font-size:18px}.take h3{font-size:16px;margin:12px 0 6px}.take ul{margin:0;padding-left:20px}.take li{margin:4px 0}</style>

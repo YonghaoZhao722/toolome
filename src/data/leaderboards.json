@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "benchmarks": [
   {
    "slug": "proteingym",
@@ -816,6 +816,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "Compare models within the same input type. Models that use structures or MSAs have more information than single-sequence models, so a single-sequence model with a lower score is not necessarily weaker for inputs where no structure or MSA is available. Differences smaller than the bootstrap standard errors are not meaningful.",
+   "takeaways": [
+    "The top two entries, AIDO Protein-RAG (16B) and VenusREM, both score 0.518 average Spearman and both use structure and MSA input.",
+    "Among models on Toolome: ESM3 open (1.4B) 0.466, SaProt (650M) 0.457, EVE (ensemble) 0.439, ESM2 (650M) 0.414 and ProGen2 XL 0.391.",
+    "Larger is not always better within one family: ESM2 (650M) scores 0.414, above ESM2 (3B) at 0.406 and ESM2 (15B) at 0.400."
    ]
   },
   {
@@ -1036,6 +1042,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "Molecule retrieval (spectrum to candidates) and spectrum simulation retrieval (predict spectra for candidates, then rank by similarity) are different tasks, and the mass and formula challenges give different candidate sets. Compare numbers only within one table.",
+   "takeaways": [
+    "In spectrum simulation retrieval, GLACIER leads both challenges: 69.95% recall@1 (mass challenge) and 49.88% (formula challenge) with contrastive finetuning, ahead of ICEBERG 2.0 at 63.95% and 44.35%.",
+    "Direct molecule retrieval is much harder on this split: the best listed method, JESTR, reaches 15.13% hit@1.",
+    "The official results file and the GLACIER paper disagree slightly on ICEBERG for the formula challenge (45.95% vs 44.35% hit@1); use one source at a time."
    ]
   },
   {
@@ -1161,6 +1173,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "NIST'20 is a commercial library, so NIST-trained weights are distributed only to NIST licensees. The random split and the Murcko scaffold split measure different generalization; the scaffold split holds out molecular scaffolds and is the harder test.",
+   "takeaways": [
+    "GLACIER with contrastive finetuning leads both splits: 0.525 top-1 on the random split and 0.460 on the scaffold split.",
+    "Contrastive finetuning matters most on the random split for GLACIER (0.525 vs 0.390 without it); on the scaffold split the gap is smaller (0.460 vs 0.384).",
+    "ICEBERG 2.0 reaches 0.335 (random) and 0.316 (scaffold)."
    ]
   },
   {
@@ -1244,6 +1262,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "Every method designed against the same 16 targets with the same frameworks and compute budget (192 H100 GPU-hours per target), and all designs were measured by SPR at one CRO. Per-design success rate and number of targets with at least one binder answer different questions: efficiency per design vs breadth across targets.",
+   "takeaways": [
+    "Promera-2 reached binders for the most targets (14/16) with 13.3% per-design success; BindCraft2 had the highest per-design success (14.4%) across 11/16 targets.",
+    "Among methods on Toolome, ESMFold2 reached 8/16 targets (7.3%), RFD4-Proteina 3/16 (1.0%) and BoltzGen 1/16 (2.3%).",
+    "The benchmark is a preprint, but measurements were done independently by a CRO."
    ]
   },
   {
@@ -1449,6 +1473,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "Agents must write code to fold proteins without structure predictors or protein language models, so scores measure coding-agent ability, not structure-prediction accuracy. Open-book and closed-book runs are different settings. AlphaFold 3 reaches 85.4 GDT_TS on these units as a reference.",
+   "takeaways": [
+    "Open-book: Claude Fable 5.2 leads with 56.9 ± 0.2 GDT_TS, followed by Gemini 4 Neon (55.3 ± 0.3) and GPT-6.2 Sol (53.3 ± 1.3).",
+    "Closed-book: Claude Fable 5.2 leads with 24.1 ± 0.3; the best closed-book score is less than half the best open-book score.",
+    "All agents remain well below the AlphaFold 3 reference of 85.4 GDT_TS."
    ]
   },
   {
@@ -1555,6 +1585,12 @@
       }
      ]
     }
+   ],
+   "howToRead": "Agents predict structures in a sandbox without internet or pretrained structure-prediction weights. Overall reward averages all task types; the monomer tables isolate two monomer settings and should not be compared with the overall reward.",
+   "takeaways": [
+    "GPT 6.2 Astra leads overall reward (0.44), ahead of Claude Fable 5.2 (0.34) and Gemini 4 Neon (0.33).",
+    "On 2026 monomers from MSA, Astra reaches mean TM-score 0.62 and recovers 36/50 folds, vs 18/50 for Gemini 4 Neon and 15/50 for Claude Fable 5.2.",
+    "Given true contacts, all three agents reach mean TM-score 0.93-0.98, so finding the contacts is the main difficulty."
    ]
   }
  ]
