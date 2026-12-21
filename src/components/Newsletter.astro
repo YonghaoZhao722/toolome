@@ -1,5 +1,6 @@
 ---
 import cfg from '../../site.config.json';
+import { u } from '../lib/site.js';
 // Set newsletterAction to e.g. https://buttondown.com/api/emails/embed-subscribe/toolome to go live.
 const action = (cfg as any).newsletterAction || '';
 const socials = [
@@ -19,6 +20,7 @@ const socials = [
 <form method="post" onsubmit="event.preventDefault();this.nextElementSibling.textContent='Thanks! Signup is not live yet — coming soon.'" style="display:flex;gap:8px;flex-wrap:wrap">
 <input type="email" name="email" required placeholder="you@lab.edu" style="flex:1;min-width:220px"/><button class="btn">Subscribe</button></form>
 )}
+<p class="nl-past"><a href={u('/weekly/')}>Past issues and what the Weekly covers →</a></p>
 <small class="mut" id="nl-msg" aria-live="polite"></small>
 <div class="nl-social" aria-label="Toolome social links">
 <span class="mut">Follow updates:</span>

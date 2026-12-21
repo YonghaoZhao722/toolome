@@ -16,7 +16,7 @@ const org=t.github?t.github.replace('https://github.com/','').split('/')[0]:null
 const yr=(t.released||t.firstReleased||'').slice(0,4);
 const cn=CATS[t.category][0];
 const def=`${t.name} is ${articleFor(cn)} ${cn} tool${org?` whose code is published by ${org} on GitHub`:''}${yr?`, first public in ${yr}`:''}${t.paperVenue?`, described in ${t.paperVenue}${t.paperYear?` (${t.paperYear})`:''}`:''}.`;
-const sp=t.specs||{}; const io=[['Input',sp.input||sp.modality||sp.modalities],['Task',sp.task||sp.tasks],['Interface',sp.interface]].filter(x=>x[1]&&typeof x[1]!=='object');
+const sp=t.specs||{}; const filled=v=>v!=null&&typeof v!=='object'&&String(v).trim()!==''; const io=[['Input',sp.input||sp.modality||sp.modalities],['Task',sp.task||sp.tasks],['Interface',sp.interface]].filter(x=>filled(x[1]));
 const app={"@context":"https://schema.org","@type":t.github?["SoftwareApplication","SoftwareSourceCode"]:"SoftwareApplication","@id":page+"#software",name:t.name,description:t.description,url:t.url,mainEntityOfPage:page,...(yr?{datePublished:t.released||t.firstReleased}:{}),dateModified:LM[t.slug]||t.added,applicationCategory:"ScientificApplication",operatingSystem:"Any",license:licText(t),...(t.github?{codeRepository:t.github}:{}),...(t.paper?{citation:{"@type":"ScholarlyArticle",url:t.paper,...(doiOf(t.paper)?{identifier:{"@type":"PropertyValue",propertyID:"DOI",value:doiOf(t.paper)},sameAs:'https://doi.org/'+doiOf(t.paper)}:{}),...(t.paperVenue?{isPartOf:{"@type":"Periodical",name:t.paperVenue}}:{}),...(t.paperYear?{datePublished:String(t.paperYear)}:{})}}:{}),keywords:t.tags.join(', ')};
 const tks=tasksFor(t.slug);
 const lp=licParts(t); const lcd=t.licenseChecked||t.lastChecked;
@@ -42,8 +42,8 @@ const jsonld={"@context":"https://schema.org","@graph":[{...app,additionalProper
 {licParts(t).code&&t.licenseNote&&!licParts(t).weights&&<tr><th>License note</th><td>{t.licenseNote}</td></tr>}
 <tr><th>What this allows</th><td><span class={'tag lic lic-'+licClass(t)}>{licBadge(t)}</span><br/>{licAllows(t)} <a class="mut" href={u('/licenses/')}>What do these mean?</a></td></tr>
 <tr><th>License source</th><td>{t.licenseSource?<><a href={t.licenseSource} rel="noopener">{t.licenseSource.replace(/^https:\/\//,'')}</a><span class="mut"> · checked {t.licenseChecked}</span></>:t.github?<><a href={t.github} rel="noopener">{t.github.replace('https://github.com/','')}</a><span class="mut"> · repository</span></>:<a href={t.url} rel="noopener">official site</a>}</td></tr>
-<tr><th>Pricing</th><td>{t.pricing}</td></tr>
-<tr><th>Tags</th><td>{t.tags.map(g=><span class="tag">#{g}</span>)}</td></tr><tr><th>Last checked</th><td><time datetime={t.lastChecked}>{t.lastChecked}</time> <span class="mut">· links verified</span></td></tr></tbody></table>
+{filled(t.pricing)&&<tr><th>Pricing</th><td>{t.pricing}</td></tr>}
+{t.tags&&t.tags.length>0&&<tr><th>Tags</th><td>{t.tags.map(g=><span class="tag">#{g}</span>)}</td></tr>}{t.lastChecked&&<tr><th>Last checked</th><td><time datetime={t.lastChecked}>{t.lastChecked}</time> <span class="mut">· links verified</span></td></tr>}</tbody></table>
 <section id="license"><h2>Can I use {t.name} commercially?</h2>
 <p><b>{licAnswer(t)}</b></p>
 <ul class="lic-ul">{lp.code&&<li>Code: {lp.code}</li>}{lp.weights&&<li>Weights: {lp.weights}</li>}{!lp.code&&!lp.weights&&<li>License: {licText(t)}</li>}

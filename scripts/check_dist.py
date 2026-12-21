@@ -61,7 +61,7 @@ for f in files:
             if not (os.path.isfile(tgt) or os.path.isfile(os.path.join(tgt, 'index.html'))): err('H3', rel, f'broken internal link {href}')
 # H4: sitemap + llms
 sm = set(re.findall(r'<loc>https?://[^/]+(/[^<]*)</loc>', rd('sitemap.xml')))
-want = {'/', '/submit/', '/compare/', '/licenses/', '/about/', '/api/', '/api/tools.json', '/llms.txt', '/llms-full.txt'} | {f'/category/{c}/' for c in CATS} | {f"/tools/{t['slug']}/" for t in tools} | {f'/compare/{a}-vs-{b}/' for a, b in PAIRS}
+want = {'/', '/submit/', '/compare/', '/licenses/', '/about/', '/weekly/', '/api/', '/api/tools.json', '/llms.txt', '/llms-full.txt'} | {f'/category/{c}/' for c in CATS} | {f"/tools/{t['slug']}/" for t in tools} | {f'/compare/{a}-vs-{b}/' for a, b in PAIRS}
 # Generated SEO pages (best/alternatives/leaderboards and generated compare pairs): every built page must be in the sitemap.
 for sub in ('best', 'alternatives', 'leaderboards', 'compare'):
     for dp, _, fs in os.walk(os.path.join(D, sub)):

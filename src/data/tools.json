@@ -6750,7 +6750,7 @@
     "name": "OpenBind model",
     "category": "drug-discovery",
     "url": "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "Open source",
     "description": "First predictive model from the UK OpenBind consortium, trained on its experimental protein–ligand dataset.",
     "tags": [
@@ -6770,7 +6770,9 @@
       "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/"
     ],
     "specsChecked": "2026-10-16",
-    "licenseNote": "Open access (downloadable at no cost; license not stated)"
+    "licenseNote": "Open access (downloadable at no cost); no license stated on the release announcement. The Apache-2.0 license on OpenBind-Consortium/OpenBind-0-model-release-info covers release scripts and benchmark files, not stated for the model",
+    "licenseSource": "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "instanovo-fm",
@@ -7295,7 +7297,7 @@
     "url": "https://github.com/cong-lab/crispr-gpt-pub",
     "github": "https://github.com/cong-lab/crispr-gpt-pub",
     "paper": "https://doi.org/10.1038/s41551-025-01463-z",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "Research release",
     "description": "LLM agent that plans and automates gene-editing experiments: system selection, guide design, protocols and analysis.",
     "tags": [
@@ -7323,10 +7325,12 @@
     ],
     "paperVenue": "Nature Biomedical Engineering",
     "paperYear": 2025,
-    "licenseNote": "full code not public",
+    "licenseNote": "No license stated; light version (developer preview) only, full code not public",
     "alsoIn": [
       "agents"
-    ]
+    ],
+    "licenseSource": "https://github.com/cong-lab/crispr-gpt-pub",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "deepprime",
@@ -7335,7 +7339,7 @@
     "url": "https://github.com/hkimlab/DeepPrime",
     "github": "https://github.com/hkimlab/DeepPrime",
     "paper": "https://doi.org/10.1016/j.cell.2023.03.034",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "Open source",
     "description": "Deep-learning prediction of prime-editing efficiency across PE systems and cell types (Hyongbum Kim lab).",
     "tags": [
@@ -7359,7 +7363,10 @@
       "https://doi.org/10.1016/j.cell.2023.03.034"
     ],
     "paperVenue": "Cell",
-    "paperYear": 2023
+    "paperYear": 2023,
+    "licenseNote": "No LICENSE file in the repository and no license statement in the README",
+    "licenseSource": "https://github.com/hkimlab/DeepPrime",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "medsam",
@@ -7786,7 +7793,7 @@
     "url": "https://optipri.me/",
     "github": "https://github.com/alvin-hsu/optiprime-src",
     "paper": "https://www.nature.com/articles/s41587-026-03261-7",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "No cost (research use)",
     "description": "David Liu lab's mechanistic ML model that predicts prime-editing efficiency and outcomes for PE2, PE3 and twinPE, with a web server.",
     "tags": [
@@ -7811,9 +7818,11 @@
       "https://www.nature.com/articles/s41587-026-03261-7",
       "https://github.com/alvin-hsu/optiprime-src"
     ],
-    "licenseNote": "no license file in repo",
+    "licenseNote": "No license file in repo and no license statement in the README",
     "paperVenue": "Nature Biotechnology",
-    "paperYear": 2026
+    "paperYear": 2026,
+    "licenseSource": "https://github.com/alvin-hsu/optiprime-src",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "protein2pam",
@@ -8319,7 +8328,7 @@
     "name": "Virtual Cell Challenge 2026",
     "category": "datasets",
     "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "No cost (research use)",
     "description": "Arc Institute's perturbation benchmark: predict CRISPRi knockdown responses in six cell lines never seen perturbed, from their unperturbed state alone.",
     "tags": [
@@ -8344,7 +8353,10 @@
     ],
     "added": "2026-10-16",
     "lastChecked": "2026-12-20",
-    "specsChecked": "2026-10-16"
+    "specsChecked": "2026-10-16",
+    "licenseNote": "No license stated for the challenge data on the announcement or the VCC CLI wiki; access by registration",
+    "licenseSource": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "virtues",
@@ -8464,7 +8476,7 @@
     "url": "https://github.com/digitalcytometry/cytotrace2",
     "github": "https://github.com/digitalcytometry/cytotrace2",
     "paper": "https://doi.org/10.1038/s41592-025-02857-2",
-    "license": "NOASSERTION",
+    "license": "Custom",
     "pricing": "Research release",
     "description": "Interpretable deep learning model that predicts cellular potency and absolute developmental potential from scRNA-seq.",
     "tags": [
@@ -8491,7 +8503,9 @@
     "harvested": true,
     "paperVenue": "Nature Methods",
     "paperYear": 2025,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "Stanford Non-Commercial Software License Agreement (LICENSE file): non-commercial use only; use by any commercial entity is prohibited",
+    "licenseSource": "https://github.com/digitalcytometry/cytotrace2/blob/main/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "rosettafold",
@@ -8539,8 +8553,8 @@
     "url": "https://github.com/mahmoodlab/HEST",
     "github": "https://github.com/mahmoodlab/HEST",
     "paper": "https://arxiv.org/abs/2406.16192",
-    "license": "NOASSERTION",
-    "pricing": "Research release",
+    "license": "CC-BY-NC-SA-4.0",
+    "pricing": "Open source (non-commercial)",
     "description": "HEST-1k dataset of 1,276 paired spatial transcriptomics and H&E whole-slide samples, plus a library and benchmark for histology foundation models.",
     "tags": [
       "spatial-transcriptomics",
@@ -8567,7 +8581,9 @@
     "harvested": true,
     "paperVenue": "arXiv preprint",
     "paperYear": 2024,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "HEST-1k, HEST-Library and HEST-Benchmark released under CC BY-NC-SA 4.0 (README and LICENSE.md)",
+    "licenseSource": "https://github.com/mahmoodlab/HEST/blob/main/LICENSE.md",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "sidechainnet",
@@ -8792,8 +8808,8 @@
     "category": "protein",
     "url": "https://github.com/PaddlePaddle/PaddleHelix",
     "github": "https://github.com/PaddlePaddle/PaddleHelix",
-    "license": "NOASSERTION",
-    "pricing": "Research release",
+    "license": "CC-BY-NC-SA-4.0",
+    "pricing": "Open source (non-commercial)",
     "description": "Baidu's bio-computing platform built on PaddlePaddle, including HelixFold structure prediction and molecular representation models.",
     "tags": [
       "biocomputing",
@@ -8819,7 +8835,9 @@
       "https://github.com/PaddlePaddle/PaddleHelix"
     ],
     "harvested": true,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "README \"Copyright and License\": CC BY-NC-SA 4.0",
+    "licenseSource": "https://github.com/PaddlePaddle/PaddleHelix/blob/dev/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "masif",
@@ -9230,8 +9248,8 @@
     "url": "https://github.com/idptools/starling",
     "github": "https://github.com/idptools/starling",
     "paper": "https://doi.org/10.1038/s41586-026-10141-2",
-    "license": "NOASSERTION",
-    "pricing": "Research release",
+    "license": "LGPL-3.0",
+    "pricing": "Open source",
     "description": "Latent diffusion model that predicts coarse-grained conformational ensembles of intrinsically disordered regions from sequence.",
     "tags": [
       "protein"
@@ -9258,7 +9276,9 @@
     "harvested": true,
     "paperVenue": "Nature",
     "paperYear": 2026,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "GNU Lesser General Public License v3 (LICENSE file; README badge \"License: LGPL v3\")",
+    "licenseSource": "https://github.com/idptools/starling/blob/main/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "biomedgpt",
@@ -9480,8 +9500,8 @@
     "url": "https://github.com/rohitsinghlab/raygun",
     "github": "https://github.com/rohitsinghlab/raygun",
     "paper": "https://doi.org/10.1038/s41586-026-10842-8",
-    "license": "NOASSERTION",
-    "pricing": "Research release",
+    "license": "CC-BY-NC-4.0",
+    "pricing": "Open source (non-commercial)",
     "description": "Template-based protein design: edits an existing protein by insertions, deletions and substitutions while keeping its fold and function.",
     "tags": [
       "protein"
@@ -9508,7 +9528,9 @@
     "harvested": true,
     "paperVenue": "Nature",
     "paperYear": 2026,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "LICENSE file: CC BY-NC 4.0 (README says CC-BY-NC-SA 4.0); README grants academic users commercial-workflow use and for-profit users a 60-day internal evaluation trial",
+    "licenseSource": "https://github.com/rohitsinghlab/raygun/blob/main/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "odesign",
@@ -9516,8 +9538,8 @@
     "category": "protein",
     "url": "https://github.com/OTeam-AI4S/ODesign",
     "github": "https://github.com/OTeam-AI4S/ODesign",
-    "license": "NOASSERTION",
-    "pricing": "Research release",
+    "license": "Apache-2.0",
+    "pricing": "Open source",
     "description": "All-atom generative world model for designing proteins, ligands, nucleic acids and cyclic peptides that bind a given target.",
     "tags": [
       "protein"
@@ -9541,7 +9563,9 @@
       "https://github.com/OTeam-AI4S/ODesign"
     ],
     "harvested": true,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "Source code and model parameters released under Apache 2.0 (README \"License\" and LICENSE file)",
+    "licenseSource": "https://github.com/OTeam-AI4S/ODesign/blob/main/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "atacworks",
@@ -9550,7 +9574,7 @@
     "url": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
     "github": "https://github.com/NVIDIA-Genomics-Research/AtacWorks",
     "paper": "https://doi.org/10.1038/s41467-021-21765-5",
-    "license": "NOASSERTION",
+    "license": "Custom",
     "pricing": "Research release",
     "description": "NVIDIA's deep learning toolkit that denoises ATAC-seq coverage tracks and calls peaks from low-coverage or low-quality data.",
     "tags": [
@@ -9577,7 +9601,9 @@
     "harvested": true,
     "paperVenue": "Nature Communications",
     "paperYear": null,
-    "licenseNote": "no license detected by GitHub"
+    "licenseNote": "Nvidia Source Code License (LICENSE file): permissive copyright and patent grants, but the work and derivative works may only be used or intended for use commercially with Nvidia Processors",
+    "licenseSource": "https://github.com/NVIDIA-Genomics-Research/AtacWorks/blob/dev-v0.4.0/LICENSE",
+    "licenseChecked": "2026-12-20"
   },
   {
     "slug": "pocketgen",
@@ -10630,7 +10656,7 @@
     "name": "BioSimBench",
     "category": "datasets",
     "url": "https://www.celltype.com/biosimbench",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "No cost (research use)",
     "description": "CellType benchmark that scores language models on predicting held-out cellular responses to drugs, gene knockdowns and immune signals against real lab measurements; paired with BioSimGym RL training environments.",
     "tags": [
@@ -10646,9 +10672,9 @@
     "source": "https://www.celltype.com/biosimbench",
     "dateSource": "https://x.com/celltypeinc/status/2117986897729335638",
     "notability": "CellType launch built with NVIDIA AI/NeMo RL; official @celltypeinc thread ~1.15M impressions and ~1.1k likes on 2026-11-04; BioTender coverage; CellType 27B leads five tracks vs frontier LLMs on held-out experiments",
-    "licenseNote": "public leaderboard and evaluation site; no SPDX license file confirmed from a primary source as of 2026-11-05",
+    "licenseNote": "Public leaderboard and evaluation site; no license stated by a primary source",
     "licenseSource": "https://www.celltype.com/biosimbench",
-    "licenseChecked": "2026-11-05",
+    "licenseChecked": "2026-12-20",
     "specs": {
       "tracks": "Five: new drugs/cell contexts, gene knockdown, drug-response, immune-signal response, research agent with tools",
       "scoring": "Perturbation-specific F1 vs held-out lab measurements; research-agent episode reward separate",
@@ -12124,7 +12150,7 @@
     "category": "datasets",
     "url": "https://hy.tencent.ai/research/hybiobench",
     "github": "https://github.com/Tencent-Hunyuan/HyBioBench",
-    "license": "NOASSERTION",
+    "license": "Apache-2.0",
     "pricing": "Research release",
     "description": "Tencent agent benchmark of 19 life-science research tasks drawn from lab scientists' daily work: 13 end-to-end research projects scored against expert reference solutions (a run passes only if the primary metric and every biological sub-metric clear the expert bar) and 6 specialized tasks, run from raw data in offline containers.",
     "tags": [
@@ -12140,9 +12166,9 @@
     "source": "https://hy.tencent.ai/research/hybiobench",
     "dateSource": "Tencent Hy blog dated Nov 30, 2026; GitHub repo created 2026-12-01T05:34Z (UTC); @TencentHunyuan launch post 2026-12-01",
     "notability": "Tencent Hy x Tencent AI for Life Sciences Lab; @TencentHunyuan launch post ~15.6k impressions / ~206 likes / 46 bookmarks (2026-12-01); BioTender and Chinese AI media coverage; 7 frontier models (GPT-6 Astra 78.5% end-to-end pass rate, Qwen4-Max 56.9%, Hy4 50.8%) in a Claude Code harness, 665 runs",
-    "licenseNote": "No license yet: README says license terms will be published with the open-source benchmark code; task packages, grading code and environments not yet released (staged roadmap); third-party datasets keep their original licenses",
-    "licenseSource": "https://raw.githubusercontent.com/Tencent-Hunyuan/HyBioBench/main/README.md",
-    "licenseChecked": "2026-12-01",
+    "licenseNote": "Tencent-authored materials under Apache-2.0 (LICENSE file); third-party datasets and model weights keep their original licenses (DATA_LICENSES.md)",
+    "licenseSource": "https://github.com/Tencent-Hunyuan/HyBioBench/blob/main/LICENSE",
+    "licenseChecked": "2026-12-20",
     "specs": {
       "size": "19 tasks across 5 domains (microbiology/genomics, single-cell/spatial omics, protein structure/interactions, genetic variants/clinical, drug/small-molecule)",
       "tracks": "End-to-End Research (13 tasks, pass threshold locked at expert mean minus 2 sigma) and Specialized Tasks (6: zero-shot ADMET, protein-ligand pose/affinity, complex QA with MSA, pedigree co-segregation, genetic counseling, chest X-ray)",
@@ -12270,7 +12296,7 @@
     "paper": "https://doi.org/10.1038/s41556-026-02127-z",
     "paperVenue": "Nature Cell Biology",
     "paperYear": 2026,
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "Open source",
     "description": "Self-supervised heterogeneous graph attention framework that infers spatially resolved intercellular and intracellular signalling from single-cell or spatial transcriptomics plus chromatin accessibility, linking ligand-receptor activity to downstream transcription-factor regulation and two-hop relayed signals.",
     "tags": [
@@ -12287,9 +12313,9 @@
     "source": "https://doi.org/10.1038/s41556-026-02127-z",
     "dateSource": "Nature Cell Biology published 2026-11-30; PyPI scMultiChat 0.1.0 uploaded 2026-01-28",
     "notability": "Nature Cell Biology technical report 2026-11-30; co-authored by Qing Nie (UC Irvine) and Suoqin Jin (Wuhan), developers of CellChat, with Lihua Zhang (Wuhan) and Zhaoqi Liu (CNCB); pip package scMultiChat with ReadTheDocs tutorials",
-    "licenseNote": "No LICENSE file in repo and no license on PyPI as of 2026-12-01; paper states code is open source on GitHub and Zenodo 10.5281/zenodo.22280649",
+    "licenseNote": "No LICENSE file in repo and no license on PyPI; Zenodo 10.5281/zenodo.22280649 record metadata says CC-BY-4.0 but the archived v0.2.2 source contains no LICENSE file, so software terms are not confirmed",
     "licenseSource": "https://api.github.com/repos/zcaiwei/MultiChat",
-    "licenseChecked": "2026-12-01",
+    "licenseChecked": "2026-12-20",
     "specs": {
       "architecture": "Heterogeneous graph attention network over multimodal molecular features with attention-based signalling scoring and transcriptional regulatory potential",
       "input": "Paired or unpaired single-cell / spatial transcriptomics and chromatin accessibility (ATAC); RNA-only ligand-receptor mode",
@@ -12736,7 +12762,7 @@
     "name": "LabOpsBench",
     "category": "datasets",
     "url": "https://valenlabs.com/labopsbench",
-    "license": "NOASSERTION",
+    "license": "No license stated",
     "pricing": "Research release",
     "description": "Valen benchmark that gives an AI agent a simulated automated wet-lab workcell (robotic arm on a rail, plate hotel, dispensers, incubator, plate readers) for a shift across 28 tasks on different workcell setups; work exceeds capacity and plates and machines run on deadlines, so the agent schedules runs, recovers from faults and files a shift report graded for false claims. Instrument classes follow PyLabRobot.",
     "tags": [
@@ -12754,7 +12780,7 @@
     "notability": "Launch post ~20.5k impressions / 372 likes / 269 bookmarks (2026-12-03); BioTender coverage; leaderboard of 9 frontier agent setups (GPT-6.2 Astra 46.0, Claude Fable 5.2 44.9, Gemini 4 Neon 35.7) with all traces public",
     "licenseNote": "No license stated; 4 of 28 tasks (a1, b9, c1, c7) public on Harbor Hub, 24 held out",
     "licenseSource": "https://hub.harborframework.com/orgs/valenlabs/datasets/labopsbench",
-    "licenseChecked": "2026-12-04",
+    "licenseChecked": "2026-12-20",
     "specs": {
       "size": "28 tasks (4 public, 24 held out); 3 attempts per model per task",
       "modality": "Simulated lab workcell (robotic arm, plate hotel, dispensers, incubator, plate readers) driven via PyLabRobot-style instrument APIs",

@@ -24,7 +24,7 @@ SPEC_FIELDS = {c: re.findall(r"\['(\w+)','", body) for c, body in re.findall(r"'
 PAIRS = re.findall(r"\['([^']+)','([^']+)'\]", SITE.split('export const PAIRS')[1].split(';')[0])
 BLURB = re.findall(r"'([^']+)':'", SITE.split('export const PAIR_BLURB')[1].split('};')[0])
 PRICING = {'Open source', 'Open source (non-commercial)', 'Contact', 'No-cost tier + paid plans', 'No cost (research use)', 'Paid', 'Research release'}
-SPDX = {'MIT','Apache-2.0','BSD-3-Clause','BSD-2-Clause','BSD-3-Clause-Clear','GPL-3.0','GPL-2.0','LGPL-3.0','AGPL-3.0','MPL-2.0','CC0-1.0','CC-BY-4.0','CC-BY-NC-4.0','CC-BY-NC-SA-4.0','CC-BY-NC-ND-4.0','Commercial','Proprietary','PolyForm-Strict-1.0','Oxford Nanopore Public License 1.0','Custom','Mixed','NOASSERTION'}
+SPDX = {'MIT','Apache-2.0','BSD-3-Clause','BSD-2-Clause','BSD-3-Clause-Clear','GPL-3.0','GPL-2.0','LGPL-3.0','AGPL-3.0','MPL-2.0','CC0-1.0','CC-BY-4.0','CC-BY-NC-4.0','CC-BY-NC-SA-4.0','CC-BY-NC-ND-4.0','Commercial','Proprietary','PolyForm-Strict-1.0','Oxford Nanopore Public License 1.0','Custom','Mixed','NOASSERTION','No license stated'}
 SEV = {}  # rule -> severity
 out = []
 def add(sev, rule, slug, msg):

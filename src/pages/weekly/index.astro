@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/site.js';
+import cfg from '../../../site.config.json';
+const action = (cfg as any).newsletterAction || '';
+// Published issues of The Toolome Weekly (Buttondown, GET /v1/emails?status=sent, read 2026-12-20).
+const issues = [
+  { date: '2026-12-20', url: 'https://buttondown.com/toolome/archive/the-toolome-weekly-nature-published-bio-agents/', subject: 'The Toolome Weekly: Nature-published bio agents, sparse protein models, and open-weights caveats, Dec 20', summary: 'Bio agents reach peer-reviewed Nature journals, efficient sparse protein and RNA models, and open-weights releases split between permissive and non-commercial or code-only terms.' },
+  { date: '2026-12-13', url: 'https://buttondown.com/toolome/archive/the-toolome-weekly-coding-agents-vs-alphafold-3-on/', subject: 'The Toolome Weekly: coding agents vs AlphaFold 3 on CASP16, wet-lab nanobody benchmark, Dec 13', summary: 'Coding agents vs AlphaFold 3 on CASP16 protein folding, the Coatl-1 open-weight multimodal LLM, a wet-lab nanobody design benchmark, and Latent-X3 vs RFantibody.' },
+];
+const fmt = (s: string) => new Date(s + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const short = (s: string) => s.replace(/^The Toolome Weekly:\s*/, '').replace(/,\s*[A-Z][a-z]{2} \d{1,2}$/, '');
+const page = new URL(u('/weekly/'), Astro.site).href;
+const jsonld = { "@context": "https://schema.org", "@type": "CollectionPage", "@id": page, url: page, name: "The Toolome Weekly", description: "Weekly email on new AI-for-biology releases, filtered by commercial usability, weights availability and evidence tier.", hasPart: issues.map(i => ({ "@type": "PublicationIssue", name: i.subject, url: i.url, datePublished: i.date })) };
+---
+<Base title="The Toolome Weekly: new biology AI releases by license, weights and evidence | Toolome" description="The Toolome Weekly is a Monday email that filters new biology AI releases by commercial usability, weights availability and evidence tier. Subscribe and read past issues." jsonld={jsonld}>
+<p class="wk-kicker">Newsletter</p>
+<h1>The Toolome Weekly</h1>
+<p class="lead wk-lead">Every Monday, <b>The Toolome Weekly</b> reviews the new AI tools, models and datasets added to Toolome and filters them by three questions that decide whether you can actually use a release:</p>
+<ul class="wk-lens">
+<li><b>Commercial usability.</b> Is the license permissive (commercial use OK), copyleft, non-commercial, or is no license stated? Code and weights are checked separately.</li>
+<li><b>Weights availability.</b> Are pretrained weights downloadable, gated behind a request or agreement, or not released (code only or API only)?</li>
+<li><b>Evidence tier.</b> Is the work peer-reviewed, a preprint, a technical report, or only a model card or repository?</li>
+</ul>
+<section class="card wk-sub" aria-labelledby="wk-sub-h">
+<h2 id="wk-sub-h" style="margin:0">Subscribe</h2>
+<p class="mut">One short email every Monday.</p>
+{action && <form action={action} method="post" target="_blank" class="wk-form">
+<input type="email" name="email" required placeholder="you@lab.edu" aria-label="Email address"/><input type="hidden" name="embed" value="1"/><button class="btn">Subscribe</button></form>}
+</section>
+<h2>Past issues</h2>
+<ol class="wk-list">
+{issues.map(i => <li class="card wk-issue">
+<time datetime={i.date} class="mut">{fmt(i.date)}</time>
+<a class="wk-t" href={i.url} rel="noopener">{short(i.subject)}</a>
+<p class="mut">{i.summary}</p>
+</li>)}
+</ol>
+<p><a class="btn wk-arch" href="https://buttondown.com/toolome/archive/" rel="noopener">Full archive on Buttondown ↗</a></p>
+</Base>
+<style>
+.wk-kicker{margin:var(--s4) 0 0;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--acc)}
+.wk-lead{max-width:720px}
+.wk-lens{max-width:720px;padding-left:20px;margin:8px 0 20px}
+.wk-lens li{margin:6px 0}
+.wk-sub{padding:18px 20px;margin:8px 0 8px;max-width:720px}
+.wk-sub p{margin:4px 0 12px}
+.wk-form{display:flex;gap:8px;flex-wrap:wrap}
+.wk-form input[type=email]{flex:1;min-width:220px;padding:11px 14px;line-height:20px;min-height:44px}
+.wk-list{list-style:none;padding:0;margin:8px 0 16px;display:grid;gap:12px;max-width:720px}
+.wk-issue{padding:14px 18px;display:flex;flex-direction:column;gap:4px}
+.wk-issue time{font-size:13px}
+.wk-t{font-family:var(--serif);font-size:18px;line-height:1.3;color:var(--txt);text-decoration:none}
+.wk-t:hover{color:var(--acc);text-decoration:underline}
+.wk-issue p{margin:2px 0 0;font-size:14px;line-height:1.45}
+.wk-arch{display:inline-flex}
+@media (max-width:560px){.wk-sub{padding:14px}.wk-form input[type=email]{min-width:0;flex:1 1 100%}.wk-form .btn{flex:1 1 100%;justify-content:center;min-height:44px}.wk-t{font-size:17px}}
+</style>
