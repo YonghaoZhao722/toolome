@@ -3,14 +3,14 @@ import LB from '../data/leaderboards.json';
 // Curated task groups for /best/<task>, /alternatives/<slug> and generated /compare pairs.
 // Membership is hand-picked (same task, real competitors), never inferred from tags alone.
 export const TASKS = [
- ['protein-structure-prediction','Protein structure prediction','protein',['alphafold2','alphafold-server-alphafold-3','boltz','chai-1','protenix','openfold','openfold3','colabfold','rosettafold','rosettafold-all-atom','esm-2-esmfold','simplefold2','mol-1']],
+ ['protein-structure-prediction','Protein structure prediction','protein',['alphafold2','alphafold-server-alphafold-3','boltz','chai-1','protenix','openfold','openfold3','colabfold','rosettafold','rosettafold-all-atom','esm-2-esmfold','simplefold2','mol-1','dynahelix']],
  ['protein-binder-design','Protein binder design','protein',['rfdiffusion','bindcraft','boltzgen','rfdiffusion3','rfd4-proteina','prompteina','la-proteina','proteina','proteina-complexa']],
  ['antibody-language-models','Antibody language models','protein',['ablang','ablang2','antiberty']],
  ['antibody-structure-prediction','Antibody structure prediction','protein',['igfold','immunebuilder','torchx']],
  ['protein-inverse-folding','Protein inverse folding (sequence design)','protein',['proteinmpnn','ligandmpnn','hyinv','inverseflow']],
  ['protein-language-models','Protein language models','protein',['esm-2-esmfold','esm3','prottrans','saprot','progen2','hyplm-flash','recamplify','tape','proteinmoe','proteinsage']],
  ['enzyme-design','Enzyme design','protein',['rfdiffusion2','alphaprotein-novo','disco','rexzyme','deva','artios']],
- ['protein-conformational-ensembles','Protein dynamics and conformational ensembles','protein',['bioemu','bioemu2','oridynamics','starling']],
+ ['protein-conformational-ensembles','Protein dynamics and conformational ensembles','protein',['bioemu','bioemu2','oridynamics','starling','idpfold2']],
  ['protein-ligand-cofolding','Protein–ligand co-folding and binding affinity','drug-discovery',['boltz','chai-1','isodde','opendde','nesso-1','novaatom-lite','simplefold2','protenix','rosettafold-all-atom','ocdde']],
  ['single-cell-foundation-models','Single-cell foundation models','single-cell',['scgpt','geneformer','scfoundation','uce-universal-cell-embeddings','transcriptformer','tahoe-x1','stack','bloom-allen','cellgemma','cell2sentence']],
  ['perturbation-response-prediction','Perturbation response prediction (virtual cell)','single-cell',['gears','state','pie','celloracle','cellularai','cellgemma','zo-1','tahoe-x1','stack','devo','bridge-genentech']],
@@ -26,7 +26,7 @@ export const TASKS = [
  ['structural-variant-calling','Structural variant calling','sequencing',['sniffles2','hitsv','svpg']],
  ['metagenomic-binning','Metagenomic binning','microbiome',['semibin','vamb','comebin','metacat']],
  ['metagenomic-taxonomic-profiling','Metagenomic taxonomic profiling','microbiome',['metaphlan','kraken2','sylph','gtdb-tk']],
- ['de-novo-peptide-sequencing','De novo peptide sequencing','proteomics',['casanovo','instanovo','instanovo-fm','massnet']],
+ ['de-novo-peptide-sequencing','De novo peptide sequencing','proteomics',['casanovo','instanovo','instanovo-fm','massnet','alphanovo']],
  ['metabolite-annotation','Small-molecule MS/MS annotation and spectrum prediction','proteomics',['sirius','iceberg-2','glacier','ms2deepscore','dreams']],
  ['rna-secondary-structure','RNA secondary structure prediction','rna',['viennarna','eternafold','spot-rna','ufold','structrfm']],
  ['rna-3d-structure','RNA 3D structure prediction','rna',['rhofold','rnapro','rnabpflow','nucleo']],
@@ -37,7 +37,7 @@ export const TASKS = [
  ['medical-llms','Medical and biomedical LLMs','clinical',['meditron','medgemma','medgemma-2','biomistral','huatuogpt-o1','baichuan-m2','meditronfo','ling-3-0-flash-sante','lingsante-3-1-flash']],
  ['medical-image-segmentation','Medical image segmentation','clinical',['medsam','medsam2','biomedparse']],
  ['literature-research-agents','Literature research assistants','agents',['paperqa2','elicit','consensus','futurehouse-platform']],
- ['ai-scientist-agents','AI scientist agents for biology','agents',['biomni','kosmos','bios','robin','biomni-lab','claude-science','biodiscoveryagent','openscientist','tooluniverse']],
+ ['ai-scientist-agents','AI scientist agents for biology','agents',['biomni','kosmos','bios','robin','biomni-lab','claude-science','biodiscoveryagent','openscientist','tooluniverse','sequora']],
 ].map(([slug,name,cat,members])=>({slug,name,cat,members}));
 const low=x=>/^[A-Z][a-z]/.test(x)?x.charAt(0).toLowerCase()+x.slice(1):x;
 export const lowFirst=low;
