@@ -14401,5 +14401,56 @@
       "https://huggingface.co/endless-frontic/Fx-Bio",
       "https://pandaily.com/endless-frontier-fx-bio-1215-bioinformatics-model-dp-technology-bohrium-biomaster"
     ]
+  },
+  {
+    "slug": "fastatopdb",
+    "name": "FastaToPDB",
+    "category": "protein",
+    "url": "https://fastatopdb.com",
+    "paper": "https://doi.org/10.21203/rs.3.rs-12238879/v1",
+    "paperVenue": "Research Square preprint",
+    "paperYear": 2026,
+    "license": "Proprietary",
+    "pricing": "No cost (research use)",
+    "description": "Web toolkit: sequence to structure via AlphaFold DB or Boltz-2, then PDB comparison, geometry, interfaces, receptor PDBQT and AutoDock Vina. No account required.",
+    "tags": [
+      "structure-prediction",
+      "alphafold-db",
+      "boltz-2",
+      "docking",
+      "structure-analysis"
+    ],
+    "added": "2026-12-25",
+    "lastChecked": "2026-12-25",
+    "released": "2026-12-12",
+    "firstReleased": "2026-12-12",
+    "source": "https://doi.org/10.5281/zenodo.25127719",
+    "dateSource": "Earliest independently verified public artifact: Zenodo dataset 10.5281/zenodo.25127719 registered 2026-12-12T15:04:33Z (DataCite Issued 2026-12-12), documenting FastaToPDB model-vs-experiment measurements at https://fastatopdb.com/research/plddt-accuracy. Research Square preprint posted 2026-12-25. Domain registration 2026-02-20 (RDAP) is not treated as a public release date.",
+    "notability": "Aleksandar Starčević. Closed-source web interface around AlphaFold DB, Boltz-2 and AutoDock Vina. Research Square preprint posted 2026-12-25 (not peer reviewed) asks whether a ddG estimate changes when it reads a predicted vs experimental structure; the author operates fastatopdb.com. Zenodo dataset of 316 AlphaFold DB models vs experiment (doi:10.5281/zenodo.25127719).",
+    "licenseNote": "Hosted proprietary site; source not public. Terms limit predictions to research and educational use. No paid plan. Folding and analysis usable without an account; saving work requires sign-in.",
+    "licenseSource": "https://fastatopdb.com/terms",
+    "licenseChecked": "2026-12-25",
+    "specs": {
+      "task": "Sequence-to-structure prediction plus model checks: PDB comparison, geometry, interfaces, receptor PDBQT and AutoDock Vina docking",
+      "modalities": "Protein sequences and structures; optional protein-ligand complexes via Boltz-2",
+      "msa": "Yes for Boltz-2 folds (ColabFold MSA server); AlphaFold DB lookup needs no MSA",
+      "weights": "No (hosted site; uses AlphaFold DB models and Boltz-2 on rented GPUs)",
+      "gpu": "Boltz-2 folds run on a GPU the site rents by the job; most analysis tools are CPU or browser",
+      "interface": "Web"
+    },
+    "specsChecked": "2026-12-25",
+    "specsSources": [
+      "https://fastatopdb.com",
+      "https://fastatopdb.com/about",
+      "https://fastatopdb.com/developer",
+      "https://fastatopdb.com/terms",
+      "https://fastatopdb.com/model-vs-experiment",
+      "https://fastatopdb.com/geometry-check",
+      "https://fastatopdb.com/interface",
+      "https://fastatopdb.com/pdbqt",
+      "https://fastatopdb.com/docking",
+      "https://doi.org/10.5281/zenodo.25127719",
+      "https://doi.org/10.21203/rs.3.rs-12238879/v1"
+    ]
   }
 ]
