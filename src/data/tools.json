@@ -1447,7 +1447,7 @@
       "platform"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "focus": "Hosted tools: variant design, de novo binders, molecules",
       "access": "Web app, API",
@@ -1646,7 +1646,7 @@
       "long-context"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-06-27",
     "dateSource": "https://arxiv.org/abs/2306.15794",
     "specs": {
@@ -1679,7 +1679,7 @@
       "dna-lm"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-06-26",
     "dateSource": "https://arxiv.org/abs/2306.15006",
     "specs": {
@@ -1815,7 +1815,7 @@
       "mamba"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-03-05",
     "dateSource": "https://arxiv.org/abs/2403.03234",
     "specs": {
@@ -1845,7 +1845,7 @@
       "cheminformatics"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "stars": 3625,
       "interface": "Package",
@@ -1872,7 +1872,7 @@
       "molecules"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2016-01-29",
     "dateSource": "https://github.com/deepchem/deepchem/releases/tag/0.0.1",
     "specs": {
@@ -1903,7 +1903,7 @@
       "diffusion"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-10-04",
     "dateSource": "https://arxiv.org/abs/2210.01776",
     "specs": {
@@ -2003,7 +2003,7 @@
       "graph"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2021-10-23",
     "dateSource": "https://github.com/DeepGraphLearning/torchdrug/releases/tag/v0.1.2",
     "specs": {
@@ -2066,7 +2066,7 @@
       "molecular-dynamics"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2013-10-02",
     "dateSource": "https://github.com/openmm/openmm/releases/tag/5.2",
     "specs": {
@@ -2097,7 +2097,7 @@
       "gpu"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "stars": 870,
       "interface": "Docker",
@@ -2127,7 +2127,7 @@
       "cloud"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "focus": "Cloud comp-chem incl. RBFE binding affinity",
       "access": "Web app, Python API"
@@ -2188,7 +2188,7 @@
       "literature"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsSources": [
       "https://www.futurehouse.org/research-announcements/launching-futurehouse-platform-ai-agents"
     ]
@@ -2208,7 +2208,7 @@
       "literature"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-09-10",
     "dateSource": "https://arxiv.org/abs/2409.13740",
     "specs": {
@@ -2269,7 +2269,7 @@
       "literature"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "actions": "Evidence gathering across scientific databases, journals, uploaded documents; reports"
     },
@@ -2291,7 +2291,7 @@
       "search"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25"
+    "lastChecked": "2026-12-26"
   },
   {
     "slug": "benchling",
@@ -2306,7 +2306,7 @@
       "platform"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "focus": "ELN / R&D data platform; agents automate data capture and analysis",
       "access": "Web app, REST API"
@@ -2336,7 +2336,7 @@
       "cloud"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-02-22",
     "dateSource": "https://github.com/latchbio/latch/releases/tag/v0.0.30",
     "specs": {
@@ -2366,7 +2366,7 @@
       "validation"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "services": "Protein expression + binding characterization",
       "ordering": "Web portal (upload sequences)",
@@ -2389,7 +2389,7 @@
       "automation"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "services": "Remote lab, 24/7 on-demand instrumentation"
     },
@@ -2410,7 +2410,7 @@
       "synthetic-biology"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25"
+    "lastChecked": "2026-12-26"
   },
   {
     "slug": "twist-bioscience",
@@ -2446,7 +2446,7 @@
       "automation"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "services": "Robotic cloud lab; small-molecule discovery"
     },
@@ -2468,7 +2468,7 @@
       "marketplace"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25"
+    "lastChecked": "2026-12-26"
   },
   {
     "slug": "cellpose",
@@ -2520,7 +2520,7 @@
       "nuclei"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2018-06-09",
     "dateSource": "https://arxiv.org/abs/1806.03535",
     "specs": {
@@ -2552,7 +2552,7 @@
       "python"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2019-11-28",
     "dateSource": "https://github.com/napari/napari/releases/tag/v0.2.6",
     "specs": {
@@ -2782,7 +2782,7 @@
       "single-cell"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-12-20",
     "dateSource": "https://github.com/chanzuckerberg/cellxgene-census/releases/tag/v0.0.1",
     "specs": {
@@ -2814,7 +2814,7 @@
       "atlas"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "size": "70.9M cells, 11.3k donors, 532 projects",
       "modality": "Multi-omic single-cell",
@@ -2869,7 +2869,7 @@
       "database"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "modality": "3D macromolecular structures + experimental data",
       "access": "Open download + Web APIs"
@@ -2893,7 +2893,7 @@
       "database"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "size": "~150M UniProtKB entries (575,748 reviewed Swiss-Prot)",
       "modality": "Protein sequences + functional annotation",
@@ -2952,7 +2952,7 @@
       "drug"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2021-02-18",
     "dateSource": "https://arxiv.org/abs/2102.09548",
     "specs": {
@@ -2983,7 +2983,7 @@
       "structure"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "licenseNote": "Open",
     "alsoIn": [
       "protein"
@@ -3003,7 +3003,7 @@
       "single-cell"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-02-02",
     "dateSource": "https://github.com/openproblems-bio/openproblems/releases/tag/v0.7.0",
     "specs": {
@@ -3068,7 +3068,7 @@
       "drug"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-06-08",
     "dateSource": "https://github.com/polaris-hub/polaris/releases/tag/0.0.1",
     "specs": {
@@ -3112,7 +3112,7 @@
       "hub"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "modality": "Models tagged 'biology' on the Hub",
       "access": "Public Hugging Face listing"
@@ -3207,7 +3207,7 @@
       "variant-effect"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-08",
     "source": "https://www.illumina.com/company/news-center/press-releases/2026/29236.html",
     "firstReleased": "2026-10-08",
@@ -3235,7 +3235,7 @@
       "dna-model"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-08",
     "source": "https://huggingface.co/blog/HuggingFaceBio/carbon-annotator-genbank-genome-annotation",
     "specs": {
@@ -3267,7 +3267,7 @@
       "binder-design"
     ],
     "added": "2026-10-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-09",
     "source": "https://arxiv.org/abs/2610.13917",
     "specs": {
@@ -3303,7 +3303,7 @@
       "long-read"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-10-05",
     "dateSource": "https://github.com/nanoporetech/dorado/releases/tag/v0.0.1",
     "specs": {
@@ -3332,7 +3332,7 @@
       "training"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2020-02-20",
     "dateSource": "https://github.com/nanoporetech/bonito/releases/tag/v0.0.5",
     "specs": {
@@ -3362,7 +3362,7 @@
       "variant-calling"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2017-09-01",
     "dateSource": "https://github.com/nanoporetech/medaka/releases/tag/v0.0.1",
     "specs": {
@@ -3392,7 +3392,7 @@
       "epigenomics"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2021-12-01",
     "dateSource": "https://github.com/nanoporetech/remora/releases/tag/v0.1.0",
     "specs": {
@@ -4078,7 +4078,7 @@
       "mass-spec"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-09-01",
     "dateSource": "https://github.com/instadeepai/InstaNovo/releases/tag/0.1.0",
     "specs": {
@@ -4183,7 +4183,7 @@
       "spectra"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2020-05-26",
     "dateSource": "https://github.com/matchms/matchms/releases/tag/0.3.2",
     "specs": {
@@ -4634,7 +4634,7 @@
       "oas"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2021-12-14",
     "dateSource": "https://arxiv.org/abs/2112.07782",
     "specs": {
@@ -4774,7 +4774,7 @@
       "embeddings"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-04-01",
     "dateSource": "https://arxiv.org/abs/2204.00300",
     "specs": {
@@ -4984,7 +4984,7 @@
       "inverse-folding"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-05-24",
     "dateSource": "https://arxiv.org/abs/2305.14749",
     "specs": {
@@ -5326,7 +5326,7 @@
       "open-weights"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-11-27",
     "dateSource": "https://arxiv.org/abs/2311.16079",
     "specs": {
@@ -5395,7 +5395,7 @@
       "assistant"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-06-01",
     "dateSource": "https://arxiv.org/abs/2306.00890",
     "specs": {
@@ -5463,7 +5463,7 @@
       "open-weights"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-02-15",
     "dateSource": "https://arxiv.org/abs/2402.10373",
     "specs": {
@@ -5594,7 +5594,7 @@
       "hardware"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specs": {
       "stars": 525,
       "services": "Liquid-handling robots",
@@ -5624,7 +5624,7 @@
       "agent"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-05-27",
     "dateSource": "https://arxiv.org/abs/2405.17631",
     "specs": {
@@ -5657,7 +5657,7 @@
       "discovery"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-05-19",
     "dateSource": "https://arxiv.org/abs/2505.13400",
     "specs": {
@@ -5690,7 +5690,7 @@
       "rl"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-08-30",
     "dateSource": "https://github.com/Future-House/aviary/releases/tag/v0.1.0",
     "specs": {
@@ -5792,7 +5792,7 @@
       "backbone"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-03-02",
     "dateSource": "https://arxiv.org/abs/2503.00710",
     "specs": {
@@ -5828,7 +5828,7 @@
       "all-atom"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-07-13",
     "dateSource": "https://arxiv.org/abs/2507.09466",
     "specs": {
@@ -5863,7 +5863,7 @@
       "fitness"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-06-27",
     "dateSource": "https://arxiv.org/abs/2206.13517",
     "specs": {
@@ -5933,7 +5933,7 @@
       "transformer"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-10-16",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-05-28",
     "dateSource": "https://github.com/ArcInstitute/state/releases/tag/stable-main-pre-updates",
     "specs": {
@@ -5967,7 +5967,7 @@
       "generative"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-10-16",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-04-28",
     "dateSource": "https://github.com/czi-ai/transcriptformer/releases/tag/v0.1.0",
     "specs": {
@@ -6036,7 +6036,7 @@
       "open"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-11-18",
     "dateSource": "https://github.com/HannesStark/boltzgen/releases/tag/v0.1.4",
     "specs": {
@@ -6138,7 +6138,7 @@
       "data-analysis"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-11-05",
     "dateSource": "https://edisonscientific.com/news/announcing-kosmos",
     "notability": "Edison Scientific/FutureHouse flagship; broad press (Endpoints, HPCwire)",
@@ -6243,7 +6243,7 @@
       "clinical"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-01-08",
     "dateSource": "https://arxiv.org/abs/2601.05148",
     "notability": "Aignostics/Charité clinical pathology FM; arXiv technical report",
@@ -6274,7 +6274,7 @@
       "3d-structure"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-01-09",
     "dateSource": "https://github.com/NVIDIA-Digital-Bio/RNAPro/blob/main/model_cards/overview.md",
     "specs": {
@@ -6343,7 +6343,7 @@
       "multi-agent"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-01-28",
     "dateSource": "https://ai.bio.xyz/blog/introducing-bios",
     "notability": "BIO (bio.xyz) AI scientist; open BioAgents framework",
@@ -6373,7 +6373,7 @@
       "biomedical-research"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-02-03",
     "dateSource": "https://phylo.bio/announcement",
     "notability": "Phylo (Biomni team), $13.5M seed from a16z/Menlo",
@@ -6400,7 +6400,7 @@
       "proprietary"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-02-10",
     "dateSource": "https://www.isomorphiclabs.com/articles/the-isomorphic-labs-drug-design-engine-unlocks-a-new-frontier",
     "notability": "Isomorphic Labs (DeepMind spinout); wide press",
@@ -6430,7 +6430,7 @@
       "cloud-lab"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-03-02",
     "dateSource": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-launches-ginkgo-cloud-lab-powered-by-autonomous-lab-infrastructure-302700458.html",
     "notability": "Ginkgo Bioworks; used in OpenAI GPT-5 protein synthesis study",
@@ -6457,7 +6457,7 @@
       "mouse-brain"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-03-17",
     "dateSource": "https://www.perturb.ai/8-million-crispr-atlas",
     "specs": {
@@ -6486,7 +6486,7 @@
       "open-weights"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-03-17",
     "dateSource": "https://genbio.ai/genbio-pathfm/",
     "specs": {
@@ -6556,7 +6556,7 @@
       "trusted-access"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-04-16",
     "dateSource": "https://openai.com/index/introducing-gpt-rosalind/",
     "notability": "OpenAI life-sciences model; Amgen, Moderna partners. GPT-6 Rosalind (gpt-6-rosalind) launched Oct 30, 2026 with a system card addendum reporting gains over Rosalind-5.5 (MedChemBench 49.6% vs 28.9%, GeneBench Pro 37.7% vs 16.7%); widely discussed on X",
@@ -6588,7 +6588,7 @@
       "bioinformatics"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-04-30",
     "dateSource": "https://seqera.io/blog/co-scientist-launch/",
     "notability": "Seqera (Nextflow); launched at Nextflow Summit",
@@ -6616,7 +6616,7 @@
       "binder-design"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-05-27",
     "dateSource": "https://biohub.org/news/world-model-of-protein-biology/",
     "specs": {
@@ -6651,7 +6651,7 @@
       "skills"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-06-30",
     "dateSource": "https://www.anthropic.com/news/claude-science-ai-workbench",
     "notability": "Anthropic product launch",
@@ -6758,7 +6758,7 @@
       "protein-ligand"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-08-21",
     "dateSource": "https://openbind.uk/news/openbind-releases-its-first-predictive-ai-model/",
     "notability": "UK government-funded OpenBind consortium",
@@ -7347,7 +7347,7 @@
       "efficiency-prediction"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-04-28",
     "dateSource": "https://doi.org/10.1016/j.cell.2023.03.034",
     "notability": "Cell 2023",
@@ -7421,7 +7421,7 @@
       "video"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-04-04",
     "dateSource": "https://arxiv.org/abs/2504.03600",
     "notability": "Bo Wang lab; successor to MedSAM",
@@ -7458,7 +7458,7 @@
       "medical"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-12-25",
     "dateSource": "https://arxiv.org/abs/2412.18925",
     "notability": "CUHK-Shenzhen FreedomIntelligence; 1.3k+ stars",
@@ -7669,7 +7669,7 @@
       "ml-potentials"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-05-13",
     "dateSource": "https://arxiv.org/abs/2505.08762",
     "notability": "Meta FAIR; 2.3k-star fairchem repo",
@@ -7703,7 +7703,7 @@
       "biosurveillance"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-01-03",
     "dateSource": "https://arxiv.org/abs/2501.02045",
     "notability": "USC + Prime Intellect + Nucleic Acid Observatory; open 7B weights",
@@ -7735,7 +7735,7 @@
       "medical"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-09-02",
     "dateSource": "https://arxiv.org/abs/2509.02208",
     "notability": "Baichuan AI; HealthBench results widely discussed",
@@ -7769,7 +7769,7 @@
       "medical-imaging"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-06-08",
     "dateSource": "https://arxiv.org/abs/2506.07044",
     "notability": "Alibaba DAMO Academy; 12k+ monthly HF downloads (7B)",
@@ -8123,7 +8123,7 @@
       "tumor-microenvironment"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-12-09",
     "dateSource": "https://www.microsoft.com/en-us/research/blog/gigatime-scaling-tumor-microenvironment-modeling-using-virtual-population-generated-by-multimodal-ai/",
     "notability": "Microsoft Research + Providence; Cell; 400+ GitHub stars",
@@ -8218,7 +8218,7 @@
       "https://huggingface.co/collections/EPFLiGHT/meditronfo"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsChecked": "2026-10-16",
     "paperVenue": "arXiv preprint",
     "paperYear": 2026
@@ -8257,7 +8257,7 @@
       "imaging"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsChecked": "2026-10-16",
     "paperVenue": "arXiv preprint",
     "paperYear": 2026
@@ -8291,7 +8291,7 @@
       "drug-discovery"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsChecked": "2026-10-16"
   },
   {
@@ -8320,7 +8320,7 @@
       "https://help.connected.illumina.com/getting-started"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsChecked": "2026-10-16"
   },
   {
@@ -8352,7 +8352,7 @@
       "single-cell"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "specsChecked": "2026-10-16",
     "licenseNote": "No license stated for the challenge data on the announcement or the VCC CLI wiki; access by registration",
     "licenseSource": "https://arcinstitute.org/news/virtual-cell-challenge-2026",
@@ -8411,7 +8411,7 @@
       "protein"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2020-05-11",
     "dateSource": "https://github.com/agemagician/ProtTrans",
     "notability": "1324 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL, apeterswu/Awesome-Bio-Foundation-Models; IEEE Transactions on Pattern Analysis and Machine Intelligence 2022",
@@ -8562,7 +8562,7 @@
       "histology"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-03-04",
     "dateSource": "https://github.com/mahmoodlab/HEST",
     "notability": "445 GitHub stars; listed in wrab12/awesome-spatial-transcriptomics; arXiv preprint 2024",
@@ -8745,7 +8745,7 @@
       "generative-models"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-02-12",
     "dateSource": "https://github.com/MinkaiXu/GeoDiff",
     "notability": "420 GitHub stars; listed in AspirinCode/awesome-AI4MolConformation-MD; arXiv preprint 2022",
@@ -8781,7 +8781,7 @@
       "dimensionality-reduction"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2018-08-13",
     "dateSource": "https://github.com/beringresearch/ivis",
     "notability": "345 GitHub stars; listed in seandavi/awesome-single-cell; Journal of Open Source Software 2019",
@@ -8817,7 +8817,7 @@
       "deeplearning"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2020-11-21",
     "dateSource": "https://github.com/PaddlePaddle/PaddleHelix",
     "notability": "1122 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL, apeterswu/Awesome-Bio-Foundation-Models",
@@ -8927,7 +8927,7 @@
       "single-cell"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2017-05-16",
     "dateSource": "https://github.com/CahanLab/singleCellNet",
     "notability": "142 GitHub stars; listed in seandavi/awesome-single-cell; Cell Systems 2019",
@@ -8999,7 +8999,7 @@
       "doublets"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2019-05-05",
     "dateSource": "https://github.com/plger/scDblFinder",
     "notability": "274 GitHub stars; listed in wrab12/awesome-spatial-transcriptomics; F1000Research None",
@@ -9073,7 +9073,7 @@
       "covariance-estimation"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2018-03-27",
     "dateSource": "https://github.com/deeptime-ml/deeptime",
     "notability": "893 GitHub stars; listed in AspirinCode/awesome-AI4MolConformation-MD; Machine Learning: Science and Technology 2022",
@@ -9368,7 +9368,7 @@
       "protein-structure"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2019-06-19",
     "dateSource": "https://arxiv.org/abs/1906.08230",
     "notability": "745 GitHub stars; listed in apeterswu/Awesome-Bio-Foundation-Models; arXiv preprint 2019",
@@ -9441,7 +9441,7 @@
       "protein-design"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-04-07",
     "dateSource": "https://github.com/DISCO-design/DISCO",
     "notability": "221 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL",
@@ -9473,7 +9473,7 @@
       "drug-discovery"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2022-05-15",
     "dateSource": "https://arxiv.org/abs/2205.07249",
     "notability": "413 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL; arXiv preprint 2022",
@@ -9545,7 +9545,7 @@
       "protein"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-12-03",
     "dateSource": "https://github.com/OTeam-AI4S/ODesign",
     "notability": "349 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL",
@@ -9691,7 +9691,7 @@
       "protein"
     ],
     "added": "2026-10-16",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2023-02-05",
     "dateSource": "https://arxiv.org/abs/2302.02277",
     "notability": "426 GitHub stars; listed in Peldom/papers_for_protein_design_using_DL; arXiv preprint 2023",
@@ -9764,7 +9764,7 @@
       "generative"
     ],
     "added": "2026-10-17",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-05-19",
     "dateSource": "https://www.linkedin.com/posts/loubna-ben-allal-238690152_introducing-carbon-a-family-of-open-generative-activity-7462538117250736128-Kiw5",
     "notability": "Hugging Face; Carbon-3B competitive with Evo2-7B; 222 GitHub stars; >200k downloads of GGUF builds",
@@ -9840,7 +9840,7 @@
       "pipelines"
     ],
     "added": "2026-10-18",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-13",
     "source": "https://nextflow.com/blog/introducing-nextflow-frontier/",
     "firstReleased": "2026-10-13",
@@ -9955,7 +9955,7 @@
       "structure-prediction"
     ],
     "added": "2026-10-20",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-10-20",
     "dateSource": "https://x.com/FrankNoeBerlin/status/2112472173336240499",
     "notability": "Microsoft Research AI for Science (Frank Noé); successor to BioEmu (Science 2025); public preview announced Oct 20, 2026",
@@ -10114,7 +10114,7 @@
       "chat"
     ],
     "added": "2026-10-22",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-22",
     "source": "https://www.wired.com/story/hugging-face-new-ai-biology-model-chat-with-dna/",
     "firstReleased": "2026-10-22",
@@ -10199,7 +10199,7 @@
       "moe"
     ],
     "added": "2026-10-24",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-09-04",
     "dateSource": "https://vercel.com/changelog/ling-3-0-flash-sante-is-now-available-on-ai-gateway-for-free",
     "notability": "Ant Group (inclusionAI / Ant Ling); hosted API since Sept 2026 (Vercel AI Gateway, OpenRouter); weights open-sourced 2026-10-22 (https://x.com/AntLingAGI/status/2113293431435149349), announcement ~360k views on X",
@@ -10239,7 +10239,7 @@
       "recursive-transformer"
     ],
     "added": "2026-10-26",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-19",
     "source": "https://arxiv.org/abs/2610.26747",
     "firstReleased": "2026-10-19",
@@ -10280,7 +10280,7 @@
       "antibody"
     ],
     "added": "2026-10-28",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-27",
     "firstReleased": "2026-10-27",
     "source": "https://x.com/MolenceBio/status/2115168486661951698",
@@ -10323,7 +10323,7 @@
       "mcp"
     ],
     "added": "2026-10-29",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2024-07-29",
     "firstReleased": "2024-07-29",
     "source": "https://www.helical.bio/blog/helical-partners-with-openai-and-nebius",
@@ -10368,7 +10368,7 @@
       "virtual-cell"
     ],
     "added": "2026-10-30",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-27",
     "firstReleased": "2026-03-18",
     "source": "https://datapoints.ginkgo.bio/updates/vcpi-releases-drug-seq-profiles-for-the-reframe-library",
@@ -10408,7 +10408,7 @@
       "chromatin-accessibility"
     ],
     "added": "2026-11-01",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-10-30",
     "firstReleased": "2026-04-30",
     "source": "https://huggingface.co/programmable-genomics/BATv1",
@@ -10455,7 +10455,7 @@
       "drug-discovery"
     ],
     "added": "2026-11-01",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2025-10-22",
     "dateSource": "https://github.com/K-Dense-AI/scientific-agent-skills/releases/tag/v1.50.0",
     "notability": "About 55,600 GitHub stars as of Nov 1, 2026, among the most-starred AI-for-science repos; described in arXiv 2609.00065; featured in GitHub roundups on X",
@@ -10493,7 +10493,7 @@
       "reinforcement-learning"
     ],
     "added": "2026-11-02",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-11-02",
     "dateSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/README.md",
     "notability": "Tencent Hunyuan; trained by its Hyra 2.0 research agent, launched Nov 2, 2026 (official @TencentHunyuan post ~460 likes, wide English and Chinese X coverage and PANews report); Hyra-results repo 177 stars on launch day; Tencent reports generation 57x faster than ProteinMPNN",
@@ -10534,7 +10534,7 @@
       "variant-effect"
     ],
     "added": "2026-11-02",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-11-02",
     "dateSource": "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hyplm-flash-weights",
     "notability": "Tencent Hunyuan; trained by its Hyra 2.0 research agent, launched Nov 2, 2026 (official @TencentHunyuan post ~460 likes, wide English and Chinese X coverage and PANews report); Hyra-results repo 177 stars on launch day",
@@ -10666,7 +10666,7 @@
       "drug"
     ],
     "added": "2026-11-05",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-04",
     "firstReleased": "2026-11-04",
     "source": "https://www.celltype.com/biosimbench",
@@ -10917,7 +10917,7 @@
       "deepmind"
     ],
     "added": "2026-11-08",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-03",
     "firstReleased": "2026-05-13",
     "source": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
@@ -11002,7 +11002,7 @@
       "insilico"
     ],
     "added": "2026-11-10",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-06",
     "firstReleased": "2026-10-30",
     "source": "https://www.prnewswire.com/news-releases/insilico-open-sources-247-personal-longevity-superintelligence-to-turn-quantified-self-data-into-predictive-health-states-and-aging-research-302931941.html",
@@ -11040,7 +11040,7 @@
       "proprietary"
     ],
     "added": "2026-11-11",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-10",
     "firstReleased": "2026-11-10",
     "source": "https://www.geodesiclab.com/news/introducing-novaatom-lite",
@@ -11122,7 +11122,7 @@
       "protein-protein"
     ],
     "added": "2026-11-13",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-09",
     "firstReleased": "2026-11-09",
     "source": "https://arxiv.org/abs/2611.11958",
@@ -11162,7 +11162,7 @@
       "functional-genomics"
     ],
     "added": "2026-11-14",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-12",
     "firstReleased": "2026-11-12",
     "source": "https://valenlabs.com/blog/frontierbioml",
@@ -11208,7 +11208,7 @@
       "agents"
     ],
     "added": "2026-11-15",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-10",
     "firstReleased": "2026-11-10",
     "source": "https://arxiv.org/abs/2611.14511",
@@ -11255,7 +11255,7 @@
       "dna"
     ],
     "added": "2026-11-18",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-17",
     "firstReleased": "2026-11-17",
     "source": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
@@ -11300,7 +11300,7 @@
       "protein-design"
     ],
     "added": "2026-11-19",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-11",
     "source": "https://pypi.org/project/tmol/",
     "dateSource": "https://pypi.org/pypi/tmol/json",
@@ -11342,7 +11342,7 @@
       "crispr"
     ],
     "added": "2026-11-20",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-19",
     "source": "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html",
     "dateSource": "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html",
@@ -11426,7 +11426,7 @@
       "chembl"
     ],
     "added": "2026-11-21",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-20",
     "firstReleased": "2026-11-20",
     "source": "https://www.genesis.ml/news/introducing-ruby-state-of-the-art-potency-prediction-across-discovery-regimes",
@@ -11471,7 +11471,7 @@
       "brain-disease"
     ],
     "added": "2026-11-21",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2026-01-02",
     "dateSource": "https://export.arxiv.org/api/query?id_list=2601.00573",
     "notability": "IEEE Transactions on Biomedical Engineering 2026 (DOI 10.1109/TBME.2026.3686229; OpenAlex publication date 2026-04-30, matching Crossref DOI created; Crossref issued/published-print is year-only 2026, volume PP). Preprint arXiv:2601.00573. Added at the site owner's request.",
@@ -11516,7 +11516,7 @@
       "cancer-prognosis"
     ],
     "added": "2026-11-21",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "firstReleased": "2024-06-15",
     "dateSource": "https://api.github.com/repos/YonghaoZhao722/TSF",
     "notability": "Artificial Intelligence in Medicine 178:103426 (2026); preprint arXiv:2501.12421. Added at the site owner's request.",
@@ -11659,7 +11659,7 @@
       "ehr"
     ],
     "added": "2026-11-22",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-18",
     "firstReleased": "2026-11-18",
     "source": "https://arxiv.org/abs/2611.23779",
@@ -11757,7 +11757,7 @@
       "multimodal"
     ],
     "added": "2026-11-25",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-24",
     "firstReleased": "2026-11-24",
     "source": "https://www.goodfire.com/research/building-stronger-biological-reasoning-models",
@@ -11851,7 +11851,7 @@
       "agents"
     ],
     "added": "2026-11-25",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-22",
     "firstReleased": "2026-11-22",
     "source": "https://x.com/AntLingAGI/status/2124523916819648945",
@@ -11891,7 +11891,7 @@
       "agents"
     ],
     "added": "2026-11-25",
-    "lastChecked": "2026-12-25",
+    "lastChecked": "2026-12-26",
     "released": "2026-11-22",
     "firstReleased": "2026-11-22",
     "source": "https://x.com/AntLingAGI/status/2124555085640610194",
@@ -14451,6 +14451,50 @@
       "https://fastatopdb.com/docking",
       "https://doi.org/10.5281/zenodo.25127719",
       "https://doi.org/10.21203/rs.3.rs-12238879/v1"
+    ]
+  },
+  {
+    "slug": "vprot",
+    "name": "vProt",
+    "category": "protein",
+    "url": "https://vprot.vbio.dev/",
+    "github": "https://github.com/vbio-project/vprot",
+    "license": "Apache-2.0",
+    "pricing": "Open source",
+    "description": "Native C++/CUDA, AMD ROCm/HIP, and Apple Silicon Metal GPU inference and serving engine for protein foundation models (part of the vBio Project). Replaces Python/PyTorch/JAX/DGL/PyRosetta stacks with resident-weight engines, whole-step CUDA/HIP Graphs, and strict IEEE FP32 parity (--exact) across RFantibody, ProteinMPNN/BoltzIF, BoltzGen, BindCraft2, Germinal, Boltz-2, and AlphaFold2.",
+    "tags": [
+      "protein-design",
+      "inference-engine",
+      "cuda",
+      "structure-prediction",
+      "inverse-folding"
+    ],
+    "added": "2026-12-26",
+    "lastChecked": "2026-12-26",
+    "released": "2026-12-23",
+    "firstReleased": "2026-12-18",
+    "source": "https://github.com/vbio-project/vprot/releases/tag/v0.3.0",
+    "dateSource": "GitHub repo vbio-project/vprot created and first native binaries published December 18, 2026; v0.3.0 released December 23, 2026 (GitHub API)",
+    "notability": "52 GitHub stars and 13 forks within 8 days of launch; discussed on X as an open-source native C++/CUDA/ROCm/Apple Metal GPU inference and serving engine for protein foundation models (RFantibody, ProteinMPNN/BoltzIF, BoltzGen, BindCraft2, Germinal, Boltz-2, AlphaFold2)",
+    "licenseNote": "Code is licensed under Apache-2.0 (vbio-project/vprot LICENSE). vProt does not bundle, mirror, or re-license model weights; upstream checkpoints are fetched from their original hosts under their respective licenses.",
+    "licenseSource": "https://github.com/vbio-project/vprot/blob/main/LICENSE",
+    "licenseChecked": "2026-12-26",
+    "specs": {
+      "task": "High-throughput GPU inference, protein design execution, and resident multi-model serving for protein structure, inverse-folding, and binder-design foundation models",
+      "input": "PDB structures, target/framework coordinates, hotspot/loop specs, or REST/Python API requests",
+      "output": "Designed protein sequences, folded/relaxed 3D structures, and confidence/scoring metrics",
+      "modalities": "Protein sequences and 3D structures (monomers, complexes, antibodies/nanobodies, binders)",
+      "architecture": "Native C++/CUDA, AMD ROCm/HIP, and Apple Silicon Metal engines with resident weights, whole-step CUDA/HIP Graphs, and virtualized GPU arenas; supports --fast (Tensor/Matrix Core/MPS) and --exact (strict IEEE FP32 parity)",
+      "weights": "Not bundled; fetched on demand from upstream model hosts under upstream licenses",
+      "gpu": "NVIDIA CUDA (Ampere sm_80 through Blackwell sm_120 / DGX Spark sm_121), AMD ROCm/HIP (gfx908, gfx90a, gfx942, gfx1100), and Apple Silicon Metal (M1-M4)",
+      "interface": "CLI (vprot run, vprot serve), Python client (VProtClient), and HTTP REST + SSE server",
+      "stars": 52,
+      "starsChecked": "2026-12-26"
+    },
+    "specsChecked": "2026-12-26",
+    "specsSources": [
+      "https://github.com/vbio-project/vprot",
+      "https://vprot.vbio.dev/"
     ]
   }
 ]
