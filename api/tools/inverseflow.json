@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "inverseflow",
+  "slug": "inverseflow",
+  "name": "InverseFlow",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Continuous assignment flow-matching model for protein inverse folding from the Ellison Institute of Technology (EIT Oxford). Updates amino-acid distributions across all residues in parallel from PDB/mmCIF backbones with optional ligand, ion, and nucleic-acid context, outperforming LigandMPNN on FoldBench interfaces in a third of the GPU time.",
+  "tags": [
+   "inverse-folding",
+   "design",
+   "flow-matching",
+   "ligand-aware",
+   "protein-complex"
+  ],
+  "license": "MIT (Code and v1.0 checkpoints in eitoxford/inverseflow are under the MIT License)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "Code and v1.0 checkpoints in eitoxford/inverseflow are under the MIT License",
+  "licenseNote": "Code and v1.0 checkpoints in eitoxford/inverseflow are under the MIT License",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/inverseflow/",
+   "markdown": "https://toolome.bio/tools/inverseflow.md",
+   "json": "https://toolome.bio/api/tools/inverseflow.json",
+   "website": "https://github.com/eitoxford/inverseflow",
+   "code": "https://github.com/eitoxford/inverseflow",
+   "licenseSource": "https://github.com/eitoxford/inverseflow/blob/main/LICENSE",
+   "paper": "https://arxiv.org/abs/2612.22708",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.22708",
+   "doi": null,
+   "venue": null,
+   "year": null
+  },
+  "dates": {
+   "added": "2026-12-21",
+   "lastChecked": "2026-12-21",
+   "released": "2026-12-16",
+   "firstReleased": "2026-12-14",
+   "lastModified": "2026-12-21"
+  },
+  "archived": false,
+  "githubStars": 2,
+  "specs": {
+   "modality": "Input PDB or mmCIF protein backbones (single-chain or multi-chain complexes, with optional nearby ligands, ions, and nucleic acids); output designed amino-acid sequences (FASTA) or sequence scores (CSV)",
+   "tasks": "Protein inverse folding (sequence design for protein backbones and ligand/nucleic-acid complexes), candidate sequence scoring",
+   "weights": "Yes (4 checkpoints in GitHub v1.0 release: 0.02 A and 0.10 A coordinate noise, with and without molecular context)",
+   "stars": 2,
+   "starsChecked": "2026-12-21"
+  }
+ }
+}

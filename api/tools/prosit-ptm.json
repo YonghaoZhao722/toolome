@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "prosit-ptm",
+  "slug": "prosit-ptm",
+  "name": "Prosit-PTM",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Deep learning model for post-translational modification (PTM) peptide fragment-ion intensity and retention-time prediction from the Wilhelm and Kuster labs (TUM). Trained on over 977,000 synthetic ProteomeTools peptides across 22 PTM-residue combinations with chemically informed encoding and data augmentation to generalize to unseen PTMs.",
+  "tags": [
+   "mass-spec",
+   "proteomics",
+   "ptm",
+   "spectrum-prediction",
+   "retention-time"
+  ],
+  "license": "Training code (wilhelm-lab/dlomix and Learning-the-Unseen-Prosit-PTM) MIT; pretrained model weights on Zenodo (Prosit-22PTM, record 17641433) CC-BY-4.0",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": "pretrained model weights on Zenodo (Prosit-22PTM, record 17641433) CC-BY-4.0",
+  "licenseNote": "Training code (wilhelm-lab/dlomix and Learning-the-Unseen-Prosit-PTM) MIT; pretrained model weights on Zenodo (Prosit-22PTM, record 17641433) CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/prosit-ptm/",
+   "markdown": "https://toolome.bio/tools/prosit-ptm.md",
+   "json": "https://toolome.bio/api/tools/prosit-ptm.json",
+   "website": "https://github.com/wilhelm-lab/dlomix",
+   "code": "https://github.com/wilhelm-lab/dlomix",
+   "licenseSource": "https://zenodo.org/records/17641433",
+   "paper": "https://doi.org/10.1038/s41592-026-03392-4",
+   "paperDoi": "https://doi.org/10.1038/s41592-026-03392-4"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-026-03392-4",
+   "doi": "10.1038/s41592-026-03392-4",
+   "venue": null,
+   "year": null
+  },
+  "dates": {
+   "added": "2026-12-21",
+   "lastChecked": "2026-12-21",
+   "released": "2026-12-11",
+   "firstReleased": "2025-11-10",
+   "lastModified": "2026-12-21"
+  },
+  "archived": false,
+  "githubStars": 46,
+  "specs": {
+   "modality": "Input modified peptide sequences with chemically informed PTM encodings; output predicted MS/MS fragment-ion intensities and indexed retention times (iRT)",
+   "tasks": "PTM peptide fragment-ion intensity prediction, retention-time prediction, PTM site localization, and spectral library generation (via Koina and Oktoberfest)",
+   "weights": "Yes (Prosit-22PTM on Zenodo 17641433, Prosit-40PTM on Zenodo 17641485; hosted inference via Koina)",
+   "stars": 46,
+   "starsChecked": "2026-12-21"
+  }
+ }
+}

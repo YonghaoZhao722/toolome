@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "dynahelix",
+  "slug": "dynahelix",
+  "name": "DynaHelix",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Tencent AI for Life Sciences Lab framework that steers structure prediction toward alternative binding modes, turning interaction hot spots in pairwise features into geometric constraints for diffusion.",
+  "tags": [
+   "structure-prediction",
+   "binding-modes",
+   "complexes",
+   "antibody-antigen",
+   "protein-dna"
+  ],
+  "license": "Apache-2.0 (GitHub repo Tencent/DynaHelix LICENSE is Apache-2.0 (except listed third-party components); Zenodo benchmark/checkpoint data record is Apache-2.0; Zenodo code archive is CC-BY-4.0)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": null,
+  "licenseNote": "GitHub repo Tencent/DynaHelix LICENSE is Apache-2.0 (except listed third-party components); Zenodo benchmark/checkpoint data record is Apache-2.0; Zenodo code archive is CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/dynahelix/",
+   "markdown": "https://toolome.bio/tools/dynahelix.md",
+   "json": "https://toolome.bio/api/tools/dynahelix.json",
+   "website": "https://github.com/Tencent/DynaHelix",
+   "code": "https://github.com/Tencent/DynaHelix",
+   "licenseSource": "https://github.com/Tencent/DynaHelix/blob/main/LICENSE",
+   "paper": "https://doi.org/10.1038/s42256-026-01352-3",
+   "paperDoi": "https://doi.org/10.1038/s42256-026-01352-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s42256-026-01352-3",
+   "doi": "10.1038/s42256-026-01352-3",
+   "venue": "Nature Machine Intelligence",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "released": "2026-12-22",
+   "firstReleased": "2026-04-28",
+   "lastModified": "2026-12-23"
+  },
+  "archived": false,
+  "githubStars": 3,
+  "specs": {
+   "task": "Diverse binding-mode sampling for biomolecular complex structure prediction (antibody-antigen, protein-protein, protein-DNA)",
+   "input": "Protenix input JSON with sequences and precomputed or MMseqs2-searched MSAs; binding type (abag, protein-protein, protein-dna)",
+   "architecture": "Reads intermediate pairwise (Pairformer) features of a Protenix-based predictor to find candidate interaction hot spots, converts them into geometric constraints that guide diffusion sampling",
+   "weights": "Yes (DynaHelix checkpoints dyna_55199 and base_constraint plus benchmark data on Zenodo)",
+   "interface": "Python CLI (run_inference.py) with staged pipeline; CUDA 12.6 or CPU install",
+   "stars": 3,
+   "starsChecked": "2026-12-23"
+  }
+ }
+}

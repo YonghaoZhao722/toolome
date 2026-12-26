@@ -1,0 +1,74 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ocdde",
+  "slug": "ocdde",
+  "name": "OCDDE",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "BAAI OpenComplex drug design harness on the OpenComplex2 v2.5 ensemble model: cryptic pockets, docking and binding modes, within-series affinity ranking and target screening from sequence and SMILES.",
+  "tags": [
+   "co-folding",
+   "binding-affinity",
+   "cryptic-pockets",
+   "conformational-ensembles",
+   "docking"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (ocx-lab/ocdde LICENSE); OpenComplex2 v2.5 weights tagged Apache-2.0 on Hugging Face (ocxlabs/OpenComplex2) behind an auto-approved access form)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "OpenComplex2 v2.5 weights tagged Apache-2.0 on Hugging Face (ocxlabs/OpenComplex2) behind an auto-approved access form",
+  "licenseNote": "Code Apache-2.0 (ocx-lab/ocdde LICENSE); OpenComplex2 v2.5 weights tagged Apache-2.0 on Hugging Face (ocxlabs/OpenComplex2) behind an auto-approved access form",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ocdde/",
+   "markdown": "https://toolome.bio/tools/ocdde.md",
+   "json": "https://toolome.bio/api/tools/ocdde.json",
+   "website": "https://github.com/ocx-lab/ocdde",
+   "code": "https://github.com/ocx-lab/ocdde",
+   "licenseSource": "https://api.github.com/repos/ocx-lab/ocdde; https://huggingface.co/api/models/ocxlabs/OpenComplex2",
+   "paper": "https://github.com/ocx-lab/ocdde/blob/main/docs/ocdde-technical-report.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://github.com/ocx-lab/ocdde/blob/main/docs/ocdde-technical-report.pdf",
+   "doi": null,
+   "venue": "Technical report",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-16",
+   "lastChecked": "2026-12-18",
+   "released": "2026-12-15",
+   "firstReleased": null,
+   "lastModified": "2026-12-18"
+  },
+  "archived": false,
+  "githubStars": 23,
+  "specs": {
+   "task": "Preclinical drug-discovery tasks from sampled structure ensembles: cryptic pocket detection, docking and binding modes, pose validation, within-series affinity ranking, target and hit screening, variant stability",
+   "architecture": "Task harness over the OpenComplex2 (OC2) v2.5 diffusion model (no trunk module) for all-atom structure and conformational ensemble sampling",
+   "input": "Protein sequence plus ligand SMILES (or variant list); optional A3M alignment",
+   "output": "Rankings, scores, pocket and binding-mode summaries, representative PDB/SDF structures (JSON)",
+   "results": "Pooled pocket average precision 0.615 across 100 receptors, 1.53x P2Rank on AlphaFold 3 structures (authors' retrospective report)",
+   "scope": "v0.1 targets soluble monomeric proteins up to 550 residues",
+   "weights": "Yes (OpenComplex2 v2.5 checkpoint on Hugging Face ocxlabs/OpenComplex2, gated with automatic approval)",
+   "interface": "Python package and CLI (ocdde predict); CPU or CUDA; NPU via ocdde_npu",
+   "stars": 23,
+   "starsChecked": "2026-12-16"
+  }
+ }
+}

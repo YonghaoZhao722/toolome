@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "vprot",
+  "slug": "vprot",
+  "name": "vProt",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Native C++/CUDA, AMD ROCm/HIP, and Apple Silicon Metal GPU inference and serving engine for protein foundation models (part of the vBio Project). Replaces Python/PyTorch/JAX/DGL/PyRosetta stacks with resident-weight engines, whole-step CUDA/HIP Graphs, and strict IEEE FP32 parity (--exact) across RFantibody, ProteinMPNN/BoltzIF, BoltzGen, BindCraft2, Germinal, Boltz-2, and AlphaFold2.",
+  "tags": [
+   "protein-design",
+   "inference-engine",
+   "cuda",
+   "structure-prediction",
+   "inverse-folding"
+  ],
+  "license": "Apache-2.0 (Code is licensed under Apache-2.0 (vbio-project/vprot LICENSE). vProt does not bundle, mirror, or re-license model weights; upstream checkpoints are fetched from their original hosts under their respective licenses.)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Code is licensed under Apache-2.0 (vbio-project/vprot LICENSE). vProt does not bundle, mirror, or re-license model weights; upstream checkpoints are fetched from their original hosts under their respective licenses.",
+  "licenseNote": "Code is licensed under Apache-2.0 (vbio-project/vprot LICENSE). vProt does not bundle, mirror, or re-license model weights; upstream checkpoints are fetched from their original hosts under their respective licenses.",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/vprot/",
+   "markdown": "https://toolome.bio/tools/vprot.md",
+   "json": "https://toolome.bio/api/tools/vprot.json",
+   "website": "https://vprot.vbio.dev/",
+   "code": "https://github.com/vbio-project/vprot",
+   "licenseSource": "https://github.com/vbio-project/vprot/blob/main/LICENSE",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-26",
+   "lastChecked": "2026-12-26",
+   "released": "2026-12-23",
+   "firstReleased": "2026-12-18",
+   "lastModified": "2026-12-26"
+  },
+  "archived": false,
+  "githubStars": 52,
+  "specs": {
+   "task": "High-throughput GPU inference, protein design execution, and resident multi-model serving for protein structure, inverse-folding, and binder-design foundation models",
+   "input": "PDB structures, target/framework coordinates, hotspot/loop specs, or REST/Python API requests",
+   "output": "Designed protein sequences, folded/relaxed 3D structures, and confidence/scoring metrics",
+   "modalities": "Protein sequences and 3D structures (monomers, complexes, antibodies/nanobodies, binders)",
+   "architecture": "Native C++/CUDA, AMD ROCm/HIP, and Apple Silicon Metal engines with resident weights, whole-step CUDA/HIP Graphs, and virtualized GPU arenas; supports --fast (Tensor/Matrix Core/MPS) and --exact (strict IEEE FP32 parity)",
+   "weights": "Not bundled; fetched on demand from upstream model hosts under upstream licenses",
+   "gpu": "NVIDIA CUDA (Ampere sm_80 through Blackwell sm_120 / DGX Spark sm_121), AMD ROCm/HIP (gfx908, gfx90a, gfx942, gfx1100), and Apple Silicon Metal (M1-M4)",
+   "interface": "CLI (vprot run, vprot serve), Python client (VProtClient), and HTTP REST + SSE server",
+   "stars": 52,
+   "starsChecked": "2026-12-26"
+  }
+ }
+}

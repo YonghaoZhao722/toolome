@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "openscientist",
+  "slug": "openscientist",
+  "name": "OpenScientist",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Open-source AI co-scientist from WashU and Berkeley Lab (C-BRAIN) that searches literature, runs sandboxed analyses on uploaded biomedical data and writes auditable reports; can run air-gapped with local models.",
+  "tags": [
+   "agent",
+   "co-scientist",
+   "hypothesis-generation",
+   "clinical-data",
+   "llm"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0 (GitHub); no model weights of its own (uses Anthropic, OpenAI, Azure, Vertex AI, Bedrock or local Ollama/vLLM/llama.cpp models); paper CC-BY-4.0)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "no model weights of its own (uses Anthropic, OpenAI, Azure, Vertex AI, Bedrock or local Ollama/vLLM/llama.cpp models)",
+  "licenseNote": "Code Apache-2.0 (GitHub); no model weights of its own (uses Anthropic, OpenAI, Azure, Vertex AI, Bedrock or local Ollama/vLLM/llama.cpp models); paper CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/openscientist/",
+   "markdown": "https://toolome.bio/tools/openscientist.md",
+   "json": "https://toolome.bio/api/tools/openscientist.json",
+   "website": "https://www.openscientist.io/",
+   "code": "https://github.com/openscientist-io/openscientist",
+   "licenseSource": "https://api.github.com/repos/openscientist-io/openscientist; https://docs.openscientist.io/getting-started/",
+   "paper": "https://doi.org/10.1038/s41591-026-04808-6",
+   "paperDoi": "https://doi.org/10.1038/s41591-026-04808-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41591-026-04808-6",
+   "doi": "10.1038/s41591-026-04808-6",
+   "venue": "Nature Medicine",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-14",
+   "lastChecked": "2026-12-14",
+   "released": "2026-11-16",
+   "firstReleased": "2026-03-13",
+   "lastModified": "2026-12-14"
+  },
+  "archived": false,
+  "githubStars": 178,
+  "specs": {
+   "stars": 178,
+   "starsChecked": "2026-12-14",
+   "interface": "Web app (hosted instance with account approval, or self-hosted Docker stack) and REST API",
+   "backbone": "Configurable LLM: Anthropic (Claude Code harness), OpenAI (Codex harness), Azure OpenAI/Foundry, Vertex AI, Bedrock, or local models via Ollama/vLLM/llama.cpp",
+   "actions": "Literature search, hypothesis generation, sandboxed data analysis on uploaded files (CSV, Parquet, FASTA, PDB and more), report writing with recorded provenance",
+   "results": "Five expert-evaluated biomedical case studies (Alzheimer's blood biomarkers, plasma proteomic survival model on a hidden cohort, tau/lysosomal mechanism, multiple myeloma hypotheses validated externally, blinded proteomic comparison concordant with human analysis)"
+  }
+ }
+}

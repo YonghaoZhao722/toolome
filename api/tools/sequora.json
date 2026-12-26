@@ -1,0 +1,71 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sequora",
+  "slug": "sequora",
+  "name": "Sequora",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [
+   "genomics"
+  ],
+  "description": "Stanford (James Zou lab) agent in which a language model drives 75 bioinformatics tools via six MCP servers and returns sequence-annotation claims tied to evidence, with confidence scores and an optional critic.",
+  "tags": [
+   "agent",
+   "annotation",
+   "mcp-server",
+   "protein-function",
+   "biosecurity"
+  ],
+  "license": "MIT (GitHub repo am12/sequora-code is MIT; downloaded reference datasets keep their own terms (the AlphaMissense table is restricted to noncommercial use); requires an Anthropic API key)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "MIT",
+  "licenseWeights": null,
+  "licenseNote": "GitHub repo am12/sequora-code is MIT; downloaded reference datasets keep their own terms (the AlphaMissense table is restricted to noncommercial use); requires an Anthropic API key",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sequora/",
+   "markdown": "https://toolome.bio/tools/sequora.md",
+   "json": "https://toolome.bio/api/tools/sequora.json",
+   "website": "https://github.com/am12/sequora-code",
+   "code": "https://github.com/am12/sequora-code",
+   "licenseSource": "https://github.com/am12/sequora-code/blob/main/LICENSE",
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774608v1",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "released": "2026-12-21",
+   "firstReleased": "2026-12-21",
+   "lastModified": "2026-12-23"
+  },
+  "archived": false,
+  "githubStars": 4,
+  "specs": {
+   "task": "Evidence-linked functional annotation and question answering for DNA, RNA and protein sequences, including biosecurity screening of designed proteins",
+   "input": "A DNA, RNA or protein sequence plus a natural-language question",
+   "output": "Structured claims with claim type, confidence score and supporting evidence (alignments, database records, publications)",
+   "architecture": "Claude (Sonnet 5.5 default in code; paper mostly Sonnet 4.6) via the Claude Agent SDK orchestrating 75 tools across six local MCP servers, with an optional critic",
+   "interface": "Command line and Python; research preview site sequora.bio",
+   "stars": 4,
+   "starsChecked": "2026-12-23"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "alphanovo",
+  "slug": "alphanovo",
+  "name": "AlphaNovo",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [],
+  "description": "Mann Lab discovery engine coupling bidirectional transformer de novo peptide sequencing to database search, adding peptides the reference cannot explain so search engines find sequences missing from databases.",
+  "tags": [
+   "de-novo",
+   "mass-spec",
+   "proteomics",
+   "transformer",
+   "immunopeptidomics"
+  ],
+  "license": "Apache-2.0 (Code and model weights are Apache-2.0 (GitHub README and Hugging Face model card); demo spectra are CC BY 4.0)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "Code and model weights are Apache-2.0 (GitHub README and Hugging Face model card)",
+  "licenseNote": "Code and model weights are Apache-2.0 (GitHub README and Hugging Face model card); demo spectra are CC BY 4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/alphanovo/",
+   "markdown": "https://toolome.bio/tools/alphanovo.md",
+   "json": "https://toolome.bio/api/tools/alphanovo.json",
+   "website": "https://github.com/MannLabs/alphanovo",
+   "code": "https://github.com/MannLabs/alphanovo",
+   "licenseSource": "https://github.com/MannLabs/alphanovo#license",
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.12.17.774742",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774742",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "released": "2026-12-18",
+   "firstReleased": "2026-12-17",
+   "lastModified": "2026-12-23"
+  },
+  "archived": false,
+  "githubStars": 12,
+  "specs": {
+   "task": "De novo peptide sequencing and discovery of peptides absent from reference databases, extending DIA-NN (DIA) and FragPipe (DDA) searches",
+   "input": "Thermo raw, mzML or MGF MS/MS files",
+   "output": "Predicted peptide sequences with calibrated confidence scores; expanded FASTA databases and search results",
+   "architecture": "Transformer with a shared spectrum encoder and two decoders reading from the N and C termini, beam search and a confidence head",
+   "weights": "Yes (alphanovo.ckpt, 1.1 GB, Hugging Face MannLabs/alphanovo)",
+   "interface": "Python package (pip install alphanovo), CLI alphanovo-inference",
+   "stars": 12,
+   "starsChecked": "2026-12-23"
+  }
+ }
+}

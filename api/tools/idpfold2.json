@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "idpfold2",
+  "slug": "idpfold2",
+  "name": "IDPFold2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Shanghai Jiao Tong and Copenhagen generative model that adds a mixture-of-experts to flow matching to predict conformational ensembles of folded, disordered and multidomain proteins and assemblies.",
+  "tags": [
+   "dynamics",
+   "ensembles",
+   "generative",
+   "flow-matching",
+   "intrinsically-disordered"
+  ],
+  "license": "MIT (GitHub repo Junjie-Zhu/IDPFold2 is MIT; Zenodo supplementary data with checkpoints and training data is CC-BY-4.0)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "Zenodo supplementary data with checkpoints and training data is CC-BY-4.0",
+  "licenseNote": "GitHub repo Junjie-Zhu/IDPFold2 is MIT; Zenodo supplementary data with checkpoints and training data is CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/idpfold2/",
+   "markdown": "https://toolome.bio/tools/idpfold2.md",
+   "json": "https://toolome.bio/api/tools/idpfold2.json",
+   "website": "https://github.com/Junjie-Zhu/IDPFold2",
+   "code": "https://github.com/Junjie-Zhu/IDPFold2",
+   "licenseSource": "https://github.com/Junjie-Zhu/IDPFold2/blob/main/LICENSE",
+   "paper": "https://doi.org/10.1038/s41586-026-11440-4",
+   "paperDoi": "https://doi.org/10.1038/s41586-026-11440-4"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41586-026-11440-4",
+   "doi": "10.1038/s41586-026-11440-4",
+   "venue": "Nature",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-23",
+   "lastChecked": "2026-12-23",
+   "released": "2026-12-16",
+   "firstReleased": "2026-01-15",
+   "lastModified": "2026-12-23"
+  },
+  "archived": false,
+  "githubStars": 67,
+  "specs": {
+   "task": "Conformational ensemble generation for folded domains, intrinsically disordered regions, multidomain proteins and protein assemblies",
+   "input": "CSV of system names and amino-acid sequences (monomers and multimers handled separately); protein language model embeddings computed with fair-esm",
+   "architecture": "Flow matching with a mixture-of-experts trunk that routes residues from different regions to specialized experts (2 experts activated per token by default)",
+   "training": "Hybrid set of PDB, mdCATH, IDRome-o and AF-CALVADOS",
+   "weights": "Yes (inference EMA checkpoint and training checkpoints on Zenodo)",
+   "interface": "Python CLI (src/inference.py, torchrun multi-GPU) and Colab notebook",
+   "stars": 67,
+   "starsChecked": "2026-12-23"
+  }
+ }
+}

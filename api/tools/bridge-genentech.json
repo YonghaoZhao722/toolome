@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "bridge-genentech",
+  "slug": "bridge-genentech",
+  "name": "BRIDGE (Genentech)",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "single-cell"
+  ],
+  "description": "Genentech MoE language models fine-tuned to read gene, cell, molecule and Cell Painting embeddings and predict perturbation responses, screen hits, drug response and morphology.",
+  "tags": [
+   "perturbation",
+   "multimodal-llm",
+   "cell-painting",
+   "drug-response",
+   "mixture-of-experts"
+  ],
+  "license": "CC-BY-NC-ND-4.0 (BRIDGE weights, adapters and inference code CC BY-NC-ND 4.0 (non-commercial academic research); base backbones DeepSeek-V4-Flash (MIT) and Qwen3.5 (Apache-2.0))",
+  "licenseSpdx": "CC-BY-NC-ND-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-ND-4.0",
+  "licenseWeights": "BRIDGE weights, adapters and inference code CC BY-NC-ND 4.0 (non-commercial academic research)",
+  "licenseNote": "BRIDGE weights, adapters and inference code CC BY-NC-ND 4.0 (non-commercial academic research); base backbones DeepSeek-V4-Flash (MIT) and Qwen3.5 (Apache-2.0)",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/bridge-genentech/",
+   "markdown": "https://toolome.bio/tools/bridge-genentech.md",
+   "json": "https://toolome.bio/api/tools/bridge-genentech.json",
+   "website": "https://huggingface.co/collections/Genentech/bridge-6b21c9bfe303828ac5e28b2b",
+   "code": null,
+   "licenseSource": "https://huggingface.co/Genentech/BRIDGE-qwen3.5-122B-A10B",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-16",
+   "lastChecked": "2026-12-16",
+   "released": "2026-12-15",
+   "firstReleased": null,
+   "lastModified": "2026-12-16"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "41 structured biology prediction tasks in 7 domains: genetic perturbation responses, functional-genomic screens, chemical transcriptomics, cellular morphology, drug response (GDSC/PRISM), in vivo mouse brain knockouts, curated gene-set knowledge",
+   "architecture": "Full-parameter fine-tuned MoE LLMs (DeepSeek-V4-Flash 284B; Qwen3.5-122B-A10B) with 6-layer Perceiver-resampler modality encoders and regression decoders",
+   "input": "Text prompt plus precomputed embeddings: SCimilarity cells, BPMF genes, GNEprop molecules, DINO or JUMP Cell Painting profiles",
+   "output": "Text answers (rankings, labels, gene lists) or predicted JUMP morphology / GNEprop embeddings",
+   "results": "Domain-balanced core score (0-100): Qwen3.5-122B 79.4, DSV4-Flash 77.9, DSV4-Flash-thinking 76.7 (model card)",
+   "checkpoints": "BRIDGE-dsv4-flash, BRIDGE-dsv4-flash-thinking, BRIDGE-qwen3.5-122B-A10B",
+   "weights": "Yes (Hugging Face, CC BY-NC-ND 4.0)",
+   "hardware": "One node with 8x B200 or 8x H200",
+   "interface": "bridge_inference package (vLLM 0.22.1 or transformers) shipped in each model repo"
+  }
+ }
+}

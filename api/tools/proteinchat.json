@@ -1,0 +1,67 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "proteinchat",
+  "slug": "proteinchat",
+  "name": "ProteinChat",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "UC San Diego multimodal LLM trained on 1.5M+ Swiss-Prot triplets that takes a protein amino acid sequence and answers multi-turn natural-language questions about its function.",
+  "tags": [
+   "protein-function",
+   "multimodal-llm",
+   "protein-language-model",
+   "conversational-ai"
+  ],
+  "license": "CC-BY-4.0 (Source code archive (Zenodo 18842943) and curated training dataset (Zenodo 17694153) are both licensed CC-BY-4.0)",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": "Source code archive (Zenodo 18842943) and curated training dataset (Zenodo 17694153) are both licensed CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/proteinchat/",
+   "markdown": "https://toolome.bio/tools/proteinchat.md",
+   "json": "https://toolome.bio/api/tools/proteinchat.json",
+   "website": "https://zenodo.org/records/18842943",
+   "code": null,
+   "licenseSource": "https://zenodo.org/api/records/18842943; https://zenodo.org/api/records/17694153",
+   "paper": "https://doi.org/10.1038/s41594-026-01943-z",
+   "paperDoi": "https://doi.org/10.1038/s41594-026-01943-z"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41594-026-01943-z",
+   "doi": "10.1038/s41594-026-01943-z",
+   "venue": "Nature Structural & Molecular Biology",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-18",
+   "lastChecked": "2026-12-18",
+   "released": "2026-12-17",
+   "firstReleased": "2024-08-20",
+   "lastModified": "2026-12-18"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Narrative and categorical protein function prediction and multi-turn interactive Q&A from amino acid sequences",
+   "architecture": "Multimodal LLM combining a protein sequence encoder, a projection adaptor, and a large language model, trained on >1,500,000 (protein, prompt, answer) triplets curated from Swiss-Prot",
+   "input": "Protein amino acid sequence and natural-language prompts",
+   "output": "Natural-language functional narratives, interactive multi-turn dialog answers, or discrete functional category predictions",
+   "results": "Outperformed GPT-4, BLASTp, Foldseek, ProtNLM and InstructProtein on textual protein function prediction in expert and automated evaluations (Nature Structural & Molecular Biology)",
+   "interface": "Python source code archive (Zenodo 18842943) and curated Swiss-Prot dataset (Zenodo 17694153)"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "fastatopdb",
+  "slug": "fastatopdb",
+  "name": "FastaToPDB",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Web toolkit: sequence to structure via AlphaFold DB or Boltz-2, then PDB comparison, geometry, interfaces, receptor PDBQT and AutoDock Vina. No account required.",
+  "tags": [
+   "structure-prediction",
+   "alphafold-db",
+   "boltz-2",
+   "docking",
+   "structure-analysis"
+  ],
+  "license": "Proprietary (Hosted proprietary site; source not public. Terms limit predictions to research and educational use. No paid plan. Folding and analysis usable without an account; saving work requires sign-in.)",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": "Hosted proprietary site; source not public. Terms limit predictions to research and educational use. No paid plan. Folding and analysis usable without an account; saving work requires sign-in.",
+  "pricing": "No cost (research use)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/fastatopdb/",
+   "markdown": "https://toolome.bio/tools/fastatopdb.md",
+   "json": "https://toolome.bio/api/tools/fastatopdb.json",
+   "website": "https://fastatopdb.com",
+   "code": null,
+   "licenseSource": "https://fastatopdb.com/terms",
+   "paper": "https://doi.org/10.21203/rs.3.rs-12238879/v1",
+   "paperDoi": "https://doi.org/10.21203/rs.3.rs-12238879/v1"
+  },
+  "paper": {
+   "url": "https://doi.org/10.21203/rs.3.rs-12238879/v1",
+   "doi": "10.21203/rs.3.rs-12238879/v1",
+   "venue": "Research Square preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "released": "2026-12-12",
+   "firstReleased": "2026-12-12",
+   "lastModified": "2026-12-25"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Sequence-to-structure prediction plus model checks: PDB comparison, geometry, interfaces, receptor PDBQT and AutoDock Vina docking",
+   "modalities": "Protein sequences and structures; optional protein-ligand complexes via Boltz-2",
+   "msa": "Yes for Boltz-2 folds (ColabFold MSA server); AlphaFold DB lookup needs no MSA",
+   "weights": "No (hosted site; uses AlphaFold DB models and Boltz-2 on rented GPUs)",
+   "gpu": "Boltz-2 folds run on a GPU the site rents by the job; most analysis tools are CPU or browser",
+   "interface": "Web"
+  }
+ }
+}

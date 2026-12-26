@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "ofold",
+  "slug": "ofold",
+  "name": "OFold",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Geometric Mixture-of-Experts (2.5B total, 536M active parameters per position) all-atom biomolecular structure prediction model by Valhalla Technology / OTeam-AI4S for proteins, nucleic acids, small molecules, macrocycles and complexes.",
+  "tags": [
+   "structure-prediction",
+   "all-atom",
+   "moe",
+   "complexes",
+   "macrocycles"
+  ],
+  "license": "AGPL-3.0-or-later (Source code and model weights (OFold-Medium, OFold-High, OFold-High-Constraint on Hugging Face) are licensed under GNU AGPL-3.0-or-later per license.md, license-faq.md, pyproject.toml, and Hugging Face model cards)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": "Source code and model weights (OFold-Medium, OFold-High, OFold-High-Constraint on Hugging Face) are licensed under GNU AGPL-3.0-or-later per license.md, license-faq.md, pyproject.toml, and Hugging Face model cards",
+  "licenseNote": "Source code and model weights (OFold-Medium, OFold-High, OFold-High-Constraint on Hugging Face) are licensed under GNU AGPL-3.0-or-later per license.md, license-faq.md, pyproject.toml, and Hugging Face model cards",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/ofold/",
+   "markdown": "https://toolome.bio/tools/ofold.md",
+   "json": "https://toolome.bio/api/tools/ofold.json",
+   "website": "https://github.com/OTeam-AI4S/OFold",
+   "code": "https://github.com/OTeam-AI4S/OFold",
+   "licenseSource": "https://github.com/OTeam-AI4S/OFold/blob/main/license.md",
+   "paper": "https://github.com/OTeam-AI4S/OFold/blob/main/report/OFold-Technical-Report.pdf",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://github.com/OTeam-AI4S/OFold/blob/main/report/OFold-Technical-Report.pdf",
+   "doi": null,
+   "venue": "Technical Report",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-24",
+   "lastChecked": "2026-12-24",
+   "released": "2026-12-23",
+   "firstReleased": "2026-12-11",
+   "lastModified": "2026-12-24"
+  },
+  "archived": false,
+  "githubStars": 54,
+  "specs": {
+   "task": "All-atom biomolecular structure prediction (proteins, DNA, RNA, small molecules, macrocycles, and complexes)",
+   "modalities": "Protein, DNA, RNA, small molecules, macrocycles, peptide-drug and peptide-oligonucleotide conjugates",
+   "input": "Structure (mmCIF/PDB), protein FASTA, JSON/JSONL manifest, AlphaFold 3 JSON, Boltz YAML, Protenix/Mol-1/OpenDDE inputs; optional SITE/CONTACT interaction constraints",
+   "architecture": "OFormer Geometric MoE trunk (32 Pairformer blocks, 384 single / 512 pair, 64 routed + 1 shared expert, 7 active per position; 2.5B total / 536M active) with coordinate diffusion and Early Diffusion Recycling",
+   "msa": "Yes (automatic MSA and template search supported)",
+   "weights": "Yes (oteam/ofold-medium, oteam/ofold-high, oteam/ofold-high-constraint on Hugging Face under AGPL-3.0)",
+   "interface": "Python CLI (ofold pred) and Python API; PyPI package oteam-ofold; CUDA or CPU with OOps/SDPA/cuEquivariance/DeepSpeed backends",
+   "gpu": "GPU recommended (fits crop=512 training on a single 80GB GPU; CPU supported for inference)",
+   "stars": 54,
+   "starsChecked": "2026-12-24"
+  }
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "sted-fm",
+  "slug": "sted-fm",
+  "name": "STED-FM",
+  "category": "imaging",
+  "categoryName": "Imaging & pathology",
+  "alsoIn": [],
+  "description": "Self-supervised Vision Transformer (ViT) foundation model for super-resolution STED fluorescence microscopy from the Flavie Lavoie-Cardinal Lab (Université Laval). Pretrained via masked autoencoding on nearly 1 million STED images to support clustering, image retrieval, classification, segmentation, denoising, restoration, and automated microscope control.",
+  "tags": [
+   "foundation-model",
+   "microscopy",
+   "sted",
+   "super-resolution",
+   "vit"
+  ],
+  "license": "CC-BY-NC-4.0 (GitHub repository FLClab/STED-FM LICENSE is CC-BY-NC-4.0 (Attribution-NonCommercial 4.0); Zenodo code archive (21897672) and 1M-image STED-FM dataset (15608143) are CC-BY-4.0)",
+  "licenseSpdx": "CC-BY-NC-4.0",
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": "CC-BY-NC-4.0",
+  "licenseWeights": null,
+  "licenseNote": "GitHub repository FLClab/STED-FM LICENSE is CC-BY-NC-4.0 (Attribution-NonCommercial 4.0); Zenodo code archive (21897672) and 1M-image STED-FM dataset (15608143) are CC-BY-4.0",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/sted-fm/",
+   "markdown": "https://toolome.bio/tools/sted-fm.md",
+   "json": "https://toolome.bio/api/tools/sted-fm.json",
+   "website": "https://flclab.github.io/stedfm/",
+   "code": "https://github.com/FLClab/STED-FM",
+   "licenseSource": "https://github.com/FLClab/STED-FM/blob/main/LICENSE",
+   "paper": "https://doi.org/10.1038/s41592-026-03358-6",
+   "paperDoi": "https://doi.org/10.1038/s41592-026-03358-6"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-026-03358-6",
+   "doi": "10.1038/s41592-026-03358-6",
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22",
+   "released": "2026-12-02",
+   "firstReleased": "2025-06-06",
+   "lastModified": "2026-12-22"
+  },
+  "archived": false,
+  "githubStars": 14,
+  "specs": {
+   "modality": "Super-resolution stimulated emission depletion (STED) fluorescence microscopy images",
+   "architecture": "Vision Transformer (ViT-S) pretrained with Masked Autoencoding (MAE) in PyTorch Lightning",
+   "tasks": "Representation learning, unsupervised clustering, image and patch retrieval, classification, segmentation, denoising/restoration, and automated microscope control",
+   "corpus": "Nearly 1 million STED microscopy images (publicly released on Zenodo record 15608143)",
+   "interface": "Python / PyTorch Lightning package and Google Colab notebook",
+   "stars": 14,
+   "starsChecked": "2026-12-22"
+  }
+ }
+}

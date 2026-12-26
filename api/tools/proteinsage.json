@@ -1,0 +1,68 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "proteinsage",
+  "slug": "proteinsage",
+  "name": "ProteinSage",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Structure-constrained protein language model (650M) from Peking University and BioMap Research that incorporates AFDB-predicted residue-proximity priors via structure-guided masking and structural causal learning during pretraining while requiring only sequence inputs at inference.",
+  "tags": [
+   "protein-language-model",
+   "foundation-model",
+   "structure-guided",
+   "embeddings"
+  ],
+  "license": "GitHub repository code Apache-2.0; pretrained Hugging Face model weights (biomap-research/ProteinSage) CC-BY-NC-4.0",
+  "licenseSpdx": null,
+  "licenseClass": "non-commercial",
+  "commercialUse": "Non-commercial",
+  "licenseCode": null,
+  "licenseWeights": "pretrained Hugging Face model weights (biomap-research/ProteinSage) CC-BY-NC-4.0",
+  "licenseNote": "GitHub repository code Apache-2.0; pretrained Hugging Face model weights (biomap-research/ProteinSage) CC-BY-NC-4.0",
+  "pricing": "Open source (non-commercial)",
+  "links": {
+   "toolome": "https://toolome.bio/tools/proteinsage/",
+   "markdown": "https://toolome.bio/tools/proteinsage.md",
+   "json": "https://toolome.bio/api/tools/proteinsage.json",
+   "website": "https://github.com/biomap-research/ProteinSage",
+   "code": "https://github.com/biomap-research/ProteinSage",
+   "licenseSource": "https://huggingface.co/biomap-research/ProteinSage",
+   "paper": "https://doi.org/10.1038/s42256-026-01344-3",
+   "paperDoi": "https://doi.org/10.1038/s42256-026-01344-3"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s42256-026-01344-3",
+   "doi": "10.1038/s42256-026-01344-3",
+   "venue": null,
+   "year": null
+  },
+  "dates": {
+   "added": "2026-12-20",
+   "lastChecked": "2026-12-20",
+   "released": "2026-12-16",
+   "firstReleased": "2026-03-19",
+   "lastModified": "2026-12-20"
+  },
+  "archived": false,
+  "githubStars": 7,
+  "specs": {
+   "params": "650M (33 layers, hidden size 1,280, 20 attention heads, GeGLU)",
+   "modality": "Input protein amino-acid sequences (AFDB structural priors used during pretraining only); output residue embeddings and attention representations",
+   "context": "1,024 residues",
+   "tasks": "Protein representation extraction, contact-map prediction, structure-aware and general protein property prediction, metagenomic transmembrane protein screening",
+   "weights": "Yes (biomap-research/ProteinSage on Hugging Face)",
+   "stars": 7,
+   "starsChecked": "2026-12-20"
+  }
+ }
+}

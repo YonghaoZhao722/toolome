@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "glacier",
+  "slug": "glacier",
+  "name": "GLACIER",
+  "category": "proteomics",
+  "categoryName": "Proteomics & metabolomics",
+  "alsoIn": [
+   "drug-discovery"
+  ],
+  "description": "MIT Coley lab single-stage transformer that predicts small-molecule MS/MS spectra by detecting fragments directly on the molecular graph, used to rank candidate structures for unknown metabolites.",
+  "tags": [
+   "metabolomics",
+   "mass-spec",
+   "spectrum-prediction",
+   "structure-elucidation",
+   "transformer"
+  ],
+  "license": "MIT (code MIT (GitHub); MassSpecGym-trained weights openly downloadable (README link); NIST-trained weights only on request with proof of NIST license; weights license not stated)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "MassSpecGym-trained weights openly downloadable (README link); NIST-trained weights only on request with proof of NIST license; weights license not stated",
+  "licenseNote": "code MIT (GitHub); MassSpecGym-trained weights openly downloadable (README link); NIST-trained weights only on request with proof of NIST license; weights license not stated",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/glacier/",
+   "markdown": "https://toolome.bio/tools/glacier.md",
+   "json": "https://toolome.bio/api/tools/glacier.json",
+   "website": "https://arxiv.org/abs/2606.29161",
+   "code": "https://github.com/coleygroup/ms-pred",
+   "licenseSource": "https://github.com/coleygroup/ms-pred#readme",
+   "paper": "https://arxiv.org/abs/2606.29161",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2606.29161",
+   "doi": null,
+   "venue": "NeurIPS",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-13",
+   "lastChecked": "2026-12-13",
+   "released": "2026-06-28",
+   "firstReleased": "2026-06-28",
+   "lastModified": "2026-12-13"
+  },
+  "archived": false,
+  "githubStars": 180,
+  "specs": {
+   "task": "MS/MS spectrum simulation and candidate structure retrieval for small molecules",
+   "input": "Molecular graph (plus collision energy/adduct covariates as in ms-pred)",
+   "architecture": "Single-stage transformer fragment detector on molecular graphs (object-detection formulation; replaces two-stage generate-then-score)",
+   "results": "MassSpecGym top-1 retrieval 70.0% / 69.7% with/without contrastive finetuning (prior SOTA 64.0%); NIST'20 52.5% / 38.5% (prior 33.2%)",
+   "training": "MassSpecGym (open weights) or NIST'20 (licensed)",
+   "weights": "Partly (MassSpecGym weights open; NIST weights for NIST licensees)",
+   "stars": 180,
+   "starsChecked": "2026-12-13"
+  }
+ }
+}

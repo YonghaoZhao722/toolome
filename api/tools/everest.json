@@ -1,0 +1,70 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "everest",
+  "slug": "everest",
+  "name": "EVEREST",
+  "category": "datasets",
+  "categoryName": "Datasets & benchmarks",
+  "alsoIn": [
+   "protein"
+  ],
+  "description": "Viral variant effect prediction benchmark and reliability-estimation framework from the Debora Marks Lab (Harvard Medical School). Calibrates model-uncertainty metrics across 45 viral deep mutational scanning datasets (340k+ variants) and 31 real-world SARS-CoV-2, HIV, and influenza evolution forecasting tasks, and evaluates model readiness across WHO priority pandemic-threat viruses.",
+  "tags": [
+   "benchmark",
+   "variant-effect",
+   "viruses",
+   "protein",
+   "reliability"
+  ],
+  "license": "CC-BY-4.0 (Zenodo evaluation code and data archive (record 22753509) is CC-BY-4.0; GitHub repo debbiemarkslab/priority-viruses has no separate LICENSE file; model training/scoring code in ProteinGym is MIT)",
+  "licenseSpdx": "CC-BY-4.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "CC-BY-4.0",
+  "licenseWeights": null,
+  "licenseNote": "Zenodo evaluation code and data archive (record 22753509) is CC-BY-4.0; GitHub repo debbiemarkslab/priority-viruses has no separate LICENSE file; model training/scoring code in ProteinGym is MIT",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/everest/",
+   "markdown": "https://toolome.bio/tools/everest.md",
+   "json": "https://toolome.bio/api/tools/everest.json",
+   "website": "https://github.com/debbiemarkslab/priority-viruses",
+   "code": "https://github.com/debbiemarkslab/priority-viruses",
+   "licenseSource": "https://zenodo.org/records/22753509",
+   "paper": "https://doi.org/10.1038/s41592-026-03256-x",
+   "paperDoi": "https://doi.org/10.1038/s41592-026-03256-x"
+  },
+  "paper": {
+   "url": "https://doi.org/10.1038/s41592-026-03256-x",
+   "doi": "10.1038/s41592-026-03256-x",
+   "venue": "Nature Methods",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-22",
+   "lastChecked": "2026-12-22",
+   "released": "2026-12-22",
+   "firstReleased": "2025-08-15",
+   "lastModified": "2026-12-22"
+  },
+  "archived": false,
+  "githubStars": 22,
+  "specs": {
+   "modality": "Viral protein sequences, MSAs, and 3D structures evaluated on deep mutational scanning (DMS) assays and real-world viral clade forecasting",
+   "tasks": "Viral variant effect prediction benchmarking, model reliability estimation without experimental assays, and pandemic-threat virus readiness assessment",
+   "size": "45 viral DMS datasets (>340,000 variants) and 31 viral evolution forecasting tasks (SARS-CoV-2, HIV, influenza), plus WHO priority RNA viruses",
+   "access": "Open (GitHub evaluation repo, Zenodo archive 22753509, and ProteinGym scoring pipeline)",
+   "stars": 22,
+   "starsChecked": "2026-12-22"
+  }
+ }
+}

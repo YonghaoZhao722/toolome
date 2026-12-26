@@ -1,0 +1,65 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-26",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "fx-bio",
+  "slug": "fx-bio",
+  "name": "FX-Bio",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [
+   "genomics",
+   "single-cell"
+  ],
+  "description": "Agentic bioinformatics large language model series from The Endless Frontier (incubated at Shanghai Jiao Tong University's School of AI), post-trained via recursive self-improvement on multi-omics and computational biology workflows. FX-Bio-1215 (125B MoE, ~6B active, 512K context) covers 20+ bioinformatics subfields and powers DP Technology's Bohrium BioMaster workbench, with open weights for Fx-Bio-1031 and Fx-Bio-0913 on Hugging Face.",
+  "tags": [
+   "agent",
+   "bioinformatics",
+   "multi-omics",
+   "llm",
+   "open-weights"
+  ],
+  "license": "Qwen Community 1.0 (Fx-Bio-1031); Apache-2.0 (Fx-Bio-0913) (Weights for Fx-Bio-1031 on Hugging Face are released under qwen-community-1.0 (base model Qwen3.8-Flash-Next); earlier Fx-Bio (0913, base DeepSeek-V4-Flash) weights are Apache-2.0; FX-Bio-1215 weights and API announced Dec 23, 2026)",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": "Weights for Fx-Bio-1031 on Hugging Face are released under qwen-community-1.0 (base model Qwen3.8-Flash-Next); earlier Fx-Bio (0913, base DeepSeek-V4-Flash) weights are Apache-2.0; FX-Bio-1215 weights and API announced Dec 23, 2026",
+  "licenseNote": "Weights for Fx-Bio-1031 on Hugging Face are released under qwen-community-1.0 (base model Qwen3.8-Flash-Next); earlier Fx-Bio (0913, base DeepSeek-V4-Flash) weights are Apache-2.0; FX-Bio-1215 weights and API announced Dec 23, 2026",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/fx-bio/",
+   "markdown": "https://toolome.bio/tools/fx-bio.md",
+   "json": "https://toolome.bio/api/tools/fx-bio.json",
+   "website": "https://huggingface.co/endless-frontic/Fx-Bio-1031",
+   "code": null,
+   "licenseSource": "https://huggingface.co/endless-frontic/Fx-Bio-1031/raw/main/README.md",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-25",
+   "lastChecked": "2026-12-25",
+   "released": "2026-12-23",
+   "firstReleased": "2026-09-19",
+   "lastModified": "2026-12-25"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Autonomous bioinformatics coding, multi-omics data analysis, gene-function investigation, and experimental workflow design across 20+ subfields",
+   "input": "Bioinformatics questions, multi-omics datasets, and interactive tool-execution environments up to 512K context",
+   "output": "Executable bioinformatics code, tool calls, and verifiable analysis results",
+   "architecture": "125B-parameter MoE (~6B active per token), 512K native context (FX-Bio-1215 and Fx-Bio-1031 post-trained on Qwen3.8-Flash-Next; Fx-Bio-0913 post-trained on DeepSeek-V4-Flash with 1M context)",
+   "access": "Open weights on Hugging Face (endless-frontic/Fx-Bio-1031, endless-frontic/Fx-Bio) and integrated into DP Technology's Bohrium BioMaster workbench"
+  }
+ }
+}
