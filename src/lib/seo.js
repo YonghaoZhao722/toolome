@@ -4,7 +4,7 @@ import LB from '../data/leaderboards.json';
 // Membership is hand-picked (same task, real competitors), never inferred from tags alone.
 export const TASKS = [
  ['protein-structure-prediction','Protein structure prediction','protein',['alphafold2','alphafold-server-alphafold-3','boltz','chai-1','protenix','openfold','openfold3','colabfold','rosettafold','rosettafold-all-atom','esm-2-esmfold','simplefold2','mol-1','dynahelix','ofold']],
- ['protein-binder-design','Protein binder design','protein',['rfdiffusion','bindcraft','boltzgen','rfdiffusion3','rfd4-proteina','prompteina','la-proteina','proteina','proteina-complexa']],
+ ['protein-binder-design','Protein binder design','protein',['rfdiffusion','bindcraft','boltzgen','rfdiffusion3','rfd4-proteina','prompteina','la-proteina','proteina','proteina-complexa','promera-2']],
  ['antibody-language-models','Antibody language models','protein',['ablang','ablang2','antiberty']],
  ['antibody-structure-prediction','Antibody structure prediction','protein',['igfold','immunebuilder','torchx']],
  ['protein-inverse-folding','Protein inverse folding (sequence design)','protein',['proteinmpnn','ligandmpnn','hyinv','inverseflow']],

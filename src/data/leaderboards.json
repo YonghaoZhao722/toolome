@@ -1203,6 +1203,7 @@
      "rows": [
       {
        "name": "Promera-2",
+       "slug": "promera-2",
        "values": [
         "51/384",
         "13.3%",
@@ -1266,7 +1267,7 @@
    "howToRead": "Every method designed against the same 16 targets with the same frameworks and compute budget (192 H100 GPU-hours per target), and all designs were measured by SPR at one CRO. Per-design success rate and number of targets with at least one binder answer different questions: efficiency per design vs breadth across targets.",
    "takeaways": [
     "Promera-2 reached binders for the most targets (14/16) with 13.3% per-design success; BindCraft2 had the highest per-design success (14.4%) across 11/16 targets.",
-    "Among methods on Toolome, ESMFold2 reached 8/16 targets (7.3%), RFD4-Proteina 3/16 (1.0%) and BoltzGen 1/16 (2.3%).",
+    "Among methods on Toolome, Promera-2 reached 14/16 targets (13.3% per-design success), ESMFold2 8/16 (7.3%), RFD4-Proteina 3/16 (1.0%) and BoltzGen 1/16 (2.3%).",
     "The benchmark is a preprint, but measurements were done independently by a CRO."
    ]
   },
