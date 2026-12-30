@@ -14623,5 +14623,59 @@
     ],
     "specsChecked": "2026-12-30",
     "lastChecked": "2026-12-30"
+  },
+  {
+    "slug": "rbai-scholar",
+    "name": "RBAi Scholar",
+    "category": "agents",
+    "url": "https://thedreamlabinnovations.com/rbai-scholar",
+    "github": "https://github.com/Insightwithhari/rbai-scholar",
+    "paper": "https://doi.org/10.64898/2026.11.26.769466",
+    "paperVenue": "bioRxiv preprint",
+    "paperYear": 2026,
+    "license": "Proprietary",
+    "pricing": "No-cost tier + paid plans",
+    "description": "Semantic, exact-term and hybrid search over 24M+ biomedical journal abstracts for researchers and AI assistants, available as a web search, remote MCP server and REST API.",
+    "tags": [
+      "literature",
+      "literature-search",
+      "search",
+      "semantic-search",
+      "pubmed",
+      "mcp-server",
+      "biomedical"
+    ],
+    "added": "2026-12-30",
+    "lastChecked": "2026-12-30",
+    "firstReleased": "2026-10-04",
+    "dateSource": "First MCP Registry entry (1.0.0) published 2026-10-04T04:07:55Z (UTC), as documented in the repository changelog; GitHub companion repository Insightwithhari/rbai-scholar created 2026-11-21; bioRxiv preprint posted 2026-11-27",
+    "notability": "The Dream Lab Innovations; Hariom Chaudhary and Rimpy Kaur Chowhan. bioRxiv preprint posted 2026-11-27. The authors publish a reproducible benchmark comparing the service with PubMed, OpenAlex and NIH LitSense 2.0.",
+    "licenseNote": "Hosted search service is proprietary and its code is not published; companion repository code is MIT; benchmark data and documentation are CC BY 4.0",
+    "licenseSource": "https://github.com/Insightwithhari/rbai-scholar#cite-and-licence",
+    "licenseChecked": "2026-12-30",
+    "specs": {
+      "task": "Biomedical literature search by meaning, exact terms or both; paper lookup; similar-paper, reference and citation retrieval",
+      "input": "Natural-language questions, gene symbols, variants, accessions, quoted phrases and Boolean queries; PMIDs or DOIs (up to 50 per lookup); filters for year, journal, author, access, citations, language and study type",
+      "output": "Published papers with DOI, PubMed ID when available, authors, journal, year, citation count and abstract; RIS or BibTeX export",
+      "corpus": "24M+ biomedical journal abstracts, more than 20M of them in PubMed; searches titles and abstracts, not full texts",
+      "backbone": "Qwen3-Embedding-0.6B",
+      "actions": "Six read-only MCP tools: search_corpus, search_corpus_keyword, get_papers, find_similar_papers, get_references, get_citing_papers",
+      "weights": "No (hosted proprietary service)",
+      "interface": "Web; remote MCP server at https://scholar.thedreamlabinnovations.com/v1/mcp for ChatGPT, Claude, Cursor, VS Code and other clients; REST API",
+      "access": "REST API allows 10 searches a day without a key; standard key allows 20 searches a day; Pro key allows 500 searches a day for INR 49 per month or INR 490 per year",
+      "stars": 1,
+      "starsChecked": "2026-12-30"
+    },
+    "specsChecked": "2026-12-30",
+    "specsSources": [
+      "https://thedreamlabinnovations.com/rbai-scholar",
+      "https://github.com/Insightwithhari/rbai-scholar",
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/docs/mcp.md",
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/docs/api.md",
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/benchmark/README.md",
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/LICENSE-DATA.md",
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/CHANGELOG.md",
+      "https://doi.org/10.64898/2026.11.26.769466"
+    ]
   }
 ]

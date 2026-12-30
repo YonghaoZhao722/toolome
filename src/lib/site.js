@@ -31,7 +31,7 @@ export const INTRO = {
  'microbiome':'Metagenomic profiling, binning, MAG quality, taxonomy and virus/plasmid detection.',
  'clinical':'Medical and biomedical language and vision-language models.',
  'platforms':'Hosted R&D, computational-chemistry and bioinformatics workflow platforms that bundle many tools behind one interface.' };
-const BASE_PAIRS = [['scgpt','geneformer'],['alphafold-server-alphafold-3','boltz'],['rfdiffusion','bindcraft'],['enformer','borzoi'],['cellpose','stardist'],['chai-1','boltz'],['alphafold-server-alphafold-3','chai-1'],['protenix','boltz'],['openfold3','boltz'],['alphafold2','openfold'],['alphafold2','colabfold'],['alphafold2','rosettafold'],['esm-2-esmfold','prottrans'],['esm3','esm-2-esmfold'],['saprot','esm-2-esmfold'],['rfdiffusion','rfdiffusion2'],['rfdiffusion2','rfdiffusion3'],['ablang2','antiberty'],['scgpt','uce-universal-cell-embeddings'],['geneformer','transcriptformer'],['scvi-tools','harmony'],['scanpy','seurat'],['tangram','cell2location'],['cell2location','rctd-spacexr'],['stagate','graphst'],['bayesspace','spagcn'],['evo-2','evo'],['hyenadna','caduceus'],['dnabert-2','nucleotide-transformer'],['cellpose','cellsam'],['diffdock','autodock-vina'],['chemprop','deepchem'],['deepvariant','clair3'],['dorado','bonito'],['metaphlan','kraken2'],['semibin','vamb'],['viennarna','eternafold'],['casanovo','instanovo'],['alphadia','dia-nn'],['rhofold','rna-fm'],['ligandmpnn','proteinmpnn'],['simplefold2','boltz'],['ocdde','boltz'],['esm3','progen2']];
+const BASE_PAIRS = [['scgpt','geneformer'],['alphafold-server-alphafold-3','boltz'],['rfdiffusion','bindcraft'],['enformer','borzoi'],['cellpose','stardist'],['chai-1','boltz'],['alphafold-server-alphafold-3','chai-1'],['protenix','boltz'],['openfold3','boltz'],['alphafold2','openfold'],['alphafold2','colabfold'],['alphafold2','rosettafold'],['esm-2-esmfold','prottrans'],['esm3','esm-2-esmfold'],['saprot','esm-2-esmfold'],['rfdiffusion','rfdiffusion2'],['rfdiffusion2','rfdiffusion3'],['ablang2','antiberty'],['scgpt','uce-universal-cell-embeddings'],['geneformer','transcriptformer'],['scvi-tools','harmony'],['scanpy','seurat'],['tangram','cell2location'],['cell2location','rctd-spacexr'],['stagate','graphst'],['bayesspace','spagcn'],['evo-2','evo'],['hyenadna','caduceus'],['dnabert-2','nucleotide-transformer'],['cellpose','cellsam'],['diffdock','autodock-vina'],['chemprop','deepchem'],['deepvariant','clair3'],['dorado','bonito'],['metaphlan','kraken2'],['semibin','vamb'],['viennarna','eternafold'],['casanovo','instanovo'],['alphadia','dia-nn'],['rhofold','rna-fm'],['ligandmpnn','proteinmpnn'],['simplefold2','boltz'],['ocdde','boltz'],['esm3','progen2'],['rbai-scholar','consensus'],['rbai-scholar','elicit'],['rbai-scholar','paperqa2']];
 export const bySlug = Object.fromEntries(tools.map(t=>[t.slug,t]));
 const GEN = genPairs(BASE_PAIRS);
 export const PAIRS = [...BASE_PAIRS, ...GEN.pairs];
@@ -138,7 +138,10 @@ export const PAIR_BLURB = {
  'casanovo-instanovo':'Two transformer models for de novo peptide sequencing.',
  'alphadia-dia-nn':'Two DIA proteomics search engines.',
  'ligandmpnn-proteinmpnn':'Two Baker lab inverse-folding models: LigandMPNN adds small-molecule, nucleotide and metal context.',
- 'rhofold-rna-fm':'RNA 3D structure prediction vs an RNA foundation model.'};
+ 'rhofold-rna-fm':'RNA 3D structure prediction vs an RNA foundation model.',
+ 'rbai-scholar-consensus':'Two AI search engines for research papers: RBAi Scholar searches biomedical abstracts; Consensus searches and synthesizes peer-reviewed research.',
+ 'rbai-scholar-elicit':'Biomedical literature search via MCP and REST API vs a research assistant for literature search and data extraction.',
+ 'rbai-scholar-paperqa2':'Hosted biomedical literature search vs an open-source retrieval-augmented agent over scientific papers.'};
 export const pairBlurb = p => PAIR_BLURB[p.join('-')] || GEN.blurb[p.join('-')] || '';
 export const pairsFor = slug => PAIRS.filter(p=>p.includes(slug));
 export const pairsForCat = cat => PAIRS.filter(p=>p.some(s=>bySlug[s].category===cat));
