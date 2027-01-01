@@ -25,7 +25,7 @@ const fields = [
  ['links.licenseSource', 'Page where the license was verified, or null'], ['dates', 'added, lastChecked, released, firstReleased, lastModified (YYYY-MM-DD; null when unknown)'],
  ['archived, githubStars', 'GitHub repository archived flag; star count or null'], ['specs', 'Category-specific object (architecture, species, interface and others); keys vary'],
 ];
-const jsonld = {"@context":"https://schema.org","@type":"TechArticle",headline:"Toolome data API",url:abs('/api/'),about:{"@type":"Dataset",name:"Toolome tools index",url:abs('/api/tools.json'),license:"https://creativecommons.org/licenses/by/4.0/"}};
+const jsonld = {"@context":"https://schema.org","@type":"TechArticle",headline:"Toolome data API",url:abs('/api/'),about:{"@type":"Dataset","@id":abs('/')+"#dataset",name:"Toolome tools index",description:"Structured records for AI tools in biology: category, license, code repository, paper DOI, pricing and last-verified date.",creator:{"@type":"Organization","@id":abs('/')+"#org",name:"Toolome",url:abs('/')},url:abs('/api/tools.json'),license:"https://creativecommons.org/licenses/by/4.0/"}};
 ---
 <Base title="Toolome data API: JSON, Markdown and llms.txt | Toolome" description={`Machine-readable access to ${tools.length} AI tools for biology: JSON endpoints, per-tool Markdown, llms.txt, OpenAPI 3.1 description and field reference.`} jsonld={jsonld}>
 <h1>Toolome data API</h1>
