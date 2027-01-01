@@ -1,0 +1,63 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-31",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "kimi-life-science-plugin",
+  "slug": "kimi-life-science-plugin",
+  "name": "Kimi Life Science Plugin",
+  "category": "agents",
+  "categoryName": "Bio LLM agents & copilots",
+  "alsoIn": [],
+  "description": "Moonshot AI's life-science plugin for Kimi: about 20 research skills plus connectors to 10+ biomedical databases for target assessment, omics analysis, protein design, figures and manuscript drafting.",
+  "tags": [
+   "agent-plugin",
+   "life-sciences",
+   "drug-discovery",
+   "protein-design",
+   "llm"
+  ],
+  "license": "Proprietary",
+  "licenseSpdx": null,
+  "licenseClass": "proprietary",
+  "commercialUse": "Proprietary (paid or negotiated license)",
+  "licenseCode": null,
+  "licenseWeights": null,
+  "licenseNote": null,
+  "pricing": "Paid",
+  "links": {
+   "toolome": "https://toolome.bio/tools/kimi-life-science-plugin/",
+   "markdown": "https://toolome.bio/tools/kimi-life-science-plugin.md",
+   "json": "https://toolome.bio/api/tools/kimi-life-science-plugin.json",
+   "website": "https://www.kimi.ai/news/open-model-for-science",
+   "code": null,
+   "licenseSource": null,
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-30",
+   "lastChecked": "2026-12-30",
+   "released": "2026-12-30",
+   "firstReleased": "2026-12-30",
+   "lastModified": "2026-12-30"
+  },
+  "archived": false,
+  "githubStars": null,
+  "specs": {
+   "task": "Agentic life-science research: target assessment, bulk/single-cell/spatial transcriptomics analysis, de novo protein design and screening, scientific figures, manuscript drafting",
+   "input": "Natural-language research tasks in Kimi; optional access to the user's own servers and Slurm clusters",
+   "actions": "Database connectors (PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, AlphaFold DB, UniProt); protein design with BoltzGen, Chai-1, Boltz-2 and ESM; local ChimeraX visualization (separate install)",
+   "backbone": "Kimi models",
+   "interface": "Kimi Work and Kimi.ai (Plugins → Industry Solutions); Kimi Hosted Agents official plugin via the Kimi API",
+   "access": "Kimi Hosted Agents official plugins are billed separately (per Kimi API docs); early release"
+  }
+ }
+}

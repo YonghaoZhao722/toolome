@@ -1,0 +1,77 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-31",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "logos-v1-5",
+  "slug": "logos-v1-5",
+  "name": "LOGOS v1.5",
+  "category": "drug-discovery",
+  "categoryName": "Drug discovery & molecules",
+  "alsoIn": [
+   "protein",
+   "genomics"
+  ],
+  "description": "Alibaba Token Hub's scientific foundation model combining natural language with DNA, RNA, protein and molecule sequences for ligand design, antibody design and retrosynthesis.",
+  "tags": [
+   "foundation-model",
+   "scientific-language-model",
+   "ligand-design",
+   "antibody-design",
+   "dna",
+   "rna",
+   "retrosynthesis",
+   "llm"
+  ],
+  "license": "Apache-2.0 (Code Apache-2.0; weights CC-BY-4.0)",
+  "licenseSpdx": "Apache-2.0",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "Apache-2.0",
+  "licenseWeights": "weights CC-BY-4.0",
+  "licenseNote": "Code Apache-2.0; weights CC-BY-4.0",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/logos-v1-5/",
+   "markdown": "https://toolome.bio/tools/logos-v1-5.md",
+   "json": "https://toolome.bio/api/tools/logos-v1-5.json",
+   "website": "https://huggingface.co/LOGOS-Hub/LOGOSv1.5",
+   "code": "https://github.com/LOGOS-Hub/LOGOS-v1.5",
+   "licenseSource": "https://huggingface.co/LOGOS-Hub/LOGOSv1.5/raw/main/README.md",
+   "paper": "https://arxiv.org/abs/2612.37338",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.37338",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-31",
+   "lastChecked": "2026-12-31",
+   "released": "2026-12-22",
+   "firstReleased": "2026-12-22",
+   "lastModified": "2026-12-31"
+  },
+  "archived": false,
+  "githubStars": 7,
+  "specs": {
+   "task": "Pocket-conditioned ligand design, protein ligand-binding site identification, retrosynthesis, de novo antibody design, antigen-conditioned CDR design, material generation and scientific question answering",
+   "input": "Natural-language instructions with tagged scientific sequences, such as protein sequences, annotated binding pockets, antigens or SMILES",
+   "output": "Generated molecules, antibody sequences, binding-site residues, reactants or natural-language answers",
+   "representation": "Unified LOGOS scientific grammar with a shared vocabulary for DNA, RNA, proteins, antibodies, small molecules, chemical reactions, materials and natural language; molecules output as SMILES",
+   "modalities": "DNA, RNA, proteins, antibodies, small molecules, chemical reactions, materials, natural language",
+   "architecture": "Mixture-of-experts built on Qwen3.5-35B-A3B; approximately 35 billion total parameters and 3 billion active per token",
+   "weights": "Yes (CC-BY-4.0)",
+   "stars": 7,
+   "starsChecked": "2026-12-31"
+  }
+ }
+}

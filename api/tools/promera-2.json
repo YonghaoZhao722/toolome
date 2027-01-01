@@ -1,0 +1,73 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-31",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "promera-2",
+  "slug": "promera-2",
+  "name": "Promera-2",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Generative model from Divergence Labs for VHH nanobody design and biomolecular co-folding, with sequence refinement, scoring, and diversity-aware selection.",
+  "tags": [
+   "protein-design",
+   "nanobody-design",
+   "antibody-design",
+   "binder-design",
+   "structure-prediction",
+   "co-folding"
+  ],
+  "license": "MIT (Code MIT; weights: MIT; derived code retains licenses from Boltz and alphafold3-pytorch (MIT), ESM (MIT/Apache-2.0), and PyTorch3D (BSD-3-Clause); bundled BenchBench-NanobodyDesign assets use Apache-2.0; dependencies, including NVIDIA cuEquivariance and ESM-C 6B, have separate terms)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": "MIT",
+  "licenseWeights": "weights: MIT",
+  "licenseNote": "Code MIT; weights: MIT; derived code retains licenses from Boltz and alphafold3-pytorch (MIT), ESM (MIT/Apache-2.0), and PyTorch3D (BSD-3-Clause); bundled BenchBench-NanobodyDesign assets use Apache-2.0; dependencies, including NVIDIA cuEquivariance and ESM-C 6B, have separate terms",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/promera-2/",
+   "markdown": "https://toolome.bio/tools/promera-2.md",
+   "json": "https://toolome.bio/api/tools/promera-2.json",
+   "website": "https://github.com/DivergenceLabs/promera2",
+   "code": "https://github.com/DivergenceLabs/promera2",
+   "licenseSource": "https://github.com/DivergenceLabs/promera2/blob/main/README.md#license",
+   "paper": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524",
+   "doi": null,
+   "venue": "bioRxiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-29",
+   "lastChecked": "2026-12-29",
+   "released": "2026-12-17",
+   "firstReleased": "2026-12-17",
+   "lastModified": "2026-12-29"
+  },
+  "archived": false,
+  "githubStars": 48,
+  "specs": {
+   "task": "De novo VHH nanobody design, refinement, scoring, and biomolecular co-folding",
+   "input": "Target protein chains with optional epitope hotspots; target and framework structures for some configurations; tinyprot JSON schemas for co-folding",
+   "output": "Designed VHH sequences (design.json), co-folded structures (CIF), and confidence scores (pTM, ipTM, chain-pair ipTM, ipSAE)",
+   "modalities": "VHH nanobodies, protein targets, general biomolecular complexes",
+   "architecture": "Co-folding model tailored for backpropagation-based design; diffusion-based co-folding and four-critic scoring",
+   "msa": "Not used for design or scoring; co-folding requires pre-fetched MSAs for protein chains by default",
+   "weights": "Yes (MIT)",
+   "interface": "CLI (python -m promera2); optional Modal runner and SLURM runner",
+   "stars": 48,
+   "starsChecked": "2026-12-29"
+  }
+ }
+}

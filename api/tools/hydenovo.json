@@ -1,0 +1,66 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-31",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "hydenovo",
+  "slug": "hydenovo",
+  "name": "HyDeNovo-1.0 (Tencent Hyra)",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "General-purpose biomolecular design model from Tencent Hunyuan's Hyra Team that jointly generates protein sequences and all-atom structures, for monomers, protein binders, small-molecule pockets, catalytic scaffolds, and protein–DNA interfaces; flow-matching generator with Flow-DPO preference training.",
+  "tags": [
+   "protein-design",
+   "binder-design",
+   "all-atom",
+   "flow-matching",
+   "sequence-structure-co-design"
+  ],
+  "license": "MIT (Code MIT (includes BSD-3 RFD4-Proteina components from UW IPD); weights distributed as SafeTensors per docs/CHECKPOINTS.md, no separate weights license stated; third-party benchmark data retain original terms)",
+  "licenseSpdx": "MIT",
+  "licenseClass": "permissive",
+  "commercialUse": "Permissive (commercial OK)",
+  "licenseCode": "MIT",
+  "licenseWeights": "weights distributed as SafeTensors per docs/CHECKPOINTS.md, no separate weights license stated",
+  "licenseNote": "Code MIT (includes BSD-3 RFD4-Proteina components from UW IPD); weights distributed as SafeTensors per docs/CHECKPOINTS.md, no separate weights license stated; third-party benchmark data retain original terms",
+  "pricing": "Open source",
+  "links": {
+   "toolome": "https://toolome.bio/tools/hydenovo/",
+   "markdown": "https://toolome.bio/tools/hydenovo.md",
+   "json": "https://toolome.bio/api/tools/hydenovo.json",
+   "website": "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hydenovo",
+   "code": "https://github.com/Tencent-Hunyuan/Hyra-results",
+   "licenseSource": "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/README.md",
+   "paper": null,
+   "paperDoi": null
+  },
+  "paper": null,
+  "dates": {
+   "added": "2026-12-28",
+   "lastChecked": "2026-12-28",
+   "released": "2026-12-26",
+   "firstReleased": null,
+   "lastModified": "2026-12-28"
+  },
+  "archived": false,
+  "githubStars": 367,
+  "specs": {
+   "task": "De novo protein design (joint sequence and all-atom structure generation)",
+   "input": "Design constraints: chain length, target protein, small molecule, DNA duplex, or catalytic motif",
+   "output": "Protein sequences and all-atom 3D structures",
+   "modalities": "Proteins, protein complexes, small-molecule ligands, DNA",
+   "architecture": "PairFormer flow trunk + Bio-VA-VAE all-atom encoder/decoder; Flow-DPO multimodal preference training",
+   "parameters": "471M (+28.5M optional SiteHead-v1.5)",
+   "weights": "Yes (SafeTensors)",
+   "stars": 367,
+   "starsChecked": "2026-12-28"
+  }
+ }
+}

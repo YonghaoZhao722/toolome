@@ -1,0 +1,72 @@
+{
+ "schemaVersion": "1.0",
+ "dataVersion": "2026-12-31",
+ "site": {
+  "name": "Toolome",
+  "url": "https://toolome.bio/",
+  "description": "Curated, hand-verified directory of AI tools for biology.",
+  "repository": "https://github.com/YonghaoZhao722/toolome",
+  "docs": "https://toolome.bio/api/"
+ },
+ "tool": {
+  "id": "talkfold",
+  "slug": "talkfold",
+  "name": "TalkFold",
+  "category": "protein",
+  "categoryName": "Protein structure & design",
+  "alsoIn": [],
+  "description": "Steers pretrained biomolecular co-folding models toward conformations described in natural language, using a language model to derive distance constraints without retraining.",
+  "tags": [
+   "structure-prediction",
+   "co-folding",
+   "llm",
+   "conformational-control"
+  ],
+  "license": "Code under MIT + NO CLAUDE License (MITNC-1.0), which excludes Anthropic and Claude; no new model weights, uses upstream co-folding models under their own terms",
+  "licenseSpdx": null,
+  "licenseClass": "unknown",
+  "commercialUse": "Unknown",
+  "licenseCode": null,
+  "licenseWeights": "no new model weights, uses upstream co-folding models under their own terms",
+  "licenseNote": "Code under MIT + NO CLAUDE License (MITNC-1.0), which excludes Anthropic and Claude; no new model weights, uses upstream co-folding models under their own terms",
+  "pricing": "Research release",
+  "links": {
+   "toolome": "https://toolome.bio/tools/talkfold/",
+   "markdown": "https://toolome.bio/tools/talkfold.md",
+   "json": "https://toolome.bio/api/tools/talkfold.json",
+   "website": "https://github.com/holymollyhao/talkfold",
+   "code": "https://github.com/holymollyhao/talkfold",
+   "licenseSource": "https://github.com/holymollyhao/talkfold/blob/main/LICENSE",
+   "paper": "https://arxiv.org/abs/2612.45825",
+   "paperDoi": null
+  },
+  "paper": {
+   "url": "https://arxiv.org/abs/2612.45825",
+   "doi": null,
+   "venue": "arXiv preprint",
+   "year": 2026
+  },
+  "dates": {
+   "added": "2026-12-31",
+   "lastChecked": "2026-12-31",
+   "released": "2026-12-28",
+   "firstReleased": "2026-12-28",
+   "lastModified": "2026-12-31"
+  },
+  "archived": false,
+  "githubStars": 5,
+  "specs": {
+   "task": "Natural-language steering of pretrained co-folding models toward requested conformations",
+   "input": "Natural-language instruction and protein sequence; the example notebook also uses an MSA",
+   "output": "Steered 3D structures ranked by model confidence",
+   "modalities": "Proteins and biomolecular complexes",
+   "architecture": "LLM translates instructions into distance clauses from an initial structure and distogram; pair representations are updated at inference while predictor weights remain frozen",
+   "models": "Boltz-2, Mol-1, Protenix, OpenDDE, OpenFold3, ESMFold2",
+   "weights": "No new weights; downloads pretrained co-folding model checkpoints",
+   "gpu": "NVIDIA GPU",
+   "interface": "Jupyter notebook; requires Linux, bubblewrap and an authenticated Codex CLI",
+   "stars": 5,
+   "starsChecked": "2026-12-31"
+  }
+ }
+}
